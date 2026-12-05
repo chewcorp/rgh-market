@@ -32,7 +32,7 @@ if failure-management mechanisms exist. Presubmit tests are typically scoped
 to the project under change and run concurrently.
 
 Most teams restrict presubmit to small (unit) tests; larger-scoped tests on
-presubmit vary by team — [hermetic testing](build-quality-in.md) reduces
+presubmit vary by team — [hermetic testing](hermetic-testing.md) reduces
 their instability, or large tests may be allowed to flake on presubmit but
 disabled aggressively when they start failing.
 

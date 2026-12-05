@@ -68,3 +68,18 @@ configuration and shipping whatever UI renders the now-visible result —
 a fast, low-risk, and (importantly) equally fast-to-reverse step, since it's
 the same [feature toggle](feature-toggle.md) mechanism running in both
 directions.
+
+## Facebook Chat — year-long dark launch
+
+Facebook Chat (2008, 70M+ daily active users) illustrates dark launching at
+extreme scale: the resource-intensive presence-tracking subsystem was
+developed over nearly a year with code deployed to production at least daily,
+first visible only to the Chat team, later to all internal employees, hidden
+from external users via Gatekeeper. Every browser session loaded a hidden
+test harness that silently sent chat messages to the live backend while the
+UI stayed hidden — continuous production-scale load simulation. Customer
+launch required only two steps: flip Gatekeeper to expose Chat to a customer
+fraction, and ship the JS that renders the UI while disabling the invisible
+harness (reversible the same way). Incremental rollout (internal → 1% → 5%
+→ …) then scaled from zero to full base without a single big-bang exposure
+event.

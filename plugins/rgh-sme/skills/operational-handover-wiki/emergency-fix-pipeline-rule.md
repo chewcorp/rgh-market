@@ -29,6 +29,6 @@ Bypassing the automated pipeline to execute manual hotfixes introduces several s
 For this rule to be viable under pressure, the organization must ensure that:
 - The deployment pipeline is fast, predictable, and completes in minutes.
 - The pipeline's current status and failures are highly visible to operators.
-- Rollback mechanisms (such as feature flags or load-balancer redirects) are automated and tested regularly to mitigate the need for rapid hotfixes in the first place.
+- Rollback mechanisms (such as feature flags or load-balancer redirects) are automated and tested regularly to mitigate the need for rapid hotfixes in the first place. See [Post-Deploy Mitigation Options](post-deploy-mitigation-options.md) for when fix-forward through the pipeline is preferable to toggle or roll-back recovery.
 
 For details on how to plan for emergencies and rollbacks, see [Operational Release Readiness Plan](operational-release-readiness-plan.md) and [Playbook Maintenance Tension](playbook-maintenance-tension.md).

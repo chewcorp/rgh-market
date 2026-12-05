@@ -12,6 +12,8 @@ sources:
     resource: "Software Engineering at Google (Winters, Manshreck, Wright), ch. 25"
   - title: "Serverless Design Patterns and Best Practices"
     resource: "Serverless Design Patterns and Best Practices (Zambrano), ch. 9"
+  - title: "The DevOps Handbook"
+    resource: "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations (Kim, Humble, Debois, Willis, Forsgren), ch. 12"
 ---
 
 # Continuous Deployment vs. Continuous Delivery

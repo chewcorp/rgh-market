@@ -11,6 +11,8 @@ sources:
       "The DevOps Handbook (Kim, Humble, Debois, Willis, Forsgren), ch. 22"
   - title: Infrastructure as Code
     resource: "Infrastructure as Code, 3rd Edition (Morris), ch. 7"
+  - title: "SDAD: Spec-Driven Agentic Development for the AI-Native SDLC"
+    resource: "SDAD: Spec-Driven Agentic Development for the AI-Native SDLC (Nguyen, Nguyen), ch. 13"
 ---
 
 # Supply-Chain Compromise
@@ -66,11 +68,30 @@ verify properties of the input itself. This is
 [verify artifacts, not just people](verify-artifacts-not-people.md)
 applied to the supply chain specifically: a build artifact should carry
 checkable provenance (what produced it, from what source, having passed
-what checks) rather than being trusted because it arrived through the
-expected pipeline. The mechanics of building that verification — signed
-build provenance, SBOM generation, dependency-vulnerability scanning,
-admission policy gating deployment on passed checks — are a delivery-
-pipeline concern with its full treatment elsewhere; what belongs here is
-the threat model those mechanisms exist to answer, and the general
-principle of never letting "it came from the usual place" substitute for
-an actual integrity check.
+ what checks) rather than being trusted because it arrived through the
+ expected pipeline. The mechanics of building that verification — signed
+ build provenance, SBOM generation, dependency-vulnerability scanning,
+ admission policy gating deployment on passed checks — are a delivery-
+ pipeline concern with its full treatment elsewhere; what belongs here is
+ the threat model those mechanisms exist to answer, and the general
+ principle of never letting "it came from the usual place" substitute for
+ an actual integrity check.
+
+ **In agent-synthesized development, the formal specification is the
+ trusted upstream input.** An ambiguous or malicious specification
+ directive can cause synthesis swarms to propagate a vulnerable pattern —
+ a hallucinated authentication bypass, for example — across an entire
+ microservice fleet within minutes, the same one-to-many blast radius as
+ a poisoned dependency, at machine speed. Two structural defenses follow:
+ synthesis environments must run under [least
+ privilege](least-privilege.md) with strict network egress constraints
+ and auditable logging of all tool invocations (constraining what a
+ compromised or misdirected synthesis run can reach), and every merged
+ artifact must carry cryptographic provenance linking it back to its
+ specification revision, model routing choices, and gate validation
+ outcomes. That linkage is what makes root-cause forensics possible when
+ high-iteration repair loops or complex agent handoffs obscure causality
+ — the [audit log](audit-log-design.md) question of *who, when, why*
+ asked about machine authors, answered with
+ [nonrepudiation](nonrepudiation.md)-grade evidence rather than the
+ pipeline's own say-so.

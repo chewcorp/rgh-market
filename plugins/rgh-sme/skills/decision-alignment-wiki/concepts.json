@@ -6,23 +6,39 @@
       "description": "Leadership takes on high-level ambiguity and converts it into a concrete proximate objective for operational teams.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.001650769161606321,
+      "pagerank": 0.0014813770246892193,
       "title": "Absorb Strategic Ambiguity"
     },
     {
       "concept_id": "action-item-closure-tracking",
       "description": "Give every follow-up action an owner and a tracked identifier, then audit whether it actually closes, so a decision's follow-through does not quietly stop at the meeting where it was named.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.01143796308659552,
+      "pagerank": 0.011098680343762346,
       "title": "Action-Item Closure Tracking"
+    },
+    {
+      "concept_id": "adr-why-statement-record",
+      "description": "Record each consequential choice as a why-statement naming context, need, chosen option, neglected alternatives, benefit, and accepted cost, so the decision stays defensible without re-litigation.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 6,
+      "pagerank": 0.0009803921568627453,
+      "title": "ADR Why-Statement Record"
+    },
+    {
+      "concept_id": "aie-staged-decision-engagement",
+      "description": "Stage a measurement-backed decision analysis as preparation \u2192 decision modeling \u2192 VIA-directed measurement \u2192 optimization and recommendation, so analysis effort tracks what could change the call.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 10,
+      "pagerank": 0.0009803921568627453,
+      "title": "AIE Staged Decision Engagement"
     },
     {
       "concept_id": "alignment-before-empowerment",
       "description": "Coordinated action requires aligned direction first \u2014 empowering individuals when energies still point different ways wastes effort and worsens chaos.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0012329963235294121,
       "title": "Alignment Before Empowerment"
     },
     {
@@ -30,15 +46,23 @@
       "description": "When a stakeholder proposes work that misses the current target audience or outcome, respectfully restate those constraints instead of accepting or dismissing the idea outright.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0017277264736193347,
+      "pagerank": 0.0015357568654394086,
       "title": "Anchor Stakeholder Suggestions to Outcomes"
+    },
+    {
+      "concept_id": "applied-information-economics-decision-loop",
+      "description": "Run decisions through define \u2192 assess current uncertainty \u2192 value additional information \u2192 measure if worth it \u2192 act \u2014 looping because each action opens new decisions.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 4,
+      "pagerank": 0.0013415032679738566,
+      "title": "Applied Information Economics Decision Loop"
     },
     {
       "concept_id": "avoiding-quick-closure",
       "description": "The tendency to settle on the first coherent idea to escape ambiguity, and how to counter it in decision-making.",
       "inbound_link_count": 8,
       "outbound_link_count": 6,
-      "pagerank": 0.013157101529412093,
+      "pagerank": 0.01269654168758363,
       "title": "Avoiding Quick Closure"
     },
     {
@@ -46,7 +70,7 @@
       "description": "Imagine the goal already achieved and work backward to the necessary path, the positive-space complement to a pre-mortem's negative space.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0023529220999493872,
+      "pagerank": 0.0022470423439522463,
       "title": "Backcasting Technique"
     },
     {
@@ -54,7 +78,7 @@
       "description": "Objectives go bad as uncoordinated laundry lists or as blue-sky end-states that skip how to get there.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.004932744011985716,
+      "pagerank": 0.005050325986288611,
       "title": "Bad Strategic Objectives"
     },
     {
@@ -62,7 +86,7 @@
       "description": "When a stakeholder insists they don't know a numeric threshold, offer absurdly loose bounds first and progressively tighten them until they reject one, converting \"I don't know\" into a usable range.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Bracketing Elicitation for Reluctant Stakeholders"
     },
     {
@@ -70,7 +94,7 @@
       "description": "Sort a build-or-buy choice on business value and ubiquity before debating it, since most of the argument only exists in the one quadrant where both are high.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Build-vs-Buy Decision Framework"
     },
     {
@@ -78,23 +102,23 @@
       "description": "A sustained campaign of evidence, education, and allies that earns a proposal a hearing with decision-makers, rather than a single pitch made once and dropped if it does not land.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.002188047166700708,
+      "pagerank": 0.0020089326562275946,
       "title": "Building a Case for Change"
     },
     {
       "concept_id": "coherent-actions",
       "description": "Coordinated steps, resource allocations, and policies designed to execute a guiding policy.",
-      "inbound_link_count": 11,
+      "inbound_link_count": 12,
       "outbound_link_count": 3,
-      "pagerank": 0.01693491307735497,
+      "pagerank": 0.01620969706128323,
       "title": "Coherent Actions"
     },
     {
       "concept_id": "communicating-intent-for-coordinated-action",
       "description": "State the underlying purpose behind a decision or instruction, not just the plan, so the people carrying it out can improvise correctly when reality departs from what was anticipated.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.003549733018391353,
+      "pagerank": 0.0037994253373869755,
       "title": "Communicating Intent for Coordinated Action"
     },
     {
@@ -102,15 +126,15 @@
       "description": "Checklists designed to force collaboration and information exchange among specialists to resolve complex, unscripted problems.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.013819895743477225,
+      "pagerank": 0.013051773791719097,
       "title": "Communication Checklists"
     },
     {
       "concept_id": "compare-and-contrast-framing",
       "description": "Pose decisions as a choice among several named options rather than a yes/no on one, to counter narrow framing.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 9,
       "outbound_link_count": 6,
-      "pagerank": 0.01020515288526641,
+      "pagerank": 0.011503971833561239,
       "title": "Compare-and-Contrast Framing"
     },
     {
@@ -118,7 +142,7 @@
       "description": "A multi-step plan's overall success rate falls off far faster than each individual step's own success rate suggests, so a plan built from confident-feeling steps can still be a weak bet overall.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0015716911764705886,
+      "pagerank": 0.001397058823529412,
       "title": "Compounding Probability in Sequential Plans"
     },
     {
@@ -126,7 +150,7 @@
       "description": "Spell a proposed explanation or plan out as a specific, concrete causal chain rather than leaving it abstract \u2014 vague claims survive scrutiny that a fully worked-out story cannot.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004277010529257223,
+      "pagerank": 0.004334599447432662,
       "title": "Concrete Story as a Credibility Test"
     },
     {
@@ -134,7 +158,7 @@
       "description": "Years of tenure in a domain only builds trustworthy pattern recognition under conditions that make learning from experience possible \u2014 under the wrong conditions it just produces confident-sounding routine.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.002467618912468849,
+      "pagerank": 0.002250040426191352,
       "title": "Conditions Blocking Real Expertise"
     },
     {
@@ -142,7 +166,7 @@
       "description": "Anticipated accountability only produces genuinely open-minded reasoning under specific conditions \u2014 otherwise it produces more polished rationalization of the position already held.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.005371718803771921,
+      "pagerank": 0.005433646301108704,
       "title": "Conditions for Exploratory Thought"
     },
     {
@@ -150,7 +174,7 @@
       "description": "Replace a flat public commitment ask with a graduated vote on confidence, because no one will openly declare non-commitment in front of their own managers.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0019172991219920774,
+      "pagerank": 0.0017487139664082519,
       "title": "Confidence Vote for Commitment"
     },
     {
@@ -158,7 +182,7 @@
       "description": "Offering an unsolicited \"maybe the problem is you\" reframe of someone's own decision reads as an attack unless they have already opted into that kind of scrutiny.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0014154411764705885,
+      "pagerank": 0.0012581699346405231,
       "title": "Consensual Truthseeking Critique"
     },
     {
@@ -166,7 +190,7 @@
       "description": "Demanding universal consensus in the face of mutually exclusive strategic paths leads to compromise statements that avoid choice.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.025011932463571994,
+      "pagerank": 0.02345168910276877,
       "title": "Consensus-Driven Paralysis"
     },
     {
@@ -174,7 +198,7 @@
       "description": "When merging near-duplicate stakeholder contributions to make a large set workable, get the original proposer's agreement that nothing was diluted before treating the merge as final.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0018548680194674884,
+      "pagerank": 0.0017098833394150205,
       "title": "Consolidation Requires Proposer Consent"
     },
     {
@@ -182,7 +206,7 @@
       "description": "A five-step sequence for conducting the contracting conversation itself, ending in an explicit agreement or an explicit decision not to proceed.",
       "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.00415324773315135,
+      "pagerank": 0.003781539355627265,
       "title": "Contracting Meeting Structure"
     },
     {
@@ -190,7 +214,7 @@
       "description": "A decision-testing technique where teams generate robust alternative options and then actively try to identify their fatal flaws.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.002966863447047302,
+      "pagerank": 0.002779068543423853,
       "title": "Create-Destroy Technique"
     },
     {
@@ -198,7 +222,7 @@
       "description": "Give each participant a fixed budget to spend across options however they like, so a vote can express intensity of preference instead of just a single pick.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.002604547797162855,
+      "pagerank": 0.0025134433136947062,
       "title": "Cumulative Voting Budget"
     },
     {
@@ -206,7 +230,7 @@
       "description": "The practice of pushing decision-making authority to frontline experts while enforcing communication and accountability protocols.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.012849712632674268,
+      "pagerank": 0.012074353402238249,
       "title": "Decentralized Decision-Making under Complexity"
     },
     {
@@ -214,7 +238,7 @@
       "description": "A short checklist built from catalogued past mistakes, applied at the moment of a high-stakes choice, counters overconfidence and works as a decisive gate rather than a slowdown.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.006334336584111571,
+      "pagerank": 0.006382123029619125,
       "title": "Decision Checklist as Bias Gate"
     },
     {
@@ -222,7 +246,7 @@
       "description": "Sequence alignment work through contract, discovery, feedback, decision, and implementation\u2014completing each phase before advancing.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.009457081248715152,
+      "pagerank": 0.009520042375897344,
       "title": "Decision Engagement Phases"
     },
     {
@@ -230,7 +254,7 @@
       "description": "Adding people to a decision does not by itself add diversity of judgment \u2014 measure how concentrated real influence is across the room, not just how many people are in it.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0034459220160584295,
+      "pagerank": 0.003144016191832839,
       "title": "Decision-Influence Concentration"
     },
     {
@@ -238,15 +262,15 @@
       "description": "A small, chartered group that will hear the reasoning behind a decision afterward changes how carefully that decision gets made in the moment, even with no money or authority at stake.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.003385921819558578,
+      "pagerank": 0.003289691984126566,
       "title": "Decision Pod Accountability"
     },
     {
       "concept_id": "decision-quality-independent-of-outcome",
       "description": "A decision is poor only if information available at the time would, correctly used, have pointed to a different choice \u2014 not merely because the outcome turned out badly.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.012235394722275248,
+      "pagerank": 0.013483063397402737,
       "title": "Decision Quality Independent of Outcome"
     },
     {
@@ -254,7 +278,7 @@
       "description": "Present stakeholders with several structurally different future scenarios, not a forecast, when the goal is to change how they see the system rather than to win one argument.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0034581750222828595,
+      "pagerank": 0.003016730038489516,
       "title": "Decision Scenarios to Shift Mental Models"
     },
     {
@@ -262,15 +286,15 @@
       "description": "Close a stakeholder alignment session with a fixed set of follow-up artifacts, sent promptly, so the decision and its next steps survive past the room where they were made.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.009922728495298065,
+      "pagerank": 0.009212882095177859,
       "title": "Decision-Session Follow-Up Package"
     },
     {
       "concept_id": "defensive-routines",
       "description": "Entrenched habits that protect people from exposing the thinking behind their views, blocking the inquiry a group needs to learn and decide well.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.004292973197180011,
+      "pagerank": 0.004691812091584402,
       "title": "Defensive Routines"
     },
     {
@@ -278,7 +302,7 @@
       "description": "Formal comparative options analysis earns its cost mainly where the deciders lack the experience to recognize a good option directly, not as a general-purpose best practice.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.006085568203916201,
+      "pagerank": 0.0057210664282916265,
       "title": "Deliberation Substitutes for Missing Experience"
     },
     {
@@ -286,7 +310,7 @@
       "description": "Open a review of a past decision with how/what/when questions that elicit description, and hold off on \"why\" \u2014 asking why too early produces a defensive explanation instead of an account of what actually happened.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Describe Before Explain in Post-Decision Review"
     },
     {
@@ -294,7 +318,7 @@
       "description": "Stating the desired result specifically and quantitatively so alternatives can be judged by whether they achieve it.",
       "inbound_link_count": 8,
       "outbound_link_count": 2,
-      "pagerank": 0.01946392341013662,
+      "pagerank": 0.018494391045345893,
       "title": "Desired Result as Decision Criterion"
     },
     {
@@ -302,15 +326,15 @@
       "description": "Use diagnostic frameworks to find what causes the undesired result; use decision trees for action dependencies once the choice path is clear.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0018301426153305544,
+      "pagerank": 0.001661623116753685,
       "title": "Diagnostic Versus Decision Structures"
     },
     {
       "concept_id": "dialogue-session-ground-rules",
       "description": "Explicit norms for a multi-day alignment session \u2014 suspend assumptions, leave hierarchy at the door, and inquire into reasoning \u2014 so entrenched splits can be reframed before options are chosen.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0023630453993788493,
+      "pagerank": 0.0025023623434889744,
       "title": "Dialogue Session Ground Rules"
     },
     {
@@ -318,7 +342,7 @@
       "description": "Dialogue diverges to access a larger pool of shared meaning; discussion converges to choose among defended views \u2014 a decision team must master both and not confuse them.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.001739033900042989,
+      "pagerank": 0.001614127093938945,
       "title": "Dialogue Versus Discussion"
     },
     {
@@ -326,7 +350,7 @@
       "description": "Partners who jointly hold decision authority resolve disagreement privately, then visibly support the resulting decision in front of the teams who must execute it.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Disagree and Commit in Public"
     },
     {
@@ -334,7 +358,7 @@
       "description": "Withhold specific solution options until discovery questions are fully asked, so the recommendation is narrowed from what the stakeholder actually needs rather than pitched from what the facilitator already has on hand.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0025036033708504754,
+      "pagerank": 0.002238141720230311,
       "title": "Discovery Before Solutioning"
     },
     {
@@ -342,15 +366,15 @@
       "description": "Label alignment conversations as open exploration, peer contest, or knowledge transfer so participants know whether to ask questions, argue alternatives, or receive instruction.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.001595667450192293,
+      "pagerank": 0.0014377281686680757,
       "title": "Discussion Debate and Teaching Modes"
     },
     {
       "concept_id": "dissent-without-confrontation",
       "description": "Phrase disagreement as your own uncertainty rather than as a verdict on the other person's error, and assign someone the explicit job of arguing the other side, so dissent stays routine instead of triggering defensiveness.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 9,
       "outbound_link_count": 3,
-      "pagerank": 0.008550542947929769,
+      "pagerank": 0.009308392882720137,
       "title": "Dissent Without Confrontation"
     },
     {
@@ -358,7 +382,7 @@
       "description": "Narrow a large option set to a short list by giving each participant a fixed number of votes to spend as they see fit, then let top vote-getters pitch before a final round.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.007066382310039347,
+      "pagerank": 0.007214356746790089,
       "title": "Dot-Voting to Narrow Options"
     },
     {
@@ -366,7 +390,7 @@
       "description": "Before treating a strong view as decision input, ask whether the holder has earned the right to that opinion through track record and demonstrated responsibility in the domain at stake.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.00171198092478534,
+      "pagerank": 0.0016178643015778552,
       "title": "Earned Opinion Right"
     },
     {
@@ -374,7 +398,7 @@
       "description": "Settle a live disagreement between technical alternatives by building and observing both, rather than deferring to the most senior voice in the room.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0015880024387002914,
+      "pagerank": 0.001438787042497329,
       "title": "Empirical Test Over Authority"
     },
     {
@@ -382,7 +406,7 @@
       "description": "A structured path for taking a disagreement that working-level discussion cannot resolve to the designated decision-makers, instead of letting it stall or turn confrontational.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.007930369286861331,
+      "pagerank": 0.008017376841821619,
       "title": "Escalating Unresolved Disagreements"
     },
     {
@@ -390,7 +414,7 @@
       "description": "Blaming \"execution problems\" when the decision was only goals or slogans and never specified coherent actions.",
       "inbound_link_count": 5,
       "outbound_link_count": 9,
-      "pagerank": 0.009883112593079677,
+      "pagerank": 0.00977111724338214,
       "title": "Execution Fallacy"
     },
     {
@@ -398,31 +422,47 @@
       "description": "Enumerate the possible outcomes of a decision with rough probabilities attached, and prioritize or budget by the resulting expected value rather than by a single most-likely or largest-possible number.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Expected-Value Scenario Planning"
+    },
+    {
+      "concept_id": "failing-to-fail-as-decision-failure",
+      "description": "The costly decision error is not trying and learning an option will not work \u2014 it is learning that and continuing anyway, or never taking enough risk to find out.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0014531676395011849,
+      "title": "Failing to Fail as Decision Failure"
     },
     {
       "concept_id": "failure-to-face-the-challenge",
       "description": "A decision that skips naming and diagnosing the real obstacle cannot be evaluated, improved, or executed.",
       "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.010208841106130443,
+      "pagerank": 0.009049507959385233,
       "title": "Failure to Face the Challenge"
     },
     {
       "concept_id": "fair-treatment-of-objections",
       "description": "Address the strongest predictable objections and alternatives to a recommendation directly, and respond to each proportionately, instead of strawmanning or ignoring them.",
-      "inbound_link_count": 12,
+      "inbound_link_count": 13,
       "outbound_link_count": 4,
-      "pagerank": 0.014936794709332164,
+      "pagerank": 0.01578450262519809,
       "title": "Fair Treatment of Objections and Alternatives"
+    },
+    {
+      "concept_id": "freedom-to-fail-for-option-exploration",
+      "description": "Without permission to produce bad early attempts, decision groups repeat safe past options instead of generating genuinely new alternatives worth comparing.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.0013011593526299412,
+      "title": "Freedom to Fail for Option Exploration"
     },
     {
       "concept_id": "funneling-to-decision-themes",
       "description": "Reduce abundant findings to a few significant, controllable themes so the picture forces judgment and choice.",
       "inbound_link_count": 3,
       "outbound_link_count": 7,
-      "pagerank": 0.006192329806226133,
+      "pagerank": 0.006007567048285951,
       "title": "Funneling to Decision Themes"
     },
     {
@@ -430,15 +470,15 @@
       "description": "Three named failure modes \u2014 group polarization, risk transfer, and decision transfer \u2014 by which a group's risk call diverges from what any individual member would actually choose.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0034459220160584295,
+      "pagerank": 0.003144016191832839,
       "title": "Group Risk-Decision Biases"
     },
     {
       "concept_id": "groupthink",
       "description": "A cohesive group's shared illusions and norms that suppress critical thinking and reality testing, so unanimity is mistaken for being right.",
-      "inbound_link_count": 3,
-      "outbound_link_count": 5,
-      "pagerank": 0.003212159992582642,
+      "inbound_link_count": 5,
+      "outbound_link_count": 6,
+      "pagerank": 0.004155498642894163,
       "title": "Groupthink"
     },
     {
@@ -446,7 +486,7 @@
       "description": "An overall approach chosen to cope with or overcome the obstacles identified in a strategic diagnosis.",
       "inbound_link_count": 8,
       "outbound_link_count": 3,
-      "pagerank": 0.02064359140697757,
+      "pagerank": 0.01847007085644022,
       "title": "Guiding Policy"
     },
     {
@@ -454,15 +494,23 @@
       "description": "Demanding a fully analytical, decompose-and-calculate basis for every decision degrades judgment rather than improving it, because most real decisions can't be decomposed into primitive units without arbitrarily distorting the situation.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0032793634470473024,
+      "pagerank": 0.003161227108238668,
       "title": "Hyperrationality"
+    },
+    {
+      "concept_id": "immeasurability-as-decision-blocker",
+      "description": "Treating a benefit as unmeasurable \u2014 without ever scoping whether it could be \u2014 systematically biases investment decisions toward minor quantified savings and away from strategic options.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0009803921568627453,
+      "title": "Immeasurability as Decision Blocker"
     },
     {
       "concept_id": "implementation-as-engagement",
       "description": "Translating a decision into changed behavior depends on ownership and continued engagement more than on a technically perfect plan.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.007717547473730544,
+      "pagerank": 0.007338234161410705,
       "title": "Implementation as Engagement"
     },
     {
@@ -470,15 +518,15 @@
       "description": "Decision recommendations must name system contribution, relationships, politics, and information habits as actionable context\u2014not as personal criticism.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.006283571339823726,
+      "pagerank": 0.005952233799354232,
       "title": "Implementation Context in Recommendations"
     },
     {
       "concept_id": "individual-input-before-group-synthesis",
       "description": "Have each participant produce their own view privately before group discussion, then merge, to counter groupthink and separate real disagreement from illusory disagreement.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.005812062864191612,
+      "pagerank": 0.007001746793989945,
       "title": "Individual Input Before Group Synthesis"
     },
     {
@@ -486,23 +534,31 @@
       "description": "Stakeholders who hold no formal approval authority can still stall a decision indefinitely through routine levers they control, so excluding them as \"attached to the old way\" is a real risk, not just a courtesy failure.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.003751714721894106,
+      "pagerank": 0.003619364678042373,
       "title": "Informal Blocking Power"
+    },
+    {
+      "concept_id": "inviting-implementers-into-decisions",
+      "description": "When layout, process, or tooling decisions affect people who will execute them daily, include those implementers in the analysis room \u2014 not just executives \u2014 or the plan will miss constraints only they know.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0009803921568627453,
+      "title": "Inviting Implementers into Decisions"
     },
     {
       "concept_id": "joint-ownership-decision-budget",
       "description": "Converting a recurring cross-team disagreement into a pre-agreed, quantitative threshold turns each future occurrence into an automatic, defensible decision instead of a fresh negotiation.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.014740405400113326,
+      "pagerank": 0.013734556983952005,
       "title": "Joint-Ownership Decision Budget"
     },
     {
       "concept_id": "judgment-pre-commitment",
       "description": "A protocol for improving decision-making quality by recording forecasts and rationales before discussions take place.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.02317397403320844,
+      "pagerank": 0.023164537306118217,
       "title": "Judgment Pre-Commitment"
     },
     {
@@ -510,15 +566,31 @@
       "description": "An ordered sequence for turning a decision to change something into a change that actually sticks \u2014 from establishing urgency through institutionalizing the new norm.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0015679015011657725,
+      "pagerank": 0.0014072905963548937,
       "title": "Kotter's Eight-Step Change Model"
+    },
+    {
+      "concept_id": "leader-modeling-not-knowing",
+      "description": "When the person with formal authority openly does not know and listens intently, others feel safe to explore alternatives instead of performing compliance with a presumed answer.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.0018137254901960788,
+      "title": "Leader Modeling Not-Knowing"
+    },
+    {
+      "concept_id": "leading-from-behind-in-decision-groups",
+      "description": "In leaderless or flat decision groups, contribute by modeling good reasoning and convening structure \u2014 not by taking the chair \u2014 so the group keeps collective ownership of the call.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.0013759563557176994,
+      "title": "Leading from Behind in Decision Groups"
     },
     {
       "concept_id": "lightweight-decision-case",
       "description": "Cap a funding or go/no-go case at a page or two of essential fields so the decision stays fast, cheap to reverse, and easy to cancel if early progress disappoints.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.002898321115741835,
+      "pagerank": 0.0030790879631614606,
       "title": "Lightweight Decision Case"
     },
     {
@@ -526,7 +598,7 @@
       "description": "The line organization owns implementation results; facilitators design process and make commitments explicit without repossessing responsibility.",
       "inbound_link_count": 8,
       "outbound_link_count": 7,
-      "pagerank": 0.012481003768326854,
+      "pagerank": 0.012094292440401612,
       "title": "Line Ownership of Implementation"
     },
     {
@@ -534,7 +606,7 @@
       "description": "Structured techniques to direct stakeholder meetings toward concrete decisions, keeping control of the process rather than the outcome.",
       "inbound_link_count": 16,
       "outbound_link_count": 3,
-      "pagerank": 0.05423962332304011,
+      "pagerank": 0.05108134145679423,
       "title": "Managing Alignment Meetings"
     },
     {
@@ -542,7 +614,7 @@
       "description": "Understanding resistance as an emotional response to loss of control or dependency rather than irrational opposition to data.",
       "inbound_link_count": 9,
       "outbound_link_count": 2,
-      "pagerank": 0.03075397985256722,
+      "pagerank": 0.028936129611430016,
       "title": "Managing Stakeholder Resistance"
     },
     {
@@ -550,15 +622,15 @@
       "description": "Compose a working session from participants at roughly the same organizational level so one senior voice does not silently set the answer for everyone else.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.003100461000129409,
+      "pagerank": 0.002920295729308505,
       "title": "Matching Seniority in the Room"
     },
     {
       "concept_id": "mistaking-goals-for-strategy",
       "description": "Substituting performance targets or motivational slogans for a plan that overcomes named obstacles.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 8,
-      "pagerank": 0.0035690286657656606,
+      "pagerank": 0.00845030530339451,
       "title": "Mistaking Goals for Strategy"
     },
     {
@@ -566,7 +638,7 @@
       "description": "Whether decision-support work arrives invited, self-initiated, or assigned by leadership changes what must be established before contracting can proceed honestly.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.002118435862434863,
+      "pagerank": 0.0019362236255809464,
       "title": "Modes of Entry into Decision Work"
     },
     {
@@ -574,7 +646,7 @@
       "description": "Compare options across several qualitative lenses and let a team debate trade-offs directly, instead of scoring and stack-ranking them into an illusory objective answer.",
       "inbound_link_count": 10,
       "outbound_link_count": 4,
-      "pagerank": 0.01748249409582471,
+      "pagerank": 0.017488562661642566,
       "title": "Multi-Lens Comparison Without False Precision"
     },
     {
@@ -582,7 +654,7 @@
       "description": "Map every party who can influence or veto the work\u2014 triangles and rectangles included\u2014so agreements are not later undermined by invisible sponsors.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.009067284049153251,
+      "pagerank": 0.008539483419579656,
       "title": "Multi-Party Decision Contracts"
     },
     {
@@ -590,7 +662,7 @@
       "description": "When agreement stalls, name the stuckness directly instead of treating it as routine clarification, then offer real alternatives rather than conceding to reach a deal.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.00244994135909903,
+      "pagerank": 0.0022713305546003372,
       "title": "Naming the Contracting Impasse"
     },
     {
@@ -598,7 +670,7 @@
       "description": "Strategy requires making difficult, mutually exclusive choices and explicitly rejecting alternative paths.",
       "inbound_link_count": 9,
       "outbound_link_count": 2,
-      "pagerank": 0.037310920892092064,
+      "pagerank": 0.03513061064449287,
       "title": "Necessity of Strategic Choice"
     },
     {
@@ -606,7 +678,7 @@
       "description": "A four-step intervention sequence to address stakeholder resistance neutrally without entering defensive debates.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.014173406894818377,
+      "pagerank": 0.013278267111961999,
       "title": "Neutralizing Resistance Protocol"
     },
     {
@@ -614,7 +686,7 @@
       "description": "A decision-making technique to overcome status quo bias by imagining what an external successor would do.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.01696006866951056,
+      "pagerank": 0.01591088794266504,
       "title": "New CEO Thought Experiment"
     },
     {
@@ -622,15 +694,15 @@
       "description": "High-level objectives are only executable when lower-level routines and skills are already operational.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0013368001318509646,
+      "pagerank": 0.0011902538904370575,
       "title": "Objective Capability Prerequisites"
     },
     {
       "concept_id": "obligation-to-voice-critical-views",
       "description": "In collective decision work, holding a critical opinion without speaking it withholds information the group needs \u2014 silence is treated as a failure of duty, not neutral assent.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0015880024387002914,
+      "pagerank": 0.001952675931386218,
       "title": "Obligation to Voice Critical Views"
     },
     {
@@ -638,7 +710,7 @@
       "description": "Structure recommendation themes as linked observations, interpretations, and implications instead of raw data dumps.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.009818161299669198,
+      "pagerank": 0.009071814107145911,
       "title": "Observation\u2013Interpretation\u2013Implication"
     },
     {
@@ -646,7 +718,7 @@
       "description": "\"Consensus\" can mean finding common ground across existing views or opening each view as a window on a larger reality \u2014 decision teams need both modes and must not conflate them.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Opening-Up Versus Focusing-Down Consensus"
     },
     {
@@ -654,15 +726,23 @@
       "description": "Weigh a go/no-go call against what else the same resources could fund, not just against the option's own merits, and keep \"no\" a genuinely available outcome.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0032722267014758336,
+      "pagerank": 0.003122337050398114,
       "title": "Opportunity-Cost Decision Gate"
+    },
+    {
+      "concept_id": "opportunity-solution-tree-as-decision-artifact",
+      "description": "Map a desired outcome through customer opportunities, candidate solutions, and assumption tests in one visible tree so everyday product decisions stay compare-and-contrast instead of yes/no.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0026000633718228495,
+      "title": "Opportunity Solution Tree as Decision Artifact"
     },
     {
       "concept_id": "outcome-blind-decision-review",
       "description": "Evaluate the reasoning behind a decision before revealing how it turned out, so the review judges the process instead of reverse-engineering a justification for the known result.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0049170648150888225,
+      "pagerank": 0.004783330056442625,
       "title": "Outcome-Blind Decision Review"
     },
     {
@@ -670,7 +750,7 @@
       "description": "Visibly defer legitimate but off-topic points raised in a session to a tracked list instead of dropping them or letting them derail the agenda.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.01928231172977411,
+      "pagerank": 0.018063786371718044,
       "title": "Parking Lot Technique"
     },
     {
@@ -678,47 +758,55 @@
       "description": "Have the decision-owner explicitly ask each relevant party by name whether they support a plan, rather than inferring agreement from silence \u2014 and ask for disagreement, not agreement, to get the answer faster.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0019161363423340723,
+      "pagerank": 0.0018078160223976214,
       "title": "Poll for Named Support, Not Consensus"
+    },
+    {
+      "concept_id": "practice-fields-for-team-decisions",
+      "description": "Give decision teams a low-stakes virtual world to rehearse choices \u2014 slow time, isolate variables, replay scenarios \u2014 because real meetings make every call final under pressure with no do-over.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.0011887254901960787,
+      "title": "Practice Fields for Team Decisions"
     },
     {
       "concept_id": "pre-committing-success-criteria",
       "description": "Agree the exact threshold that will count as a pass before gathering evidence, so the team cannot silently disagree on what a result means or rationalize it after seeing it.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.009075149352226896,
+      "pagerank": 0.00879367715881167,
       "title": "Pre-Committing Success Criteria"
     },
     {
       "concept_id": "pre-mortem-technique",
       "description": "Imagine a decision has already failed, as a certainty rather than a possibility, to surface risks before committing rather than explaining them after the fact.",
-      "inbound_link_count": 6,
-      "outbound_link_count": 6,
-      "pagerank": 0.008823394248770374,
+      "inbound_link_count": 8,
+      "outbound_link_count": 7,
+      "pagerank": 0.010431236407984447,
       "title": "Pre-Mortem Technique"
     },
     {
       "concept_id": "precision-questioning",
       "description": "Dissect a vague or overconfident claim with tactful, specific questions about definitions, evidence, and time frame \u2014 so reasoning is exposed for testing instead of attacked or waved away.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.0022580481540331668,
+      "pagerank": 0.002602124166312901,
       "title": "Precision Questioning"
     },
     {
       "concept_id": "predefined-abandonment-triggers",
       "description": "Decide in advance what evidence would mean the current plan isn't working, so abandoning it is a pre-agreed observation instead of a contested argument made under pressure while it's failing.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.0023529220999493872,
+      "pagerank": 0.004361450542640884,
       "title": "Predefined Abandonment Triggers for a Plan in Flight"
     },
     {
       "concept_id": "probabilistic-confidence-in-recommendations",
       "description": "State a recommendation's confidence as a number or range instead of a flat assertion, so updating it later feels like new information rather than admitting to having been wrong.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0013487949346405231,
       "title": "Probabilistic Confidence in Recommendations"
     },
     {
@@ -726,7 +814,7 @@
       "description": "A scaffold that defines a decision problem as opening scene, disturbing event, undesired result, desired result, and the resulting question before analyzing options.",
       "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.02897828573513838,
+      "pagerank": 0.025816621038807108,
       "title": "Problem Definition Framework"
     },
     {
@@ -734,15 +822,15 @@
       "description": "The reader's decision question depends on how far the problem is already understood, and that question shapes the recommendation form.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.01930234269289039,
+      "pagerank": 0.017890933459763697,
       "title": "Problem-Stage Question"
     },
     {
       "concept_id": "productive-idea-conflict",
       "description": "Teams that keep learning show visible conflict of ideas, not a smooth surface or rigid polarization \u2014 disagreement is how a group discovers options no individual would reach alone.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0031353113152636945,
+      "pagerank": 0.0035511567736868184,
       "title": "Productive Idea Conflict"
     },
     {
@@ -750,7 +838,7 @@
       "description": "Near-term objectives close enough to be feasible so the organization can focus energy on a target it can hit.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.0022628612882100666,
+      "pagerank": 0.0021080595582851653,
       "title": "Proximate Objectives"
     },
     {
@@ -758,7 +846,7 @@
       "description": "Compare options that differ fundamentally from each other, not minor variations on the same idea \u2014 including a deliberately weak alternative when you're confident only one approach is sane.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.004432473614057964,
+      "pagerank": 0.0045825676980434625,
       "title": "Generate Radically Different Alternatives"
     },
     {
@@ -766,7 +854,7 @@
       "description": "Experienced decision-makers under time pressure recognize a situation as a familiar pattern and evaluate one plausible action at a time, rather than comparing multiple options.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.006422011713044543,
+      "pagerank": 0.00597481447848407,
       "title": "Recognition-Primed Decision Making"
     },
     {
@@ -774,31 +862,31 @@
       "description": "A recommendation opens stakeholder dialogue; a clear picture of why the problem exists often matters more than a finished action plan.",
       "inbound_link_count": 6,
       "outbound_link_count": 7,
-      "pagerank": 0.025678515087070013,
+      "pagerank": 0.023989185801013738,
       "title": "Recommendations Begin Conversation"
     },
     {
       "concept_id": "recurrent-decision-document-patterns",
       "description": "Common business decision documents follow a small set of recurring argument patterns that a writer can match to the document's genre instead of inventing structure from scratch.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.007803716319891996,
+      "pagerank": 0.007441428376098715,
       "title": "Recurrent Decision-Document Patterns"
     },
     {
       "concept_id": "requirements-for-a-real-decision",
       "description": "A proposal isn't actually a decision until it names two real alternatives, genuine uncertainty between them, a real cost to choosing wrong, and someone with authority to choose \u2014 check all four before analyzing anything.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.00176546160130719,
       "title": "Requirements for a Real Decision"
     },
     {
       "concept_id": "reversibility-as-decision-criterion",
       "description": "Match analysis depth and decision authority to whether a decision is a one-way or two-way door, not to its topic or apparent size.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 10,
       "outbound_link_count": 3,
-      "pagerank": 0.008820684501552876,
+      "pagerank": 0.010434791744025645,
       "title": "Reversibility as a Decision Criterion"
     },
     {
@@ -806,7 +894,7 @@
       "description": "Verbal risk labels like \"high/medium/low\" are not actionable and create false confidence, and the decisions with the most at stake are typically the ones that get the least rigorous risk treatment.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Risk Paradox and Label Scoring"
     },
     {
@@ -814,7 +902,7 @@
       "description": "Get a stakeholder group to state, in advance and in the abstract, how much chance of loss they'd accept for a given return \u2014 a short exercise that resolves disagreements about specific proposals faster than debating each one individually.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Risk Tolerance Elicitation"
     },
     {
@@ -822,15 +910,31 @@
       "description": "Force every risk or impediment surfaced during a planning event into one of a fixed set of dispositions \u2014 Resolved, Owned, Accepted, or Mitigated \u2014 so none are left vague.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.00353351213116441,
+      "pagerank": 0.003338864873382568,
       "title": "ROAM Risk Disposition"
+    },
+    {
+      "concept_id": "safe-to-fail-culture-for-decisions",
+      "description": "Make abandoning a bad option the rewarded, low-friction path so teams kill unpromising bets early instead of defending them to avoid humiliation or career damage.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.00166861935048861,
+      "title": "Safe-to-Fail Culture for Decisions"
+    },
+    {
+      "concept_id": "saying-yes-to-stakeholder-initiative",
+      "description": "When a stakeholder proposes a direction aligned with shared values, an explicit \"yes\" from authority grants permission to act \u2014 without requiring the leader to have originated the idea.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0009803921568627453,
+      "title": "Saying Yes to Stakeholder Initiative"
     },
     {
       "concept_id": "searchable-decision-archive",
       "description": "Publish decision records centrally and make them searchable so a future similar decision starts from what was already learned instead of re-litigating it from scratch.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.007831640809264549,
+      "pagerank": 0.00812578816376281,
       "title": "Searchable Decision Archive"
     },
     {
@@ -838,7 +942,7 @@
       "description": "People credit their own good outcomes to skill and their own bad outcomes to luck, then do the reverse for everyone else's outcomes \u2014 which quietly destroys the ability to learn from a track record.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.004974806897724462,
+      "pagerank": 0.005055400216000189,
       "title": "Self-Serving Outcome Attribution"
     },
     {
@@ -846,15 +950,15 @@
       "description": "Label each decision point in an options analysis as moving one criterion (a sensitivity point) or several criteria in opposite directions (a tradeoff point), so the analysis names exactly where the real disagreement lives.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Sensitivity Points and Tradeoff Points"
     },
     {
       "concept_id": "single-champion-fragility",
       "description": "A decision that depends on one person's continued advocacy rather than institutionalized process or governance decays once that person leaves, even if it was originally a real success.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.003995544764475531,
+      "pagerank": 0.003998939755262048,
       "title": "Single-Champion Fragility"
     },
     {
@@ -862,7 +966,7 @@
       "description": "Evaluate one option at a time against a \"good enough\" bar via mental simulation, moving to the next candidate only if it fails, instead of scoring several options against each other.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.007005054849053035,
+      "pagerank": 0.0066410065453032545,
       "title": "Singular Evaluation and Satisficing"
     },
     {
@@ -870,7 +974,7 @@
       "description": "Build follow-through from small, visible commitments with clear support, feedback, learning, and recontracting when conditions change.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0070096169269885196,
+      "pagerank": 0.006665476937588345,
       "title": "Small Observable Commitments"
     },
     {
@@ -878,15 +982,23 @@
       "description": "Distinguish an executive saying \"I support this\" from an executive granting \"this is now required\" \u2014 a decision that only secured the former will not actually stick.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.0027978949618063824,
+      "pagerank": 0.0025259846637276794,
       "title": "Sponsorship Versus Mandate"
+    },
+    {
+      "concept_id": "staged-decision-gates-for-exploration",
+      "description": "Sequence a risky bet through cheap, explicit kill-or-continue gates \u2014 each with its own question and evidence bar \u2014 so abandonment happens at the right stage instead of all at once.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 3,
+      "pagerank": 0.003040585022357882,
+      "title": "Staged Decision Gates for Exploration"
     },
     {
       "concept_id": "stakeholder-analysis-attributes",
       "description": "Profile each stakeholder against a fixed set of attributes and rings of influence so identification does not silently miss someone who can affect or block the decision.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.008172686183159868,
+      "pagerank": 0.008258552095941363,
       "title": "Stakeholder Analysis Attributes"
     },
     {
@@ -894,7 +1006,7 @@
       "description": "Convince stakeholder groups for a new policy in a deliberate order \u2014 the groups whose agreement is the real linchpin first, groups who mainly need reassurance last \u2014 rather than pitching everyone simultaneously.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.0070762490050481006,
+      "pagerank": 0.006558132820768393,
       "title": "Stakeholder Buy-In Sequencing"
     },
     {
@@ -902,7 +1014,7 @@
       "description": "Explicit mutual agreement on wants, offers, motivation, and boundaries before discovery and recommendation work.",
       "inbound_link_count": 8,
       "outbound_link_count": 8,
-      "pagerank": 0.009557592428417935,
+      "pagerank": 0.008996056879293916,
       "title": "Stakeholder Contracting"
     },
     {
@@ -910,7 +1022,7 @@
       "description": "Review discovery work with stakeholders before heavy build investment \u2014 that is when their feedback can still change direction cheaply.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0014700830521146972,
+      "pagerank": 0.0013067404907686196,
       "title": "Stakeholder Discovery Review Timing"
     },
     {
@@ -918,23 +1030,23 @@
       "description": "A recurring, cross-functional review body that decides contested funding or priority calls, giving each hard decision institutional backing instead of one person's word.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0020622857464469503,
+      "pagerank": 0.0019124716039138302,
       "title": "Standing Decision Council"
     },
     {
       "concept_id": "strategic-diagnosis",
       "description": "The diagnostic component of a decision that identifies and simplifies the core challenge to define policy leverage.",
       "inbound_link_count": 10,
-      "outbound_link_count": 4,
-      "pagerank": 0.03097026033578247,
+      "outbound_link_count": 5,
+      "pagerank": 0.02904564154509425,
       "title": "Strategic Diagnosis"
     },
     {
       "concept_id": "strategic-kernel",
       "description": "The essential logical structure of a decision or strategy, comprising a diagnosis, a guiding policy, and coherent actions.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.019264758565039678,
+      "pagerank": 0.016875237880433297,
       "title": "The Strategic Kernel"
     },
     {
@@ -942,7 +1054,7 @@
       "description": "Superficial restatement of the obvious dressed in buzzwords that creates the illusion of a decision without selecting a path.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0024155553388820732,
+      "pagerank": 0.002801064060656267,
       "title": "Strategy Fluff"
     },
     {
@@ -950,7 +1062,7 @@
       "description": "Commit publicly to a core set of objectives sized to land most of the time, and track further upside as a separate, explicitly uncommitted stretch list, instead of demanding 100% completion.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Stretch Goal Separation"
     },
     {
@@ -958,47 +1070,71 @@
       "description": "Design the analytical structure and plausible causes first so fact-gathering tests decisions instead of producing unwieldy reports.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.005545172854415499,
+      "pagerank": 0.0053779429965735365,
       "title": "Structure Analysis Before Data"
+    },
+    {
+      "concept_id": "structured-candor-review",
+      "description": "Run periodic, rules-bound critique sessions on work-in-progress where feedback targets the artifact, stays suggestive not mandatory, and comes from benevolent intent \u2014 so candor scales without top-down prescription or personal attack.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 4,
+      "pagerank": 0.0015094926859632745,
+      "title": "Structured Candor Review"
     },
     {
       "concept_id": "surface-ambivalence-early",
       "description": "Treat mixed motivation\u2014wanting help while resisting exposure or loss of control\u2014as expected contracting content, not as irrational delay.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.00446248887265606,
+      "pagerank": 0.004442470941210765,
       "title": "Surface Ambivalence Early"
     },
     {
       "concept_id": "surfacing-preconscious-team-knowledge",
       "description": "Information one team member holds correctly but never voices to the group is invisible to a decision, and stays that way until someone deliberately checks for it rather than assuming silence means agreement.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.0045662218502386396,
+      "pagerank": 0.005511884853362579,
       "title": "Surfacing Preconscious Team Knowledge"
     },
     {
       "concept_id": "synthesize-across-compared-alternatives",
       "description": "Treat picking the best alternative as the second-best outcome of an options comparison \u2014 the best outcome is often a new option that combines the strongest features of several.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.004432473614057964,
+      "pagerank": 0.0046410472302072054,
       "title": "Synthesize Across Compared Alternatives"
+    },
+    {
+      "concept_id": "systems-language-for-decision-conversations",
+      "description": "When a team shares systems vocabulary for dynamic complexity, debate shifts from personal blame to structural questions \u2014 making trade-offs and contradictions in a decision visible.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0009803921568627453,
+      "title": "Systems Language for Decision Conversations"
     },
     {
       "concept_id": "tactical-strategic-decision-split",
       "description": "When a decision's stakes outgrow one decision-maker's span of control, split it into a tactical layer that executes and a strategic layer that sets direction, connected by a liaison whose only job is shuttling information between them.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0011029411764705884,
+      "pagerank": 0.0009803921568627453,
       "title": "Tactical/Strategic Decision Split with a Liaison"
+    },
+    {
+      "concept_id": "team-active-open-mindedness-as-emergent-property",
+      "description": "A decision group's collective open-mindedness is not the sum of members' individual scores \u2014 it arises from how they communicate, and can outperform or underperform those parts.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 4,
+      "pagerank": 0.001861478550158508,
+      "title": "Team Active Open-Mindedness as Emergent Property"
     },
     {
       "concept_id": "team-then-stakeholder-review-sequence",
       "description": "Run an honest internal delivery-team review in a safe space before widening to a public stakeholder review that connects results back to the larger product vision.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0014700830521146972,
+      "pagerank": 0.0013067404907686196,
       "title": "Team-Then-Stakeholder Review Sequence"
     },
     {
@@ -1006,7 +1142,7 @@
       "description": "Frame discovery as presenting issue, others' contribution, and the client's own sustaining behaviors so action follows from responsibility.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.004972979787103391,
+      "pagerank": 0.004622861092786888,
       "title": "Three-Layer System Picture"
     },
     {
@@ -1014,7 +1150,7 @@
       "description": "A post-hoc explanation of a bad outcome as \"bias\" is worthless if the same reasoning would have indicted the opposite outcome just as easily \u2014 a defensible critique must say what the decision-maker should have done differently at the time.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.012358672737371526,
+      "pagerank": 0.012441743122455584,
       "title": "Unfalsifiable Bias Framing"
     },
     {
@@ -1022,23 +1158,23 @@
       "description": "Early unspoken coercion, low motivation, or missing agreements reappear later as resistance, endless questions, or stalled implementation.",
       "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.010982597880972304,
+      "pagerank": 0.010341544437827182,
       "title": "Unfinished Alignment Business"
     },
     {
       "concept_id": "value-of-information-for-what-to-analyze",
       "description": "A variable is worth investigating only in proportion to how much it could change the decision \u2014 and the variables an organization already tracks are usually not the ones that would.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.001985369895123972,
+      "pagerank": 0.0024751056955474283,
       "title": "Value of Information for Deciding What to Analyze"
     },
     {
       "concept_id": "walk-stakeholders-through-the-reasoning",
       "description": "Present a decision to stakeholders as a step-by-step reasoning chain they can question at each point, instead of leading with the conclusion and inviting a pure opinion contest.",
-      "inbound_link_count": 6,
-      "outbound_link_count": 5,
-      "pagerank": 0.011096953635298378,
+      "inbound_link_count": 7,
+      "outbound_link_count": 6,
+      "pagerank": 0.011432964430452006,
       "title": "Walk Stakeholders Through the Reasoning, Not Just the Conclusion"
     },
     {
@@ -1046,7 +1182,7 @@
       "description": "Sort each option into a critical/important/useful tier per voter, then multiply tier counts by deliberately skewed weights so critical needs dominate the final ranking.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0031300941111997733,
+      "pagerank": 0.0029979105707244732,
       "title": "Weighted Category Vote"
     },
     {
@@ -1054,7 +1190,7 @@
       "description": "Sequence competing initiatives by cost-of-delay divided by size, not by raw value or raw effort alone, because naive ROI-only prioritization ignores how fast value decays if delayed.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.006208667246344312,
+      "pagerank": 0.006023704852528652,
       "title": "Weighted Shortest Job First (WSJF)"
     },
     {
@@ -1062,7 +1198,7 @@
       "description": "Formal side-by-side options analysis earns its cost for reasons beyond inexperience \u2014 chiefly to justify a choice to overseers and to resolve conflict among stakeholders who weigh the same trade-offs differently.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.004405521292525327,
+      "pagerank": 0.004336466071574674,
       "title": "When Comparative Analysis Is Worth the Cost"
     },
     {
@@ -1070,7 +1206,7 @@
       "description": "A technique that reframes strategic proposals by asking what underlying problem they are intended to solve.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.009124741549152224,
+      "pagerank": 0.008265094212740062,
       "title": "Working-Backward Problem Framing"
     },
     {
@@ -1078,7 +1214,7 @@
       "description": "Treat each decision issue as a yes-or-no question, not a topic, so analysis moves efficiently to a recommendation.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0034221228010023422,
+      "pagerank": 0.003205791370318751,
       "title": "Yes/No Issue Analysis"
     },
     {
@@ -1086,7 +1222,7 @@
       "description": "Recognize two different reasons further deliberation is wasted \u2014 options too close in value to matter, or a real gap in information that no more analysis can close \u2014 because each calls for a different response.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0019467233818982765,
+      "pagerank": 0.002032312077470402,
       "title": "Zone of Indifference vs. Zone of Ignorance"
     }
   ],
@@ -1182,6 +1318,150 @@
       "title": null
     },
     {
+      "source_concept_id": "adr-why-statement-record",
+      "source_path": "adr-why-statement-record.md",
+      "target": "compare-and-contrast-framing.md",
+      "target_concept_id": "compare-and-contrast-framing",
+      "target_path": "compare-and-contrast-framing.md",
+      "text": "compare-and-contrast-framing",
+      "title": null
+    },
+    {
+      "source_concept_id": "adr-why-statement-record",
+      "source_path": "adr-why-statement-record.md",
+      "target": "fair-treatment-of-objections.md",
+      "target_concept_id": "fair-treatment-of-objections",
+      "target_path": "fair-treatment-of-objections.md",
+      "text": "fair-treatment-of-objections",
+      "title": null
+    },
+    {
+      "source_concept_id": "adr-why-statement-record",
+      "source_path": "adr-why-statement-record.md",
+      "target": "judgment-pre-commitment.md",
+      "target_concept_id": "judgment-pre-commitment",
+      "target_path": "judgment-pre-commitment.md",
+      "text": "judgment-pre-commitment",
+      "title": null
+    },
+    {
+      "source_concept_id": "adr-why-statement-record",
+      "source_path": "adr-why-statement-record.md",
+      "target": "requirements-for-a-real-decision.md",
+      "target_concept_id": "requirements-for-a-real-decision",
+      "target_path": "requirements-for-a-real-decision.md",
+      "text": "requirements-for-a-real-decision",
+      "title": null
+    },
+    {
+      "source_concept_id": "adr-why-statement-record",
+      "source_path": "adr-why-statement-record.md",
+      "target": "reversibility-as-decision-criterion.md",
+      "target_concept_id": "reversibility-as-decision-criterion",
+      "target_path": "reversibility-as-decision-criterion.md",
+      "text": "reversibility-as-decision-criterion",
+      "title": null
+    },
+    {
+      "source_concept_id": "adr-why-statement-record",
+      "source_path": "adr-why-statement-record.md",
+      "target": "searchable-decision-archive.md",
+      "target_concept_id": "searchable-decision-archive",
+      "target_path": "searchable-decision-archive.md",
+      "text": "searchable-decision-archive",
+      "title": null
+    },
+    {
+      "source_concept_id": "aie-staged-decision-engagement",
+      "source_path": "aie-staged-decision-engagement.md",
+      "target": "action-item-closure-tracking.md",
+      "target_concept_id": "action-item-closure-tracking",
+      "target_path": "action-item-closure-tracking.md",
+      "text": "action-item-closure-tracking",
+      "title": null
+    },
+    {
+      "source_concept_id": "aie-staged-decision-engagement",
+      "source_path": "aie-staged-decision-engagement.md",
+      "target": "applied-information-economics-decision-loop.md",
+      "target_concept_id": "applied-information-economics-decision-loop",
+      "target_path": "applied-information-economics-decision-loop.md",
+      "text": "applied-information-economics-decision-loop",
+      "title": null
+    },
+    {
+      "source_concept_id": "aie-staged-decision-engagement",
+      "source_path": "aie-staged-decision-engagement.md",
+      "target": "lightweight-decision-case.md",
+      "target_concept_id": "lightweight-decision-case",
+      "target_path": "lightweight-decision-case.md",
+      "text": "lightweight-decision-case",
+      "title": null
+    },
+    {
+      "source_concept_id": "aie-staged-decision-engagement",
+      "source_path": "aie-staged-decision-engagement.md",
+      "target": "predefined-abandonment-triggers.md",
+      "target_concept_id": "predefined-abandonment-triggers",
+      "target_path": "predefined-abandonment-triggers.md",
+      "text": "predefined-abandonment-triggers",
+      "title": null
+    },
+    {
+      "source_concept_id": "aie-staged-decision-engagement",
+      "source_path": "aie-staged-decision-engagement.md",
+      "target": "probabilistic-confidence-in-recommendations.md",
+      "target_concept_id": "probabilistic-confidence-in-recommendations",
+      "target_path": "probabilistic-confidence-in-recommendations.md",
+      "text": "probabilistic-confidence-in-recommendations",
+      "title": null
+    },
+    {
+      "source_concept_id": "aie-staged-decision-engagement",
+      "source_path": "aie-staged-decision-engagement.md",
+      "target": "recurrent-decision-document-patterns.md",
+      "target_concept_id": "recurrent-decision-document-patterns",
+      "target_path": "recurrent-decision-document-patterns.md",
+      "text": "recurrent-decision-document-patterns",
+      "title": null
+    },
+    {
+      "source_concept_id": "aie-staged-decision-engagement",
+      "source_path": "aie-staged-decision-engagement.md",
+      "target": "requirements-for-a-real-decision.md",
+      "target_concept_id": "requirements-for-a-real-decision",
+      "target_path": "requirements-for-a-real-decision.md",
+      "text": "requirements-for-a-real-decision",
+      "title": null
+    },
+    {
+      "source_concept_id": "aie-staged-decision-engagement",
+      "source_path": "aie-staged-decision-engagement.md",
+      "target": "searchable-decision-archive.md",
+      "target_concept_id": "searchable-decision-archive",
+      "target_path": "searchable-decision-archive.md",
+      "text": "searchable-decision-archive",
+      "title": null
+    },
+    {
+      "source_concept_id": "aie-staged-decision-engagement",
+      "source_path": "aie-staged-decision-engagement.md",
+      "target": "synthesize-across-compared-alternatives.md",
+      "target_concept_id": "synthesize-across-compared-alternatives",
+      "target_path": "synthesize-across-compared-alternatives.md",
+      "text": "synthesize-across-compared-alternatives",
+      "title": null
+    },
+    {
+      "source_concept_id": "aie-staged-decision-engagement",
+      "source_path": "aie-staged-decision-engagement.md",
+      "target": "value-of-information-for-what-to-analyze.md",
+      "target_concept_id": "value-of-information-for-what-to-analyze",
+      "target_path": "value-of-information-for-what-to-analyze.md",
+      "text": "value-of-information-for-what-to-analyze",
+      "title": null
+    },
+    {
       "source_concept_id": "alignment-before-empowerment",
       "source_path": "alignment-before-empowerment.md",
       "target": "communicating-intent-for-coordinated-action.md",
@@ -1251,6 +1531,42 @@
       "target_concept_id": "team-then-stakeholder-review-sequence",
       "target_path": "team-then-stakeholder-review-sequence.md",
       "text": "team-then-stakeholder-review-sequence",
+      "title": null
+    },
+    {
+      "source_concept_id": "applied-information-economics-decision-loop",
+      "source_path": "applied-information-economics-decision-loop.md",
+      "target": "predefined-abandonment-triggers.md",
+      "target_concept_id": "predefined-abandonment-triggers",
+      "target_path": "predefined-abandonment-triggers.md",
+      "text": "predefined-abandonment-triggers",
+      "title": null
+    },
+    {
+      "source_concept_id": "applied-information-economics-decision-loop",
+      "source_path": "applied-information-economics-decision-loop.md",
+      "target": "probabilistic-confidence-in-recommendations.md",
+      "target_concept_id": "probabilistic-confidence-in-recommendations",
+      "target_path": "probabilistic-confidence-in-recommendations.md",
+      "text": "probabilistic-confidence-in-recommendations",
+      "title": null
+    },
+    {
+      "source_concept_id": "applied-information-economics-decision-loop",
+      "source_path": "applied-information-economics-decision-loop.md",
+      "target": "requirements-for-a-real-decision.md",
+      "target_concept_id": "requirements-for-a-real-decision",
+      "target_path": "requirements-for-a-real-decision.md",
+      "text": "requirements-for-a-real-decision",
+      "title": null
+    },
+    {
+      "source_concept_id": "applied-information-economics-decision-loop",
+      "source_path": "applied-information-economics-decision-loop.md",
+      "target": "value-of-information-for-what-to-analyze.md",
+      "target_concept_id": "value-of-information-for-what-to-analyze",
+      "target_path": "value-of-information-for-what-to-analyze.md",
+      "text": "value-of-information-for-what-to-analyze",
       "title": null
     },
     {
@@ -2568,6 +2884,33 @@
       "title": null
     },
     {
+      "source_concept_id": "failing-to-fail-as-decision-failure",
+      "source_path": "failing-to-fail-as-decision-failure.md",
+      "target": "decision-quality-independent-of-outcome.md",
+      "target_concept_id": "decision-quality-independent-of-outcome",
+      "target_path": "decision-quality-independent-of-outcome.md",
+      "text": "decision-quality-independent-of-outcome",
+      "title": null
+    },
+    {
+      "source_concept_id": "failing-to-fail-as-decision-failure",
+      "source_path": "failing-to-fail-as-decision-failure.md",
+      "target": "predefined-abandonment-triggers.md",
+      "target_concept_id": "predefined-abandonment-triggers",
+      "target_path": "predefined-abandonment-triggers.md",
+      "text": "predefined-abandonment-triggers",
+      "title": null
+    },
+    {
+      "source_concept_id": "failing-to-fail-as-decision-failure",
+      "source_path": "failing-to-fail-as-decision-failure.md",
+      "target": "safe-to-fail-culture-for-decisions.md",
+      "target_concept_id": "safe-to-fail-culture-for-decisions",
+      "target_path": "safe-to-fail-culture-for-decisions.md",
+      "text": "safe-to-fail-culture-for-decisions",
+      "title": null
+    },
+    {
       "source_concept_id": "failure-to-face-the-challenge",
       "source_path": "failure-to-face-the-challenge.md",
       "target": "bad-strategic-objectives.md",
@@ -2646,6 +2989,42 @@
       "target_concept_id": "walk-stakeholders-through-the-reasoning",
       "target_path": "walk-stakeholders-through-the-reasoning.md",
       "text": "walk-stakeholders-through-the-reasoning",
+      "title": null
+    },
+    {
+      "source_concept_id": "freedom-to-fail-for-option-exploration",
+      "source_path": "freedom-to-fail-for-option-exploration.md",
+      "target": "compare-and-contrast-framing.md",
+      "target_concept_id": "compare-and-contrast-framing",
+      "target_path": "compare-and-contrast-framing.md",
+      "text": "compare-and-contrast-framing",
+      "title": null
+    },
+    {
+      "source_concept_id": "freedom-to-fail-for-option-exploration",
+      "source_path": "freedom-to-fail-for-option-exploration.md",
+      "target": "reversibility-as-decision-criterion.md",
+      "target_concept_id": "reversibility-as-decision-criterion",
+      "target_path": "reversibility-as-decision-criterion.md",
+      "text": "reversibility-as-decision-criterion",
+      "title": null
+    },
+    {
+      "source_concept_id": "freedom-to-fail-for-option-exploration",
+      "source_path": "freedom-to-fail-for-option-exploration.md",
+      "target": "safe-to-fail-culture-for-decisions.md",
+      "target_concept_id": "safe-to-fail-culture-for-decisions",
+      "target_path": "safe-to-fail-culture-for-decisions.md",
+      "text": "safe-to-fail-culture-for-decisions",
+      "title": null
+    },
+    {
+      "source_concept_id": "freedom-to-fail-for-option-exploration",
+      "source_path": "freedom-to-fail-for-option-exploration.md",
+      "target": "structured-candor-review.md",
+      "target_concept_id": "structured-candor-review",
+      "target_path": "structured-candor-review.md",
+      "text": "structured-candor-review",
       "title": null
     },
     {
@@ -2775,6 +3154,15 @@
       "title": null
     },
     {
+      "source_concept_id": "groupthink",
+      "source_path": "groupthink.md",
+      "target": "team-active-open-mindedness-as-emergent-property.md",
+      "target_concept_id": "team-active-open-mindedness-as-emergent-property",
+      "target_path": "team-active-open-mindedness-as-emergent-property.md",
+      "text": "team-active-open-mindedness-as-emergent-property",
+      "title": null
+    },
+    {
       "source_concept_id": "guiding-policy",
       "source_path": "guiding-policy.md",
       "target": "coherent-actions.md",
@@ -2835,6 +3223,33 @@
       "target_concept_id": "when-comparative-analysis-is-worth-the-cost",
       "target_path": "when-comparative-analysis-is-worth-the-cost.md",
       "text": "when-comparative-analysis-is-worth-the-cost",
+      "title": null
+    },
+    {
+      "source_concept_id": "immeasurability-as-decision-blocker",
+      "source_path": "immeasurability-as-decision-blocker.md",
+      "target": "applied-information-economics-decision-loop.md",
+      "target_concept_id": "applied-information-economics-decision-loop",
+      "target_path": "applied-information-economics-decision-loop.md",
+      "text": "applied-information-economics-decision-loop",
+      "title": null
+    },
+    {
+      "source_concept_id": "immeasurability-as-decision-blocker",
+      "source_path": "immeasurability-as-decision-blocker.md",
+      "target": "requirements-for-a-real-decision.md",
+      "target_concept_id": "requirements-for-a-real-decision",
+      "target_path": "requirements-for-a-real-decision.md",
+      "text": "requirements-for-a-real-decision",
+      "title": null
+    },
+    {
+      "source_concept_id": "immeasurability-as-decision-blocker",
+      "source_path": "immeasurability-as-decision-blocker.md",
+      "target": "value-of-information-for-what-to-analyze.md",
+      "target_concept_id": "value-of-information-for-what-to-analyze",
+      "target_path": "value-of-information-for-what-to-analyze.md",
+      "text": "value-of-information-for-what-to-analyze",
       "title": null
     },
     {
@@ -2955,6 +3370,24 @@
       "title": null
     },
     {
+      "source_concept_id": "inviting-implementers-into-decisions",
+      "source_path": "inviting-implementers-into-decisions.md",
+      "target": "leader-modeling-not-knowing.md",
+      "target_concept_id": "leader-modeling-not-knowing",
+      "target_path": "leader-modeling-not-knowing.md",
+      "text": "leader-modeling-not-knowing",
+      "title": null
+    },
+    {
+      "source_concept_id": "inviting-implementers-into-decisions",
+      "source_path": "inviting-implementers-into-decisions.md",
+      "target": "surfacing-preconscious-team-knowledge.md",
+      "target_concept_id": "surfacing-preconscious-team-knowledge",
+      "target_path": "surfacing-preconscious-team-knowledge.md",
+      "text": "surfacing-preconscious-team-knowledge",
+      "title": null
+    },
+    {
       "source_concept_id": "joint-ownership-decision-budget",
       "source_path": "joint-ownership-decision-budget.md",
       "target": "consensus-driven-paralysis.md",
@@ -3051,6 +3484,69 @@
       "target_concept_id": "stakeholder-buy-in-sequencing",
       "target_path": "stakeholder-buy-in-sequencing.md",
       "text": "stakeholder-buy-in-sequencing",
+      "title": null
+    },
+    {
+      "source_concept_id": "leader-modeling-not-knowing",
+      "source_path": "leader-modeling-not-knowing.md",
+      "target": "individual-input-before-group-synthesis.md",
+      "target_concept_id": "individual-input-before-group-synthesis",
+      "target_path": "individual-input-before-group-synthesis.md",
+      "text": "individual-input-before-group-synthesis",
+      "title": null
+    },
+    {
+      "source_concept_id": "leader-modeling-not-knowing",
+      "source_path": "leader-modeling-not-knowing.md",
+      "target": "obligation-to-voice-critical-views.md",
+      "target_concept_id": "obligation-to-voice-critical-views",
+      "target_path": "obligation-to-voice-critical-views.md",
+      "text": "obligation-to-voice-critical-views",
+      "title": null
+    },
+    {
+      "source_concept_id": "leader-modeling-not-knowing",
+      "source_path": "leader-modeling-not-knowing.md",
+      "target": "surfacing-preconscious-team-knowledge.md",
+      "target_concept_id": "surfacing-preconscious-team-knowledge",
+      "target_path": "surfacing-preconscious-team-knowledge.md",
+      "text": "surfacing-preconscious-team-knowledge",
+      "title": null
+    },
+    {
+      "source_concept_id": "leading-from-behind-in-decision-groups",
+      "source_path": "leading-from-behind-in-decision-groups.md",
+      "target": "groupthink.md",
+      "target_concept_id": "groupthink",
+      "target_path": "groupthink.md",
+      "text": "groupthink",
+      "title": null
+    },
+    {
+      "source_concept_id": "leading-from-behind-in-decision-groups",
+      "source_path": "leading-from-behind-in-decision-groups.md",
+      "target": "individual-input-before-group-synthesis.md",
+      "target_concept_id": "individual-input-before-group-synthesis",
+      "target_path": "individual-input-before-group-synthesis.md",
+      "text": "individual-input-before-group-synthesis",
+      "title": null
+    },
+    {
+      "source_concept_id": "leading-from-behind-in-decision-groups",
+      "source_path": "leading-from-behind-in-decision-groups.md",
+      "target": "single-champion-fragility.md",
+      "target_concept_id": "single-champion-fragility",
+      "target_path": "single-champion-fragility.md",
+      "text": "single-champion-fragility",
+      "title": null
+    },
+    {
+      "source_concept_id": "leading-from-behind-in-decision-groups",
+      "source_path": "leading-from-behind-in-decision-groups.md",
+      "target": "team-active-open-mindedness-as-emergent-property.md",
+      "target_concept_id": "team-active-open-mindedness-as-emergent-property",
+      "target_path": "team-active-open-mindedness-as-emergent-property.md",
+      "text": "team-active-open-mindedness-as-emergent-property",
       "title": null
     },
     {
@@ -3621,6 +4117,33 @@
       "title": null
     },
     {
+      "source_concept_id": "opportunity-solution-tree-as-decision-artifact",
+      "source_path": "opportunity-solution-tree-as-decision-artifact.md",
+      "target": "compare-and-contrast-framing.md",
+      "target_concept_id": "compare-and-contrast-framing",
+      "target_path": "compare-and-contrast-framing.md",
+      "text": "compare-and-contrast-framing",
+      "title": null
+    },
+    {
+      "source_concept_id": "opportunity-solution-tree-as-decision-artifact",
+      "source_path": "opportunity-solution-tree-as-decision-artifact.md",
+      "target": "reversibility-as-decision-criterion.md",
+      "target_concept_id": "reversibility-as-decision-criterion",
+      "target_path": "reversibility-as-decision-criterion.md",
+      "text": "reversibility-as-decision-criterion",
+      "title": null
+    },
+    {
+      "source_concept_id": "opportunity-solution-tree-as-decision-artifact",
+      "source_path": "opportunity-solution-tree-as-decision-artifact.md",
+      "target": "walk-stakeholders-through-the-reasoning.md",
+      "target_concept_id": "walk-stakeholders-through-the-reasoning",
+      "target_path": "walk-stakeholders-through-the-reasoning.md",
+      "text": "walk-stakeholders-through-the-reasoning",
+      "title": null
+    },
+    {
       "source_concept_id": "outcome-blind-decision-review",
       "source_path": "outcome-blind-decision-review.md",
       "target": "decision-quality-independent-of-outcome.md",
@@ -3672,6 +4195,42 @@
       "target_concept_id": "escalating-unresolved-disagreements",
       "target_path": "escalating-unresolved-disagreements.md",
       "text": "escalating-unresolved-disagreements",
+      "title": null
+    },
+    {
+      "source_concept_id": "practice-fields-for-team-decisions",
+      "source_path": "practice-fields-for-team-decisions.md",
+      "target": "alignment-before-empowerment.md",
+      "target_concept_id": "alignment-before-empowerment",
+      "target_path": "alignment-before-empowerment.md",
+      "text": "alignment-before-empowerment",
+      "title": null
+    },
+    {
+      "source_concept_id": "practice-fields-for-team-decisions",
+      "source_path": "practice-fields-for-team-decisions.md",
+      "target": "dialogue-session-ground-rules.md",
+      "target_concept_id": "dialogue-session-ground-rules",
+      "target_path": "dialogue-session-ground-rules.md",
+      "text": "dialogue-session-ground-rules",
+      "title": null
+    },
+    {
+      "source_concept_id": "practice-fields-for-team-decisions",
+      "source_path": "practice-fields-for-team-decisions.md",
+      "target": "pre-mortem-technique.md",
+      "target_concept_id": "pre-mortem-technique",
+      "target_path": "pre-mortem-technique.md",
+      "text": "pre-mortem-technique",
+      "title": null
+    },
+    {
+      "source_concept_id": "practice-fields-for-team-decisions",
+      "source_path": "practice-fields-for-team-decisions.md",
+      "target": "structured-candor-review.md",
+      "target_concept_id": "structured-candor-review",
+      "target_path": "structured-candor-review.md",
+      "text": "structured-candor-review",
       "title": null
     },
     {
@@ -3735,6 +4294,15 @@
       "target_concept_id": "singular-evaluation-and-satisficing",
       "target_path": "singular-evaluation-and-satisficing.md",
       "text": "singular-evaluation-and-satisficing",
+      "title": null
+    },
+    {
+      "source_concept_id": "pre-mortem-technique",
+      "source_path": "pre-mortem-technique.md",
+      "target": "staged-decision-gates-for-exploration.md",
+      "target_concept_id": "staged-decision-gates-for-exploration",
+      "target_path": "staged-decision-gates-for-exploration.md",
+      "text": "staged-decision-gates-for-exploration",
       "title": null
     },
     {
@@ -4215,6 +4783,51 @@
       "title": null
     },
     {
+      "source_concept_id": "safe-to-fail-culture-for-decisions",
+      "source_path": "safe-to-fail-culture-for-decisions.md",
+      "target": "failing-to-fail-as-decision-failure.md",
+      "target_concept_id": "failing-to-fail-as-decision-failure",
+      "target_path": "failing-to-fail-as-decision-failure.md",
+      "text": "failing-to-fail-as-decision-failure",
+      "title": null
+    },
+    {
+      "source_concept_id": "safe-to-fail-culture-for-decisions",
+      "source_path": "safe-to-fail-culture-for-decisions.md",
+      "target": "predefined-abandonment-triggers.md",
+      "target_concept_id": "predefined-abandonment-triggers",
+      "target_path": "predefined-abandonment-triggers.md",
+      "text": "predefined-abandonment-triggers",
+      "title": null
+    },
+    {
+      "source_concept_id": "safe-to-fail-culture-for-decisions",
+      "source_path": "safe-to-fail-culture-for-decisions.md",
+      "target": "staged-decision-gates-for-exploration.md",
+      "target_concept_id": "staged-decision-gates-for-exploration",
+      "target_path": "staged-decision-gates-for-exploration.md",
+      "text": "staged-decision-gates-for-exploration",
+      "title": null
+    },
+    {
+      "source_concept_id": "saying-yes-to-stakeholder-initiative",
+      "source_path": "saying-yes-to-stakeholder-initiative.md",
+      "target": "communicating-intent-for-coordinated-action.md",
+      "target_concept_id": "communicating-intent-for-coordinated-action",
+      "target_path": "communicating-intent-for-coordinated-action.md",
+      "text": "communicating-intent-for-coordinated-action",
+      "title": null
+    },
+    {
+      "source_concept_id": "saying-yes-to-stakeholder-initiative",
+      "source_path": "saying-yes-to-stakeholder-initiative.md",
+      "target": "leader-modeling-not-knowing.md",
+      "target_concept_id": "leader-modeling-not-knowing",
+      "target_path": "leader-modeling-not-knowing.md",
+      "text": "leader-modeling-not-knowing",
+      "title": null
+    },
+    {
       "source_concept_id": "searchable-decision-archive",
       "source_path": "searchable-decision-archive.md",
       "target": "action-item-closure-tracking.md",
@@ -4374,6 +4987,33 @@
       "target_concept_id": "stakeholder-buy-in-sequencing",
       "target_path": "stakeholder-buy-in-sequencing.md",
       "text": "stakeholder-buy-in-sequencing",
+      "title": null
+    },
+    {
+      "source_concept_id": "staged-decision-gates-for-exploration",
+      "source_path": "staged-decision-gates-for-exploration.md",
+      "target": "pre-mortem-technique.md",
+      "target_concept_id": "pre-mortem-technique",
+      "target_path": "pre-mortem-technique.md",
+      "text": "pre-mortem-technique",
+      "title": null
+    },
+    {
+      "source_concept_id": "staged-decision-gates-for-exploration",
+      "source_path": "staged-decision-gates-for-exploration.md",
+      "target": "predefined-abandonment-triggers.md",
+      "target_concept_id": "predefined-abandonment-triggers",
+      "target_path": "predefined-abandonment-triggers.md",
+      "text": "predefined-abandonment-triggers",
+      "title": null
+    },
+    {
+      "source_concept_id": "staged-decision-gates-for-exploration",
+      "source_path": "staged-decision-gates-for-exploration.md",
+      "target": "reversibility-as-decision-criterion.md",
+      "target_concept_id": "reversibility-as-decision-criterion",
+      "target_path": "reversibility-as-decision-criterion.md",
+      "text": "reversibility-as-decision-criterion",
       "title": null
     },
     {
@@ -4559,6 +5199,15 @@
     {
       "source_concept_id": "strategic-diagnosis",
       "source_path": "strategic-diagnosis.md",
+      "target": "mistaking-goals-for-strategy.md",
+      "target_concept_id": "mistaking-goals-for-strategy",
+      "target_path": "mistaking-goals-for-strategy.md",
+      "text": "mistaking-goals-for-strategy",
+      "title": null
+    },
+    {
+      "source_concept_id": "strategic-diagnosis",
+      "source_path": "strategic-diagnosis.md",
       "target": "problem-definition-framework.md",
       "target_concept_id": "problem-definition-framework",
       "target_path": "problem-definition-framework.md",
@@ -4692,6 +5341,42 @@
       "title": null
     },
     {
+      "source_concept_id": "structured-candor-review",
+      "source_path": "structured-candor-review.md",
+      "target": "dissent-without-confrontation.md",
+      "target_concept_id": "dissent-without-confrontation",
+      "target_path": "dissent-without-confrontation.md",
+      "text": "dissent-without-confrontation",
+      "title": null
+    },
+    {
+      "source_concept_id": "structured-candor-review",
+      "source_path": "structured-candor-review.md",
+      "target": "freedom-to-fail-for-option-exploration.md",
+      "target_concept_id": "freedom-to-fail-for-option-exploration",
+      "target_path": "freedom-to-fail-for-option-exploration.md",
+      "text": "freedom-to-fail-for-option-exploration",
+      "title": null
+    },
+    {
+      "source_concept_id": "structured-candor-review",
+      "source_path": "structured-candor-review.md",
+      "target": "productive-idea-conflict.md",
+      "target_concept_id": "productive-idea-conflict",
+      "target_path": "productive-idea-conflict.md",
+      "text": "productive-idea-conflict",
+      "title": null
+    },
+    {
+      "source_concept_id": "structured-candor-review",
+      "source_path": "structured-candor-review.md",
+      "target": "staged-decision-gates-for-exploration.md",
+      "target_concept_id": "staged-decision-gates-for-exploration",
+      "target_path": "staged-decision-gates-for-exploration.md",
+      "text": "staged-decision-gates-for-exploration",
+      "title": null
+    },
+    {
       "source_concept_id": "surface-ambivalence-early",
       "source_path": "surface-ambivalence-early.md",
       "target": "managing-stakeholder-resistance.md",
@@ -4773,6 +5458,42 @@
       "title": null
     },
     {
+      "source_concept_id": "systems-language-for-decision-conversations",
+      "source_path": "systems-language-for-decision-conversations.md",
+      "target": "coherent-actions.md",
+      "target_concept_id": "coherent-actions",
+      "target_path": "coherent-actions.md",
+      "text": "coherent-actions",
+      "title": null
+    },
+    {
+      "source_concept_id": "systems-language-for-decision-conversations",
+      "source_path": "systems-language-for-decision-conversations.md",
+      "target": "defensive-routines.md",
+      "target_concept_id": "defensive-routines",
+      "target_path": "defensive-routines.md",
+      "text": "defensive-routines",
+      "title": null
+    },
+    {
+      "source_concept_id": "systems-language-for-decision-conversations",
+      "source_path": "systems-language-for-decision-conversations.md",
+      "target": "practice-fields-for-team-decisions.md",
+      "target_concept_id": "practice-fields-for-team-decisions",
+      "target_path": "practice-fields-for-team-decisions.md",
+      "text": "practice-fields-for-team-decisions",
+      "title": null
+    },
+    {
+      "source_concept_id": "systems-language-for-decision-conversations",
+      "source_path": "systems-language-for-decision-conversations.md",
+      "target": "strategic-kernel.md",
+      "target_concept_id": "strategic-kernel",
+      "target_path": "strategic-kernel.md",
+      "text": "the-strategic-kernel",
+      "title": null
+    },
+    {
       "source_concept_id": "tactical-strategic-decision-split",
       "source_path": "tactical-strategic-decision-split.md",
       "target": "escalating-unresolved-disagreements.md",
@@ -4797,6 +5518,42 @@
       "target_concept_id": "sponsorship-versus-mandate",
       "target_path": "sponsorship-versus-mandate.md",
       "text": "sponsorship-versus-mandate",
+      "title": null
+    },
+    {
+      "source_concept_id": "team-active-open-mindedness-as-emergent-property",
+      "source_path": "team-active-open-mindedness-as-emergent-property.md",
+      "target": "groupthink.md",
+      "target_concept_id": "groupthink",
+      "target_path": "groupthink.md",
+      "text": "groupthink",
+      "title": null
+    },
+    {
+      "source_concept_id": "team-active-open-mindedness-as-emergent-property",
+      "source_path": "team-active-open-mindedness-as-emergent-property.md",
+      "target": "individual-input-before-group-synthesis.md",
+      "target_concept_id": "individual-input-before-group-synthesis",
+      "target_path": "individual-input-before-group-synthesis.md",
+      "text": "individual-input-before-group-synthesis",
+      "title": null
+    },
+    {
+      "source_concept_id": "team-active-open-mindedness-as-emergent-property",
+      "source_path": "team-active-open-mindedness-as-emergent-property.md",
+      "target": "leading-from-behind-in-decision-groups.md",
+      "target_concept_id": "leading-from-behind-in-decision-groups",
+      "target_path": "leading-from-behind-in-decision-groups.md",
+      "text": "leading-from-behind-in-decision-groups",
+      "title": null
+    },
+    {
+      "source_concept_id": "team-active-open-mindedness-as-emergent-property",
+      "source_path": "team-active-open-mindedness-as-emergent-property.md",
+      "target": "precision-questioning.md",
+      "target_concept_id": "precision-questioning",
+      "target_path": "precision-questioning.md",
+      "text": "precision-questioning",
       "title": null
     },
     {
@@ -4968,6 +5725,15 @@
       "target_concept_id": "observation-interpretation-implication",
       "target_path": "observation-interpretation-implication.md",
       "text": "observation-interpretation-implication",
+      "title": null
+    },
+    {
+      "source_concept_id": "walk-stakeholders-through-the-reasoning",
+      "source_path": "walk-stakeholders-through-the-reasoning.md",
+      "target": "opportunity-solution-tree-as-decision-artifact.md",
+      "target_concept_id": "opportunity-solution-tree-as-decision-artifact",
+      "target_path": "opportunity-solution-tree-as-decision-artifact.md",
+      "text": "opportunity-solution-tree-as-decision-artifact",
       "title": null
     },
     {

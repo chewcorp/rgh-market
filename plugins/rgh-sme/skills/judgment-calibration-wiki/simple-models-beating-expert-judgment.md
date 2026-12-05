@@ -7,6 +7,8 @@ description: >
 sources:
   - title: Thinking, Fast and Slow
     resource: "Thinking, Fast and Slow (Kahneman), ch. 21"
+  - title: "How to Measure Anything: Finding the Value of Intangibles in Business"
+    resource: "How to Measure Anything (Douglas W. Hubbard), ch. 3"
 ---
 
 Experts underperform algorithms for two reasons:
@@ -42,3 +44,13 @@ beating both wine experts and efficient-market theory.
 Practical rule: in [low-validity environments](wicked-and-low-validity-environments.md),
 leave final decisions to formulas — especially when interviewers or tasters add
 misleading subjective impressions. See [Meehl clinical vs statistical prediction](meehl-clinical-vs-statistical-prediction.md).
+
+Scale of the evidence: Grove and Meehl's meta-analysis of 136 studies found
+about half ties, but among clear wins roughly 40% favored the statistical model
+versus 10% favoring expert judges. Tetlock's *Expert Political Judgment* (284
+experts, 20 years, 82,000+ forecasts) concluded it is impossible to find any
+domain where humans clearly outperformed crude extrapolation algorithms. Movie
+box-office prediction is a clean illustration: experienced script reviewers'
+forecasts showed no correlation with actual results, while a model built from a
+handful of historical variables (notably promotional spend) significantly beat
+the experts' track record.

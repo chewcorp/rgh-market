@@ -4,7 +4,7 @@ title: Real-Time Fact Table
 description: A fact table updated far more frequently than a nightly batch, typically via a dedicated hot partition or deferred-update mechanism.
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
-    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2, 20"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 8, 20"
 ---
 
 A real-time fact table needs updating far more frequently than a traditional nightly batch load, using techniques that depend on the underlying DBMS or OLAP platform. Two common patterns: a "hot partition" pinned in physical memory, deliberately built without the aggregations or indexes that the rest of the [fact-table](fact-table.md) carries, so it can accept rapid inserts; or DBMS/OLAP support for deferred updating, which lets already-running queries finish against a consistent snapshot before new updates are applied.
@@ -22,3 +22,7 @@ The distinguishing modeling implication is that a real-time fact table's grain a
 Reducing latency is not free — it trades directly against data quality, and this trade-off needs to be actively communicated to business users who often assume "faster is strictly better." A conventional once-a-day batch load typically delivers complete transaction sets (an order, for instance, only appears once it has passed credit check and been finally committed) and gives the ETL system enough time to run a full spectrum of data quality checks. As extraction frequency increases through the day, that guarantee of completeness erodes — a transaction may appear before it has cleared every business rule, later requiring an adjustment — full quality checks may no longer fit in the available processing window, and records may need to post before all of their dimensional keys can be resolved, requiring [late arriving dimensions](late-arriving-dimensions.md) placeholder rows pending a later feed. At the extreme of near-instantaneous delivery, only raw transaction fragments may be available, with no time for any quality processing at all.
 
 A practical hybrid balances the two: provide low-latency intraday delivery for freshness, then still run a nightly batch extract afterward to correct whatever data problems couldn't be handled during the day.
+
+## Triage: instantaneous, intra-day, or daily
+
+Do not ask users simply whether they want "real time" — triage into three delivery classes instead. **Daily** (valid as of the prior day's end-of-day reconciliation) is simplest and preferable whenever it suffices. **Intra-day** (updated many times per day, like 15-minute-delayed quotes) runs as micro-batches through near-conventional ETL, differing mainly in capture — message queues, transaction logs, or triggers instead of batch files. **Instantaneous** (the screen mirrors the source at every instant) typically means enterprise information integration with no pipeline caching at all, and query complexity must stay limited since all processing lands on the source system. Each step down in latency sheds quality guarantees — raw queue data skips source corrections, drops structure and business-rule screens, and posts facts against stale or placeholder dimensions — so the choice belongs in requirements gathering, not as a default.

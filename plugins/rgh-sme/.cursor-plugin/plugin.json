@@ -1,7 +1,7 @@
 {
   "name": "rgh-sme",
   "description": "Zettelkasten-style LLM wikis across a set of subject-matter domains, built from reference texts and packaged as Open Knowledge Format (OKF) bundles.",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "author": {
     "name": "Russell Heilling"
   },

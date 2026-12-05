@@ -8,6 +8,8 @@ description: >
 sources:
   - title: "Software Architecture in Practice, 4th Edition"
     resource: "Software Architecture in Practice, 4th Edition (Bass, Clements, Kazman), ch. 5"
+  - title: "Site Reliability Engineering"
+    resource: "Site Reliability Engineering: How Google Runs Production Systems (Beyer, Jones, Petoff, Murphy), ch. 8"
 ---
 
 # Deployment Pipeline Traceability

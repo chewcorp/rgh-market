@@ -6,71 +6,231 @@
       "description": "The same requirements process changes its timing and granularity, not its substance, across agile, outsourced/COTS, legacy-modernization, and fast-track delivery.",
       "inbound_link_count": 1,
       "outbound_link_count": 10,
-      "pagerank": 0.0012899834084574894,
+      "pagerank": 0.0009848296797743922,
       "title": "Adapting the Requirements Process to Delivery Model"
+    },
+    {
+      "concept_id": "agentic-autonomy-telemetry",
+      "description": "Three delivery indicators \u2014 autonomy rate, manual touchpoints, and verification latency \u2014 that keep generated-code volume auditable by pairing it with specification-first governance.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.005021340697966355,
+      "title": "Agentic Autonomy Telemetry"
+    },
+    {
+      "concept_id": "agentic-linearism",
+      "description": "An execution dynamic where autonomous software agents achieve maximum synthesis correctness through uninterrupted, one-shot passes against complete specifications rather than mid-flight conversational course corrections.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 3,
+      "pagerank": 0.0025838875073003354,
+      "title": "Agentic Linearism"
+    },
+    {
+      "concept_id": "agile-enterprise-big-picture",
+      "description": "A three-level organizational model \u2014 Team, Program, Portfolio \u2014 that maps lean-agile requirements artifacts and practices to the scale at which work is planned, prioritized, and delivered.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 6,
+      "pagerank": 0.002819892525231286,
+      "title": "Agile Enterprise Big Picture"
+    },
+    {
+      "concept_id": "agile-fixed-date-variable-scope",
+      "description": "Agile planning fixes date and resources while treating scope as the adjustable variable and holding quality high \u2014 inverting the waterfall iron triangle that fixed requirements and sacrificed quality.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.000966608084358524,
+      "title": "Agile Fixed Date and Variable Scope"
     },
     {
       "concept_id": "allocation-view",
       "description": "An allocation view maps software elements onto non-software structures such as hardware, file systems, or organizations, making explicit constraints that code and runtime diagrams alone conceal.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.004669101510974714,
+      "pagerank": 0.0039720010307892776,
       "title": "Allocation View"
+    },
+    {
+      "concept_id": "ambiguity-tax",
+      "description": "The non-linear, exponential increase in autonomous agent hallucination and implementation divergence that occurs when specification clarity drops below an acceptable threshold.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 4,
+      "pagerank": 0.0022065989691780253,
+      "title": "Ambiguity Tax"
     },
     {
       "concept_id": "api-architecturally-significant-requirements",
       "description": "API design is driven by architecturally significant requirements spanning developmental, operational, and managerial qualities \u2014 from understandability and coupling autonomy to security, data parsimony, and evolvability.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 8,
       "outbound_link_count": 7,
-      "pagerank": 0.0017998620915917864,
+      "pagerank": 0.004091168646508286,
       "title": "API Architecturally Significant Requirements"
+    },
+    {
+      "concept_id": "api-client-authentication-decision",
+      "description": "Document whether and how API clients are identified and authenticated \u2014 from no auth through API keys to full OAuth \u2014 because QoS guarantees and commercial models depend on knowing who is calling.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.0013234774426564026,
+      "title": "API Client Authentication Decision"
+    },
+    {
+      "concept_id": "api-context-representation",
+      "description": "Context representation groups security, identity, and conversation metadata in the message payload rather than protocol headers when interoperability and end-to-end context survival matter more than header convenience.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0007532011046949537,
+      "title": "API Context Representation"
     },
     {
       "concept_id": "api-design-from-requirements-artifacts",
       "description": "API design should start from user stories, documented quality attributes, a context map of bounded contexts, and prior architectural decisions \u2014 not from endpoint sketches in isolation.",
       "inbound_link_count": 2,
       "outbound_link_count": 12,
-      "pagerank": 0.0022617500213483865,
+      "pagerank": 0.0020619247158589113,
       "title": "API Design from Requirements Artifacts"
     },
     {
       "concept_id": "api-design-trade-off-dimensions",
       "description": "Recurring API design dimensions \u2014 endpoint generality, granularity, chattiness, data currency, and contract stability \u2014 each force explicit trade-off documentation before an architectural decision is committed.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0010135135135135136,
+      "pagerank": 0.001668110087297608,
       "title": "API Design Trade-Off Dimensions"
+    },
+    {
+      "concept_id": "api-endpoint-architectural-role",
+      "description": "Each API endpoint plays either a processing role (triggering provider-side actions) or an information-holder role (exposing domain data), and the choice must be documented per endpoint with its trade-offs.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 4,
+      "pagerank": 0.0017052935260457908,
+      "title": "API Endpoint Architectural Role"
+    },
+    {
+      "concept_id": "api-error-report-pattern",
+      "description": "Machine-readable error reports classify faults independently of underlying protocol stacks, helping clients and operators diagnose failures without leaking excessive internal detail.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.0013234774426564026,
+      "title": "API Error Report Pattern"
+    },
+    {
+      "concept_id": "api-information-holder-data-roles",
+      "description": "Information-holder endpoints are further classified by data lifetime and mutability \u2014 operational, master, or reference data holders, plus link lookup and data transfer variants \u2014 each with distinct documentation obligations for consistency and coupling.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 2,
+      "pagerank": 0.0016015145803637454,
+      "title": "API Information Holder Data Roles"
     },
     {
       "concept_id": "api-integration-type-decision",
       "description": "Choosing whether an API serves front-end clients or backend-to-backend integration is an architectural decision that shapes security, coupling, expressiveness, and runtime quality requirements.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0013922754358731914,
+      "pagerank": 0.0013960388096383837,
       "title": "API Integration Type Decision"
+    },
+    {
+      "concept_id": "api-message-element-stereotypes",
+      "description": "Within a message structure, each element plays a stereotyped role \u2014 data, metadata, identifier, or link \u2014 and documenting the stereotype clarifies coupling, security, and interoperability obligations.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 4,
+      "pagerank": 0.00112407037715889,
+      "title": "API Message Element Stereotypes"
+    },
+    {
+      "concept_id": "api-operation-responsibility-patterns",
+      "description": "Each API operation has read-write characteristics \u2014 state creation, retrieval, state transition, or side-effect-free computation \u2014 and documenting which pattern applies clarifies consistency and coupling obligations.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0009580543224573363,
+      "title": "API Operation Responsibility Patterns"
+    },
+    {
+      "concept_id": "api-pagination-decision",
+      "description": "When responses contain many same-structured records and clients need only a subset at a time, pagination documents how data is chunked, navigated, and bounded for performance and security.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.0009640151424112125,
+      "title": "API Pagination Decision"
+    },
+    {
+      "concept_id": "api-parameter-representation-structure",
+      "description": "API message bodies choose among atomic parameters, parameter lists, trees, and forests \u2014 a structural decision that must be documented recursively for nested data and weighed against coupling and performance.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.000992066059841218,
+      "title": "API Parameter Representation Structure"
+    },
+    {
+      "concept_id": "api-rate-limit-and-pricing-governance",
+      "description": "Rate limits and pricing plans document how API consumption is bounded and monetized \u2014 preventing abuse, enabling fair sharing, and supporting business models that fund provider operations.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.0014478391878133103,
+      "title": "API Rate Limit and Pricing Governance"
+    },
+    {
+      "concept_id": "api-referenced-data-representation",
+      "description": "When records reference other records, the API must document whether related data is embedded in the message or linked for separate retrieval \u2014 a trade-off between call count, message size, freshness, and privacy.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.000992066059841218,
+      "title": "API Referenced Data Representation"
+    },
+    {
+      "concept_id": "api-response-shaping-patterns",
+      "description": "Per-operation patterns \u2014 wish list, wish template, conditional request, and request bundle \u2014 let clients reduce unnecessary data transfer at runtime when provider-side needs cannot be predicted in advance.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009132563394426313,
+      "title": "API Response Shaping Patterns"
+    },
+    {
+      "concept_id": "api-sla-as-documented-contract",
+      "description": "A service level agreement documents measurable quality objectives for specific API operations \u2014 availability, performance, security \u2014 and should be recorded explicitly when clients depend on or pay for guarantees.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0011281863801142677,
+      "title": "API SLA as Documented Contract"
+    },
+    {
+      "concept_id": "api-versioning-evolution-decisions",
+      "description": "API evolution requires documented decisions on version identification, compatibility signaling, how many versions run concurrently, and whether experimental previews precede production commitments.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0007532011046949537,
+      "title": "API Versioning and Evolution Decisions"
     },
     {
       "concept_id": "api-visibility-decision",
       "description": "Choosing where an API may be reached from \u2014 public Internet, a restricted community network, or solution-internal only \u2014 is an architectural decision whose forces span organization, security, workload, and lifecycle funding.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0016881339523977371,
+      "pagerank": 0.002067682316780408,
       "title": "API Visibility Decision"
     },
     {
       "concept_id": "architectural-decision-capture",
       "description": "Capturing an architectural decision as a durable record \u2014 issue, decision, status, rationale, alternatives, and consequences \u2014 is what lets a design be understood and revisited without reconstructing context from scratch.",
-      "inbound_link_count": 26,
+      "inbound_link_count": 30,
       "outbound_link_count": 5,
-      "pagerank": 0.0413706699640832,
+      "pagerank": 0.03553797759873298,
       "title": "Architectural Decision Capture"
+    },
+    {
+      "concept_id": "architectural-epic-kanban",
+      "description": "A four-queue visible system with WIP limits for reasoning about, analyzing, and deciding large crosscutting architectural initiatives before any implementation commitment.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0007532011046949537,
+      "title": "Architectural Epic Kanban"
     },
     {
       "concept_id": "architectural-runway",
       "description": "A system has architectural runway when its existing or planned infrastructure can absorb current and anticipated requirements without excessive refactoring, and running out of it is a documentable, foreseeable failure mode rather than a sudden surprise.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.00967368495970798,
+      "pagerank": 0.00954351429534756,
       "title": "Architectural Runway"
     },
     {
@@ -78,7 +238,7 @@
       "description": "Temporary, throwaway-or-reusable structure built specifically to bridge toward a future architectural state, judged solely by whether it lets the system keep shipping in the meantime.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.004748720058639918,
+      "pagerank": 0.003942692914108769,
       "title": "Architectural Scaffolding"
     },
     {
@@ -86,7 +246,7 @@
       "description": "A tactic is a design decision that influences one quality-attribute response to a stimulus; a pattern bundles several tactics together and so embodies trade-offs among several quality attributes at once.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.003890674609858181,
+      "pagerank": 0.003193013216484421,
       "title": "Architectural Tactic"
     },
     {
@@ -94,7 +254,7 @@
       "description": "A design decision is architectural, and worth documenting as such, when it must be bound to meet a behavioral, quality, development, or business goal \u2014 not because of how much implementation detail it involves.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.026237636575266128,
+      "pagerank": 0.02308658805993806,
       "title": "Architecturally Significant Decision"
     },
     {
@@ -102,7 +262,7 @@
       "description": "A requirement is architecturally significant when it would produce a meaningfully different design if changed and it carries enough business value to be worth trading other requirements off against.",
       "inbound_link_count": 12,
       "outbound_link_count": 5,
-      "pagerank": 0.007656471511278615,
+      "pagerank": 0.006744407671206424,
       "title": "Architecturally Significant Requirement"
     },
     {
@@ -110,7 +270,7 @@
       "description": "Software architecture is the set of structures needed to reason about a system \u2014 its elements, relations among them, and properties of each \u2014 and a system normally has several such structures at once.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.004821929390949899,
+      "pagerank": 0.003992489554989666,
       "title": "Architecture as Structures for Reasoning"
     },
     {
@@ -118,7 +278,7 @@
       "description": "Architecture is the what, why, and when; tools are the how \u2014 picking tools before the architecture that motivates them inverts a sequencing discipline, not just a style preference.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0019115577892481188,
+      "pagerank": 0.0014246690039073852,
       "title": "Architecture Before Tool Selection"
     },
     {
@@ -126,7 +286,7 @@
       "description": "An architecture codex records how architectural decisions get made \u2014 the process, not just the decisions themselves \u2014 and pairs with mechanisms that check whether the code still matches stated intent.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0014142049025769956,
+      "pagerank": 0.0010509782856208657,
       "title": "Architecture Codex"
     },
     {
@@ -134,7 +294,7 @@
       "description": "A structured, whiteboard-driven workshop with business and technical stakeholders that produces a high-level architecture blueprint and a plan of action, run before any product or vendor is discussed.",
       "inbound_link_count": 1,
       "outbound_link_count": 8,
-      "pagerank": 0.0011747774425580994,
+      "pagerank": 0.0008730457519387333,
       "title": "Architecture Design Session"
     },
     {
@@ -142,7 +302,7 @@
       "description": "A complete architecture documentation package bundles individual view packets with system-level material \u2014 overview, goals, driving requirements, decisions, and cross-view mappings \u2014 organized for actual navigation and use.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.005105385135345259,
+      "pagerank": 0.004637807613771459,
       "title": "Architecture Documentation Package"
     },
     {
@@ -150,15 +310,15 @@
       "description": "Reviewing architecture documentation checks whether it is correct, complete enough, consistent, understandable, and fit for the stakeholders' actual tasks \u2014 before those gaps become design or integration failures.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.004160241925600678,
+      "pagerank": 0.00391268208611396,
       "title": "Architecture Documentation Review"
     },
     {
       "concept_id": "architecture-documentation-rules",
       "description": "Seven working rules for architecture documentation as a whole \u2014 write for the reader, avoid ambiguity, use a standard organization, record rationale, and keep it current without needing to be exhaustive.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.002557328946739745,
+      "pagerank": 0.0023110438221445825,
       "title": "Architecture Documentation Rules"
     },
     {
@@ -166,7 +326,7 @@
       "description": "UML, SysML, and architecture description languages (ADLs) are notations for architecture documentation, not methods \u2014 each still needs an explicit viewpoint, naming conventions, and defined relation semantics to be useful.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.003297348489909661,
+      "pagerank": 0.0035294964980754993,
       "title": "Architecture Modeling Notations"
     },
     {
@@ -174,7 +334,7 @@
       "description": "A structured, outsider-led evaluation that walks an architecture's approaches against stakeholder-prioritized quality-attribute scenarios to surface risks, non-risks, sensitivity points, and tradeoffs before they become expensive to fix.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0020117368563714946,
+      "pagerank": 0.0016252543939746166,
       "title": "Architecture Tradeoff Analysis Method (ATAM)"
     },
     {
@@ -182,15 +342,23 @@
       "description": "Standard viewpoint frameworks (ISO/IEC 42010, Kruchten's 4+1, Rozanski and Woods) give a reusable starting vocabulary for architecture views, but still need to be adapted to the system and its actual stakeholders.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0021047074862323148,
+      "pagerank": 0.0017305388691273675,
       "title": "Architecture Viewpoint Framework"
+    },
+    {
+      "concept_id": "aspect-module-style",
+      "description": "The aspect module style packages crosscutting concerns into dedicated modules so behavior that spans many other modules can be documented and changed in one place rather than scattered through decomposition.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0007532011046949537,
+      "title": "Aspect Module Style"
     },
     {
       "concept_id": "assurance-level-tiering",
       "description": "Ranking each function by the severity of what happens if it fails, then spending verification and documentation rigor in proportion to that ranking rather than uniformly across the whole system.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0010135135135135136,
+      "pagerank": 0.0007532011046949537,
       "title": "Assurance-Level Tiering"
     },
     {
@@ -198,7 +366,7 @@
       "description": "The Volere \"Snow Card\" is a fixed-field container for a single requirement \u2014 description, rationale, fit criterion, origin, and priority together \u2014 that keeps every discovered requirement equally well-specified.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.00345567985431411,
+      "pagerank": 0.002879398114626662,
       "title": "Atomic Requirement Shell"
     },
     {
@@ -206,31 +374,55 @@
       "description": "A repeatable seven-step design loop that turns prioritized architectural drivers into structures, one iteration at a time, with the design's rationale recorded as it is produced rather than reconstructed afterward.",
       "inbound_link_count": 2,
       "outbound_link_count": 7,
-      "pagerank": 0.0019126359190938971,
+      "pagerank": 0.0015809089307631178,
       "title": "Attribute-Driven Design (ADD)"
+    },
+    {
+      "concept_id": "bduf-in-agentic-engineering",
+      "description": "Big Design Up Front re-emerges in agentic delivery because rapid autonomous synthesis eliminates specification obsolescence, while ambiguous requirements suffer non-linear hallucination penalties across large context windows.",
+      "inbound_link_count": 4,
+      "outbound_link_count": 4,
+      "pagerank": 0.002581680923118356,
+      "title": "BDUF in Agentic Engineering"
     },
     {
       "concept_id": "behavior-documentation",
       "description": "Structural views describe what a system is made of, not how it acts over time; behavior documentation records interactions, state changes, and exceptional paths at the level of detail a given stakeholder task actually needs.",
       "inbound_link_count": 1,
       "outbound_link_count": 7,
-      "pagerank": 0.0015740629841301886,
+      "pagerank": 0.0013532158550316848,
       "title": "Behavior Documentation"
+    },
+    {
+      "concept_id": "bottleneck-inversion-to-intent-clarity",
+      "description": "Frontier code-synthesis models move the binding constraint from typing speed to clarity of intent, redirecting engineering discipline upstream into specification precision, explicit gates, and auditable provenance.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.001073311574190309,
+      "title": "Bottleneck Inversion to Intent Clarity"
     },
     {
       "concept_id": "bounded-context",
       "description": "A bounded context is the boundary within which a single domain model and its vocabulary apply consistently \u2014 a linguistic, ownership, and often physical seam that names where one design ends and another begins.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.003813708647325055,
+      "pagerank": 0.003750081980362401,
       "title": "Bounded Context"
+    },
+    {
+      "concept_id": "bubble-chart-scoping-model",
+      "description": "An entity-level graphical model of one business process showing fact grain and associated dimensions for a non-technical audience, drafted by the full team before any detailed table design begins.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.005021340697966355,
+      "title": "Bubble Chart Scoping Model"
     },
     {
       "concept_id": "bubble-context-for-legacy-architecture",
       "description": "A bubble context is a protected area where a team can design and document a target architecture without being immediately constrained by a legacy system's actual structure, with the relationship back to the old code made explicit rather than assumed.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.002350661480200402,
+      "pagerank": 0.0018605544744014313,
       "title": "Bubble Context for Legacy Architecture"
     },
     {
@@ -238,7 +430,7 @@
       "description": "Partitioning a business domain by the external events it must respond to, rather than by guesswork, gives each unit of requirements work a natural, independent, traceable boundary.",
       "inbound_link_count": 12,
       "outbound_link_count": 3,
-      "pagerank": 0.017319327690594476,
+      "pagerank": 0.015583764776265161,
       "title": "Business Event and Business Use Case"
     },
     {
@@ -246,15 +438,23 @@
       "description": "Some architectural decisions trace to a business goal with no quality-attribute requirement in between at all, so eliciting business goals explicitly \u2014 not just quality scenarios \u2014 catches requirements a stakeholder workshop focused on quality attributes would miss.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.0048239273426445226,
+      "pagerank": 0.004069537412297041,
       "title": "Business-Goal-Driven Requirements"
+    },
+    {
+      "concept_id": "business-measurement-interview",
+      "description": "A two-part elicitation interview that surfaces how a role is measured before asking for measurement specifics, debriefed immediately into candidate dimensional sketches.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0007532011046949537,
+      "title": "Business Measurement Interview"
     },
     {
       "concept_id": "call-return-style",
       "description": "Call-return styles organize synchronous invocation between components \u2014 main-program/subroutine, client-server, and tiered forms \u2014 making control flow explicit at the cost of coupling and blocking.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.006111482914729362,
+      "pagerank": 0.005118176100515677,
       "title": "Call-Return Style"
     },
     {
@@ -262,7 +462,7 @@
       "description": "Classifying an anticipated change as local, nonlocal, or architectural tells you whether the current design can absorb it incrementally or whether it will ripple through the whole system.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.005334808329257035,
+      "pagerank": 0.003566121890968627,
       "title": "Change Locality Classification"
     },
     {
@@ -270,7 +470,7 @@
       "description": "Whether to build a flexibility mechanism for an anticipated change, or just wait and hand-edit the system when the change actually arrives, is a cost comparison that depends on how many times the change is expected to recur.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.010213065249412368,
+      "pagerank": 0.0055104050076286056,
       "title": "Change-Mechanism Investment Justification"
     },
     {
@@ -278,23 +478,39 @@
       "description": "Which architecture views to produce is decided by mapping stakeholders to their concerns and questions, then selecting the smallest set of views that covers them \u2014 not by adopting a fashionable set of diagrams.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.0038937088925876176,
+      "pagerank": 0.0032014970628460333,
       "title": "Choosing Architecture Views"
     },
     {
       "concept_id": "code-as-architecture-documentation",
       "description": "Infrastructure and application code, version history, and commit messages can serve as an always-current record of a system \u2014 but only for what has been explicitly expressed somewhere; automation cannot infer design meaning that was never stated.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.013065922943810444,
+      "pagerank": 0.012114664555717409,
       "title": "Code as Architecture Documentation"
+    },
+    {
+      "concept_id": "cognitive-debt-in-agent-synthesized-code",
+      "description": "Behaviorally correct generated code no human understands well enough to modify by hand, whose repair cost is bounded by specification revision plus re-synthesis rather than by code archaeology.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.005021340697966355,
+      "title": "Cognitive Debt in Agent-Synthesized Code"
+    },
+    {
+      "concept_id": "collaborative-schema-instantiation",
+      "description": "Adopting an LLM-managed documentation system through collaborative setup and a schema that co-evolves with team practices.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0007532011046949537,
+      "title": "Collaborative Schema Instantiation"
     },
     {
       "concept_id": "competitive-analysis-for-requirements-discovery",
       "description": "Comparing a product against competitors and adjacent-category tools along a shared set of dimensions surfaces feature gaps and opportunities that interviews with your own stakeholders won't reveal.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0010135135135135136,
+      "pagerank": 0.0007532011046949537,
       "title": "Competitive Analysis as a Requirements Discovery Technique"
     },
     {
@@ -302,7 +518,7 @@
       "description": "A component-and-connector (C&C) view documents a system's runtime structure \u2014 units of computation or storage, and the interaction mechanisms between them \u2014 answering how the system actually runs.",
       "inbound_link_count": 17,
       "outbound_link_count": 8,
-      "pagerank": 0.03082591207046375,
+      "pagerank": 0.026715378287300764,
       "title": "Component-and-Connector View"
     },
     {
@@ -310,15 +526,15 @@
       "description": "An architecture has conceptual integrity when the same kind of problem is solved the same way everywhere in it \u2014 a property of the design itself, worth stating and checking for explicitly, not a side effect of competent individual decisions.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0016028814245498142,
+      "pagerank": 0.0013074980771012746,
       "title": "Conceptual Integrity"
     },
     {
       "concept_id": "conceptual-logical-physical-modeling-progression",
       "description": "A data model matures through four distinct stages \u2014 conceptual, logical, physical, transformational \u2014 each adding detail the previous stage deliberately omitted, so the right level of technicality reaches the right audience at each point.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0025711942660573152,
+      "pagerank": 0.004898231008934602,
       "title": "Conceptual, Logical, and Physical Modeling Progression"
     },
     {
@@ -326,15 +542,23 @@
       "description": "A concurrency structure documents parallelism opportunities and resource contention by grouping runtime work into logical threads, independent of which physical threads or processes it is later assigned to.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004288761713189429,
+      "pagerank": 0.0035917045115127118,
       "title": "Concurrency Structure"
+    },
+    {
+      "concept_id": "conformance-matrix",
+      "description": "A matrix mapping fact tables against shared conformed dimension tables and rollups that documents enterprise integration points and valid drill-across combinations without unreadable entity-relationship diagrams.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 2,
+      "pagerank": 0.009763596021876056,
+      "title": "Conformance Matrix"
     },
     {
       "concept_id": "connector-semantics",
       "description": "Documenting a connector means naming which interaction mechanism it actually is \u2014 call/return, message queue, shared data, event, or stream \u2014 because that choice determines what can be reasoned about it.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.006100336905000131,
+      "pagerank": 0.005407891053619227,
       "title": "Connector Semantics"
     },
     {
@@ -342,7 +566,7 @@
       "description": "A context diagram fixes the boundary of a system or business area under study, showing the external entities it interacts with and the precise meaning of each interaction crossing that boundary.",
       "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.01652363455415617,
+      "pagerank": 0.014603266684317209,
       "title": "Context Diagram"
     },
     {
@@ -350,7 +574,7 @@
       "description": "A fixed sequence of interview question categories \u2014 user profile, environment, problems, proposed-solution reaction, other requirements, wrap-up \u2014 keeps a requirements interview from being shaped by whatever the interviewer happened to think to ask.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0021365483152036347,
+      "pagerank": 0.001774804660435861,
       "title": "Context-Free Interview Template"
     },
     {
@@ -358,23 +582,31 @@
       "description": "A context map documents the relationship between two bounded contexts as a named integration pattern, making the change coupling and inter-team coordination cost between them explicit instead of implied by a diagram arrow.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.004476604965454305,
+      "pagerank": 0.003804542881519895,
       "title": "Context Map"
     },
     {
       "concept_id": "crosscutting-structure-documentation",
       "description": "Combining or relating multiple architecture views is only justified when it serves a specific stakeholder task; the mappings between views are themselves architectural information that must be documented, not left to reader inference.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.00495643610116552,
+      "pagerank": 0.004461954347332902,
       "title": "Crosscutting Structure Documentation"
+    },
+    {
+      "concept_id": "cumulative-translation-tax",
+      "description": "Serial human handoffs across stakeholder-to-implementer roles progressively degrade acceptance semantics, and machine-readable specifications collapse that relay into a single verifiable source of truth.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0007532011046949537,
+      "title": "Cumulative Translation Tax"
     },
     {
       "concept_id": "data-driven-vs-reporting-driven-requirements-analysis",
       "description": "Two opposite traditional strategies for discovering data-warehouse requirements \u2014 modeling the source data versus interviewing report consumers \u2014 each fail in a characteristic way when used alone, which is why most warehouse initiatives combine both.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0024847956831717116,
+      "pagerank": 0.0020818458855183446,
       "title": "Data-Driven vs. Reporting-Driven Requirements Analysis"
     },
     {
@@ -382,7 +614,7 @@
       "description": "Data-flow styles move data through a sequence of transformations \u2014 batch sequential, pipe-and-filter, and process-control variants \u2014 and documentation must cover format, buffering, ordering, and error propagation between stages.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.004288761713189429,
+      "pagerank": 0.0035917045115127118,
       "title": "Data-Flow Style"
     },
     {
@@ -390,7 +622,7 @@
       "description": "A data model view describes the entities, attributes, and relationships a system operates on, independent of runtime structure, and materially affects performance, integrity, integration, and modifiability.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0033826132918991477,
+      "pagerank": 0.0033205470010375655,
       "title": "Data Model View"
     },
     {
@@ -398,7 +630,7 @@
       "description": "For a system that exists to support a human making judgments under time pressure, eliciting the specific decisions the task demands \u2014 and the cues experts actually use to make them \u2014 surfaces interface requirements that \"what should the system accomplish\" never reaches.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.001975284386159049,
+      "pagerank": 0.0016549600131920811,
       "title": "Decision Requirements Analysis"
     },
     {
@@ -406,7 +638,7 @@
       "description": "Enumerating every combination of input conditions as an explicit column, with its resulting action, replaces nested conditional logic that readers can't verify is actually complete.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.005043388580068349,
+      "pagerank": 0.00412159193975518,
       "title": "Decision Table"
     },
     {
@@ -414,15 +646,15 @@
       "description": "A quality that seems too vague to measure (\"security,\" \"quality,\" \"risk\") almost always decomposes into a small set of concrete, observable sub-variables that can be estimated even when the whole cannot be estimated directly.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.008130883717362722,
+      "pagerank": 0.0074256595053418,
       "title": "Decomposition for Measurability"
     },
     {
       "concept_id": "decomposition-view",
       "description": "A decomposition view assigns system responsibilities to modules and submodules, using information hiding and anticipated change as the guides for where to draw the boundaries.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.006547894507929095,
+      "pagerank": 0.005888731291293862,
       "title": "Decomposition View"
     },
     {
@@ -430,7 +662,7 @@
       "description": "A documented limit erodes not through one deliberate revision but through a sequence of small, individually-justified steps, each too small relative to the last accepted value to trigger the review that a single large change would have provoked.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.003924747502488431,
+      "pagerank": 0.003371867047442741,
       "title": "Decrementalism in Constraint Drift"
     },
     {
@@ -438,7 +670,7 @@
       "description": "Design documentation has an expected lifespan tied to its usefulness, not permanence; recognizing when a system and its documentation can no longer be trusted is a deliberate call, not a default to avoid making.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.00286663596927907,
+      "pagerank": 0.002394987497291268,
       "title": "Deprecating Design Documentation"
     },
     {
@@ -446,7 +678,7 @@
       "description": "Architecture documentation is complete not when it covers everything, but when it states every intended element, relation, interface, and important property \u2014 plus what was deliberately left out.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.004959534677391953,
+      "pagerank": 0.0042492758982857985,
       "title": "Descriptive Completeness"
     },
     {
@@ -454,15 +686,15 @@
       "description": "Finding and choosing among tactics, patterns, reference architectures, and off-the-shelf components is usually the hardest step in turning a requirement into a structure, because good options are numerous, scattered, and inconsistently defined.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.003599766137754243,
+      "pagerank": 0.0026991890636774082,
       "title": "Design Concept Selection"
     },
     {
       "concept_id": "design-document",
       "description": "A design document records goals, implementation strategy, and key architectural decisions with trade-offs before major work begins, then serves as the baseline for a post-launch goal check.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 7,
-      "pagerank": 0.0023344831428964386,
+      "pagerank": 0.0021867607941625914,
       "title": "Design Document"
     },
     {
@@ -470,7 +702,7 @@
       "description": "Deliberately sketching a second, radically different candidate design before committing to the first idea \u2014 even a weak one \u2014 surfaces what actually makes either alternative good or bad.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0010135135135135136,
+      "pagerank": 0.0007532011046949537,
       "title": "Design It Twice"
     },
     {
@@ -478,31 +710,55 @@
       "description": "Developer experience \u2014 function, stability, ease of use, and clarity \u2014 is a documentable quality requirement for APIs, with distinct short-term adoption metrics and long-term operational sustainment metrics.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0012320681879108702,
+      "pagerank": 0.001249985859695745,
       "title": "Developer Experience as Requirement"
+    },
+    {
+      "concept_id": "dimensional-design-worksheet",
+      "description": "A per-table design record carrying attribute definitions, sample values, sources, and change-handling rules from workshop agreement to ETL handoff, backed by a live issues log and a maintained bus matrix.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.005021340697966355,
+      "title": "Dimensional Design Worksheet"
     },
     {
       "concept_id": "dimensional-modeling-four-step-elicitation",
       "description": "Kimball's four-step method \u2014 business process, grain, dimensions, facts \u2014 structures requirements-discovery workshops for an analytical data model, and its outputs should be treated as a binding contract between business and technical teams because later stages are expensive to unwind.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.002820115089716482,
+      "pagerank": 0.008541647481358312,
       "title": "Dimensional Modeling's Four-Step Elicitation Method"
+    },
+    {
+      "concept_id": "documentation-as-code-practice",
+      "description": "Treat documentation like code \u2014 source-controlled, owned, reviewed, bug-tracked, and updated in the same change as the system it describes \u2014 so it stays current rather than rotting in ownerless wikis.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0007532011046949537,
+      "title": "Documentation as Code Practice"
+    },
+    {
+      "concept_id": "documentation-audience-seekers-and-stumblers",
+      "description": "Documentation readers arrive as seekers who know what they want or stumblers who need orientation \u2014 and each mode needs different structure, consistency, and upfront signaling.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0007532011046949537,
+      "title": "Documentation Audience Seekers and Stumblers"
     },
     {
       "concept_id": "documentation-type-by-purpose",
       "description": "Each documentation type \u2014 reference, design, tutorial, conceptual, landing \u2014 should serve one purpose and optimize a different balance of completeness, accuracy, and clarity.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.0034428299344744563,
+      "pagerank": 0.0033845039383832557,
       "title": "Documentation Type by Purpose"
     },
     {
       "concept_id": "documenting-trade-offs",
       "description": "Laying out the benefits, costs, and risks of each option considered \u2014 before committing to one \u2014 is what makes a design decision reviewable and its rationale reconstructable later.",
-      "inbound_link_count": 22,
-      "outbound_link_count": 3,
-      "pagerank": 0.026608166790850256,
+      "inbound_link_count": 23,
+      "outbound_link_count": 5,
+      "pagerank": 0.022197331251493216,
       "title": "Documenting Trade-Offs"
     },
     {
@@ -510,7 +766,7 @@
       "description": "Stripping a stated need down to the core business activity that would still exist even with perfect, instantaneous, free technology reveals the true requirement underneath a described solution.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.014045512080326158,
+      "pagerank": 0.012502302523669549,
       "title": "Essence of the Business Work"
     },
     {
@@ -518,7 +774,7 @@
       "description": "Essential complexity is inherent to the problem and traceable to an actual requirement; accidental complexity comes from architecture choices, over-engineering, or accumulated technical debt \u2014 and only the first is a design decision worth defending.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.008552497448608858,
+      "pagerank": 0.004526749234458588,
       "title": "Essential vs. Accidental Complexity"
     },
     {
@@ -526,7 +782,7 @@
       "description": "Event-based styles decouple producers and consumers through implicit invocation or publish-subscribe, and documentation must cover event types, delivery/ordering/reliability guarantees, and subscription and coordination semantics.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004288761713189429,
+      "pagerank": 0.0035917045115127118,
       "title": "Event-Based Style"
     },
     {
@@ -534,7 +790,7 @@
       "description": "Writing acceptance criteria as automated tests in shared domain language makes a requirement specification that cannot silently go stale \u2014 it fails the moment the system's actual behavior diverges from it.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0025942162843550624,
+      "pagerank": 0.0020999839499718158,
       "title": "Executable Specification"
     },
     {
@@ -542,15 +798,15 @@
       "description": "Conventional requirements practice specifies what a system should do and neglects what it must never do, leaving operational failure modes undiscovered until they happen in production against real conditions.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.007772247421821269,
+      "pagerank": 0.00685526090977658,
       "title": "Feature-Complete vs. Production-Ready"
     },
     {
       "concept_id": "fit-criterion",
       "description": "A fit criterion is a quantifiable, solution-independent measure attached to a requirement that converts an ambiguous statement into a testable pass/fail acceptance test.",
-      "inbound_link_count": 26,
+      "inbound_link_count": 29,
       "outbound_link_count": 6,
-      "pagerank": 0.04622716795438356,
+      "pagerank": 0.043811461563747926,
       "title": "Fit Criterion"
     },
     {
@@ -558,7 +814,7 @@
       "description": "A functional requirement specifies a single action a product must execute, stated as \"the product shall [action],\" attached to a specific use case, and kept separate from any statement of quality.",
       "inbound_link_count": 10,
       "outbound_link_count": 4,
-      "pagerank": 0.01882235148092302,
+      "pagerank": 0.01626405132667315,
       "title": "Functional Requirement"
     },
     {
@@ -566,23 +822,31 @@
       "description": "A generalization view documents specialization relations between modules, recording commonality and variation to support reuse and product variants \u2014 and requires that substitutability respect the abstraction, not merely inheritance syntax.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.005589488336478461,
+      "pagerank": 0.0047345035505760805,
       "title": "Generalization View"
     },
     {
       "concept_id": "good-enough-requirements",
       "description": "Perfect requirements are never achievable; the goal of discovery is sufficient risk reduction to build the right product, not exhaustive certainty that delays every decision.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.003172385785030824,
+      "pagerank": 0.0030767553357284425,
       "title": "Good-Enough Requirements"
+    },
+    {
+      "concept_id": "human-llm-role-division-in-curation",
+      "description": "Effective knowledge curation divides labor by assigning strategic analysis to humans and bookkeeping tasks to LLMs.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0007532011046949537,
+      "title": "Human-LLM Role Division in Curation"
     },
     {
       "concept_id": "idea-reduction-after-brainstorming",
       "description": "A brainstormed idea set needs a separate, structured reduction pass \u2014 pruning, then a shared-understanding check, then a vote \u2014 before it can be prioritized, or the resulting ranking is built on mismatched assumptions about what each idea even means.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.001975284386159049,
+      "pagerank": 0.0016549600131920811,
       "title": "Idea Reduction After Brainstorming"
     },
     {
@@ -590,31 +854,47 @@
       "description": "Citing an entire external standard as a requirement silently binds the product to everything in that document, not just the specific part the author actually meant.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.004450677429867683,
+      "pagerank": 0.0034813418231650606,
       "title": "Incorporation-by-Reference Hazard"
+    },
+    {
+      "concept_id": "incremental-delivery-roi-advantage",
+      "description": "Delivering value in early shippable increments starts return on investment sooner than waterfall's all-or-nothing release, especially when feature value decays over time.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0007532011046949537,
+      "title": "Incremental Delivery ROI Advantage"
+    },
+    {
+      "concept_id": "ingest-query-lint-loop",
+      "description": "A continuous operational loop for maintaining, querying, and verifying LLM-managed knowledge bases.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.005225140231768979,
+      "title": "Ingest-Query-Lint Loop"
     },
     {
       "concept_id": "integration-distance",
       "description": "Five distinct kinds of mismatch \u2014 syntactic, data-semantic, behavioral- semantic, temporal, and resource \u2014 that can exist between two integrating elements even when their published API types line up.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0017561574457031631,
+      "pagerank": 0.0016375336983079618,
       "title": "Integration Distance"
     },
     {
       "concept_id": "interface-documentation",
       "description": "An interface is the boundary across which elements interact; fully documenting one means specifying resources, syntax, semantics, protocol, state, error behavior, and quality constraints \u2014 not just a signature.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 11,
       "outbound_link_count": 5,
-      "pagerank": 0.004368494341289244,
+      "pagerank": 0.005201957132880146,
       "title": "Interface Documentation"
     },
     {
       "concept_id": "interface-evolution",
       "description": "An interface is a contract that cannot be casually broken; changing one means choosing among deprecation, versioning, and extension, each with a different cost to the actors already depending on it.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.0028896533495874665,
+      "pagerank": 0.00362234023125771,
       "title": "Interface Evolution"
     },
     {
@@ -622,7 +902,7 @@
       "description": "Recording each interviewee's top few needs and watching them start to repeat across separate interviews is an early, concrete signal that discovery is converging, rather than having to guess when to stop.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0010135135135135136,
+      "pagerank": 0.0007532011046949537,
       "title": "Interview Convergence as a Discovery Stopping Signal"
     },
     {
@@ -630,31 +910,47 @@
       "description": "A well-formed user story is Independent, Negotiable, Estimable, Small, and Testable \u2014 a checklist for catching a poorly scoped story before it enters an iteration rather than after it stalls mid-build.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.003162944958464849,
+      "pagerank": 0.0025770566495867684,
       "title": "INVEST Criteria for User Stories"
     },
     {
       "concept_id": "iteration-zero",
       "description": "Running a few architecture-design iterations before regular feature sprints begin, to settle the patterns and structures that are expensive to change later, without reverting to a full up-front design phase.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0010135135135135136,
+      "pagerank": 0.0013018083008576229,
       "title": "Iteration Zero"
     },
     {
       "concept_id": "just-in-time-requirement-elaboration",
       "description": "A requirement should be elaborated to full detail close to when it will actually be built, not as early as possible \u2014 elaborating too far ahead wastes work when priorities shift before the work is picked up.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.002743611446534717,
+      "pagerank": 0.0024516262586841537,
       "title": "Just-in-Time Requirement Elaboration"
+    },
+    {
+      "concept_id": "kanban-for-requirements-flow",
+      "description": "A kanban system for requirements visualizes units of value (stories, features), limits work in progress, and tracks flow from entry to exit \u2014 distinct from a task board that only shows current tasks.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0007532011046949537,
+      "title": "Kanban for Requirements Flow"
+    },
+    {
+      "concept_id": "knowledge-base-maintenance-economics",
+      "description": "Knowledge bases are often abandoned because the bookkeeping cost of maintaining consistency and cross-references grows faster than the perceived value.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 1,
+      "pagerank": 0.003614106895626509,
+      "title": "Knowledge Base Maintenance Economics"
     },
     {
       "concept_id": "large-scale-architecture-refactor-cases",
       "description": "A large architectural change falls into one of three cases \u2014 fully incremental, occasionally interrupted, or genuinely non-incremental \u2014 and which case it is should be decided economically, not assumed.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.009851292983195448,
+      "pagerank": 0.008545282858686708,
       "title": "Three Cases for Large-Scale Architecture Refactoring"
     },
     {
@@ -662,15 +958,23 @@
       "description": "A layered view groups modules into layers that act as virtual machines, permitting dependencies only in one defined direction, and must state explicitly whether the layering is strict or relaxed.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.020674794490859037,
+      "pagerank": 0.017689810249687018,
       "title": "Layered View"
+    },
+    {
+      "concept_id": "lean-requirements-as-value-proxy",
+      "description": "In lean thinking, requirements are not ends in themselves but carriers of value through the enterprise from concept to cash \u2014 and reducing batch sizes between stages shortens feedback and waste.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.001073311574190309,
+      "title": "Lean Requirements as Value Proxy"
     },
     {
       "concept_id": "listening-to-the-documentation",
       "description": "Difficulty explaining a system's shape, language, or rationale is itself design feedback \u2014 it exposes a decision that was never actually made deliberately, not just a documentation gap.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0010135135135135136,
+      "pagerank": 0.0007532011046949537,
       "title": "Listening to the Documentation"
     },
     {
@@ -678,23 +982,39 @@
       "description": "A mandated constraint is a boundary fixed on the solution before analysis begins \u2014 budget, deadline, target platform, or legacy integration \u2014 that requirements discovery must work within rather than question.",
       "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.01137744916353796,
+      "pagerank": 0.008702215558087712,
       "title": "Mandated Constraint"
+    },
+    {
+      "concept_id": "migration-specification-contract",
+      "description": "First-class specification artifacts \u2014 compatibility rules, dependency matrices, and automated verification commands \u2014 that bound autonomous agent behavior and calibrate human trust during codebase migrations.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0007532011046949537,
+      "title": "Migration Specification Contract"
     },
     {
       "concept_id": "module-view",
       "description": "A module view documents a system's code-time structure \u2014 implementation units, their responsibilities and interfaces, and the relations between them \u2014 as distinct from how the system behaves at runtime.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 11,
       "outbound_link_count": 5,
-      "pagerank": 0.026917584874552584,
+      "pagerank": 0.02341952419647724,
       "title": "Module View"
+    },
+    {
+      "concept_id": "multi-perspective-design-review",
+      "description": "A mandatory architecture review that judges a dimensional design from five stakeholder perspectives \u2014 user, report developer, ETL developer, DBA, CIO \u2014 because no single role sees all of a design choice's costs.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0007532011046949537,
+      "title": "Multi-Perspective Design Review"
     },
     {
       "concept_id": "nalsd-iterative-design-against-requirements",
       "description": "Non-Abstract Large System Design states the problem and requirements first, then iterates concrete designs \u2014 accepting or rejecting each against those requirements with documented rationale \u2014 rather than starting from a preferred architecture.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0012457621608320583,
+      "pagerank": 0.0009451686177161919,
       "title": "Iterative Design Against Explicit Requirements (NALSD)"
     },
     {
@@ -702,7 +1022,7 @@
       "description": "A non-functional requirement specifies a quality or operational property a product must have \u2014 how well it does what it does \u2014 and is as decisive for acceptance as any functional capability, despite lacking a clean 1:1 trace to a single feature.",
       "inbound_link_count": 21,
       "outbound_link_count": 8,
-      "pagerank": 0.035613293943543026,
+      "pagerank": 0.031838851892547926,
       "title": "Non-Functional Requirement"
     },
     {
@@ -710,15 +1030,15 @@
       "description": "A standalone \"Supplemental Specification\" document, organized by quality category, gives non-functional requirements a fixed home when a team's process has no natural place for a requirement that doesn't belong to any single backlog item.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0047974288793779536,
+      "pagerank": 0.004136082317283738,
       "title": "Nonfunctional Requirements Specification Template"
     },
     {
       "concept_id": "operational-requirements-as-first-class",
       "description": "Naming operational needs \"non-functional\" invites treating them as optional extras, when a system that cannot be configured, upgraded, drained, or degraded gracefully in production is not a lesser version of the product \u2014 it is an unfinished one.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.006999567437772596,
+      "pagerank": 0.006398061040751489,
       "title": "Operational Requirements as First-Class Requirements"
     },
     {
@@ -726,7 +1046,7 @@
       "description": "An opportunity solution tree structures discovery as a visual hierarchy from a desired outcome down through the needs that could drive it, the solutions considered for each need, and the tests run to evaluate them.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.004059649905096324,
+      "pagerank": 0.0036127654617291636,
       "title": "Opportunity Solution Tree"
     },
     {
@@ -734,15 +1054,15 @@
       "description": "Multiplying and summing arbitrary 1-5-style scores and importance weights feels rigorous but has no valid arithmetic behind it, and no published evidence that it improves decisions over simpler methods.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0020065287170797936,
+      "pagerank": 0.0016441027870280542,
       "title": "Ordinal Weighted-Score Pitfall"
     },
     {
       "concept_id": "pattern-language-documentation-format",
       "description": "A pattern is documented as a named, recurring problem paired with a concrete solution structure mined from real practice, giving designers a shared vocabulary that a one-off design narrative cannot provide.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.0027353587194732932,
+      "pagerank": 0.0028014008413773037,
       "title": "Pattern-Language Documentation Format"
     },
     {
@@ -750,31 +1070,55 @@
       "description": "A persona is a detailed archetypal user profile used during requirements discovery to capture how different classes of user differ in capability, goal, environment, and usability need.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.002680959498695059,
+      "pagerank": 0.002285911202117704,
       "title": "Persona for Requirements"
+    },
+    {
+      "concept_id": "phase-latency-compression",
+      "description": "AI acceleration preserves the sequential phases and governance gates of the software lifecycle while compressing execution latency within each phase, inverting the historical economic pressure to bypass specification.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0007532011046949537,
+      "title": "Phase Latency Compression"
     },
     {
       "concept_id": "ports-and-adapters-style",
       "description": "Ports-and-adapters isolates a bounded context's business logic from its environment behind explicit interfaces, so the documentation of \"what the system does\" and \"what it happens to be connected to\" stay separable.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.004288761713189429,
+      "pagerank": 0.0035917045115127118,
       "title": "Ports-and-Adapters (Hexagonal) Style"
+    },
+    {
+      "concept_id": "potentially-shippable-increment",
+      "description": "A program-level timebox that aggregates several team iterations into one integrated, releasable body of work \u2014 whether or not the business actually ships it at that boundary.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 1,
+      "pagerank": 0.0013580900970289055,
+      "title": "Potentially Shippable Increment"
     },
     {
       "concept_id": "precision-escalation-trigger",
       "description": "Reach for a more formal specification notation than prose only when a description is genuinely too complex for natural language and the cost of being misunderstood is high \u2014 not as a default level of rigor.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.003156953812013294,
+      "pagerank": 0.0029737801710111047,
       "title": "Precision Escalation Trigger for Specifications"
+    },
+    {
+      "concept_id": "presentation-area-design-constraints",
+      "description": "Four non-negotiable constraints on the queryable layer of a decision-support system \u2014 dimensional, atomic, process-centric, and conformed \u2014 that keep independently built models combinable instead of stovepiped.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.004526749234458588,
+      "title": "Presentation Area Design Constraints"
     },
     {
       "concept_id": "proactive-requirements-analysis",
       "description": "Gathering data-warehouse requirements concurrently with, rather than after, the operational system that will feed it lets BI stakeholders shape the source schema while it is still cheap to change, at the cost of having neither real data nor existing reports to analyze against.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0023976997379377652,
+      "pagerank": 0.0020088739461364973,
       "title": "Proactive Requirements Analysis"
     },
     {
@@ -782,7 +1126,7 @@
       "description": "Project Blastoff is the inception phase that fixes a project's purpose, boundary, stakeholders, and constraints before significant resources are committed to it.",
       "inbound_link_count": 9,
       "outbound_link_count": 5,
-      "pagerank": 0.016997564322813602,
+      "pagerank": 0.01480496408546814,
       "title": "Project Blastoff"
     },
     {
@@ -790,7 +1134,7 @@
       "description": "Standard quality-attribute taxonomies are a checklist for surfacing overlooked concerns, not an authoritative catalog to argue a real stakeholder need into or out of \u2014 and a concern the catalog has no name for still needs a scenario written for it.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.003526007550931557,
+      "pagerank": 0.00297756741004533,
       "title": "Quality Attribute Checklist vs. Catalog"
     },
     {
@@ -798,7 +1142,7 @@
       "description": "A six-part scenario format \u2014 stimulus, source, environment, artifact, response, and response measure \u2014 that turns an untestable quality claim like \"the system must be secure\" into a specific, checkable requirement.",
       "inbound_link_count": 12,
       "outbound_link_count": 5,
-      "pagerank": 0.016422718874555382,
+      "pagerank": 0.014189579045724165,
       "title": "Quality Attribute Scenario"
     },
     {
@@ -806,7 +1150,7 @@
       "description": "Treating a quality attribute claim \u2014 performance, security, scalability \u2014 as a testable scenario with production evidence behind it, rather than an unverified assertion in a design document.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.010354230771343502,
+      "pagerank": 0.009372060371035731,
       "title": "Quality-Attribute Scenario Testing"
     },
     {
@@ -814,15 +1158,15 @@
       "description": "A facilitated, stakeholder-driven workshop that generates, prioritizes, and refines quality-attribute scenarios before the architecture is finalized, so architecturally significant requirements come from the people who hold them rather than from the architect's guesswork alone.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.004768784989272202,
+      "pagerank": 0.00403534112501072,
       "title": "Quality Attribute Workshop"
     },
     {
       "concept_id": "quality-gateway",
       "description": "The quality gateway is a formal review that every candidate requirement must pass \u2014 completeness, traceability, consistency, measurability, and necessity \u2014 before it is accepted into the specification or backlog.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 10,
       "outbound_link_count": 5,
-      "pagerank": 0.012491216154498849,
+      "pagerank": 0.013691170793270943,
       "title": "Quality Gateway"
     },
     {
@@ -830,7 +1174,7 @@
       "description": "A quality view extracts and repackages the pieces of several structural views relevant to one cross-cutting concern \u2014 security, error handling, reliability \u2014 because that concern's stakeholder can't be served by any single module, component-and-connector, or allocation view alone.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0021047074862323148,
+      "pagerank": 0.0017305388691273675,
       "title": "Quality View"
     },
     {
@@ -838,7 +1182,7 @@
       "description": "Repository and shared-data styles center interaction on persistent shared state, and documentation must cover ownership, schema, access/transaction/concurrency rules, replication, and consistency.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004288761713189429,
+      "pagerank": 0.0035917045115127118,
       "title": "Repository/Shared-Data Style"
     },
     {
@@ -846,7 +1190,7 @@
       "description": "Recording why a requirement exists \u2014 not just what it says \u2014 lets developers make sound trade-offs later and forces stakeholders to justify a requirement's business value before it is accepted.",
       "inbound_link_count": 14,
       "outbound_link_count": 3,
-      "pagerank": 0.013469165499783315,
+      "pagerank": 0.01386515347556571,
       "title": "Requirement Rationale"
     },
     {
@@ -854,15 +1198,15 @@
       "description": "A documented requirement needs a named set of triggers for reopening it \u2014 usage, dependency, and expectation changes among them \u2014 plus a scheduled check-in even when nothing seems to have changed.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.010274936108340542,
+      "pagerank": 0.009242342068687388,
       "title": "Requirement Revisit Triggers"
     },
     {
       "concept_id": "requirement-vs-design-decision",
       "description": "A requirement states what a product must do and how well it must do it; a design decision states how that will be achieved \u2014 conflating the two locks in a solution before the problem has been properly specified.",
-      "inbound_link_count": 11,
+      "inbound_link_count": 12,
       "outbound_link_count": 5,
-      "pagerank": 0.0381534836404126,
+      "pagerank": 0.03614965907668971,
       "title": "Requirement vs. Design Decision"
     },
     {
@@ -870,7 +1214,7 @@
       "description": "Systematic audits \u2014 CRUD checks, custodial-process checks, and event-response audits \u2014 find missing requirements that no single reading of the specification would surface.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.004094430977807538,
+      "pagerank": 0.003719043607229514,
       "title": "Requirements Completeness Checking"
     },
     {
@@ -878,7 +1222,7 @@
       "description": "Stakeholders do not hold a ready-made specification in their heads; requirements have to be actively uncovered through investigation, and stakeholders often only recognize what they want once they see a candidate solution.",
       "inbound_link_count": 9,
       "outbound_link_count": 3,
-      "pagerank": 0.007246308671293138,
+      "pagerank": 0.006948218494533248,
       "title": "Requirements Are Discovered, Not Gathered"
     },
     {
@@ -886,23 +1230,23 @@
       "description": "Trawling for requirements combines several active investigation techniques \u2014 apprenticing, interviewing, workshops, brainstorming, mind mapping, and artifact analysis \u2014 chosen to surface tacit knowledge stakeholders don't think to state.",
       "inbound_link_count": 14,
       "outbound_link_count": 13,
-      "pagerank": 0.014709432022661098,
+      "pagerank": 0.013791599349187163,
       "title": "Requirements Elicitation Techniques"
     },
     {
       "concept_id": "requirements-prioritization",
       "description": "Requirements are ranked using multiple factors together \u2014 business value, cost, risk, dependency order, and how satisfied or dissatisfied a stakeholder would be \u2014 rather than by whoever asked loudest.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 11,
       "outbound_link_count": 6,
-      "pagerank": 0.007009517575640918,
+      "pagerank": 0.006288715915343843,
       "title": "Requirements Prioritization"
     },
     {
       "concept_id": "requirements-pyramid",
       "description": "Business needs, features, and detailed software requirements form a layered abstraction, with \"feature\" as the mediating layer that translates a raw problem-domain need into something a solution-domain requirement can be written against.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0012749424304345845,
+      "pagerank": 0.0014500133610811019,
       "title": "Requirements Pyramid (Needs, Features, Requirements)"
     },
     {
@@ -910,15 +1254,15 @@
       "description": "Reusable requirements artifacts \u2014 event-response patterns, domain models, and organizational reuse libraries \u2014 accelerate discovery and prevent missing well-known, recurring requirements.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0010135135135135136,
+      "pagerank": 0.0007532011046949537,
       "title": "Requirements Reuse Patterns"
     },
     {
       "concept_id": "requirements-traceability",
       "description": "A fixed chain of associations \u2014 goal, business event, use case, requirement, fit criterion \u2014 lets any requirement be traced back to why it exists and forward to what satisfies it.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 14,
       "outbound_link_count": 7,
-      "pagerank": 0.014308453598250377,
+      "pagerank": 0.01429169093565672,
       "title": "Requirements Traceability"
     },
     {
@@ -926,23 +1270,31 @@
       "description": "Sorting a decision by how expensive it is to undo \u2014 a one-way door versus a two-way door \u2014 determines how much evaluation it deserves before committing, and architecting so more decisions land as two-way doors is itself a design goal.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.007226119007841259,
+      "pagerank": 0.006155379375426895,
       "title": "Reversible Architectural Decisions (One-Way vs. Two-Way Doors)"
+    },
+    {
+      "concept_id": "rigidity-flexibility-pendulum",
+      "description": "The oscillation between documentation fidelity and execution velocity across Waterfall, Agile, and agentic synthesis \u2014 and why each swing was economically rational for its era's bottleneck.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0007532011046949537,
+      "title": "Rigidity Flexibility Pendulum"
     },
     {
       "concept_id": "risk-and-tradeoff-point",
       "description": "Four terms for classifying what an architecture evaluation finds when it checks a decision against quality-attribute scenarios \u2014 distinguishing a problem from a deliberate, analyzed tradeoff instead of lumping every finding together as \"an issue.\"",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0019240253910742236,
+      "pagerank": 0.0014953236424293309,
       "title": "Risk, Non-Risk, Sensitivity Point, and Tradeoff Point"
     },
     {
       "concept_id": "roadmap-confidence-gradient",
       "description": "A roadmap should state decreasing confidence the further out a release is, rather than presenting every future release with the same apparent certainty as the next one.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0010135135135135136,
+      "pagerank": 0.0015714970766924758,
       "title": "Roadmap Confidence Gradient"
     },
     {
@@ -950,7 +1302,7 @@
       "description": "A scenario is a step-by-step narrative of how a business use case plays out \u2014 normal flow, exception flows, and pre/postconditions \u2014 that bridges an abstract requirement and a concrete, checkable understanding of it.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.005719411546288755,
+      "pagerank": 0.004953647642945595,
       "title": "Scenario for a Business Use Case"
     },
     {
@@ -958,15 +1310,23 @@
       "description": "The scope of the work is the whole business activity under study; the scope of the product is the specific portion of it that a new system will automate or support \u2014 and the boundary between them is a design decision made only after the work is understood.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.007415973877133585,
+      "pagerank": 0.006329459667477536,
       "title": "Scope of Work vs. Scope of Product"
+    },
+    {
+      "concept_id": "security-constrained-specification",
+      "description": "Security constraints, threat models, and abuse requirements written as first-class fields of the formal specification, so synthesis swarms cannot propagate flaws the spec never forbade.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0010509782856208657,
+      "title": "Security Constrained Specification"
     },
     {
       "concept_id": "slo-as-documented-requirement",
       "description": "A service level objective is a reliability requirement, and setting one well means treating it with the same rigor Volere expects of any requirement \u2014 a fit criterion, an explicit rationale, ownership, and discoverability.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.0164577921626368,
+      "pagerank": 0.014952942091627053,
       "title": "SLO as Documented Requirement"
     },
     {
@@ -974,23 +1334,47 @@
       "description": "Software architecture, system architecture, and enterprise architecture are three different scopes of structure that constrain each other, and a design document should state explicitly which one it is describing.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0010135135135135136,
+      "pagerank": 0.0007532011046949537,
       "title": "Software, System, and Enterprise Architecture Scope"
+    },
+    {
+      "concept_id": "spec-architect-role",
+      "description": "An engineering role focused on capturing, formalizing, and governing system intent in an AI-native lifecycle, replacing manual code authorship with high-fidelity specification and adversarial reasoning.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 2,
+      "pagerank": 0.00261858996008448,
+      "title": "Spec Architect Role"
+    },
+    {
+      "concept_id": "spec-fidelity",
+      "description": "The primary quality metric for machine-consumed requirements, evaluating how unambiguously a specification captures intended system behavior across completeness, consistency, unambiguity, and verifiability.",
+      "inbound_link_count": 7,
+      "outbound_link_count": 3,
+      "pagerank": 0.005071804493530022,
+      "title": "Spec Fidelity"
+    },
+    {
+      "concept_id": "specification-governed-operating-model",
+      "description": "A gated migration and target operating model that scales agentic throughput through specification quality and verification architecture rather than headcount, with progression earned by measurable gates.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.0015995854817835349,
+      "title": "Specification-Governed Operating Model"
     },
     {
       "concept_id": "spike-story",
       "description": "A spike is a story whose deliverable is reduced uncertainty rather than user-visible functionality, used sparingly and only after splitting has failed to make a story estimable.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.006314452437677256,
+      "pagerank": 0.0054064378908504716,
       "title": "Spike (Research Story)"
     },
     {
       "concept_id": "stable-vs-volatile-documentation",
       "description": "Requirements and goals change more slowly than design decisions; organizing documentation so volatile material depends on stable material, never the reverse, keeps both honest and easier to maintain.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.008871265550515643,
+      "pagerank": 0.009274022109720666,
       "title": "Stable vs. Volatile Documentation"
     },
     {
@@ -998,7 +1382,7 @@
       "description": "Requirements stakeholders play distinct roles \u2014 client, customer, hands-on user, subject-matter expert, negative stakeholder \u2014 each with a different vested interest that shapes what they can reliably tell you.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0039031016995916155,
+      "pagerank": 0.0032700474857130534,
       "title": "Stakeholder Roles in Requirements"
     },
     {
@@ -1006,7 +1390,7 @@
       "description": "A grid enumerating every state against every possible event forces a finite state machine's behavior to be fully specified, surfacing edge cases an informal state diagram or prose description would let slide.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.0038847722444830444,
+      "pagerank": 0.003174739681257356,
       "title": "State Transition Matrix"
     },
     {
@@ -1014,7 +1398,7 @@
       "description": "A user story is meant to be discarded after implementation; the story acceptance test built through team conversation is what actually persists as the record of what the system does.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0017191886260495236,
+      "pagerank": 0.0013841522936205762,
       "title": "Story Acceptance Test as the Durable Requirement Record"
     },
     {
@@ -1022,7 +1406,7 @@
       "description": "Asking a stakeholder to narrate one specific, recent instance produces more reliable requirements input than asking them to generalize or answer a direct, hypothetical question about their own behavior.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0028833175818673146,
+      "pagerank": 0.002409252243785098,
       "title": "Story-Based Elicitation Questions"
     },
     {
@@ -1030,7 +1414,7 @@
       "description": "A user story too large to fit an iteration is decomposed along one of a small set of recurring seams \u2014 workflow steps, business-rule variation, data-entry method, or deferred system qualities \u2014 rather than cut arbitrarily in half.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.005074957529306588,
+      "pagerank": 0.004229513832835264,
       "title": "Story Splitting Patterns"
     },
     {
@@ -1038,7 +1422,7 @@
       "description": "Replacing a legacy system piece by piece, with the new system growing around the old one until nothing is left to deprecate, keeps every step of a migration reversible and impact-assessable \u2014 unlike a big-bang rewrite.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0030878470310938236,
+      "pagerank": 0.002522194740707411,
       "title": "Strangler Pattern for Legacy Migration"
     },
     {
@@ -1046,15 +1430,31 @@
       "description": "Classifying a subdomain as core, supporting, or generic determines how much design and documentation investment it deserves, before any bounded context or build-vs-buy decision gets made for it.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.003639609801086301,
+      "pagerank": 0.0031179361549501764,
       "title": "Subdomain Classification (Core, Supporting, Generic)"
+    },
+    {
+      "concept_id": "synthesis-efficiency-ratio",
+      "description": "The primary steering metric for specification quality in agentic delivery, measuring how compactly an intent document converts into working code without wasteful regeneration loops or hallucinated scaffolding.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.002870036207619903,
+      "title": "Synthesis Efficiency Ratio"
+    },
+    {
+      "concept_id": "synthesis-provenance-log",
+      "description": "A cryptographic linkage from every merged artifact back to its specification revision, model routing, and gate outcomes, making agent-synthesized delivery forensically auditable.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0010509782856208657,
+      "title": "Synthesis Provenance Log"
     },
     {
       "concept_id": "tactics-based-questionnaire",
       "description": "A lightweight, per-quality-attribute audit that records whether each known tactic is supported, where the deciding design lives, its risk level, and the rationale \u2014 including the rationale for not using it.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0013555088486389198,
+      "pagerank": 0.001029494430585054,
       "title": "Tactics-Based Questionnaire"
     },
     {
@@ -1062,15 +1462,31 @@
       "description": "A team's ability to narrate its architecture aloud, in a few essential concepts, is a cheap diagnostic for shared understanding \u2014 and a persistent gap between what people say the system does and what the code actually does is itself a design smell worth acting on.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0014142049025769956,
+      "pagerank": 0.0010509782856208657,
       "title": "Telling the Story of the System"
+    },
+    {
+      "concept_id": "three-layer-wiki-architecture",
+      "description": "An architectural pattern that divides an LLM-managed documentation system into raw sources, mutable wiki summaries, and an operational schema.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.003293996426131153,
+      "title": "Three-Layer Wiki Architecture"
+    },
+    {
+      "concept_id": "three-level-dimensional-documentation",
+      "description": "A documentation architecture for analytical data models structured into business requirements, top-level architectural design, and detailed technical specifications, separating analytical intent from implementation contracts.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.004902731684378673,
+      "title": "Three-Level Dimensional Documentation"
     },
     {
       "concept_id": "timing-of-architectural-decisions",
       "description": "Architecture decisions are usually made at the point of least real knowledge about a system's operational behavior, and become organizationally hard to reverse regardless of whether they were technically sound \u2014 which is why capturing their rationale matters.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.018221412224872943,
+      "pagerank": 0.016039863420615297,
       "title": "Timing of Architectural Decisions"
     },
     {
@@ -1078,7 +1494,7 @@
       "description": "A use case gives a set of related user stories shared situational context and a systematic way to surface edge-case complexity that writing stories directly, without a use case behind them, tends to miss.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.003468624395789447,
+      "pagerank": 0.0028335021320572045,
       "title": "Use Case as a Source of Contextualized Stories"
     },
     {
@@ -1086,15 +1502,15 @@
       "description": "Deriving a system's use cases in a fixed order \u2014 actors first, then use cases, then their relationships, then flows \u2014 keeps each step answerable from what the previous step already established.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0017505962429684367,
+      "pagerank": 0.0013553203584248672,
       "title": "Use Case Identification Process"
     },
     {
       "concept_id": "user-story",
       "description": "A user story is a brief, deliberately incomplete placeholder for a requirement \u2014 \"As a [role], I want [activity] so that [benefit]\" \u2014 that defers detailed specification to a later conversation rather than trying to capture it up front.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 11,
       "outbound_link_count": 10,
-      "pagerank": 0.008302058601220711,
+      "pagerank": 0.007422953441032478,
       "title": "User Story"
     },
     {
@@ -1102,7 +1518,7 @@
       "description": "A uses view records that one module's correctness depends on another module's presence and correctness, supporting change-impact analysis, build order, and incremental subsets of the system.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.025018223387221986,
+      "pagerank": 0.021439227873640353,
       "title": "Uses View"
     },
     {
@@ -1110,7 +1526,7 @@
       "description": "A utility tree decomposes overall system \"goodness\" into quality attributes, then system-specific refinements, then concrete scenarios scored by business value and technical risk \u2014 a way to construct candidate architecturally significant requirements when no stakeholder workshop is available.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002657109247158484,
+      "pagerank": 0.0021760440962661476,
       "title": "Utility Tree"
     },
     {
@@ -1118,7 +1534,7 @@
       "description": "Before building a prototype to resolve a design uncertainty, estimate what a wrong choice would cost, how likely the prototype is to prevent it, and compare that expected saving to what the prototype itself costs.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0016254737569317348,
+      "pagerank": 0.0012120632455201153,
       "title": "Value of Information for Prototyping"
     },
     {
@@ -1126,7 +1542,7 @@
       "description": "A variation point documents where an architecture deliberately permits alternatives \u2014 what the options are, when they get bound, what constrains the choice, and what each option costs.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.003907216707930595,
+      "pagerank": 0.002314483271826357,
       "title": "Variation-Point Documentation"
     },
     {
@@ -1134,7 +1550,7 @@
       "description": "A fixed list of product- and cloud-agnostic questions, each mapped to a specific architectural implication, keeps early data-architecture discovery from anchoring on a vendor before the requirements that should drive the choice are known.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0011383336167853117,
+      "pagerank": 0.0008459622158384441,
       "title": "Vendor-Neutral Discovery Questionnaire"
     },
     {
@@ -1142,15 +1558,15 @@
       "description": "A view is a representation of a set of system structures documented for a specific set of stakeholder concerns; a viewpoint is the set of conventions used to construct and interpret that view.",
       "inbound_link_count": 8,
       "outbound_link_count": 8,
-      "pagerank": 0.010270060522770023,
+      "pagerank": 0.009198471649963647,
       "title": "View and Viewpoint"
     },
     {
       "concept_id": "vision-document",
       "description": "A short, standing document stating why a product or program exists, what problem it solves, and what it must deliver \u2014 the artifact that replaces a big up-front spec as the thing development teams build toward.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.001230253726687393,
+      "pagerank": 0.0013991881504865065,
       "title": "Vision Document"
     },
     {
@@ -1158,7 +1574,7 @@
       "description": "The Volere process is a technology-agnostic roadmap for discovering, specifying, and verifying requirements \u2014 blastoff, scoping, trawling, scenario elaboration, atomic specification, and a quality gate \u2014 that adapts to waterfall, agile, or outsourced delivery.",
       "inbound_link_count": 1,
       "outbound_link_count": 12,
-      "pagerank": 0.0039031016995916155,
+      "pagerank": 0.0032700474857130534,
       "title": "Volere Requirements Process"
     },
     {
@@ -1166,7 +1582,7 @@
       "description": "A 27-section template organizing everything a requirements specification needs to hold \u2014 project drivers, constraints, functional and non-functional requirements, and open project issues \u2014 into one non-redundant structure.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.0025225226504169682,
+      "pagerank": 0.00204003428315954,
       "title": "Volere Specification Template"
     },
     {
@@ -1174,7 +1590,7 @@
       "description": "Sequencing features by Cost of Delay divided by effort, rather than by raw value or raw size alone, accounts for how sequence itself changes the economics of a delivery plan.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0036812496919704897,
+      "pagerank": 0.003096802065724961,
       "title": "Weighted Shortest Job First (WSJF)"
     },
     {
@@ -1182,7 +1598,7 @@
       "description": "A work-assignment view maps modules to the teams or individuals responsible for them, making organizational coupling visible so it can be planned for rather than discovered by accident.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0023364255264567814,
+      "pagerank": 0.001878601403302501,
       "title": "Work-Assignment View"
     }
   ],
@@ -1278,6 +1694,132 @@
       "title": null
     },
     {
+      "source_concept_id": "agentic-autonomy-telemetry",
+      "source_path": "agentic-autonomy-telemetry.md",
+      "target": "cognitive-debt-in-agent-synthesized-code.md",
+      "target_concept_id": "cognitive-debt-in-agent-synthesized-code",
+      "target_path": "cognitive-debt-in-agent-synthesized-code.md",
+      "text": "cognitivedebt",
+      "title": null
+    },
+    {
+      "source_concept_id": "agentic-linearism",
+      "source_path": "agentic-linearism.md",
+      "target": "bduf-in-agentic-engineering.md",
+      "target_concept_id": "bduf-in-agentic-engineering",
+      "target_path": "bduf-in-agentic-engineering.md",
+      "text": "BDUF in agentic engineering",
+      "title": null
+    },
+    {
+      "source_concept_id": "agentic-linearism",
+      "source_path": "agentic-linearism.md",
+      "target": "spec-architect-role.md",
+      "target_concept_id": "spec-architect-role",
+      "target_path": "spec-architect-role.md",
+      "text": "Spec Architect",
+      "title": null
+    },
+    {
+      "source_concept_id": "agentic-linearism",
+      "source_path": "agentic-linearism.md",
+      "target": "spec-fidelity.md",
+      "target_concept_id": "spec-fidelity",
+      "target_path": "spec-fidelity.md",
+      "text": "spec fidelity",
+      "title": null
+    },
+    {
+      "source_concept_id": "agile-enterprise-big-picture",
+      "source_path": "agile-enterprise-big-picture.md",
+      "target": "architectural-runway.md",
+      "target_concept_id": "architectural-runway",
+      "target_path": "architectural-runway.md",
+      "text": "Architectural runway",
+      "title": null
+    },
+    {
+      "source_concept_id": "agile-enterprise-big-picture",
+      "source_path": "agile-enterprise-big-picture.md",
+      "target": "potentially-shippable-increment.md",
+      "target_concept_id": "potentially-shippable-increment",
+      "target_path": "potentially-shippable-increment.md",
+      "text": "release planning",
+      "title": null
+    },
+    {
+      "source_concept_id": "agile-enterprise-big-picture",
+      "source_path": "agile-enterprise-big-picture.md",
+      "target": "requirements-pyramid.md",
+      "target_concept_id": "requirements-pyramid",
+      "target_path": "requirements-pyramid.md",
+      "text": "requirements pyramid",
+      "title": null
+    },
+    {
+      "source_concept_id": "agile-enterprise-big-picture",
+      "source_path": "agile-enterprise-big-picture.md",
+      "target": "roadmap-confidence-gradient.md",
+      "target_concept_id": "roadmap-confidence-gradient",
+      "target_path": "roadmap-confidence-gradient.md",
+      "text": "roadmap confidence gradient",
+      "title": null
+    },
+    {
+      "source_concept_id": "agile-enterprise-big-picture",
+      "source_path": "agile-enterprise-big-picture.md",
+      "target": "user-story.md",
+      "target_concept_id": "user-story",
+      "target_path": "user-story.md",
+      "text": "user stories",
+      "title": null
+    },
+    {
+      "source_concept_id": "agile-enterprise-big-picture",
+      "source_path": "agile-enterprise-big-picture.md",
+      "target": "vision-document.md",
+      "target_concept_id": "vision-document",
+      "target_path": "vision-document.md",
+      "text": "Vision document",
+      "title": null
+    },
+    {
+      "source_concept_id": "agile-fixed-date-variable-scope",
+      "source_path": "agile-fixed-date-variable-scope.md",
+      "target": "good-enough-requirements.md",
+      "target_concept_id": "good-enough-requirements",
+      "target_path": "good-enough-requirements.md",
+      "text": "iron triangle",
+      "title": null
+    },
+    {
+      "source_concept_id": "agile-fixed-date-variable-scope",
+      "source_path": "agile-fixed-date-variable-scope.md",
+      "target": "just-in-time-requirement-elaboration.md",
+      "target_concept_id": "just-in-time-requirement-elaboration",
+      "target_path": "just-in-time-requirement-elaboration.md",
+      "text": "just-in-time requirement elaboration",
+      "title": null
+    },
+    {
+      "source_concept_id": "agile-fixed-date-variable-scope",
+      "source_path": "agile-fixed-date-variable-scope.md",
+      "target": "potentially-shippable-increment.md",
+      "target_concept_id": "potentially-shippable-increment",
+      "target_path": "potentially-shippable-increment.md",
+      "text": "potentially shippable increment",
+      "title": null
+    },
+    {
+      "source_concept_id": "agile-fixed-date-variable-scope",
+      "source_path": "agile-fixed-date-variable-scope.md",
+      "target": "roadmap-confidence-gradient.md",
+      "target_concept_id": "roadmap-confidence-gradient",
+      "target_path": "roadmap-confidence-gradient.md",
+      "text": "roadmap confidence gradients",
+      "title": null
+    },
+    {
       "source_concept_id": "allocation-view",
       "source_path": "allocation-view.md",
       "target": "component-and-connector-view.md",
@@ -1302,6 +1844,42 @@
       "target_concept_id": "work-assignment-view",
       "target_path": "work-assignment-view.md",
       "text": "workassignment views",
+      "title": null
+    },
+    {
+      "source_concept_id": "ambiguity-tax",
+      "source_path": "ambiguity-tax.md",
+      "target": "agentic-linearism.md",
+      "target_concept_id": "agentic-linearism",
+      "target_path": "agentic-linearism.md",
+      "text": "agentic linearism",
+      "title": null
+    },
+    {
+      "source_concept_id": "ambiguity-tax",
+      "source_path": "ambiguity-tax.md",
+      "target": "precision-escalation-trigger.md",
+      "target_concept_id": "precision-escalation-trigger",
+      "target_path": "precision-escalation-trigger.md",
+      "text": "precision escalation triggers",
+      "title": null
+    },
+    {
+      "source_concept_id": "ambiguity-tax",
+      "source_path": "ambiguity-tax.md",
+      "target": "quality-gateway.md",
+      "target_concept_id": "quality-gateway",
+      "target_path": "quality-gateway.md",
+      "text": "quality gateway",
+      "title": null
+    },
+    {
+      "source_concept_id": "ambiguity-tax",
+      "source_path": "ambiguity-tax.md",
+      "target": "spec-fidelity.md",
+      "target_concept_id": "spec-fidelity",
+      "target_path": "spec-fidelity.md",
+      "text": "spec fidelity",
       "title": null
     },
     {
@@ -1365,6 +1943,69 @@
       "target_concept_id": "interface-evolution",
       "target_path": "interface-evolution.md",
       "text": "Interfaceevolution",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-client-authentication-decision",
+      "source_path": "api-client-authentication-decision.md",
+      "target": "api-rate-limit-and-pricing-governance.md",
+      "target_concept_id": "api-rate-limit-and-pricing-governance",
+      "target_path": "api-rate-limit-and-pricing-governance.md",
+      "text": "API rate limit and pricinggovernance",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-client-authentication-decision",
+      "source_path": "api-client-authentication-decision.md",
+      "target": "api-sla-as-documented-contract.md",
+      "target_concept_id": "api-sla-as-documented-contract",
+      "target_path": "api-sla-as-documented-contract.md",
+      "text": "SLA asdocumented contract",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-client-authentication-decision",
+      "source_path": "api-client-authentication-decision.md",
+      "target": "api-visibility-decision.md",
+      "target_concept_id": "api-visibility-decision",
+      "target_path": "api-visibility-decision.md",
+      "text": "API visibility decision",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-context-representation",
+      "source_path": "api-context-representation.md",
+      "target": "api-client-authentication-decision.md",
+      "target_concept_id": "api-client-authentication-decision",
+      "target_path": "api-client-authentication-decision.md",
+      "text": "API client authentication",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-context-representation",
+      "source_path": "api-context-representation.md",
+      "target": "api-error-report-pattern.md",
+      "target_concept_id": "api-error-report-pattern",
+      "target_path": "api-error-report-pattern.md",
+      "text": "API error report pattern",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-context-representation",
+      "source_path": "api-context-representation.md",
+      "target": "api-message-element-stereotypes.md",
+      "target_concept_id": "api-message-element-stereotypes",
+      "target_path": "api-message-element-stereotypes.md",
+      "text": "metadata elements",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-context-representation",
+      "source_path": "api-context-representation.md",
+      "target": "api-response-shaping-patterns.md",
+      "target_concept_id": "api-response-shaping-patterns",
+      "target_path": "api-response-shaping-patterns.md",
+      "text": "response shaping",
       "title": null
     },
     {
@@ -1521,6 +2162,78 @@
       "title": null
     },
     {
+      "source_concept_id": "api-endpoint-architectural-role",
+      "source_path": "api-endpoint-architectural-role.md",
+      "target": "api-architecturally-significant-requirements.md",
+      "target_concept_id": "api-architecturally-significant-requirements",
+      "target_path": "api-architecturally-significant-requirements.md",
+      "text": "API architecturally significantrequirements",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-endpoint-architectural-role",
+      "source_path": "api-endpoint-architectural-role.md",
+      "target": "api-design-trade-off-dimensions.md",
+      "target_concept_id": "api-design-trade-off-dimensions",
+      "target_path": "api-design-trade-off-dimensions.md",
+      "text": "chattiness",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-endpoint-architectural-role",
+      "source_path": "api-endpoint-architectural-role.md",
+      "target": "api-information-holder-data-roles.md",
+      "target_concept_id": "api-information-holder-data-roles",
+      "target_path": "api-information-holder-data-roles.md",
+      "text": "information holder data roles",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-endpoint-architectural-role",
+      "source_path": "api-endpoint-architectural-role.md",
+      "target": "pattern-language-documentation-format.md",
+      "target_concept_id": "pattern-language-documentation-format",
+      "target_path": "pattern-language-documentation-format.md",
+      "text": "pattern-languagedocumentation format",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-error-report-pattern",
+      "source_path": "api-error-report-pattern.md",
+      "target": "documenting-trade-offs.md",
+      "target_concept_id": "documenting-trade-offs",
+      "target_path": "documenting-trade-offs.md",
+      "text": "documentingtrade-offs",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-error-report-pattern",
+      "source_path": "api-error-report-pattern.md",
+      "target": "interface-documentation.md",
+      "target_concept_id": "interface-documentation",
+      "target_path": "interface-documentation.md",
+      "text": "interface documentation",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-information-holder-data-roles",
+      "source_path": "api-information-holder-data-roles.md",
+      "target": "api-endpoint-architectural-role.md",
+      "target_concept_id": "api-endpoint-architectural-role",
+      "target_path": "api-endpoint-architectural-role.md",
+      "text": "information holderresource",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-information-holder-data-roles",
+      "source_path": "api-information-holder-data-roles.md",
+      "target": "bounded-context.md",
+      "target_concept_id": "bounded-context",
+      "target_path": "bounded-context.md",
+      "text": "boundedcontexts",
+      "title": null
+    },
+    {
       "source_concept_id": "api-integration-type-decision",
       "source_path": "api-integration-type-decision.md",
       "target": "api-visibility-decision.md",
@@ -1554,6 +2267,249 @@
       "target_concept_id": "interface-documentation",
       "target_path": "interface-documentation.md",
       "text": "interface documentation",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-message-element-stereotypes",
+      "source_path": "api-message-element-stereotypes.md",
+      "target": "api-parameter-representation-structure.md",
+      "target_concept_id": "api-parameter-representation-structure",
+      "target_path": "api-parameter-representation-structure.md",
+      "text": "Parameter representation structure",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-message-element-stereotypes",
+      "source_path": "api-message-element-stereotypes.md",
+      "target": "api-referenced-data-representation.md",
+      "target_concept_id": "api-referenced-data-representation",
+      "target_path": "api-referenced-data-representation.md",
+      "text": "referenced datarepresentation",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-message-element-stereotypes",
+      "source_path": "api-message-element-stereotypes.md",
+      "target": "interface-documentation.md",
+      "target_concept_id": "interface-documentation",
+      "target_path": "interface-documentation.md",
+      "text": "interface documentation",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-message-element-stereotypes",
+      "source_path": "api-message-element-stereotypes.md",
+      "target": "requirements-traceability.md",
+      "target_concept_id": "requirements-traceability",
+      "target_path": "requirements-traceability.md",
+      "text": "requirementstraceability",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-operation-responsibility-patterns",
+      "source_path": "api-operation-responsibility-patterns.md",
+      "target": "api-design-trade-off-dimensions.md",
+      "target_concept_id": "api-design-trade-off-dimensions",
+      "target_path": "api-design-trade-off-dimensions.md",
+      "text": "chatty APIs",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-operation-responsibility-patterns",
+      "source_path": "api-operation-responsibility-patterns.md",
+      "target": "api-endpoint-architectural-role.md",
+      "target_concept_id": "api-endpoint-architectural-role",
+      "target_path": "api-endpoint-architectural-role.md",
+      "text": "processing resource or information holderresource",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-operation-responsibility-patterns",
+      "source_path": "api-operation-responsibility-patterns.md",
+      "target": "interface-documentation.md",
+      "target_concept_id": "interface-documentation",
+      "target_path": "interface-documentation.md",
+      "text": "interfacedocumentation",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-pagination-decision",
+      "source_path": "api-pagination-decision.md",
+      "target": "api-architecturally-significant-requirements.md",
+      "target_concept_id": "api-architecturally-significant-requirements",
+      "target_path": "api-architecturally-significant-requirements.md",
+      "text": "data parsimony",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-pagination-decision",
+      "source_path": "api-pagination-decision.md",
+      "target": "api-information-holder-data-roles.md",
+      "target_concept_id": "api-information-holder-data-roles",
+      "target_path": "api-information-holder-data-roles.md",
+      "text": "master data holder",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-pagination-decision",
+      "source_path": "api-pagination-decision.md",
+      "target": "api-operation-responsibility-patterns.md",
+      "target_concept_id": "api-operation-responsibility-patterns",
+      "target_path": "api-operation-responsibility-patterns.md",
+      "text": "retrievaloperations",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-pagination-decision",
+      "source_path": "api-pagination-decision.md",
+      "target": "architectural-decision-capture.md",
+      "target_concept_id": "architectural-decision-capture",
+      "target_path": "architectural-decision-capture.md",
+      "text": "architectural decisionrecord",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-parameter-representation-structure",
+      "source_path": "api-parameter-representation-structure.md",
+      "target": "api-architecturally-significant-requirements.md",
+      "target_concept_id": "api-architecturally-significant-requirements",
+      "target_path": "api-architecturally-significant-requirements.md",
+      "text": "format autonomycoupling",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-parameter-representation-structure",
+      "source_path": "api-parameter-representation-structure.md",
+      "target": "api-message-element-stereotypes.md",
+      "target_concept_id": "api-message-element-stereotypes",
+      "target_path": "api-message-element-stereotypes.md",
+      "text": "API message element stereotypes",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-parameter-representation-structure",
+      "source_path": "api-parameter-representation-structure.md",
+      "target": "api-pagination-decision.md",
+      "target_concept_id": "api-pagination-decision",
+      "target_path": "api-pagination-decision.md",
+      "text": "API pagination decision",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-parameter-representation-structure",
+      "source_path": "api-parameter-representation-structure.md",
+      "target": "architectural-decision-capture.md",
+      "target_concept_id": "architectural-decision-capture",
+      "target_path": "architectural-decision-capture.md",
+      "text": "architecturaldecision capture",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-rate-limit-and-pricing-governance",
+      "source_path": "api-rate-limit-and-pricing-governance.md",
+      "target": "api-architecturally-significant-requirements.md",
+      "target_concept_id": "api-architecturally-significant-requirements",
+      "target_path": "api-architecturally-significant-requirements.md",
+      "text": "API architecturally significant requirements",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-rate-limit-and-pricing-governance",
+      "source_path": "api-rate-limit-and-pricing-governance.md",
+      "target": "api-client-authentication-decision.md",
+      "target_concept_id": "api-client-authentication-decision",
+      "target_path": "api-client-authentication-decision.md",
+      "text": "client authentication",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-rate-limit-and-pricing-governance",
+      "source_path": "api-rate-limit-and-pricing-governance.md",
+      "target": "api-error-report-pattern.md",
+      "target_concept_id": "api-error-report-pattern",
+      "target_path": "api-error-report-pattern.md",
+      "text": "API error report pattern",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-referenced-data-representation",
+      "source_path": "api-referenced-data-representation.md",
+      "target": "api-design-trade-off-dimensions.md",
+      "target_concept_id": "api-design-trade-off-dimensions",
+      "target_path": "api-design-trade-off-dimensions.md",
+      "text": "API design trade-offdimensions",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-referenced-data-representation",
+      "source_path": "api-referenced-data-representation.md",
+      "target": "api-information-holder-data-roles.md",
+      "target_concept_id": "api-information-holder-data-roles",
+      "target_path": "api-information-holder-data-roles.md",
+      "text": "link lookupresource",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-referenced-data-representation",
+      "source_path": "api-referenced-data-representation.md",
+      "target": "architectural-decision-capture.md",
+      "target_concept_id": "architectural-decision-capture",
+      "target_path": "architectural-decision-capture.md",
+      "text": "architectural decisioncapture",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-response-shaping-patterns",
+      "source_path": "api-response-shaping-patterns.md",
+      "target": "api-architecturally-significant-requirements.md",
+      "target_concept_id": "api-architecturally-significant-requirements",
+      "target_path": "api-architecturally-significant-requirements.md",
+      "text": "data parsimony",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-sla-as-documented-contract",
+      "source_path": "api-sla-as-documented-contract.md",
+      "target": "api-rate-limit-and-pricing-governance.md",
+      "target_concept_id": "api-rate-limit-and-pricing-governance",
+      "target_path": "api-rate-limit-and-pricing-governance.md",
+      "text": "API rate limit and pricinggovernance",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-sla-as-documented-contract",
+      "source_path": "api-sla-as-documented-contract.md",
+      "target": "fit-criterion.md",
+      "target_concept_id": "fit-criterion",
+      "target_path": "fit-criterion.md",
+      "text": "fit criteria",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-sla-as-documented-contract",
+      "source_path": "api-sla-as-documented-contract.md",
+      "target": "operational-requirements-as-first-class.md",
+      "target_concept_id": "operational-requirements-as-first-class",
+      "target_path": "operational-requirements-as-first-class.md",
+      "text": "operational requirements asfirst-class",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-versioning-evolution-decisions",
+      "source_path": "api-versioning-evolution-decisions.md",
+      "target": "api-architecturally-significant-requirements.md",
+      "target_concept_id": "api-architecturally-significant-requirements",
+      "target_path": "api-architecturally-significant-requirements.md",
+      "text": "API architecturally significantrequirements",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-versioning-evolution-decisions",
+      "source_path": "api-versioning-evolution-decisions.md",
+      "target": "interface-evolution.md",
+      "target_concept_id": "interface-evolution",
+      "target_path": "interface-evolution.md",
+      "text": "interface evolution",
       "title": null
     },
     {
@@ -1644,6 +2600,15 @@
       "target_concept_id": "timing-of-architectural-decisions",
       "target_path": "timing-of-architectural-decisions.md",
       "text": "timing ofarchitectural decisions",
+      "title": null
+    },
+    {
+      "source_concept_id": "architectural-epic-kanban",
+      "source_path": "architectural-epic-kanban.md",
+      "target": "architectural-runway.md",
+      "target_concept_id": "architectural-runway",
+      "target_path": "architectural-runway.md",
+      "text": "architecturalrunway",
       "title": null
     },
     {
@@ -2187,6 +3152,33 @@
       "title": null
     },
     {
+      "source_concept_id": "aspect-module-style",
+      "source_path": "aspect-module-style.md",
+      "target": "crosscutting-structure-documentation.md",
+      "target_concept_id": "crosscutting-structure-documentation",
+      "target_path": "crosscutting-structure-documentation.md",
+      "text": "crosscutting structuredocumentation",
+      "title": null
+    },
+    {
+      "source_concept_id": "aspect-module-style",
+      "source_path": "aspect-module-style.md",
+      "target": "decomposition-view.md",
+      "target_concept_id": "decomposition-view",
+      "target_path": "decomposition-view.md",
+      "text": "decomposition",
+      "title": null
+    },
+    {
+      "source_concept_id": "aspect-module-style",
+      "source_path": "aspect-module-style.md",
+      "target": "module-view.md",
+      "target_concept_id": "module-view",
+      "target_path": "module-view.md",
+      "text": "module view",
+      "title": null
+    },
+    {
       "source_concept_id": "assurance-level-tiering",
       "source_path": "assurance-level-tiering.md",
       "target": "fit-criterion.md",
@@ -2331,6 +3323,42 @@
       "title": null
     },
     {
+      "source_concept_id": "bduf-in-agentic-engineering",
+      "source_path": "bduf-in-agentic-engineering.md",
+      "target": "agentic-linearism.md",
+      "target_concept_id": "agentic-linearism",
+      "target_path": "agentic-linearism.md",
+      "text": "agentic linearism",
+      "title": null
+    },
+    {
+      "source_concept_id": "bduf-in-agentic-engineering",
+      "source_path": "bduf-in-agentic-engineering.md",
+      "target": "iteration-zero.md",
+      "target_concept_id": "iteration-zero",
+      "target_path": "iteration-zero.md",
+      "text": "iteration zero",
+      "title": null
+    },
+    {
+      "source_concept_id": "bduf-in-agentic-engineering",
+      "source_path": "bduf-in-agentic-engineering.md",
+      "target": "spec-fidelity.md",
+      "target_concept_id": "spec-fidelity",
+      "target_path": "spec-fidelity.md",
+      "text": "spec fidelity",
+      "title": null
+    },
+    {
+      "source_concept_id": "bduf-in-agentic-engineering",
+      "source_path": "bduf-in-agentic-engineering.md",
+      "target": "specification-governed-operating-model.md",
+      "target_concept_id": "specification-governed-operating-model",
+      "target_path": "specification-governed-operating-model.md",
+      "text": "operatingmodel",
+      "title": null
+    },
+    {
       "source_concept_id": "behavior-documentation",
       "source_path": "behavior-documentation.md",
       "target": "allocation-view.md",
@@ -2394,6 +3422,24 @@
       "title": null
     },
     {
+      "source_concept_id": "bottleneck-inversion-to-intent-clarity",
+      "source_path": "bottleneck-inversion-to-intent-clarity.md",
+      "target": "bduf-in-agentic-engineering.md",
+      "target_concept_id": "bduf-in-agentic-engineering",
+      "target_path": "bduf-in-agentic-engineering.md",
+      "text": "BDUF",
+      "title": null
+    },
+    {
+      "source_concept_id": "bottleneck-inversion-to-intent-clarity",
+      "source_path": "bottleneck-inversion-to-intent-clarity.md",
+      "target": "spec-fidelity.md",
+      "target_concept_id": "spec-fidelity",
+      "target_path": "spec-fidelity.md",
+      "text": "specfidelity",
+      "title": null
+    },
+    {
       "source_concept_id": "bounded-context",
       "source_path": "bounded-context.md",
       "target": "component-and-connector-view.md",
@@ -2418,6 +3464,15 @@
       "target_concept_id": "subdomain-classification",
       "target_path": "subdomain-classification.md",
       "text": "subdomains",
+      "title": null
+    },
+    {
+      "source_concept_id": "bubble-chart-scoping-model",
+      "source_path": "bubble-chart-scoping-model.md",
+      "target": "dimensional-design-worksheet.md",
+      "target_concept_id": "dimensional-design-worksheet",
+      "target_path": "dimensional-design-worksheet.md",
+      "text": "designworksheet",
       "title": null
     },
     {
@@ -2529,6 +3584,15 @@
       "title": null
     },
     {
+      "source_concept_id": "business-measurement-interview",
+      "source_path": "business-measurement-interview.md",
+      "target": "dimensional-modeling-four-step-elicitation.md",
+      "target_concept_id": "dimensional-modeling-four-step-elicitation",
+      "target_path": "dimensional-modeling-four-step-elicitation.md",
+      "text": "four-step elicitationmethod",
+      "title": null
+    },
+    {
       "source_concept_id": "call-return-style",
       "source_path": "call-return-style.md",
       "target": "component-and-connector-view.md",
@@ -2616,6 +3680,33 @@
       "target_concept_id": "requirement-rationale",
       "target_path": "requirement-rationale.md",
       "text": "rationale capture",
+      "title": null
+    },
+    {
+      "source_concept_id": "cognitive-debt-in-agent-synthesized-code",
+      "source_path": "cognitive-debt-in-agent-synthesized-code.md",
+      "target": "agentic-autonomy-telemetry.md",
+      "target_concept_id": "agentic-autonomy-telemetry",
+      "target_path": "agentic-autonomy-telemetry.md",
+      "text": "autonomytelemetry",
+      "title": null
+    },
+    {
+      "source_concept_id": "collaborative-schema-instantiation",
+      "source_path": "collaborative-schema-instantiation.md",
+      "target": "documentation-type-by-purpose.md",
+      "target_concept_id": "documentation-type-by-purpose",
+      "target_path": "documentation-type-by-purpose.md",
+      "text": "documentation type by purpose",
+      "title": null
+    },
+    {
+      "source_concept_id": "collaborative-schema-instantiation",
+      "source_path": "collaborative-schema-instantiation.md",
+      "target": "three-layer-wiki-architecture.md",
+      "target_concept_id": "three-layer-wiki-architecture",
+      "target_path": "three-layer-wiki-architecture.md",
+      "text": "three-layer wiki architecture",
       "title": null
     },
     {
@@ -2781,6 +3872,24 @@
       "title": null
     },
     {
+      "source_concept_id": "conformance-matrix",
+      "source_path": "conformance-matrix.md",
+      "target": "dimensional-modeling-four-step-elicitation.md",
+      "target_concept_id": "dimensional-modeling-four-step-elicitation",
+      "target_path": "dimensional-modeling-four-step-elicitation.md",
+      "text": "business measurement requirements",
+      "title": null
+    },
+    {
+      "source_concept_id": "conformance-matrix",
+      "source_path": "conformance-matrix.md",
+      "target": "three-level-dimensional-documentation.md",
+      "target_concept_id": "three-level-dimensional-documentation",
+      "target_path": "three-level-dimensional-documentation.md",
+      "text": "top-level dimensional architecture documentation",
+      "title": null
+    },
+    {
       "source_concept_id": "connector-semantics",
       "source_path": "connector-semantics.md",
       "target": "component-and-connector-view.md",
@@ -2931,6 +4040,24 @@
       "target_concept_id": "view-and-viewpoint",
       "target_path": "view-and-viewpoint.md",
       "text": "views",
+      "title": null
+    },
+    {
+      "source_concept_id": "cumulative-translation-tax",
+      "source_path": "cumulative-translation-tax.md",
+      "target": "spec-architect-role.md",
+      "target_concept_id": "spec-architect-role",
+      "target_path": "spec-architect-role.md",
+      "text": "Spec Architect",
+      "title": null
+    },
+    {
+      "source_concept_id": "cumulative-translation-tax",
+      "source_path": "cumulative-translation-tax.md",
+      "target": "spec-fidelity.md",
+      "target_concept_id": "spec-fidelity",
+      "target_path": "spec-fidelity.md",
+      "text": "spec fidelity",
       "title": null
     },
     {
@@ -3339,6 +4466,15 @@
       "title": null
     },
     {
+      "source_concept_id": "dimensional-design-worksheet",
+      "source_path": "dimensional-design-worksheet.md",
+      "target": "bubble-chart-scoping-model.md",
+      "target_concept_id": "bubble-chart-scoping-model",
+      "target_path": "bubble-chart-scoping-model.md",
+      "text": "bubblechart",
+      "title": null
+    },
+    {
       "source_concept_id": "dimensional-modeling-four-step-elicitation",
       "source_path": "dimensional-modeling-four-step-elicitation.md",
       "target": "conceptual-logical-physical-modeling-progression.md",
@@ -3372,6 +4508,51 @@
       "target_concept_id": "requirements-elicitation-techniques",
       "target_path": "requirements-elicitation-techniques.md",
       "text": "elicitation technique",
+      "title": null
+    },
+    {
+      "source_concept_id": "documentation-as-code-practice",
+      "source_path": "documentation-as-code-practice.md",
+      "target": "code-as-architecture-documentation.md",
+      "target_concept_id": "code-as-architecture-documentation",
+      "target_path": "code-as-architecture-documentation.md",
+      "text": "code as architecture documentation",
+      "title": null
+    },
+    {
+      "source_concept_id": "documentation-audience-seekers-and-stumblers",
+      "source_path": "documentation-audience-seekers-and-stumblers.md",
+      "target": "architectural-decision-capture.md",
+      "target_concept_id": "architectural-decision-capture",
+      "target_path": "architectural-decision-capture.md",
+      "text": "architectural decision capture",
+      "title": null
+    },
+    {
+      "source_concept_id": "documentation-audience-seekers-and-stumblers",
+      "source_path": "documentation-audience-seekers-and-stumblers.md",
+      "target": "architecture-documentation-rules.md",
+      "target_concept_id": "architecture-documentation-rules",
+      "target_path": "architecture-documentation-rules.md",
+      "text": "architecture documentation rules",
+      "title": null
+    },
+    {
+      "source_concept_id": "documentation-audience-seekers-and-stumblers",
+      "source_path": "documentation-audience-seekers-and-stumblers.md",
+      "target": "design-document.md",
+      "target_concept_id": "design-document",
+      "target_path": "design-document.md",
+      "text": "design documents",
+      "title": null
+    },
+    {
+      "source_concept_id": "documentation-audience-seekers-and-stumblers",
+      "source_path": "documentation-audience-seekers-and-stumblers.md",
+      "target": "documentation-type-by-purpose.md",
+      "target_concept_id": "documentation-type-by-purpose",
+      "target_path": "documentation-type-by-purpose.md",
+      "text": "documentation type bypurpose",
       "title": null
     },
     {
@@ -3431,10 +4612,28 @@
     {
       "source_concept_id": "documenting-trade-offs",
       "source_path": "documenting-trade-offs.md",
+      "target": "conformance-matrix.md",
+      "target_concept_id": "conformance-matrix",
+      "target_path": "conformance-matrix.md",
+      "text": "conformed dimensions",
+      "title": null
+    },
+    {
+      "source_concept_id": "documenting-trade-offs",
+      "source_path": "documenting-trade-offs.md",
       "target": "essential-vs-accidental-complexity.md",
       "target_concept_id": "essential-vs-accidental-complexity",
       "target_path": "essential-vs-accidental-complexity.md",
       "text": "essential rather than accidental",
+      "title": null
+    },
+    {
+      "source_concept_id": "documenting-trade-offs",
+      "source_path": "documenting-trade-offs.md",
+      "target": "presentation-area-design-constraints.md",
+      "target_concept_id": "presentation-area-design-constraints",
+      "target_path": "presentation-area-design-constraints.md",
+      "text": "presentation constraints",
       "title": null
     },
     {
@@ -3699,6 +4898,15 @@
       "title": null
     },
     {
+      "source_concept_id": "human-llm-role-division-in-curation",
+      "source_path": "human-llm-role-division-in-curation.md",
+      "target": "knowledge-base-maintenance-economics.md",
+      "target_concept_id": "knowledge-base-maintenance-economics",
+      "target_path": "knowledge-base-maintenance-economics.md",
+      "text": "knowledge base maintenance economics",
+      "title": null
+    },
+    {
       "source_concept_id": "idea-reduction-after-brainstorming",
       "source_path": "idea-reduction-after-brainstorming.md",
       "target": "requirements-elicitation-techniques.md",
@@ -3732,6 +4940,51 @@
       "target_concept_id": "mandated-constraint",
       "target_path": "mandated-constraint.md",
       "text": "mandated constraint",
+      "title": null
+    },
+    {
+      "source_concept_id": "incremental-delivery-roi-advantage",
+      "source_path": "incremental-delivery-roi-advantage.md",
+      "target": "agile-fixed-date-variable-scope.md",
+      "target_concept_id": "agile-fixed-date-variable-scope",
+      "target_path": "agile-fixed-date-variable-scope.md",
+      "text": "agile fixed date and variablescope",
+      "title": null
+    },
+    {
+      "source_concept_id": "incremental-delivery-roi-advantage",
+      "source_path": "incremental-delivery-roi-advantage.md",
+      "target": "requirements-prioritization.md",
+      "target_concept_id": "requirements-prioritization",
+      "target_path": "requirements-prioritization.md",
+      "text": "requirements prioritization",
+      "title": null
+    },
+    {
+      "source_concept_id": "incremental-delivery-roi-advantage",
+      "source_path": "incremental-delivery-roi-advantage.md",
+      "target": "roadmap-confidence-gradient.md",
+      "target_concept_id": "roadmap-confidence-gradient",
+      "target_path": "roadmap-confidence-gradient.md",
+      "text": "roadmap confidence gradient",
+      "title": null
+    },
+    {
+      "source_concept_id": "ingest-query-lint-loop",
+      "source_path": "ingest-query-lint-loop.md",
+      "target": "knowledge-base-maintenance-economics.md",
+      "target_concept_id": "knowledge-base-maintenance-economics",
+      "target_path": "knowledge-base-maintenance-economics.md",
+      "text": "knowledge base maintenance economics",
+      "title": null
+    },
+    {
+      "source_concept_id": "ingest-query-lint-loop",
+      "source_path": "ingest-query-lint-loop.md",
+      "target": "three-layer-wiki-architecture.md",
+      "target_concept_id": "three-layer-wiki-architecture",
+      "target_path": "three-layer-wiki-architecture.md",
+      "text": "three-layer wiki architecture",
       "title": null
     },
     {
@@ -3933,6 +5186,33 @@
       "title": null
     },
     {
+      "source_concept_id": "kanban-for-requirements-flow",
+      "source_path": "kanban-for-requirements-flow.md",
+      "target": "lean-requirements-as-value-proxy.md",
+      "target_concept_id": "lean-requirements-as-value-proxy",
+      "target_path": "lean-requirements-as-value-proxy.md",
+      "text": "lean requirements as valueproxy",
+      "title": null
+    },
+    {
+      "source_concept_id": "kanban-for-requirements-flow",
+      "source_path": "kanban-for-requirements-flow.md",
+      "target": "requirements-traceability.md",
+      "target_concept_id": "requirements-traceability",
+      "target_path": "requirements-traceability.md",
+      "text": "requirementstraceability",
+      "title": null
+    },
+    {
+      "source_concept_id": "knowledge-base-maintenance-economics",
+      "source_path": "knowledge-base-maintenance-economics.md",
+      "target": "ingest-query-lint-loop.md",
+      "target_concept_id": "ingest-query-lint-loop",
+      "target_path": "ingest-query-lint-loop.md",
+      "text": "maintenance as an explicit first-class operation",
+      "title": null
+    },
+    {
       "source_concept_id": "large-scale-architecture-refactor-cases",
       "source_path": "large-scale-architecture-refactor-cases.md",
       "target": "architectural-runway.md",
@@ -3984,6 +5264,15 @@
       "target_concept_id": "uses-view",
       "target_path": "uses-view.md",
       "text": "uses view",
+      "title": null
+    },
+    {
+      "source_concept_id": "lean-requirements-as-value-proxy",
+      "source_path": "lean-requirements-as-value-proxy.md",
+      "target": "agile-enterprise-big-picture.md",
+      "target_concept_id": "agile-enterprise-big-picture",
+      "target_path": "agile-enterprise-big-picture.md",
+      "text": "Agile Enterprise Big Picture",
       "title": null
     },
     {
@@ -4047,6 +5336,15 @@
       "target_concept_id": "project-blastoff",
       "target_path": "project-blastoff.md",
       "text": "project blastoff",
+      "title": null
+    },
+    {
+      "source_concept_id": "migration-specification-contract",
+      "source_path": "migration-specification-contract.md",
+      "target": "ambiguity-tax.md",
+      "target_concept_id": "ambiguity-tax",
+      "target_path": "ambiguity-tax.md",
+      "text": "ambiguity tax",
       "title": null
     },
     {
@@ -4410,6 +5708,24 @@
       "title": null
     },
     {
+      "source_concept_id": "phase-latency-compression",
+      "source_path": "phase-latency-compression.md",
+      "target": "bduf-in-agentic-engineering.md",
+      "target_concept_id": "bduf-in-agentic-engineering",
+      "target_path": "bduf-in-agentic-engineering.md",
+      "text": "BDUF in agentic engineering",
+      "title": null
+    },
+    {
+      "source_concept_id": "phase-latency-compression",
+      "source_path": "phase-latency-compression.md",
+      "target": "requirements-traceability.md",
+      "target_concept_id": "requirements-traceability",
+      "target_path": "requirements-traceability.md",
+      "text": "requirements traceability",
+      "title": null
+    },
+    {
       "source_concept_id": "ports-and-adapters-style",
       "source_path": "ports-and-adapters-style.md",
       "target": "component-and-connector-view.md",
@@ -4443,6 +5759,15 @@
       "target_concept_id": "subdomain-classification",
       "target_path": "subdomain-classification.md",
       "text": "core-domain",
+      "title": null
+    },
+    {
+      "source_concept_id": "potentially-shippable-increment",
+      "source_path": "potentially-shippable-increment.md",
+      "target": "agile-enterprise-big-picture.md",
+      "target_concept_id": "agile-enterprise-big-picture",
+      "target_path": "agile-enterprise-big-picture.md",
+      "text": "Agile Enterprise BigPicture",
       "title": null
     },
     {
@@ -4488,6 +5813,15 @@
       "target_concept_id": "user-story",
       "target_path": "user-story.md",
       "text": "user story",
+      "title": null
+    },
+    {
+      "source_concept_id": "presentation-area-design-constraints",
+      "source_path": "presentation-area-design-constraints.md",
+      "target": "conformance-matrix.md",
+      "target_concept_id": "conformance-matrix",
+      "target_path": "conformance-matrix.md",
+      "text": "conformance matrix",
       "title": null
     },
     {
@@ -5292,6 +6626,24 @@
       "title": null
     },
     {
+      "source_concept_id": "rigidity-flexibility-pendulum",
+      "source_path": "rigidity-flexibility-pendulum.md",
+      "target": "bduf-in-agentic-engineering.md",
+      "target_concept_id": "bduf-in-agentic-engineering",
+      "target_path": "bduf-in-agentic-engineering.md",
+      "text": "BDUF in agenticengineering",
+      "title": null
+    },
+    {
+      "source_concept_id": "rigidity-flexibility-pendulum",
+      "source_path": "rigidity-flexibility-pendulum.md",
+      "target": "bottleneck-inversion-to-intent-clarity.md",
+      "target_concept_id": "bottleneck-inversion-to-intent-clarity",
+      "target_path": "bottleneck-inversion-to-intent-clarity.md",
+      "text": "bottleneck inversion",
+      "title": null
+    },
+    {
       "source_concept_id": "risk-and-tradeoff-point",
       "source_path": "risk-and-tradeoff-point.md",
       "target": "architecture-tradeoff-analysis-method.md",
@@ -5427,6 +6779,33 @@
       "title": null
     },
     {
+      "source_concept_id": "security-constrained-specification",
+      "source_path": "security-constrained-specification.md",
+      "target": "fit-criterion.md",
+      "target_concept_id": "fit-criterion",
+      "target_path": "fit-criterion.md",
+      "text": "fit criteria",
+      "title": null
+    },
+    {
+      "source_concept_id": "security-constrained-specification",
+      "source_path": "security-constrained-specification.md",
+      "target": "quality-gateway.md",
+      "target_concept_id": "quality-gateway",
+      "target_path": "quality-gateway.md",
+      "text": "quality gateway",
+      "title": null
+    },
+    {
+      "source_concept_id": "security-constrained-specification",
+      "source_path": "security-constrained-specification.md",
+      "target": "synthesis-provenance-log.md",
+      "target_concept_id": "synthesis-provenance-log",
+      "target_path": "synthesis-provenance-log.md",
+      "text": "provenance log",
+      "title": null
+    },
+    {
       "source_concept_id": "slo-as-documented-requirement",
       "source_path": "slo-as-documented-requirement.md",
       "target": "fit-criterion.md",
@@ -5460,6 +6839,69 @@
       "target_concept_id": "scope-of-work-vs-scope-of-product",
       "target_path": "scope-of-work-vs-scope-of-product.md",
       "text": "scope of work vs scope of product",
+      "title": null
+    },
+    {
+      "source_concept_id": "spec-architect-role",
+      "source_path": "spec-architect-role.md",
+      "target": "requirement-vs-design-decision.md",
+      "target_concept_id": "requirement-vs-design-decision",
+      "target_path": "requirement-vs-design-decision.md",
+      "text": "distinguishing requirements from design decisions",
+      "title": null
+    },
+    {
+      "source_concept_id": "spec-architect-role",
+      "source_path": "spec-architect-role.md",
+      "target": "spec-fidelity.md",
+      "target_concept_id": "spec-fidelity",
+      "target_path": "spec-fidelity.md",
+      "text": "spec fidelity",
+      "title": null
+    },
+    {
+      "source_concept_id": "spec-fidelity",
+      "source_path": "spec-fidelity.md",
+      "target": "fit-criterion.md",
+      "target_concept_id": "fit-criterion",
+      "target_path": "fit-criterion.md",
+      "text": "fit criteria",
+      "title": null
+    },
+    {
+      "source_concept_id": "spec-fidelity",
+      "source_path": "spec-fidelity.md",
+      "target": "quality-gateway.md",
+      "target_concept_id": "quality-gateway",
+      "target_path": "quality-gateway.md",
+      "text": "quality gateway",
+      "title": null
+    },
+    {
+      "source_concept_id": "spec-fidelity",
+      "source_path": "spec-fidelity.md",
+      "target": "synthesis-efficiency-ratio.md",
+      "target_concept_id": "synthesis-efficiency-ratio",
+      "target_path": "synthesis-efficiency-ratio.md",
+      "text": "Synthesis Efficiency Ratio",
+      "title": null
+    },
+    {
+      "source_concept_id": "specification-governed-operating-model",
+      "source_path": "specification-governed-operating-model.md",
+      "target": "spec-fidelity.md",
+      "target_concept_id": "spec-fidelity",
+      "target_path": "spec-fidelity.md",
+      "text": "spec fidelity",
+      "title": null
+    },
+    {
+      "source_concept_id": "specification-governed-operating-model",
+      "source_path": "specification-governed-operating-model.md",
+      "target": "synthesis-efficiency-ratio.md",
+      "target_concept_id": "synthesis-efficiency-ratio",
+      "target_path": "synthesis-efficiency-ratio.md",
+      "text": "SynthesisEfficiency Ratio",
       "title": null
     },
     {
@@ -5733,6 +7175,60 @@
       "title": null
     },
     {
+      "source_concept_id": "synthesis-efficiency-ratio",
+      "source_path": "synthesis-efficiency-ratio.md",
+      "target": "agentic-linearism.md",
+      "target_concept_id": "agentic-linearism",
+      "target_path": "agentic-linearism.md",
+      "text": "agentic linearism",
+      "title": null
+    },
+    {
+      "source_concept_id": "synthesis-efficiency-ratio",
+      "source_path": "synthesis-efficiency-ratio.md",
+      "target": "ambiguity-tax.md",
+      "target_concept_id": "ambiguity-tax",
+      "target_path": "ambiguity-tax.md",
+      "text": "ambiguity tax",
+      "title": null
+    },
+    {
+      "source_concept_id": "synthesis-efficiency-ratio",
+      "source_path": "synthesis-efficiency-ratio.md",
+      "target": "spec-architect-role.md",
+      "target_concept_id": "spec-architect-role",
+      "target_path": "spec-architect-role.md",
+      "text": "Spec Architect",
+      "title": null
+    },
+    {
+      "source_concept_id": "synthesis-provenance-log",
+      "source_path": "synthesis-provenance-log.md",
+      "target": "requirements-traceability.md",
+      "target_concept_id": "requirements-traceability",
+      "target_path": "requirements-traceability.md",
+      "text": "requirements traceability",
+      "title": null
+    },
+    {
+      "source_concept_id": "synthesis-provenance-log",
+      "source_path": "synthesis-provenance-log.md",
+      "target": "security-constrained-specification.md",
+      "target_concept_id": "security-constrained-specification",
+      "target_path": "security-constrained-specification.md",
+      "text": "security-constrained specification",
+      "title": null
+    },
+    {
+      "source_concept_id": "synthesis-provenance-log",
+      "source_path": "synthesis-provenance-log.md",
+      "target": "specification-governed-operating-model.md",
+      "target_concept_id": "specification-governed-operating-model",
+      "target_path": "specification-governed-operating-model.md",
+      "text": "operatingmodel",
+      "title": null
+    },
+    {
       "source_concept_id": "tactics-based-questionnaire",
       "source_path": "tactics-based-questionnaire.md",
       "target": "architectural-decision-capture.md",
@@ -5775,6 +7271,51 @@
       "target_concept_id": "view-and-viewpoint",
       "target_path": "view-and-viewpoint.md",
       "text": "architecture views",
+      "title": null
+    },
+    {
+      "source_concept_id": "three-layer-wiki-architecture",
+      "source_path": "three-layer-wiki-architecture.md",
+      "target": "ingest-query-lint-loop.md",
+      "target_concept_id": "ingest-query-lint-loop",
+      "target_path": "ingest-query-lint-loop.md",
+      "text": "ingest-query-lint loop",
+      "title": null
+    },
+    {
+      "source_concept_id": "three-layer-wiki-architecture",
+      "source_path": "three-layer-wiki-architecture.md",
+      "target": "stable-vs-volatile-documentation.md",
+      "target_concept_id": "stable-vs-volatile-documentation",
+      "target_path": "stable-vs-volatile-documentation.md",
+      "text": "stable vs. volatile documentation",
+      "title": null
+    },
+    {
+      "source_concept_id": "three-level-dimensional-documentation",
+      "source_path": "three-level-dimensional-documentation.md",
+      "target": "conceptual-logical-physical-modeling-progression.md",
+      "target_concept_id": "conceptual-logical-physical-modeling-progression",
+      "target_path": "conceptual-logical-physical-modeling-progression.md",
+      "text": "conceptual, logical, and physical modeling progression",
+      "title": null
+    },
+    {
+      "source_concept_id": "three-level-dimensional-documentation",
+      "source_path": "three-level-dimensional-documentation.md",
+      "target": "conformance-matrix.md",
+      "target_concept_id": "conformance-matrix",
+      "target_path": "conformance-matrix.md",
+      "text": "conformance matrix",
+      "title": null
+    },
+    {
+      "source_concept_id": "three-level-dimensional-documentation",
+      "source_path": "three-level-dimensional-documentation.md",
+      "target": "dimensional-modeling-four-step-elicitation.md",
+      "target_concept_id": "dimensional-modeling-four-step-elicitation",
+      "target_path": "dimensional-modeling-four-step-elicitation.md",
+      "text": "elicitation workshops",
       "title": null
     },
     {
@@ -6363,5 +7904,7 @@
       "title": null
     }
   ],
-  "orphans": []
+  "orphans": [
+    "multi-perspective-design-review"
+  ]
 }

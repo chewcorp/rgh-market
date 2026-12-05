@@ -7,7 +7,7 @@ description: >
   build order, and incremental subsets of the system.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), ch. 2"
 ---
 
 A **uses** relation between two modules means one requires the other to be

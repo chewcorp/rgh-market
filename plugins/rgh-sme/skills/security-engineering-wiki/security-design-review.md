@@ -8,6 +8,8 @@ description: >
 sources:
   - title: Building Secure and Reliable Systems
     resource: "Building Secure and Reliable Systems (Adkins et al.), ch. 4"
+  - title: "SDAD: Spec-Driven Agentic Development for the AI-Native SDLC"
+    resource: "SDAD: Spec-Driven Agentic Development for the AI-Native SDLC (Nguyen, Nguyen), ch. 13"
 ---
 
 # Security Design Review
@@ -61,3 +63,16 @@ For an existing or in-progress system, assembling a
 the security-relevant pieces out of the module, runtime, and deployment
 views into one place — gives the review something concrete to check
 against the attacks and countermeasures the design doc lists.
+
+**For agent-synthesized systems, the formal specification is the design
+document.** Security constraints, threat models, and abuse requirements
+must be defined as first-class fields within the specification itself,
+not tracked as post-hoc tickets — because synthesis swarms propagate
+whatever the specification says, including its flaws, across every
+generated service. Reviewing the specification's security content with
+the same rigor as a design doc (attacks listed, worst-case impact,
+countermeasures) is what keeps an ambiguous directive from becoming a
+fleet-wide vulnerability pattern; see
+[supply-chain compromise](supply-chain-compromise.md) for why the
+specification is the upstream input whose poisoning has the widest
+blast radius.

@@ -6,15 +6,15 @@
       "description": "Sending identical traffic to two isolated deployments and comparing outputs or metrics to detect regressions without pre-specifying every expected value.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "A/B Diff Regression Testing"
     },
     {
       "concept_id": "ab-testing-via-release-routing",
       "description": "Reusing the same traffic-routing mechanism that powers canary releases to run a controlled business-metric experiment between two live variants, rather than to detect defects.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.004473790133264199,
+      "pagerank": 0.0048432474557506345,
       "title": "A/B Testing via Release Routing"
     },
     {
@@ -22,7 +22,7 @@
       "description": "Every acceptance test scenario must set up and tear down its own test data, using builders or database resets rather than a shared, persistently dirty database, to prevent inter-test dependency and flakiness.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0036246114571724672,
+      "pagerank": 0.003587583469346683,
       "title": "Acceptance Test Data Management"
     },
     {
@@ -30,7 +30,7 @@
       "description": "Separating an acceptance test's business-domain specification from the technical driver that executes it against the system under test, so a UI or protocol change requires updating only the driver layer, not every scenario.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0032451471714581813,
+      "pagerank": 0.0032190863595200933,
       "title": "Acceptance Test Layering (Specification / Driver / SUT)"
     },
     {
@@ -38,7 +38,7 @@
       "description": "A framework classifying test types along two axes \u2014 business-facing vs. technology-facing, and guiding development vs. critiquing the finished product \u2014 used to check that a delivery pipeline's test gates cover every quadrant.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0036223568026276442,
+      "pagerank": 0.0035402776462658096,
       "title": "Agile Testing Quadrants"
     },
     {
@@ -46,7 +46,7 @@
       "description": "Treating any deployment-pipeline break as an event that halts new work until fixed \u2014 echoing the Toyota Andon cord \u2014 because a broken pipeline left unfixed compounds into unreliable tests, abandoned commits, and a return to big-bang releases.",
       "inbound_link_count": 2,
       "outbound_link_count": 8,
-      "pagerank": 0.004339543962320664,
+      "pagerank": 0.004250504775670092,
       "title": "Andon Cord Discipline"
     },
     {
@@ -54,7 +54,7 @@
       "description": "Running multiple major API versions side by side (e.g. /v1 and /v2) rather than cutting consumers over abruptly, with explicit machine-readable deprecation notices signaling when an old version will actually be retired.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.004418184306471473,
+      "pagerank": 0.0038886961220396966,
       "title": "API Version Coexistence and Deprecation"
     },
     {
@@ -62,7 +62,7 @@
       "description": "Build systems that declare artifacts and dependencies in a fixed rule set rather than arbitrary task scripts, enabling safe parallelism, incrementality, and remote execution.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0025529307542639067,
+      "pagerank": 0.002480163248263788,
       "title": "Artifact Based Build Systems"
     },
     {
@@ -70,7 +70,7 @@
       "description": "Every binary artifact should get a cryptographic hash at build time that is re-checked at deploy time, so tampering or accidental corruption between build and deploy is detected rather than silently deployed.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.0035831916021204883,
+      "pagerank": 0.0036141858467915525,
       "title": "Artifact Integrity Verification"
     },
     {
@@ -78,7 +78,7 @@
       "description": "A central, versioned store for both build outputs and cached third-party dependencies, used so the pipeline never depends on rebuilding artifacts or reaching an external repository at deploy time.",
       "inbound_link_count": 12,
       "outbound_link_count": 3,
-      "pagerank": 0.02825895697885571,
+      "pagerank": 0.027698143229373348,
       "title": "Artifact Repository"
     },
     {
@@ -86,7 +86,7 @@
       "description": "Automating business-facing acceptance criteria as executable, technology-run tests, so the deployment pipeline can gate every candidate on whether it actually meets its functional requirements, not just whether it compiles.",
       "inbound_link_count": 17,
       "outbound_link_count": 7,
-      "pagerank": 0.019371802457989907,
+      "pagerank": 0.01936969274694559,
       "title": "Automated Acceptance Testing"
     },
     {
@@ -94,7 +94,7 @@
       "description": "Replacing a manual go/no-go approval meeting with an automated dashboard that evaluates every release against system health, value-stream dependencies, and environment conditions before allowing it to proceed.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.001215054866529512,
+      "pagerank": 0.0011813450679406953,
       "title": "Automated Release Fitness Gate"
     },
     {
@@ -102,15 +102,15 @@
       "description": "A pipeline's test suites should be reliable, consistent, fast enough to reproduce locally, and owned inclusively across developers and testers, not siloed to a separate QA function.",
       "inbound_link_count": 2,
       "outbound_link_count": 8,
-      "pagerank": 0.0026972658351738857,
+      "pagerank": 0.002627363571526087,
       "title": "Qualities of a Good Automated Test Suite"
     },
     {
       "concept_id": "backward-compatible-schema-migration",
       "description": "Splitting a database schema change into expand, transition, and contract phases so old and new application versions can both run correctly against the database at once, enabling zero-downtime deploys and safe rollback.",
-      "inbound_link_count": 11,
-      "outbound_link_count": 4,
-      "pagerank": 0.010857664947119062,
+      "inbound_link_count": 14,
+      "outbound_link_count": 7,
+      "pagerank": 0.012136420865992594,
       "title": "Backward-Compatible Schema Migration (Expand-Contract)"
     },
     {
@@ -118,15 +118,15 @@
       "description": "A signed record produced by every build describing exactly how a given artifact was built \u2014 its inputs, the command, the environment, and the entity that built it \u2014 so deployment decisions and later investigations can trust a specific claim about an artifact's origin.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.007250455110685784,
+      "pagerank": 0.007077363611505274,
       "title": "Binary Provenance"
     },
     {
       "concept_id": "blue-green-deployment",
       "description": "Maintaining two identical production environments, deploying a new release to the idle one, verifying it, then switching live traffic to it \u2014 giving zero-downtime deploys and an instantaneous rollback path.",
-      "inbound_link_count": 5,
-      "outbound_link_count": 5,
-      "pagerank": 0.0067134477424344715,
+      "inbound_link_count": 8,
+      "outbound_link_count": 6,
+      "pagerank": 0.008415496165157762,
       "title": "Blue-Green Deployment"
     },
     {
@@ -134,15 +134,15 @@
       "description": "A technique for making large structural changes (replacing a library, swapping a component) directly on mainline, incrementally, by introducing an abstraction layer instead of diverging onto a long-lived branch.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0035889055027605943,
+      "pagerank": 0.0034961771152984982,
       "title": "Branch by Abstraction"
     },
     {
       "concept_id": "bring-the-pain-forward",
       "description": "If an activity in the delivery process is painful or risky, do it more frequently and earlier, in smaller increments, rather than deferring it \u2014 because repetition forces automation and shrinks each occurrence's blast radius.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.006471407672551512,
+      "pagerank": 0.00667292433729649,
       "title": "Bring the Pain Forward"
     },
     {
@@ -150,7 +150,7 @@
       "description": "Tests that over-specify expected outcomes or rely on heavy mock boilerplate resist refactoring and fail on unrelated changes \u2014 eventually discouraging the code changes the suite was meant to enable.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.001525058832592946,
+      "pagerank": 0.0014836020192717076,
       "title": "Brittle Over-Specified Tests"
     },
     {
@@ -158,7 +158,7 @@
       "description": "A rotating role responsible for keeping a project's automated test suite green by rolling back or fixing forward when postsubmit breaks, regardless of who caused the failure.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0018647393394225459,
+      "pagerank": 0.0018120802776724963,
       "title": "Build Cop"
     },
     {
@@ -166,7 +166,7 @@
       "description": "Binaries are compiled and packaged exactly once, in the commit stage, and the identical artifact is promoted through every later environment rather than being recompiled per environment.",
       "inbound_link_count": 11,
       "outbound_link_count": 6,
-      "pagerank": 0.03167361752887696,
+      "pagerank": 0.031145906631949598,
       "title": "Build Once, Deploy Everywhere"
     },
     {
@@ -174,7 +174,7 @@
       "description": "Running user-defined build steps in an environment with no access to signing keys or other privileges, while a separate trusted orchestrator sets up build state and issues the signed provenance, so a malicious build script can't compromise the pipeline's own trust anchors.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002759221440983452,
+      "pagerank": 0.002670203665030299,
       "title": "Build Privilege Separation"
     },
     {
@@ -182,7 +182,7 @@
       "description": "Imperative build tools (Make, Ant, Rake) give full control over explicit build steps at the cost of maintainability; declarative tools (Maven, Gradle) trade some flexibility for a consistent, enforced lifecycle.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.001273193142227014,
+      "pagerank": 0.0012314792996728726,
       "title": "Build Tool Selection: Imperative vs. Declarative"
     },
     {
@@ -190,15 +190,15 @@
       "description": "What to measure when classifying a canary as good or bad \u2014 reuse existing SLI instrumentation, keep the metric set small, and prefer metrics tightly scoped to the change under test.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0032790979224520244,
+      "pagerank": 0.0035230015765925536,
       "title": "Canary Evaluation Metrics"
     },
     {
       "concept_id": "canary-release",
       "description": "Deploying a new version to a small subset of production traffic alongside the existing version, then gradually increasing its traffic share only if telemetry stays clean, to bound the blast radius of a bad release.",
-      "inbound_link_count": 24,
+      "inbound_link_count": 26,
       "outbound_link_count": 7,
-      "pagerank": 0.01965136867924964,
+      "pagerank": 0.021872487095125077,
       "title": "Canary Release"
     },
     {
@@ -206,7 +206,7 @@
       "description": "How to adapt canarying for asynchronous or batch pipelines \u2014 spanning at least one full work unit, keeping canary and control worker pools separate, and using two-phase mutation when a pipeline writes real data.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0032790979224520244,
+      "pagerank": 0.0035230015765925536,
       "title": "Canarying Batch and Pipeline Systems"
     },
     {
@@ -214,7 +214,7 @@
       "description": "A capability model treats delivery improvement as multidimensional and continuous, tied to outcome metrics, rather than a linear ladder of stages with a final \"done\" level.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0010344343923136266,
+      "pagerank": 0.0010045374445588975,
       "title": "Capability Model vs. Maturity Model"
     },
     {
@@ -222,7 +222,7 @@
       "description": "A capacity test environment must mirror production's architecture, scale, and data volume closely enough that the results it produces predict production behavior, whether via a full replica or a deterministically scaled fraction.",
       "inbound_link_count": 7,
       "outbound_link_count": 2,
-      "pagerank": 0.005468867106441073,
+      "pagerank": 0.005325722245731198,
       "title": "Capacity Test Environment Fidelity"
     },
     {
@@ -230,7 +230,7 @@
       "description": "As a team or system's resource utilization approaches 100%, queuing theory predicts lead time approaches infinity \u2014 so driving utilization up is counterproductive to reducing delivery lead time, unlike in manufacturing.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.004504430000519016,
+      "pagerank": 0.004412351389316955,
       "title": "Capacity Utilization and Lead Time"
     },
     {
@@ -238,7 +238,7 @@
       "description": "An automated pre-check that blocks or escalates a change when its size or impact exceeds a threshold, catching accidental oversized or runaway changes regardless of whether the change itself is otherwise valid.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Change-Magnitude Gate"
     },
     {
@@ -246,7 +246,7 @@
       "description": "A rollout where all new functionality sits behind feature flags so the only variable under test is deployment stability, not product behavior.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0030913488223376865,
+      "pagerank": 0.003001688432923656,
       "title": "Change Neutral Release"
     },
     {
@@ -254,7 +254,7 @@
       "description": "Writing tests that document a legacy codebase's existing behavior before refactoring or extending it, so later changes can be verified against what the system actually does rather than what it was intended to do.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0012038171948870603,
+      "pagerank": 0.0011690247904105556,
       "title": "Characterization Testing"
     },
     {
@@ -262,15 +262,15 @@
       "description": "Continuous integration is the left shift of production alerting \u2014 both exist to surface actionable signals quickly, and CI policies benefit from the same error-budget thinking SRE applies to uptime.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.007546449433068383,
+      "pagerank": 0.007379248009222546,
       "title": "CI as Alerting"
     },
     {
       "concept_id": "cluster-immune-system",
       "description": "Extending a canary release by wiring production monitoring directly into the release process, so a deviation in user-facing metrics triggers an automatic rollback rather than waiting for a human to notice and act.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0032790979224520244,
+      "pagerank": 0.003698485831857962,
       "title": "Cluster Immune System"
     },
     {
@@ -278,7 +278,7 @@
       "description": "The first, fastest stage of the deployment pipeline, triggered by every version-control commit, that compiles, runs fast unit tests, performs static analysis, and packages a binary artifact within minutes.",
       "inbound_link_count": 34,
       "outbound_link_count": 10,
-      "pagerank": 0.05582340258183174,
+      "pagerank": 0.05468874356822417,
       "title": "Commit Stage"
     },
     {
@@ -286,15 +286,15 @@
       "description": "Tests in the commit stage must run entirely in memory, be independent of execution order, be deterministic, and exclude anything slow \u2014 with slower integration tests moved to a downstream stage instead.",
       "inbound_link_count": 10,
       "outbound_link_count": 3,
-      "pagerank": 0.015424833781271342,
+      "pagerank": 0.015104361284216774,
       "title": "Commit Test Suite Design Principles"
     },
     {
       "concept_id": "compliance-through-pipeline-automation",
       "description": "An automated deployment pipeline provides a more reliable audit trail and separation-of-duties enforcement than manual sign-off processes, by programmatically linking every production deployment to its commit, approver, test results, and artifact.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.003896260514619802,
+      "pagerank": 0.004398277918660394,
       "title": "Compliance and Auditability Through Pipeline Automation"
     },
     {
@@ -302,7 +302,7 @@
       "description": "When a component publishes a new versioned artifact, every pipeline for an application or component that depends on it should trigger automatically to build and test against the new version.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.005998524239774236,
+      "pagerank": 0.005774858081777342,
       "title": "Downstream Pipeline Triggering on Component Publish"
     },
     {
@@ -310,7 +310,7 @@
       "description": "Environment-specific values (URLs, credentials, feature flags, resource limits) must be supplied to a binary at deploy time or runtime rather than baked in at build time, so application code stays environment-agnostic.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.009604327777637168,
+      "pagerank": 0.009268554500282161,
       "title": "Configuration Injection"
     },
     {
@@ -318,15 +318,15 @@
       "description": "The discipline of identifying, tracking, and controlling changes to every artifact a build, test, or deployment depends on, so the full state of the system is reconstructible from version control alone.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.005822047683462431,
+      "pagerank": 0.005718540069849452,
       "title": "Configuration Management (Delivery Discipline)"
     },
     {
       "concept_id": "container-image-as-pipeline-artifact",
       "description": "Packaging a build's binary together with its OS-level dependencies into a container image gives a pipeline a single promotable artifact that starts in seconds and is portable across any standard-compliant runtime engine.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.010621193073544387,
+      "pagerank": 0.010733245812582452,
       "title": "Container Image as Pipeline Artifact"
     },
     {
@@ -334,7 +334,7 @@
       "description": "Continuous build integrates latest mainline and runs automated build and test, producing green head \u2014 the latest verified cut \u2014 distinct from true head, the latest commit.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.007502151455075657,
+      "pagerank": 0.007363416036882302,
       "title": "Continuous Build and Green Head"
     },
     {
@@ -342,7 +342,7 @@
       "description": "Continuous delivery keeps every passing change releasable but triggers production deployment manually; continuous deployment removes that manual trigger and deploys every passing change to production automatically.",
       "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.004598466284999365,
+      "pagerank": 0.003882971148889496,
       "title": "Continuous Delivery vs. Continuous Deployment"
     },
     {
@@ -350,7 +350,7 @@
       "description": "Running fuzzers automatically against every build, rather than as a one-off activity, so crashes and vulnerabilities surface within hours of the change that introduced them instead of being discovered later or not at all.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0010846502200969061,
+      "pagerank": 0.0010533019478397702,
       "title": "Continuous Fuzzing"
     },
     {
@@ -358,15 +358,15 @@
       "description": "Team members integrate work into a shared mainline at least daily, with every integration verified by an automated build and test run, so integration errors surface within minutes rather than accumulating for weeks.",
       "inbound_link_count": 16,
       "outbound_link_count": 9,
-      "pagerank": 0.0346717681016272,
+      "pagerank": 0.0340527925346399,
       "title": "Continuous Integration"
     },
     {
       "concept_id": "cycle-time",
       "description": "The total elapsed time from when a change is committed (or conceived) to when it is running in production and delivering value, and the primary efficiency metric a delivery pipeline is optimized to reduce.",
-      "inbound_link_count": 11,
+      "inbound_link_count": 15,
       "outbound_link_count": 6,
-      "pagerank": 0.019120874918217363,
+      "pagerank": 0.020085151363354564,
       "title": "Cycle Time"
     },
     {
@@ -374,15 +374,15 @@
       "description": "A component's dependency graph must form a directed acyclic graph \u2014 no component may depend, even transitively, on something that depends back on it \u2014 or build order and independent versioning both break down.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0029107870713977234,
+      "pagerank": 0.002804266009401931,
       "title": "Eliminating Cyclic Component Dependencies"
     },
     {
       "concept_id": "dark-launching",
       "description": "Deploying full functionality to production while keeping it invisible to users, then exercising it with real (discarded) production traffic at increasing simulated load, to validate production-scale behavior before any customer-facing exposure.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.002212434912916739,
+      "pagerank": 0.0024145859236113483,
       "title": "Dark Launching"
     },
     {
@@ -390,7 +390,7 @@
       "description": "Schema and reference-data changes are applied only through sequentially numbered, version-controlled delta scripts run by an automated migration tool, never through manual edits in a database GUI.",
       "inbound_link_count": 5,
       "outbound_link_count": 7,
-      "pagerank": 0.003995128980783295,
+      "pagerank": 0.003702189613173774,
       "title": "Version-Controlled Database Migration Scripts"
     },
     {
@@ -398,7 +398,7 @@
       "description": "An isolated database instance dedicated to a single developer or automated test runner, so schema migrations and test scenarios can execute independently without cross-contaminating other work in progress.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.001283284934196413,
+      "pagerank": 0.0012400898907457647,
       "title": "Database Sandbox"
     },
     {
@@ -406,7 +406,7 @@
       "description": "A five-dimension assessment framework \u2014 build/CI, environment/deployment, testing, data, and release management \u2014 for locating which part of a delivery pipeline is least mature and most worth investing in next.",
       "inbound_link_count": 1,
       "outbound_link_count": 8,
-      "pagerank": 0.0013324917595904343,
+      "pagerank": 0.0012939804370589187,
       "title": "Continuous Delivery Maturity Model"
     },
     {
@@ -414,7 +414,7 @@
       "description": "Production release builds must lock every dependency to an exact, immutable version rather than a floating range, so the same commit always resolves to the same set of dependencies.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.008326644159167748,
+      "pagerank": 0.008032415143952974,
       "title": "Dependency Pinning"
     },
     {
@@ -422,7 +422,7 @@
       "description": "Publishing or exporting a library creates ongoing reputation, fork-sync, and support obligations \u2014 not a one-time release \u2014 and neglected exports can break unrelated builds years later.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.002776925361685309,
+      "pagerank": 0.002673611379712591,
       "title": "Dependency Provider Costs"
     },
     {
@@ -430,15 +430,23 @@
       "description": "Building the pipeline and architecture to deploy at high frequency does not obligate exposing every release to users at that frequency \u2014 deploy readiness and user-facing update cadence are separate decisions.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001237122697482414,
+      "pagerank": 0.0012017664656388347,
       "title": "Deploy Capability vs. User Cadence"
+    },
+    {
+      "concept_id": "deploy-time-application-test-gate",
+      "description": "Running the deployed application's own automated test suite as part of every deployment to a target host, before that host is considered healthy or returned to traffic, so a broken build is caught on one instance instead of across the whole fleet.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.002296130948531658,
+      "title": "Deploy-Time Application Test Gate"
     },
     {
       "concept_id": "deploy-vs-release",
       "description": "Deploying (installing and starting a version of the software in production) and releasing (making a feature visible or usable to end users) are separate acts, and decoupling them separates technical risk from business exposure.",
-      "inbound_link_count": 4,
-      "outbound_link_count": 2,
-      "pagerank": 0.004273693388336595,
+      "inbound_link_count": 5,
+      "outbound_link_count": 3,
+      "pagerank": 0.004226353721237556,
       "title": "Deploy vs. Release"
     },
     {
@@ -446,7 +454,7 @@
       "description": "A deployment policy only has teeth if every deployment request is forced through a single point that evaluates it \u2014 any path that bypasses that point defeats the policy regardless of how strict it is.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.005304052283493426,
+      "pagerank": 0.005166992347974543,
       "title": "Deployment Choke Point"
     },
     {
@@ -454,7 +462,7 @@
       "description": "Presubmit smoke tests that each deployment configuration starts healthy in an isolated sandbox, catching flag and config incompatibilities before deploy.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0011458333333333333,
+      "pagerank": 0.0011127167630057804,
       "title": "Deployment Configuration Testing"
     },
     {
@@ -462,23 +470,23 @@
       "description": "The fear and friction engineers feel about releasing to production is a measurable, empirically validated predictor of poor delivery and organizational performance, driven by manual steps, environment drift, and off-hours releases \u2014 not a fact of life to route around with more caution.",
       "inbound_link_count": 0,
       "outbound_link_count": 6,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Deployment Pain"
     },
     {
       "concept_id": "deployment-pipeline",
       "description": "An automated, end-to-end sequence of gated stages that takes every version-control commit from build through testing to production, providing fast, precise feedback and increasing confidence at each step.",
-      "inbound_link_count": 39,
+      "inbound_link_count": 41,
       "outbound_link_count": 10,
-      "pagerank": 0.06640105039597888,
+      "pagerank": 0.06723336059983416,
       "title": "Deployment Pipeline"
     },
     {
       "concept_id": "deployment-script-design",
       "description": "Deployment scripts should be parameterized, environment-abstracted, fail loudly on any error, log every action, and share common logic through reusable libraries rather than duplicating it per environment.",
       "inbound_link_count": 5,
-      "outbound_link_count": 4,
-      "pagerank": 0.0034511800518425033,
+      "outbound_link_count": 5,
+      "pagerank": 0.0032461942102420312,
       "title": "Deployment Script Design Principles"
     },
     {
@@ -486,7 +494,7 @@
       "description": "Automated test suites written and maintained by the developers who write the code correlate with high delivery performance; suites maintained solely by a separate QA team show no such correlation.",
       "inbound_link_count": 6,
       "outbound_link_count": 7,
-      "pagerank": 0.005206371216924851,
+      "pagerank": 0.005077474020540918,
       "title": "Developer-Owned Test Suite Maintenance"
     },
     {
@@ -494,7 +502,7 @@
       "description": "When two dependency paths require incompatible versions of the same library, the consumer cannot reconcile both without upgrading, downgrading, or patching.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0019327303458675428,
+      "pagerank": 0.0018720555016738423,
       "title": "Diamond Dependency Problem"
     },
     {
@@ -502,7 +510,7 @@
       "description": "An explicit, ordered multi-step deployment process used when intermediate states must satisfy invariants throughout \u2014 unlike convergent configuration management, which only guarantees the final declared state.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.003959459059694372,
+      "pagerank": 0.0039038067142654316,
       "title": "Direct Orchestration for Stateful Cutovers"
     },
     {
@@ -510,15 +518,15 @@
       "description": "A feature is not complete when a developer finishes writing code \u2014 it is complete only once it is running in production, or has been verified as passing every deployment-pipeline gate required for production release.",
       "inbound_link_count": 0,
       "outbound_link_count": 6,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Done Means Released"
     },
     {
       "concept_id": "dora-four-key-metrics",
       "description": "Four outcome-based, global metrics \u2014 deployment frequency, lead time for changes, mean time to restore, and change failure rate \u2014 that together measure a delivery pipeline's tempo and stability without being locally gameable.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 11,
       "outbound_link_count": 6,
-      "pagerank": 0.00740543975356985,
+      "pagerank": 0.007551830612942646,
       "title": "DORA Four Key Metrics"
     },
     {
@@ -526,15 +534,23 @@
       "description": "Migrating a stateful service to a new database, queue, or storage instance by writing to both the old and new instance simultaneously before cutting reads and then writes over, so the migration itself never requires downtime or an unrecoverable data cutover moment.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.002034144738017413,
+      "pagerank": 0.0020592496246154886,
       "title": "Dual-Write Datastore Migration"
+    },
+    {
+      "concept_id": "environment-based-vs-application-based-release",
+      "description": "Two combinable families of release technique \u2014 routing traffic between environments or cohorts at the infrastructure layer versus exposing features selectively inside the application via configuration \u2014 both implementing deploy-vs-release decoupling at different depths.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 10,
+      "pagerank": 0.00206451963506872,
+      "title": "Environment-Based vs. Application-Based Release Patterns"
     },
     {
       "concept_id": "environment-drift",
       "description": "The silent divergence in configuration, OS patches, libraries, or settings between development, testing, staging, and production environments as they age, which invalidates the confidence earlier pipeline stages were meant to provide.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 7,
       "outbound_link_count": 5,
-      "pagerank": 0.007967819264188453,
+      "pagerank": 0.007993410342595696,
       "title": "Environment Drift"
     },
     {
@@ -542,7 +558,7 @@
       "description": "Test environments provisioned automatically and torn down after use, so every pipeline run tests against a clean, known-good copy of the target environment rather than one whose state has accumulated from prior runs.",
       "inbound_link_count": 10,
       "outbound_link_count": 3,
-      "pagerank": 0.01849852133896355,
+      "pagerank": 0.0183818767295524,
       "title": "Ephemeral Test Environments"
     },
     {
@@ -550,7 +566,7 @@
       "description": "Treating an ML eval/regression-test dataset as a versioned pipeline artifact, so that when the dataset changes out of band, past and present evaluation results stay comparable against a known dataset version instead of silently drifting.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0023479577098147767,
+      "pagerank": 0.0022265477604659725,
       "title": "Evaluation Dataset Versioning"
     },
     {
@@ -558,15 +574,15 @@
       "description": "External or paying dependency consumers without monorepo visibility can force providers to maintain old compiler, runtime, or API compatibility for years, blocking toolchain upgrades across a transitive closure.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.002099951686858131,
+      "pagerank": 0.002030195129959876,
       "title": "External Consumer Upgrade Blocking"
     },
     {
       "concept_id": "factors-that-dont-predict-delivery-performance",
       "description": "Empirical research finds system age/tech stack, whether deployment is done by dev or ops, and the presence of an external change approval board have no predictive relationship to delivery performance \u2014 and CABs correlate negatively.",
       "inbound_link_count": 0,
-      "outbound_link_count": 4,
-      "pagerank": 0.0008928571428571429,
+      "outbound_link_count": 5,
+      "pagerank": 0.0008670520231213874,
       "title": "Factors That Don't Predict Delivery Performance"
     },
     {
@@ -574,7 +590,7 @@
       "description": "A deployment pipeline should reject a build at the earliest stage that can detect a problem, stopping its progress immediately rather than letting it continue into slower, more expensive downstream stages.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.011548929477114013,
+      "pagerank": 0.011500927032903613,
       "title": "Fail-Fast Pipeline Design"
     },
     {
@@ -582,7 +598,7 @@
       "description": "Suppressing known failing tests by linking each failure to a tracked bug so the suite stays green while failures remain visible and stale tags auto-expire.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Failing Test Bug Tagging"
     },
     {
@@ -590,15 +606,15 @@
       "description": "Demand for work created by not doing something correctly the first time \u2014 rework, incident response, hotfixing \u2014 as opposed to value demand, and a lens for why investing in pipeline quality frees up capacity rather than costing it.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0010846502200969061,
+      "pagerank": 0.0010533019478397702,
       "title": "Failure Demand"
     },
     {
       "concept_id": "feature-toggle",
       "description": "Wrapping new code in a conditional switch controlled by remote configuration so incomplete or unreleased functionality can be merged and deployed continuously without being exposed to users until explicitly turned on.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 12,
       "outbound_link_count": 5,
-      "pagerank": 0.008074675322937378,
+      "pagerank": 0.00783959839007606,
       "title": "Feature Toggle"
     },
     {
@@ -606,7 +622,7 @@
       "description": "Five metrics (velocity, efficiency, time, load, distribution) for diagnosing a value stream's health beyond a single lead-time number, distinguishing \"is delivery accelerating\" from \"is delivery efficient.\"",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.003888453954078804,
+      "pagerank": 0.003991458483073488,
       "title": "Flow Metrics"
     },
     {
@@ -614,7 +630,7 @@
       "description": "A build is hermetic when every input it depends on is explicitly and unambiguously declared up front \u2014 source, toolchain, and every dependency \u2014 rather than read from ambient host state or fetched live from the network during the build.",
       "inbound_link_count": 7,
       "outbound_link_count": 8,
-      "pagerank": 0.010239412661392434,
+      "pagerank": 0.009951408986899678,
       "title": "Hermetic Builds"
     },
     {
@@ -622,7 +638,7 @@
       "description": "Tests run against a self-contained environment with no live production backends, improving determinism and presubmit stability at the cost of setup and fidelity trade-offs.",
       "inbound_link_count": 7,
       "outbound_link_count": 6,
-      "pagerank": 0.011026787130210295,
+      "pagerank": 0.010785226817491748,
       "title": "Hermetic Testing"
     },
     {
@@ -630,7 +646,7 @@
       "description": "Even during an outage, a hotfix must go through version control, the commit stage, and automated acceptance tests via the normal deployment pipeline \u2014 never patched directly onto a production server.",
       "inbound_link_count": 9,
       "outbound_link_count": 6,
-      "pagerank": 0.013038256840086186,
+      "pagerank": 0.012701686467059553,
       "title": "Emergency Fixes Follow the Same Pipeline"
     },
     {
@@ -638,23 +654,23 @@
       "description": "A configuration-management script is idempotent if running it any number of times converges the system to the same end state without duplicate side effects or errors, which is what makes automated re-provisioning safe.",
       "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.014431095760665126,
+      "pagerank": 0.014290633396090973,
       "title": "Idempotent Provisioning"
     },
     {
       "concept_id": "immutable-infrastructure",
       "description": "Disallowing manual changes to running infrastructure entirely \u2014 the only path to a production change is a version-controlled rebuild \u2014 which eliminates configuration drift structurally rather than by policing it.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0023882585914749687,
+      "pagerank": 0.002602539764759746,
       "title": "Immutable Infrastructure"
     },
     {
       "concept_id": "independent-deployability",
       "description": "A service should be deployable and releasable on its own schedule, without requiring simultaneous deployment of other services it depends on or that depend on it \u2014 a defining pipeline-design goal for componentized systems.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 8,
       "outbound_link_count": 8,
-      "pagerank": 0.0069951606739588525,
+      "pagerank": 0.00668284359722416,
       "title": "Independent Deployability"
     },
     {
@@ -662,7 +678,7 @@
       "description": "A component should be verifiable on demand using test doubles, service virtualization, or consumer-driven contracts, rather than requiring an expensive shared integrated staging environment with every dependency live.",
       "inbound_link_count": 11,
       "outbound_link_count": 4,
-      "pagerank": 0.00862180679820708,
+      "pagerank": 0.008477759184537755,
       "title": "Independent Testability"
     },
     {
@@ -670,7 +686,7 @@
       "description": "Infrastructure-as-code (provisioning scripts, config-management definitions) should pass through pipeline stages analogous to application testing: syntax check, a real run to completion, an idempotence check, and a functional assertion \u2014 before being trusted for any environment.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.004805208966412855,
+      "pagerank": 0.004743980418701765,
       "title": "Testing Infrastructure Code as a Pipeline Stage"
     },
     {
@@ -678,7 +694,7 @@
       "description": "The prolonged, painful period at the end of a release cycle where long-lived, divergent branches are merged all at once, producing large merge conflicts, broken builds, and hard-to-isolate bugs.",
       "inbound_link_count": 9,
       "outbound_link_count": 3,
-      "pagerank": 0.017784408635227542,
+      "pagerank": 0.017380336915426158,
       "title": "Integration Hell"
     },
     {
@@ -686,7 +702,7 @@
       "description": "Every large test needs documented owners with ability and incentive to maintain it \u2014 project leads for in-project integration, feature owners for cross-service scenarios.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001525058832592946,
+      "pagerank": 0.0014836020192717076,
       "title": "Large Test Ownership"
     },
     {
@@ -694,7 +710,7 @@
       "description": "How the system under test is scoped \u2014 single process, single machine, multimachine, or shared staging/production \u2014 trading hermeticity against production fidelity.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0024693832070844645,
+      "pagerank": 0.002405568471282943,
       "title": "Large Test SUT Forms"
     },
     {
@@ -702,7 +718,7 @@
       "description": "A structured pre-launch review of a major release's dependencies, capacity, and failure modes, distinct from routine release automation, aimed at catching launch-day outages that only large or novel traffic patterns would trigger.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0032790979224520244,
+      "pagerank": 0.0035230015765925536,
       "title": "Launch Readiness Review"
     },
     {
@@ -710,7 +726,7 @@
       "description": "Always depend on the latest stable version of each dependency, with providers responsible for downstream CI before breaking changes land \u2014 the dependency analog of trunk-based development.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.004355245137275371,
+      "pagerank": 0.004199984945569474,
       "title": "Live at Head Dependency Model"
     },
     {
@@ -718,15 +734,15 @@
       "description": "Feature branches that defer integration to trunk accumulate merge debt, isolate regressions, and invite coordination overhead that testing and CI address better.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.003581031924956693,
+      "pagerank": 0.0034899183467532392,
       "title": "Long Lived Dev Branch Anti Pattern"
     },
     {
       "concept_id": "mandatory-code-review",
       "description": "Requiring a second person to review every change before it merges is a security control, not just a quality practice \u2014 it ensures no single individual can unilaterally introduce a change, and it must be genuinely mandatory and substantive to provide that guarantee.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.012980784998312043,
+      "pagerank": 0.012871715828859416,
       "title": "Mandatory Code Review as Multi-Party Authorization"
     },
     {
@@ -734,7 +750,7 @@
       "description": "Migration-based delivery keeps explicit versioned migration scripts as the source of truth; state-based delivery diffs a model schema against production and auto-generates upgrades.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001377980147428993,
+      "pagerank": 0.0013166038737510316,
       "title": "Migration Based vs. State Based Database Delivery"
     },
     {
@@ -742,7 +758,7 @@
       "description": "When a dependency requirement bumps, resolve to exactly the requested minimum version rather than the newest available, staying closer to what the author tested.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.0033314897000817495,
+      "pagerank": 0.003208150424232759,
       "title": "Minimum Version Selection"
     },
     {
@@ -750,7 +766,7 @@
       "description": "An eval pipeline that automatically re-scores a downstream ML model against a fixed dataset whenever an upstream model it depends on publishes a new version, catching silent accuracy degradation from data drift that no code diff would ever surface.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.004761764357712761,
+      "pagerank": 0.004551028009613367,
       "title": "ML Dependency Regression Gate"
     },
     {
@@ -758,7 +774,7 @@
       "description": "Retaining every trained model as a versioned snapshot alongside metadata about the data, features, hyperparameters, and authorship that produced it, so a production model can be recovered, reused, or traced back to its origin after the fact.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0015643119211536831,
+      "pagerank": 0.001384940731249154,
       "title": "Model Provenance and Snapshot Retention"
     },
     {
@@ -766,7 +782,7 @@
       "description": "Splitting \"will this model break the serving system?\" (validity) from \"is this model any good?\" (quality) as two distinct pipeline gates, since a model can fail either one independently of the other.",
       "inbound_link_count": 1,
       "outbound_link_count": 8,
-      "pagerank": 0.0021604653264676726,
+      "pagerank": 0.0020836562587565124,
       "title": "Model Validity vs. Quality Gate"
     },
     {
@@ -774,7 +790,7 @@
       "description": "Automatically introducing small deliberate bugs into already-passing code and checking whether the test suite catches them, to detect tests that exercise code without actually asserting on its behavior.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0011794414116564555,
+      "pagerank": 0.001146209225134544,
       "title": "Mutation Testing"
     },
     {
@@ -782,7 +798,7 @@
       "description": "A dedicated deployment-pipeline stage that automates capacity, load, stress, soak, and spike testing against a production-like environment, so performance and scalability regressions are caught before release rather than discovered in production.",
       "inbound_link_count": 16,
       "outbound_link_count": 6,
-      "pagerank": 0.008834456066895762,
+      "pagerank": 0.008587072825237652,
       "title": "Nonfunctional Test Gate"
     },
     {
@@ -790,7 +806,7 @@
       "description": "Investing in production observability does not reduce the need for automated pre-deployment testing \u2014 distributed-system complexity makes catching defects before deployment more important, not less, even with excellent runtime instrumentation.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Observability Does Not Replace Pre-Deployment Testing"
     },
     {
@@ -798,7 +814,7 @@
       "description": "At most one version of any given dependency may exist in a codebase at a time, eliminating diamond-dependency choice and making upgrades org-wide events rather than per-team decisions.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.0039561401141575865,
+      "pagerank": 0.0038333192527962726,
       "title": "One Version Rule"
     },
     {
@@ -806,15 +822,23 @@
       "description": "Common productivity metrics like lines of code, story-point velocity, and resource utilization measure local output and invite gaming; delivery performance should be measured with global, outcome-based metrics instead.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0019419614506644895,
+      "pagerank": 0.0019368949760609632,
       "title": "Output Metrics vs. Outcome Metrics"
+    },
+    {
+      "concept_id": "percent-complete-and-accurate",
+      "description": "The percentage of the time downstream recipients receive work usable as-is \u2014 without correction, missing information, or clarification \u2014 and a value-stream quality metric that predicts rework and queue delay as strongly as lead time.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 5,
+      "pagerank": 0.0020375725555391794,
+      "title": "Percent Complete and Accurate (%C/A)"
     },
     {
       "concept_id": "performance-regression-gate",
       "description": "Comparing each build's capacity-test metrics automatically against a historical baseline and failing the pipeline on significant degradation, so performance regressions are caught the moment they're introduced.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.0037638650607147734,
+      "pagerank": 0.003640989729662508,
       "title": "Automated Performance Regression Gate"
     },
     {
@@ -822,7 +846,7 @@
       "description": "A server managed so fully through automated configuration scripts that it can be destroyed and rebuilt from scratch at any moment, eliminating undocumented environment state.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.00879649809606707,
+      "pagerank": 0.00876368043607275,
       "title": "Phoenix Server"
     },
     {
@@ -830,7 +854,7 @@
       "description": "Diagnosing pipeline latency by modeling stages as a dependency graph and finding the critical path through it, because optimizing a stage off the critical path yields zero improvement in what a developer actually waits for.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.003601647737819096,
+      "pagerank": 0.0037124487053599863,
       "title": "Pipeline Critical Path Analysis"
     },
     {
@@ -838,7 +862,7 @@
       "description": "Expressing deploy jobs as workflow steps that require prior jobs to pass and apply branch filters so production deployment fires only on approved branches.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0016745968843766461,
+      "pagerank": 0.0015271573798130251,
       "title": "Pipeline Workflow Gating"
     },
     {
@@ -846,7 +870,7 @@
       "description": "Running an A/B rollout where one cohort receives the real update and another receives a re-shipped old version, to distinguish deployment-induced metric shifts from genuine product regressions.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.002021715957591347,
+      "pagerank": 0.0019631956265315545,
       "title": "Placebo Deployment Testing"
     },
     {
@@ -854,7 +878,7 @@
       "description": "Implementing regulatory controls once at the shared delivery-platform level so every application built on it inherits them automatically, instead of each application separately proving compliance from scratch.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0010846502200969061,
+      "pagerank": 0.0010533019478397702,
       "title": "Platform-Inherited Compliance"
     },
     {
@@ -862,7 +886,7 @@
       "description": "Comparing a candidate model against the current production model on the same inputs before any real traffic is at risk, using preproduction sandbox runs and a hybrid local-vs-production comparison to catch both behavioral regressions and training/serving skew.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0021699757882835324,
+      "pagerank": 0.0020168093764859197,
       "title": "Pre-Rollout Model Comparison Testing"
     },
     {
@@ -870,7 +894,7 @@
       "description": "A workflow where a change is tested automatically by the CI server in a staging queue or branch and merged into mainline only if it passes, so mainline is structurally protected from ever going red.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.008691822889108088,
+      "pagerank": 0.008505627091791028,
       "title": "Pre-Tested Commit"
     },
     {
@@ -878,7 +902,7 @@
       "description": "Fast, reliable tests run before merge on presubmit; slower, broader, and occasionally flaky tests run after merge on postsubmit, accepting some rollbacks to keep presubmit productive.",
       "inbound_link_count": 10,
       "outbound_link_count": 4,
-      "pagerank": 0.014371680668259333,
+      "pagerank": 0.014070758931137841,
       "title": "Presubmit vs. Postsubmit Testing"
     },
     {
@@ -886,7 +910,7 @@
       "description": "Raw production database copies must never be loaded into dev or test environments; use automated ETL scripts to sanitize and obfuscate personal and sensitive data before it enters any non-production environment.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Production Data Anonymization for Lower Environments"
     },
     {
@@ -894,7 +918,7 @@
       "description": "Automated functional checks running continuously against production with deterministic read-only actions, acting as live smoke tests and canary inputs.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0021677547931117968,
+      "pagerank": 0.0021074560612924934,
       "title": "Production Probers"
     },
     {
@@ -902,7 +926,7 @@
       "description": "Running the same test suite continuously against production and against CI builds to distinguish new regressions from pre-existing upstream failures.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0013535048853323599,
+      "pagerank": 0.0013148863216661314,
       "title": "Production vs. CI Test Comparison"
     },
     {
@@ -910,7 +934,7 @@
       "description": "A continuous 1\u20135 score aggregating test coverage, test latency, and related pipeline metrics so underperforming projects surface automatically for remediation.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0016870962537790103,
+      "pagerank": 0.001641234670629163,
       "title": "Project Health Score"
     },
     {
@@ -918,7 +942,7 @@
       "description": "Three points at which a multi-project codebase can integrate versions of its dependent projects \u2014 at build time, at a dedicated delivery-pipeline stage, or at apply time \u2014 each trading consistency for team autonomy differently.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.002167549801040832,
+      "pagerank": 0.0020942130430745944,
       "title": "Project Integration Timing Patterns"
     },
     {
@@ -926,7 +950,7 @@
       "description": "Gating deployment on explicit, per-environment rules evaluated against an artifact's binary provenance \u2014 e.g. \"built by the official pipeline from an approved repository, with tests passing\" \u2014 rather than on a single all-or-nothing signature.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0070484533646704645,
+      "pagerank": 0.006867675705975433,
       "title": "Provenance-Based Deployment Policy"
     },
     {
@@ -934,7 +958,7 @@
       "description": "When a production defect is found, first write an automated test that reproduces it and confirm the test fails, then fix the code until the test passes, and keep the test permanently in the regression suite.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001353933409837119,
+      "pagerank": 0.001318667924546834,
       "title": "Write a Regression Test for Every Production Bug"
     },
     {
@@ -942,7 +966,7 @@
       "description": "Cutting a short-lived release branch from mainline just before a release, so mainline stays open for new work while only critical fixes land on the branch and get merged straight back. - title: Continuous Delivery   resource: \"Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation (Humble, Farley), ch. 14\" - title: Software Engineering at Google   resource: \"Software Engineering at Google (Winters, Manshreck, Wright), ch. 16\"",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.003711112199665428,
+      "pagerank": 0.0036166889083871535,
       "title": "Branch-for-Release Pattern"
     },
     {
@@ -950,7 +974,7 @@
       "description": "Every commit to version control produces a potential release candidate, whose fitness for production is established only by passing every gate in the deployment pipeline.",
       "inbound_link_count": 8,
       "outbound_link_count": 7,
-      "pagerank": 0.021437847899788545,
+      "pagerank": 0.0212559531326626,
       "title": "Release Candidate"
     },
     {
@@ -958,7 +982,7 @@
       "description": "Even with daily release creation, rolling a change safely through production can take a week or more at large scale, so debugging lags behind deployment unless frequent small batches keep divergence small.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001215054866529512,
+      "pagerank": 0.0011813450679406953,
       "title": "Release Latency at Scale"
     },
     {
@@ -966,7 +990,7 @@
       "description": "The set of automated mechanisms a release must have ready before it ships \u2014 a deployment plan, a rollback path, a data migration strategy, and post-release monitoring \u2014 agreed across development and operations.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0024933908273818113,
+      "pagerank": 0.002383126431967927,
       "title": "Release Strategy Components"
     },
     {
@@ -974,7 +998,7 @@
       "description": "A fixed, frequent release schedule with hard submission deadlines so every release ships on time and missed features wait for the next train rather than delaying the whole batch.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0015162244820043085,
+      "pagerank": 0.0014790260139658697,
       "title": "Release Train"
     },
     {
@@ -982,7 +1006,7 @@
       "description": "A small suite of tests the team genuinely trusts produces better outcomes than a large suite riddled with flaky, unreliable tests \u2014 because unreliable tests get ignored or disabled, silently erasing whatever value they had.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.004872350476930458,
+      "pagerank": 0.004754264327413464,
       "title": "A Few Reliable Tests Beat Many Unreliable Ones"
     },
     {
@@ -990,7 +1014,7 @@
       "description": "Sharing build action outputs across machines via a remote cache and scheduling actions on a worker pool, requiring reproducible artifact-based builds.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0016998186591310944,
+      "pagerank": 0.0016512061911872528,
       "title": "Remote Build Cache and Execution"
     },
     {
@@ -998,7 +1022,7 @@
       "description": "Deployments must use the exact same automated mechanism regardless of target environment, so that a deployment to production exercises a path already proven by every earlier deployment to test and staging environments.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.008351251397666548,
+      "pagerank": 0.008314038196759521,
       "title": "Repeatable Deployment Process"
     },
     {
@@ -1006,7 +1030,7 @@
       "description": "When exhaustive qualification across all client variants is infeasible, test a representative sample and rely on staged production rollouts for breadth.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Representative Testing"
     },
     {
@@ -1014,7 +1038,7 @@
       "description": "A build is reproducible when running the same build commands on the same inputs is guaranteed to produce a bit-for-bit identical output, which almost always requires the build to be hermetic first.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.003463893487288491,
+      "pagerank": 0.0033673498967828914,
       "title": "Reproducible Builds"
     },
     {
@@ -1022,23 +1046,31 @@
       "description": "A release strategy needs a tested, automated way to either revert to the previous known-good version (rollback) or rapidly ship a corrective fix (roll-forward) when a release turns out to be bad.",
       "inbound_link_count": 7,
       "outbound_link_count": 10,
-      "pagerank": 0.007899453243852265,
+      "pagerank": 0.006092798237156483,
       "title": "Rollback and Roll-Forward"
     },
     {
       "concept_id": "rolling-deployment",
       "description": "Sequentially updating application instances across a fleet, one (or a small batch) at a time behind a load balancer, so the service stays available throughout without requiring a second full environment.",
-      "inbound_link_count": 4,
-      "outbound_link_count": 3,
-      "pagerank": 0.005807313116391438,
+      "inbound_link_count": 6,
+      "outbound_link_count": 4,
+      "pagerank": 0.006725071112454248,
       "title": "Rolling Deployment"
+    },
+    {
+      "concept_id": "scaling-productivity-paradox",
+      "description": "In software delivery, only high-performing teams experience an increase in developer productivity as headcount grows, while low performers experience a decrease due to architectural coupling and deployment overhead.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0008670520231213874,
+      "title": "Scaling Productivity Paradox"
     },
     {
       "concept_id": "seam",
       "description": "A place in existing code where behavior can be substituted without editing the code at that point, which is the enabling mechanism for bringing untested legacy code under automated test before changing it.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0010975060659879432,
+      "pagerank": 0.0010657862374911819,
       "title": "Seam"
     },
     {
@@ -1046,7 +1078,7 @@
       "description": "Passwords, private keys, and API credentials must never be stored in plain text in version control, and must instead be encrypted at rest or injected securely at deploy/runtime by a dedicated secrets manager.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.003969933989189802,
+      "pagerank": 0.0038176624788960486,
       "title": "Secrets Management in Pipelines"
     },
     {
@@ -1054,7 +1086,7 @@
       "description": "Structuring build, test, and deploy as independently accessible capabilities anyone authorized can trigger on demand, so deployment doesn't require a specialist operator or a ticket queue.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.002176571429286643,
+      "pagerank": 0.0022451708944993664,
       "title": "Self-Service Deployment Capability"
     },
     {
@@ -1062,7 +1094,7 @@
       "description": "Giving model developers on-demand access to a production-like staging load test, so a latency regression is caught before a specialist team's canary-deploy-rollback cycle rather than by it.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0032171246897358995,
+      "pagerank": 0.003130483018831899,
       "title": "Self-Service Model Latency Load Testing"
     },
     {
@@ -1070,15 +1102,23 @@
       "description": "Assigning explicit MAJOR.MINOR.PATCH version numbers to components and dependencies so a version number alone communicates whether a change is breaking, additive, or a pure bug fix.",
       "inbound_link_count": 8,
       "outbound_link_count": 8,
-      "pagerank": 0.007725439236823225,
+      "pagerank": 0.00734250023858663,
       "title": "Semantic Versioning"
+    },
+    {
+      "concept_id": "server-image-pipeline",
+      "description": "A pipeline that rebuilds versioned server (VM) images on a schedule or on input change, testing each candidate from a fresh instance before marking it ready for use.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0008670520231213874,
+      "title": "Server Image Pipeline"
     },
     {
       "concept_id": "serverless-handler-isolation",
       "description": "Separating cloud-provider entry-point code from application logic so tests run against plain functions and provider swaps require changing only the handler layer.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Serverless Handler Isolation"
     },
     {
@@ -1086,7 +1126,7 @@
       "description": "Integrating security into design, coding, and the automated pipeline as continuous, embedded practice instead of a manual downstream gate, because a gatekeeping model cannot scale to high deployment tempo.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.001353833486398328,
+      "pagerank": 0.0013147053509532896,
       "title": "Shift-Left Security"
     },
     {
@@ -1094,7 +1134,7 @@
       "description": "Anyone must be able to check out a fresh copy of the repository on a clean workstation and run the entire build and test suite with one command, independent of any IDE.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0017898162344288475,
+      "pagerank": 0.0017149517614459698,
       "title": "Single-Command Build"
     },
     {
@@ -1102,15 +1142,15 @@
       "description": "Test suites slow down incrementally as individual tests boot large systems, accumulate slow dependencies, or embed fixed sleeps \u2014 until engineers run them less often or skip them entirely.",
       "inbound_link_count": 1,
       "outbound_link_count": 8,
-      "pagerank": 0.001525058832592946,
+      "pagerank": 0.0014836020192717076,
       "title": "Slow Test Accumulation"
     },
     {
       "concept_id": "smoke-test",
       "description": "A fast, automated post-deployment check \u2014 application starts, core services respond, database connectivity works \u2014 run immediately after any deployment to confirm the deploy itself succeeded before trusting further testing or traffic.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 8,
       "outbound_link_count": 1,
-      "pagerank": 0.011413651697256293,
+      "pagerank": 0.011898115796826208,
       "title": "Smoke Test"
     },
     {
@@ -1118,7 +1158,7 @@
       "description": "A server whose configuration has drifted through manual tweaks and unrecorded patches until it is unique and impossible to recreate predictably, making it a liability for repeatable deployment.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.009902978878336648,
+      "pagerank": 0.009753931858312696,
       "title": "Snowflake Server"
     },
     {
@@ -1126,7 +1166,7 @@
       "description": "A machine-readable inventory of every component and version that went into a build, generated automatically as a pipeline artifact so an org can query which deployed services are exposed when a new dependency vulnerability is disclosed.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.002308390719295975,
+      "pagerank": 0.0022325648295920533,
       "title": "Software Bill of Materials"
     },
     {
@@ -1134,7 +1174,7 @@
       "description": "Modeling the pipeline itself as an attack surface \u2014 enumerating benign insiders, malicious insiders, and external attackers, and the specific ways each could subvert source, build, test, or deployment \u2014 before choosing which pipeline controls to invest in.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.00724808097970518,
+      "pagerank": 0.007169414616234574,
       "title": "Software Supply Chain Threat Model"
     },
     {
@@ -1142,7 +1182,7 @@
       "description": "Integrating multiple components by compiling them together from source (a monorepo or submodules) trades fast breakage visibility for slower builds; integrating via published binaries trades fast builds for delayed breakage visibility. - title: Continuous Delivery   resource: \"Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation (Humble, Farley), ch. 13\" - title: Software Engineering at Google   resource: \"Software Engineering at Google (Winters, Manshreck, Wright), ch. 23\"",
       "inbound_link_count": 8,
       "outbound_link_count": 6,
-      "pagerank": 0.007340247008219432,
+      "pagerank": 0.0070941222348544775,
       "title": "Source-Level vs. Binary-Level Component Integration"
     },
     {
@@ -1150,7 +1190,7 @@
       "description": "Higher deployment tempo does not inherently compromise stability \u2014 high performers achieve both simultaneously, and the trade-off only appears when tempo increases without investing in the technical practices that support it.",
       "inbound_link_count": 3,
       "outbound_link_count": 7,
-      "pagerank": 0.002298484765393599,
+      "pagerank": 0.0022833135284524475,
       "title": "The Speed vs. Stability Trade-Off Myth"
     },
     {
@@ -1158,7 +1198,7 @@
       "description": "Running fast static-analysis checks against a change and displaying the results directly inside the code review UI, with one-click fixes and a false-positive feedback loop, rather than as a separate pipeline gate the developer checks after the fact.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0010846502200969061,
+      "pagerank": 0.0010533019478397702,
       "title": "Static Analysis Surfaced in Code Review"
     },
     {
@@ -1166,7 +1206,7 @@
       "description": "A migration technique for replacing a legacy system incrementally by putting it behind a frozen API and building new functionality alongside it until the legacy system can be retired, rather than attempting a big-bang rewrite.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0015029713560554504,
+      "pagerank": 0.0014614022503173097,
       "title": "Strangler Fig Pattern"
     },
     {
@@ -1174,7 +1214,7 @@
       "description": "Design a pipeline's test stages by asking where each risk gets caught across the whole pipeline, not by forcing every stage to fit a fixed layer-by-layer formula \u2014 any single stage can have gaps as long as no gap lines up across every stage.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.007482714843961784,
+      "pagerank": 0.007479272506980661,
       "title": "Swiss Cheese Testing Model"
     },
     {
@@ -1182,7 +1222,7 @@
       "description": "Deploying each release into its own timestamped directory and atomically repointing a \"current\" symlink at it, so activating a new release \u2014 or rolling back to the previous one \u2014 is a single fast filesystem operation.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Symlink-Based Release Deployment"
     },
     {
@@ -1190,7 +1230,7 @@
       "description": "A strategic model for structuring an automated test suite as a large base of fast unit tests, a moderate middle layer of component/acceptance tests, and a small apex of end-to-end and manual tests.",
       "inbound_link_count": 10,
       "outbound_link_count": 11,
-      "pagerank": 0.010945003556889103,
+      "pagerank": 0.010872839088369099,
       "title": "Test Automation Pyramid"
     },
     {
@@ -1198,7 +1238,7 @@
       "description": "Reference, master, and transactional test data need different sourcing strategies \u2014 version-controlled scripts, programmatic builders, and dynamic generation, respectively \u2014 rather than one approach applied uniformly.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Test Data Taxonomy"
     },
     {
@@ -1206,7 +1246,7 @@
       "description": "Writing a failing automated test before the code that satisfies it, in short red-green-refactor cycles, which produces measurably better defect density than writing tests after the code.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.002196312850826996,
+      "pagerank": 0.0021340550207975717,
       "title": "Test-Driven Development (TDD)"
     },
     {
@@ -1214,7 +1254,7 @@
       "description": "Combining multiple low-fidelity test doubles in integration tests multiplies the probability of missing real defects as dependency count grows.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0008928571428571429,
+      "pagerank": 0.0008670520231213874,
       "title": "Test Fidelity Compounding"
     },
     {
@@ -1222,7 +1262,7 @@
       "description": "Running only tests downstream of a change in the dependency graph instead of the full suite, trading complete coverage per run for faster feedback and lower resource use.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.0014888923483926727,
+      "pagerank": 0.001446312066075778,
       "title": "Test Impact Analysis"
     },
     {
@@ -1230,7 +1270,7 @@
       "description": "Automated tests should contain only the information needed to exercise and verify one behavior, with no control flow \u2014 because there are no tests for tests and reviewers must catch bugs manually.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0027142437032806805,
+      "pagerank": 0.002647170218579899,
       "title": "Tests Obvious Upon Inspection"
     },
     {
@@ -1238,7 +1278,7 @@
       "description": "Test scope measures how much code a test validates \u2014 from a single method to full-system behavior \u2014 independently of the resources the test consumes.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0034758070402157353,
+      "pagerank": 0.0034198974033180026,
       "title": "Test Scope Dimensions"
     },
     {
@@ -1246,15 +1286,15 @@
       "description": "Test size classifies how many resources a test consumes and what runtime operations it may perform \u2014 enforced by testing infrastructure so fast, deterministic suites stay fast.",
       "inbound_link_count": 7,
       "outbound_link_count": 6,
-      "pagerank": 0.006292594581501176,
+      "pagerank": 0.006158813545610738,
       "title": "Test Size Constraints"
     },
     {
       "concept_id": "three-ways-of-devops",
       "description": "The foundational DevOps framing that pipeline practices exist to serve fast flow (First Way), fast feedback (Second Way), and continual organizational learning (Third Way) \u2014 a lens for judging whether a specific pipeline change actually helps.",
-      "inbound_link_count": 0,
-      "outbound_link_count": 8,
-      "pagerank": 0.0008928571428571429,
+      "inbound_link_count": 1,
+      "outbound_link_count": 10,
+      "pagerank": 0.0012134394179460631,
       "title": "The Three Ways of DevOps"
     },
     {
@@ -1262,7 +1302,7 @@
       "description": "API and message consumers should ignore unknown or unexpected fields rather than failing on them, so a producer can add new fields without that change becoming a breaking one for existing consumers.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.005272770568049984,
+      "pagerank": 0.00422270593753373,
       "title": "Tolerant Reader Pattern"
     },
     {
@@ -1270,7 +1310,7 @@
       "description": "Any drift between the environment a model was trained in and the environment it's served from \u2014 platform, feature-generation code, or plumbing \u2014 that causes correct offline behavior to fail or crash once the model is actually deployed.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0014913029915810455,
+      "pagerank": 0.0014312985114090645,
       "title": "Training-Serving Skew"
     },
     {
@@ -1278,7 +1318,7 @@
       "description": "Keeping the version-control branch topology flat \u2014 developers integrate to a single mainline via short-lived branches or feature toggles rather than long-lived feature branches \u2014 because long-lived branches defer integration and accumulate merge debt.",
       "inbound_link_count": 14,
       "outbound_link_count": 7,
-      "pagerank": 0.016942341556469166,
+      "pagerank": 0.016536706267167016,
       "title": "Trunk-Based Development"
     },
     {
@@ -1286,15 +1326,15 @@
       "description": "Testing, approving, and deploying a specific named combination of component versions as a single atomic unit, for component sets too tightly coupled to release and version independently.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001636094413214034,
+      "pagerank": 0.001577104989448724,
       "title": "Tuple-Testing for Tightly Coupled Releases"
     },
     {
       "concept_id": "value-stream-mapping",
       "description": "Tracing the full sequence of activities a change passes through from conception to production-delivered-value, used to locate where delivery time is actually being lost.",
-      "inbound_link_count": 3,
-      "outbound_link_count": 3,
-      "pagerank": 0.006342327803427144,
+      "inbound_link_count": 5,
+      "outbound_link_count": 5,
+      "pagerank": 0.006885413450418996,
       "title": "Value Stream Mapping"
     },
     {
@@ -1302,7 +1342,7 @@
       "description": "A build is verifiable if its binary provenance can be trusted \u2014 achieved through a trusted build service, an independent rebuild, or a quorum of independent rebuilders, each with different trust trade-offs.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.004362067897567967,
+      "pagerank": 0.0042440124013142155,
       "title": "Verifiable Builds"
     },
     {
@@ -1310,7 +1350,7 @@
       "description": "A deployment environment should require cryptographic proof that each pipeline step actually ran on a given artifact, rather than only checking who is requesting the deployment \u2014 because a trusted person can still make a mistake or be compromised.",
       "inbound_link_count": 2,
       "outbound_link_count": 7,
-      "pagerank": 0.004487365911709067,
+      "pagerank": 0.004395802125830262,
       "title": "Verify Artifacts, Not Just People"
     },
     {
@@ -1318,7 +1358,7 @@
       "description": "Not just application source: test suites, build and deployment scripts, infrastructure-as-code definitions, and configuration templates must all be in version control for a build to be reproducible from scratch.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.0043633220008455235,
+      "pagerank": 0.004288787433439875,
       "title": "Version-Control Everything the Pipeline Depends On"
     },
     {
@@ -1326,7 +1366,7 @@
       "description": "A distributed system temporarily running incompatible code, data, or configuration versions at once \u2014 an expected side effect of canarying and phased rollouts that tests and design must tolerate.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.003496023819212917,
+      "pagerank": 0.0034481317242982383,
       "title": "Version Skew During Rollout"
     },
     {
@@ -1334,7 +1374,7 @@
       "description": "Fitting a small number of real load-test measurements to a simple contention-and-coherency scalability model to project throughput at loads beyond what the test environment or software licensing can physically generate, instead of building out full-scale capacity infrastructure.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.002144405206173358,
+      "pagerank": 0.0020835539456791562,
       "title": "Virtual Load Testing via Scalability Extrapolation"
     },
     {
@@ -1342,7 +1382,7 @@
       "description": "Stitching fine-grained repositories into a consistent dependency graph and trunk-like head via build-system and VCS linkage without one physical repo.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0027734132400687285,
+      "pagerank": 0.002686637631598734,
       "title": "Virtual Monorepo"
     }
   ],
@@ -1890,6 +1930,24 @@
     {
       "source_concept_id": "backward-compatible-schema-migration",
       "source_path": "backward-compatible-schema-migration.md",
+      "target": "blue-green-deployment.md",
+      "target_concept_id": "blue-green-deployment",
+      "target_path": "blue-green-deployment.md",
+      "text": "blue-greendeployment",
+      "title": null
+    },
+    {
+      "source_concept_id": "backward-compatible-schema-migration",
+      "source_path": "backward-compatible-schema-migration.md",
+      "target": "canary-release.md",
+      "target_concept_id": "canary-release",
+      "target_path": "canary-release.md",
+      "text": "canary release",
+      "title": null
+    },
+    {
+      "source_concept_id": "backward-compatible-schema-migration",
+      "source_path": "backward-compatible-schema-migration.md",
       "target": "rollback-and-roll-forward.md",
       "target_concept_id": "rollback-and-roll-forward",
       "target_path": "rollback-and-roll-forward.md",
@@ -1903,6 +1961,15 @@
       "target_concept_id": "rollback-and-roll-forward",
       "target_path": "rollback-and-roll-forward.md",
       "text": "rollback",
+      "title": null
+    },
+    {
+      "source_concept_id": "backward-compatible-schema-migration",
+      "source_path": "backward-compatible-schema-migration.md",
+      "target": "rolling-deployment.md",
+      "target_concept_id": "rolling-deployment",
+      "target_path": "rolling-deployment.md",
+      "text": "rolling deployment",
       "title": null
     },
     {
@@ -1957,6 +2024,15 @@
       "target_concept_id": "backward-compatible-schema-migration",
       "target_path": "backward-compatible-schema-migration.md",
       "text": "backward-compatible schema migration",
+      "title": null
+    },
+    {
+      "source_concept_id": "blue-green-deployment",
+      "source_path": "blue-green-deployment.md",
+      "target": "backward-compatible-schema-migration.md",
+      "target_concept_id": "backward-compatible-schema-migration",
+      "target_path": "backward-compatible-schema-migration.md",
+      "text": "expand-contract pattern",
       "title": null
     },
     {
@@ -3355,12 +3431,57 @@
       "title": null
     },
     {
+      "source_concept_id": "deploy-time-application-test-gate",
+      "source_path": "deploy-time-application-test-gate.md",
+      "target": "backward-compatible-schema-migration.md",
+      "target_concept_id": "backward-compatible-schema-migration",
+      "target_path": "backward-compatible-schema-migration.md",
+      "text": "backward-compatible schema migration",
+      "title": null
+    },
+    {
+      "source_concept_id": "deploy-time-application-test-gate",
+      "source_path": "deploy-time-application-test-gate.md",
+      "target": "deployment-pipeline.md",
+      "target_concept_id": "deployment-pipeline",
+      "target_path": "deployment-pipeline.md",
+      "text": "deployment pipeline",
+      "title": null
+    },
+    {
+      "source_concept_id": "deploy-time-application-test-gate",
+      "source_path": "deploy-time-application-test-gate.md",
+      "target": "rolling-deployment.md",
+      "target_concept_id": "rolling-deployment",
+      "target_path": "rolling-deployment.md",
+      "text": "rolling deployment",
+      "title": null
+    },
+    {
+      "source_concept_id": "deploy-time-application-test-gate",
+      "source_path": "deploy-time-application-test-gate.md",
+      "target": "smoke-test.md",
+      "target_concept_id": "smoke-test",
+      "target_path": "smoke-test.md",
+      "text": "smoke test",
+      "title": null
+    },
+    {
       "source_concept_id": "deploy-vs-release",
       "source_path": "deploy-vs-release.md",
       "target": "continuous-deployment.md",
       "target_concept_id": "continuous-deployment",
       "target_path": "continuous-deployment.md",
       "text": "continuous delivery vs. continuous deployment",
+      "title": null
+    },
+    {
+      "source_concept_id": "deploy-vs-release",
+      "source_path": "deploy-vs-release.md",
+      "target": "environment-based-vs-application-based-release.md",
+      "target_concept_id": "environment-based-vs-application-based-release",
+      "target_path": "environment-based-vs-application-based-release.md",
+      "text": "environment-based vs.application-based release patterns",
       "title": null
     },
     {
@@ -3577,6 +3698,15 @@
       "target_concept_id": "build-once-deploy-everywhere",
       "target_path": "build-once-deploy-everywhere.md",
       "text": "build once, deploy everywhere",
+      "title": null
+    },
+    {
+      "source_concept_id": "deployment-script-design",
+      "source_path": "deployment-script-design.md",
+      "target": "compliance-through-pipeline-automation.md",
+      "target_concept_id": "compliance-through-pipeline-automation",
+      "target_path": "compliance-through-pipeline-automation.md",
+      "text": "compliance through pipeline automation",
       "title": null
     },
     {
@@ -3850,6 +3980,96 @@
       "title": null
     },
     {
+      "source_concept_id": "environment-based-vs-application-based-release",
+      "source_path": "environment-based-vs-application-based-release.md",
+      "target": "ab-testing-via-release-routing.md",
+      "target_concept_id": "ab-testing-via-release-routing",
+      "target_path": "ab-testing-via-release-routing.md",
+      "text": "A/B testing via release routing",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-based-vs-application-based-release",
+      "source_path": "environment-based-vs-application-based-release.md",
+      "target": "backward-compatible-schema-migration.md",
+      "target_concept_id": "backward-compatible-schema-migration",
+      "target_path": "backward-compatible-schema-migration.md",
+      "text": "backward-compatible",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-based-vs-application-based-release",
+      "source_path": "environment-based-vs-application-based-release.md",
+      "target": "blue-green-deployment.md",
+      "target_concept_id": "blue-green-deployment",
+      "target_path": "blue-green-deployment.md",
+      "text": "Blue-green deployment",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-based-vs-application-based-release",
+      "source_path": "environment-based-vs-application-based-release.md",
+      "target": "blue-green-deployment.md",
+      "target_concept_id": "blue-green-deployment",
+      "target_path": "blue-green-deployment.md",
+      "text": "blue-greendeployment",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-based-vs-application-based-release",
+      "source_path": "environment-based-vs-application-based-release.md",
+      "target": "canary-release.md",
+      "target_concept_id": "canary-release",
+      "target_path": "canary-release.md",
+      "text": "Canary release",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-based-vs-application-based-release",
+      "source_path": "environment-based-vs-application-based-release.md",
+      "target": "cluster-immune-system.md",
+      "target_concept_id": "cluster-immune-system",
+      "target_path": "cluster-immune-system.md",
+      "text": "Cluster immune system",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-based-vs-application-based-release",
+      "source_path": "environment-based-vs-application-based-release.md",
+      "target": "dark-launching.md",
+      "target_concept_id": "dark-launching",
+      "target_path": "dark-launching.md",
+      "text": "Dark launching",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-based-vs-application-based-release",
+      "source_path": "environment-based-vs-application-based-release.md",
+      "target": "deploy-vs-release.md",
+      "target_concept_id": "deploy-vs-release",
+      "target_path": "deploy-vs-release.md",
+      "text": "deploy and release are decoupled",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-based-vs-application-based-release",
+      "source_path": "environment-based-vs-application-based-release.md",
+      "target": "feature-toggle.md",
+      "target_concept_id": "feature-toggle",
+      "target_path": "feature-toggle.md",
+      "text": "Feature toggle",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-based-vs-application-based-release",
+      "source_path": "environment-based-vs-application-based-release.md",
+      "target": "feature-toggle.md",
+      "target_concept_id": "feature-toggle",
+      "target_path": "feature-toggle.md",
+      "text": "feature toggles",
+      "title": null
+    },
+    {
       "source_concept_id": "environment-drift",
       "source_path": "environment-drift.md",
       "target": "deployment-pipeline.md",
@@ -4000,6 +4220,15 @@
       "target_concept_id": "dora-four-key-metrics",
       "target_path": "dora-four-key-metrics.md",
       "text": "DORA four key metrics",
+      "title": null
+    },
+    {
+      "source_concept_id": "factors-that-dont-predict-delivery-performance",
+      "source_path": "factors-that-dont-predict-delivery-performance.md",
+      "target": "mandatory-code-review.md",
+      "target_concept_id": "mandatory-code-review",
+      "target_path": "mandatory-code-review.md",
+      "text": "mandatory code review",
       "title": null
     },
     {
@@ -5155,6 +5384,51 @@
       "title": null
     },
     {
+      "source_concept_id": "percent-complete-and-accurate",
+      "source_path": "percent-complete-and-accurate.md",
+      "target": "bring-the-pain-forward.md",
+      "target_concept_id": "bring-the-pain-forward",
+      "target_path": "bring-the-pain-forward.md",
+      "text": "building quality in",
+      "title": null
+    },
+    {
+      "source_concept_id": "percent-complete-and-accurate",
+      "source_path": "percent-complete-and-accurate.md",
+      "target": "cycle-time.md",
+      "target_concept_id": "cycle-time",
+      "target_path": "cycle-time.md",
+      "text": "cycle time",
+      "title": null
+    },
+    {
+      "source_concept_id": "percent-complete-and-accurate",
+      "source_path": "percent-complete-and-accurate.md",
+      "target": "cycle-time.md",
+      "target_concept_id": "cycle-time",
+      "target_path": "cycle-time.md",
+      "text": "cycle time",
+      "title": null
+    },
+    {
+      "source_concept_id": "percent-complete-and-accurate",
+      "source_path": "percent-complete-and-accurate.md",
+      "target": "three-ways-of-devops.md",
+      "target_concept_id": "three-ways-of-devops",
+      "target_path": "three-ways-of-devops.md",
+      "text": "Three Ways ofDevOps",
+      "title": null
+    },
+    {
+      "source_concept_id": "percent-complete-and-accurate",
+      "source_path": "percent-complete-and-accurate.md",
+      "target": "value-stream-mapping.md",
+      "target_concept_id": "value-stream-mapping",
+      "target_path": "value-stream-mapping.md",
+      "text": "value stream mapping",
+      "title": null
+    },
+    {
       "source_concept_id": "performance-regression-gate",
       "source_path": "performance-regression-gate.md",
       "target": "automated-acceptance-testing.md",
@@ -6127,6 +6401,42 @@
       "title": null
     },
     {
+      "source_concept_id": "rolling-deployment",
+      "source_path": "rolling-deployment.md",
+      "target": "deploy-time-application-test-gate.md",
+      "target_concept_id": "deploy-time-application-test-gate",
+      "target_path": "deploy-time-application-test-gate.md",
+      "text": "deploy-time application testgate",
+      "title": null
+    },
+    {
+      "source_concept_id": "scaling-productivity-paradox",
+      "source_path": "scaling-productivity-paradox.md",
+      "target": "cycle-time.md",
+      "target_concept_id": "cycle-time",
+      "target_path": "cycle-time.md",
+      "text": "cycle time",
+      "title": null
+    },
+    {
+      "source_concept_id": "scaling-productivity-paradox",
+      "source_path": "scaling-productivity-paradox.md",
+      "target": "deployment-pipeline.md",
+      "target_concept_id": "deployment-pipeline",
+      "target_path": "deployment-pipeline.md",
+      "text": "Deployment Pipelines",
+      "title": null
+    },
+    {
+      "source_concept_id": "scaling-productivity-paradox",
+      "source_path": "scaling-productivity-paradox.md",
+      "target": "independent-deployability.md",
+      "target_concept_id": "independent-deployability",
+      "target_path": "independent-deployability.md",
+      "text": "Independent Deployability",
+      "title": null
+    },
+    {
       "source_concept_id": "seam",
       "source_path": "seam.md",
       "target": "characterization-testing.md",
@@ -6349,6 +6659,33 @@
       "target_concept_id": "tolerant-reader-pattern",
       "target_path": "tolerant-reader-pattern.md",
       "text": "tolerant reader pattern",
+      "title": null
+    },
+    {
+      "source_concept_id": "server-image-pipeline",
+      "source_path": "server-image-pipeline.md",
+      "target": "container-image-as-pipeline-artifact.md",
+      "target_concept_id": "container-image-as-pipeline-artifact",
+      "target_path": "container-image-as-pipeline-artifact.md",
+      "text": "container image",
+      "title": null
+    },
+    {
+      "source_concept_id": "server-image-pipeline",
+      "source_path": "server-image-pipeline.md",
+      "target": "environment-drift.md",
+      "target_concept_id": "environment-drift",
+      "target_path": "environment-drift.md",
+      "text": "environment drift",
+      "title": null
+    },
+    {
+      "source_concept_id": "server-image-pipeline",
+      "source_path": "server-image-pipeline.md",
+      "target": "immutable-infrastructure.md",
+      "target_concept_id": "immutable-infrastructure",
+      "target_path": "immutable-infrastructure.md",
+      "text": "immutable infrastructure",
       "title": null
     },
     {
@@ -7203,6 +7540,15 @@
       "target": "dora-four-key-metrics.md",
       "target_concept_id": "dora-four-key-metrics",
       "target_path": "dora-four-key-metrics.md",
+      "text": "Accelerate",
+      "title": null
+    },
+    {
+      "source_concept_id": "three-ways-of-devops",
+      "source_path": "three-ways-of-devops.md",
+      "target": "dora-four-key-metrics.md",
+      "target_concept_id": "dora-four-key-metrics",
+      "target_path": "dora-four-key-metrics.md",
       "text": "the DORA four key metrics",
       "title": null
     },
@@ -7222,6 +7568,15 @@
       "target_concept_id": "independent-deployability",
       "target_path": "independent-deployability.md",
       "text": "independent deployability",
+      "title": null
+    },
+    {
+      "source_concept_id": "three-ways-of-devops",
+      "source_path": "three-ways-of-devops.md",
+      "target": "value-stream-mapping.md",
+      "target_concept_id": "value-stream-mapping",
+      "target_path": "value-stream-mapping.md",
+      "text": "Value stream mapping",
       "title": null
     },
     {
@@ -7365,7 +7720,25 @@
       "target": "cycle-time.md",
       "target_concept_id": "cycle-time",
       "target_path": "cycle-time.md",
+      "text": "cycle time",
+      "title": null
+    },
+    {
+      "source_concept_id": "value-stream-mapping",
+      "source_path": "value-stream-mapping.md",
+      "target": "cycle-time.md",
+      "target_concept_id": "cycle-time",
+      "target_path": "cycle-time.md",
       "text": "process time versus queuetime",
+      "title": null
+    },
+    {
+      "source_concept_id": "value-stream-mapping",
+      "source_path": "value-stream-mapping.md",
+      "target": "percent-complete-and-accurate.md",
+      "target_concept_id": "percent-complete-and-accurate",
+      "target_path": "percent-complete-and-accurate.md",
+      "text": "Percent complete and accurate",
       "title": null
     },
     {

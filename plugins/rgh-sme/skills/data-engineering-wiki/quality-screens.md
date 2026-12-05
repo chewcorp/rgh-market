@@ -53,3 +53,12 @@ ascending order of preference:
    and mark the bad record instead of blocking everything else — except that
    tagging keeps the record in the main flow rather than rerouting it to a
    separate queue.
+
+The cleansing layer's broader goal is not only to fix dirty data but to
+preserve an accurate picture of what production systems actually captured —
+over-aggressive "fixes" that force values into valid-looking formats can hide
+systemic source problems the [error event schema](error-event-schema.md) is
+meant to measure over time. Attach quality-confidence context to loaded rows
+via the [audit dimension](audit-dimension.md) so downstream consumers can
+distinguish clean loads from tagged exceptions without consulting separate job
+logs.

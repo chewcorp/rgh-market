@@ -5,6 +5,8 @@ description: Storing freeform comment text outside the fact table, in a dedicate
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
     resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2"
+  - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 14"
   - title: "Agile Data Warehouse Design"
     resource: "Agile Data Warehouse Design (Lawrence Corr with Jim Stagnitto), ch. 9"
 ---

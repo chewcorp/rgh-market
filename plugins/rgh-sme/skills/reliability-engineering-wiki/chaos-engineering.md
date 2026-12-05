@@ -37,6 +37,30 @@ individual instances is complementary to — but distinct from —
 scheduled failures (e.g. a simulated full data-center loss) and test the
 human response process as much as the system itself.
 
+## Designed failure modes
+
+Michael Nygard (*Release It!*) frames resilience as deciding in advance
+which features are indispensable and building **designed failure modes**
+— analogous to automotive crumple zones — so cracks stay away from those
+features. If you do not specify how the system should fail, you inherit
+whatever unpredictable (and usually dangerous) failure modes emerge under
+real load. Chaos experiments and [game days](game-day-exercises.md) are
+how teams verify those designed modes actually behave as intended when
+faults are injected, not just on paper.
+
+## Empirical payoff: the 2014 Amazon EC2 reboot
+
+When Amazon announced an emergency Xen security patch requiring reboot of
+roughly 10% of the EC2 fleet in 2014, Netflix's Cassandra team initially
+expected pain — 218 of 2,700+ production nodes rebooted, 22 failed to come
+back cleanly — yet Netflix reported **zero user-visible downtime** that
+weekend. The difference was prior rehearsal: years of Chaos Monkey
+exercises on the persistence layer meant automatic recovery paths had
+already been exercised in production, not discovered under an unplanned
+emergency. The team was not even actively monitoring incidents that
+weekend. That outcome is the operational definition of resilience being
+[tested rather than assumed](resilience-vs-stability.md).
+
 ## Scaling Blast Radius: the Netflix Simian Army
 
 Chaos Monkey's single-instance failure injection is one point on a spectrum

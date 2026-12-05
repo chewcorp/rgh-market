@@ -49,3 +49,25 @@ A useful test for any proposed pipeline change: which Way does it actually
 serve? A change that doesn't measurably improve flow, feedback speed, or the
 organization's ability to learn from what happened is probably solving the
 wrong problem.
+
+## Research linkage
+
+The 2014–2019 State of DevOps research (published in
+[Accelerate](dora-four-key-metrics.md) and the annual State of DevOps
+reports) found superior outcomes when teams combine First-Way practices
+(continuous integration, test, deployment, small batches), Second-Way
+practices (fast feedback and monitoring), and Third-Way practices
+(generative culture). Elite performers in that research were roughly twice as
+likely to meet or exceed organizational performance goals, with lower
+burnout and less deployment pain — the Three Ways are not just philosophy but
+correlate with measurable delivery and organizational outcomes.
+
+## Deployment lead time as the central measure
+
+The DevOps Handbook frames **deployment lead time** — from any engineer
+checking a change into version control to that change running successfully
+in production — as the value-stream segment this bundle's pipeline practices
+most directly optimize. [Value stream mapping](value-stream-mapping.md) on
+that segment reveals whether slowness is queue time (waiting for
+environments, approvals, shared test systems) or process time (slow builds,
+manual deploy steps), and which Way a proposed fix serves.

@@ -6,7 +6,7 @@
       "description": "Prefer active-voice verbs that name the actor and concrete nouns over abstractions, using the passive voice deliberately for one of a few specific reasons rather than by default.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.014634255289451973,
+      "pagerank": 0.013794332445812333,
       "title": "Active Voice and Concrete Language"
     },
     {
@@ -14,7 +14,7 @@
       "description": "An oral presentation is not a written document read aloud with slides attached \u2014 it needs its own storyboarded adaptation of the same pyramid logic to the audience's limited ability to read, listen, and interpret visuals all at once.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0023311420145285563,
+      "pagerank": 0.00211652088381834,
       "title": "Adapting Pyramid Structure for Oral Presentations"
     },
     {
@@ -22,7 +22,7 @@
       "description": "A well-told incident narrative \u2014 the kind used to transfer expertise, document a postmortem, or illustrate a lesson \u2014 has identifiable parts and quality criteria distinct from a scientific paper's structure, and a story missing them reads as a flat, forgettable chronology.",
       "inbound_link_count": 1,
       "outbound_link_count": 0,
-      "pagerank": 0.003937553705134909,
+      "pagerank": 0.004000729256167053,
       "title": "Anatomy of a Case Story"
     },
     {
@@ -30,7 +30,7 @@
       "description": "A caption, comment, or label that only rearranges words already present in the thing it labels has added an extra thing to read without adding any actual information \u2014 a reliable test catches this before it ships.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.003975622353616924,
+      "pagerank": 0.003728394272700231,
       "title": "Annotations Must Add Information, Not Repeat the Name"
     },
     {
@@ -38,7 +38,7 @@
       "description": "Reference documentation in code splits into comments on the public surface, written for callers who may know nothing about the implementation, and comments on the implementation itself, written for maintainers who need the reasoning behind non-obvious choices.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.006480677192104496,
+      "pagerank": 0.006024044816631276,
       "title": "API Comments Versus Implementation Comments"
     },
     {
@@ -46,7 +46,7 @@
       "description": "When reconstructing what happened from the people involved, \"why\" questions tend to produce a justification instead of a description \u2014 \"how,\" \"what,\" and \"when\" get a participant recalling events rather than defending a decision, and yield material that's actually usable.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Asking \"How,\" Not \"Why,\" for Non-Defensive Recall"
     },
     {
@@ -54,7 +54,7 @@
       "description": "A condensed slide-bullet format can quietly discard the magnitude comparisons, caveats, and reasoning chain a complex or high-stakes technical finding depends on, so the format itself becomes a source of miscommunication independent of the underlying analysis.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.006021387047707346,
+      "pagerank": 0.0055782304160071575,
       "title": "Bullet-Point Compression Hides Technical Nuance"
     },
     {
@@ -62,7 +62,7 @@
       "description": "A catalog of named, reusable techniques (patterns, refactorings, runbook moves) reads fastest when every entry follows the same fixed shape \u2014 name, a before/after sketch, motivation, and mechanics \u2014 so a reader can jump straight to whichever part they currently need.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Catalog Entry Structure for Reusable Techniques"
     },
     {
@@ -70,7 +70,7 @@
       "description": "Readers judge a sentence clear when its grammatical subject names the real character responsible and its verb names the real action, rather than burying both inside abstract nouns.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.05375078498228915,
+      "pagerank": 0.04993885164968901,
       "title": "Characters as Subjects, Actions as Verbs"
     },
     {
@@ -78,15 +78,15 @@
       "description": "A caption or comment pitched at the same level of detail as the thing beside it just repeats it \u2014 real value comes from either dropping down to add precision the original leaves out, or rising above it to state the point the detail exists to serve.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.006277918637725231,
+      "pagerank": 0.006023933611923734,
       "title": "Explanatory Text Should Sit at a Different Altitude Than What It Explains"
     },
     {
       "concept_id": "choosing-documentation-types",
       "description": "Different reader needs call for structurally different kinds of documentation \u2014 conceptual, procedural, and reference material each answer a different question and shouldn't be blended into one page.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 11,
       "outbound_link_count": 6,
-      "pagerank": 0.03014362889114438,
+      "pagerank": 0.02840514591249184,
       "title": "Choosing Documentation Types"
     },
     {
@@ -94,7 +94,7 @@
       "description": "Feedback closes the gap between what a writer assumed and what readers actually experience, but only if it's easy to give, properly triaged, and checked afterward against whether it actually reduced the friction it targeted.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.00411755760937226,
+      "pagerank": 0.004057212915169392,
       "title": "Closing the Documentation Feedback Loop"
     },
     {
@@ -102,7 +102,7 @@
       "description": "A structural signature alone can't convey behavior, meaning, or constraints, so a reader who has to read the underlying implementation to use something correctly has been handed an incomplete abstraction, not a self-explanatory one.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.007412800457587692,
+      "pagerank": 0.00673009736241739,
       "title": "Comments Complete the Interface"
     },
     {
@@ -110,7 +110,7 @@
       "description": "Choose a visual over prose when it reveals a pattern, comparison, or relationship more efficiently than words would, pick the graphic form suited to that specific task, and treat the resulting figure as part of the argument that needs its own introduction and explanation.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.009728144007058641,
+      "pagerank": 0.009270955062773253,
       "title": "Communicating Evidence Visually"
     },
     {
@@ -118,7 +118,7 @@
       "description": "An instruction that states only the literal steps forces its reader to guess at everything it left unstated \u2014 stating the purpose behind a request, not only the request itself, is what lets a reader fill gaps correctly and adapt when the literal instruction stops fitting.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0018631954621138695,
+      "pagerank": 0.0016647152339211626,
       "title": "Communicating Intent, Not Just Instructions"
     },
     {
@@ -126,7 +126,7 @@
       "description": "Documentation quality has three competing dimensions \u2014 completeness, accuracy, and clarity \u2014 and a good document optimizes whichever dimension matches its single purpose rather than maximizing all three.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.005577858085164292,
+      "pagerank": 0.0051922876913690925,
       "title": "The Completeness-Accuracy-Clarity Tradeoff"
     },
     {
@@ -134,15 +134,15 @@
       "description": "A time-pressured status update stays both complete and brief when it's organized into three fixed parts \u2014 what's currently true, what's being done about it, and what's still required \u2014 instead of a free-form narration of everything the speaker knows.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Conditions-Actions-Needs Status Briefing"
     },
     {
       "concept_id": "consistent-visual-encoding-across-a-document",
       "description": "Varying chart types, colors, or icons purely to avoid monotony forces a reader to relearn an interpretive strategy on every instance, so the same kind of data should get the same visual treatment everywhere it appears in a document or document set.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.005278532298655211,
+      "pagerank": 0.005359905456959229,
       "title": "Consistent Visual Encoding Across a Document"
     },
     {
@@ -150,15 +150,15 @@
       "description": "A short checklist for evaluating any piece of content \u2014 useful, usable, findable, focused, targeted, distinctive, and connected \u2014 that treats content design as an application of UX principles to the words themselves, not just to the interface around them.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Content Design Principles"
     },
     {
       "concept_id": "conversational-vocabulary-as-a-documentation-diagnostic",
       "description": "When the words people naturally use while talking through a system don't match the vocabulary its documentation or code actually uses, that mismatch is a reliable signal that the written artifact has drifted from the team's real mental model.",
-      "inbound_link_count": 2,
-      "outbound_link_count": 1,
-      "pagerank": 0.004031509861617718,
+      "inbound_link_count": 3,
+      "outbound_link_count": 2,
+      "pagerank": 0.005139097285223208,
       "title": "Conversational Vocabulary as a Documentation Diagnostic"
     },
     {
@@ -166,7 +166,7 @@
       "description": "Grammatical correctness and communicative clarity are separate axes, and effort spent policing minor or invented usage rules is effort not spent on the sentence-level revision that actually helps readers.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.003994035905524391,
+      "pagerank": 0.0036498315548503693,
       "title": "Correctness Versus Clarity"
     },
     {
@@ -174,15 +174,15 @@
       "description": "When authoritative material already exists but is scattered or hard to approach, write a short guide that points into it \u2014 a sightseeing map or guided tour \u2014 rather than duplicating it into a new, separately maintained document.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.007967548682587948,
+      "pagerank": 0.007352372115020817,
       "title": "Curating Guides Over Duplicating Content"
     },
     {
       "concept_id": "curse-of-knowledge-and-audience-research",
       "description": "Writers who know a system overestimate how much of it readers can infer, which is why documentation needs deliberate audience research rather than an author's own sense of what's obvious.",
-      "inbound_link_count": 9,
+      "inbound_link_count": 11,
       "outbound_link_count": 4,
-      "pagerank": 0.009419602725343878,
+      "pagerank": 0.008922061295893496,
       "title": "The Curse of Knowledge and Audience Research"
     },
     {
@@ -190,15 +190,15 @@
       "description": "End users and maintainers need different material \u2014 keep customer-facing reference free of implementation and design reasoning that only providers should see.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.004248559656106087,
+      "pagerank": 0.003914150461178125,
       "title": "Customer Versus Provider Documentation"
     },
     {
       "concept_id": "cutting-clutter",
       "description": "Clutter \u2014 inflated diction, redundant modifiers, throat-clearing phrases, and euphemism \u2014 is the main enemy of clear prose and should be stripped word by word until every remaining word earns its place.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 11,
       "outbound_link_count": 6,
-      "pagerank": 0.03724826348041575,
+      "pagerank": 0.03621355358850739,
       "title": "Cutting Clutter"
     },
     {
@@ -206,7 +206,7 @@
       "description": "Decorative visual elements that don't encode information \u2014 logos, background images, gradients, ornamental borders \u2014 cost a viewer processing effort they'd rather spend on the actual content, so blank space is a better default than filler.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0069548090108537165,
+      "pagerank": 0.006629475883034277,
       "title": "Decoration Competes with Data for Attention"
     },
     {
@@ -214,7 +214,7 @@
       "description": "Ideas grouped together under one point in a document must be related either deductively (a chain of reasoning ending in \"therefore\") or inductively (a set of similar things supporting one inference), never a mixture of both within the same group.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.0415276684503079,
+      "pagerank": 0.04066856432393328,
       "title": "Deductive and Inductive Grouping"
     },
     {
@@ -222,7 +222,7 @@
       "description": "A step-by-step procedure for finding actions that have been buried inside abstract nouns (nominalizations) and rebuilding the sentence around the character and verb they actually describe.",
       "inbound_link_count": 5,
       "outbound_link_count": 1,
-      "pagerank": 0.05313648789914942,
+      "pagerank": 0.049430966165862913,
       "title": "Diagnosing and Revising Nominalizations"
     },
     {
@@ -230,7 +230,7 @@
       "description": "A structural diagram shown live to mixed stakeholders often surfaces unclear or missing requirements that prose specs never provoked, simply by being concrete enough for a non-technical reader to ask \"but what happens when...\" \u2014 treat that derailment as the review working, not as scope creep.",
       "inbound_link_count": 1,
       "outbound_link_count": 0,
-      "pagerank": 0.008396249808821823,
+      "pagerank": 0.009738779711577068,
       "title": "Diagrams as Elicitation Tools in Stakeholder Review"
     },
     {
@@ -238,7 +238,7 @@
       "description": "When a short, honest, complete explanation of something keeps eluding you, the likeliest cause is that the thing being explained doesn't yet have a clean, single idea at its core \u2014 so write the explanation early and treat the struggle to write it as design feedback.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Difficulty Explaining Something Signals a Problem With the Thing Itself"
     },
     {
@@ -246,7 +246,7 @@
       "description": "State a work's constraints and caveats early and move on to the contribution, rather than ending on them \u2014 the reader's last impression should be the finding, not its limits.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.010383803650634092,
+      "pagerank": 0.0100332365620542,
       "title": "Disclosing Limitations Early, Not Last"
     },
     {
@@ -254,7 +254,7 @@
       "description": "When documenting a system that has evolved past its original design or specification, ground the documentation in what the system actually does, verified directly, rather than what it was supposed to do \u2014 the two quietly diverge, and only one of them is what a reader can rely on.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Document Observed Behavior, Not Intended Behavior"
     },
     {
@@ -262,7 +262,7 @@
       "description": "Treat documentation like code \u2014 version-controlled, owned, reviewed, and bug-tracked alongside the system it describes \u2014 so maintenance rides existing engineering workflow instead of a separate, decaying wiki.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0019076822978937868,
+      "pagerank": 0.0017577736230823026,
       "title": "Documentation as Code"
     },
     {
@@ -270,23 +270,23 @@
       "description": "Plan a documentation set as a reviewed outline of the reader's whole journey before drafting any individual page, so gaps and off-path detours are visible while they're still cheap to fix.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "A Documentation Plan Is an Outline of the User Journey"
     },
     {
       "concept_id": "documentation-research-artifacts",
       "description": "Four reusable artifacts \u2014 persona, user story, journey map, and friction log \u2014 condense audience research into a form later drafting and revision work can actually be checked against.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.00537481091080033,
+      "pagerank": 0.005638742716003283,
       "title": "Documentation Research Artifacts"
     },
     {
       "concept_id": "drafting-with-outline-first",
       "description": "Draft a document by first fixing its audience, purpose, and type, then building an outline as documentation pseudocode \u2014 cheap to restructure before any prose commits effort to a particular order.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.004339657525839561,
+      "pagerank": 0.004688038965065058,
       "title": "Drafting from an Outline"
     },
     {
@@ -294,7 +294,7 @@
       "description": "When a source insists they have no opinion on a number, ask about a deliberately extreme value first and progressively tighten it \u2014 the reflexive \"no, that's too much\" reaction usually reveals a real, usable threshold that a direct open-ended question never would have.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Eliciting a Hidden Threshold by Offering Absurd Bounds First"
     },
     {
@@ -302,47 +302,63 @@
       "description": "Sentence-level choices about what to make the subject of a verb can assign or conceal responsibility, which makes some stylistic choices an ethical matter and not just a clarity one.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004417289002306545,
+      "pagerank": 0.004099520355839371,
       "title": "Ethics of Clear Writing"
     },
     {
       "concept_id": "exhaustive-matrices-for-unambiguous-logic",
       "description": "When conditional or state-dependent behavior has enough interacting cases that nested prose can hide a gap, replace the prose with a table that forces every combination to be filled in explicitly.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.008396249808821823,
+      "pagerank": 0.010900575810976967,
       "title": "Exhaustive Matrices for Unambiguous Logic"
     },
     {
       "concept_id": "expert-versus-audience-vocabulary",
       "description": "A domain expert's own terminology and level of detail often diverge sharply from the audience's, so writing that borrows expert vocabulary wholesale can be precise and still fail the reader it's for.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.002571700200100377,
+      "pagerank": 0.0028397512579742077,
       "title": "Expert Versus Audience Vocabulary"
+    },
+    {
+      "concept_id": "explanatory-versus-exploratory-communication",
+      "description": "Distill exploratory research into explanatory communication by presenting the final takeaways rather than the entire process of discovery.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 2,
+      "pagerank": 0.0034128846764555007,
+      "title": "Explanatory versus Exploratory Communication"
     },
     {
       "concept_id": "flow-linking-stress-to-topic",
       "description": "Prose flows when the new information a sentence delivers at its end becomes the familiar topic the next sentence opens with, since chaining topic to topic produces a list rather than a story.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0015297815127357148,
+      "pagerank": 0.0013668188035174617,
       "title": "Flow by Linking Stress to Topic"
     },
     {
       "concept_id": "formatting-for-scanning",
       "description": "Most readers scan a page rather than read it fully \u2014 one estimate puts it at under a third of the words, in an F-shaped pattern \u2014 so headings, short paragraphs, lists, and callouts have to carry structure that dense prose won't survive being skimmed.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.006653208217746211,
+      "pagerank": 0.006698384780068066,
       "title": "Formatting for Scanning"
+    },
+    {
+      "concept_id": "from-topic-to-research-question",
+      "description": "Turn a broad interest into a researchable project by narrowing the subject, generating factual then conceptual questions, and settling on one focused question whose answer is not obvious, fits available evidence, and would solve a problem for someone.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 6,
+      "pagerank": 0.0011682211832483279,
+      "title": "From Topic to Research Question"
     },
     {
       "concept_id": "gestalt-principles-for-visual-grouping",
       "description": "Six perceptual tendencies \u2014 proximity, similarity, enclosure, closure, continuity, and connection \u2014 determine which elements a reader automatically perceives as belonging together, in a fixed order of strength that a document's layout can either exploit or fight against.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.008988994874277368,
+      "pagerank": 0.009034084317281683,
       "title": "Gestalt Principles for Visual Grouping"
     },
     {
@@ -350,15 +366,23 @@
       "description": "Visual devices \u2014 titles, headings, numbering, and indentation \u2014 should make a document's pyramid structure visible on the page, and headings in particular must represent real, parallel divisions of thought rather than just naming a subject.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.007855175573692006,
+      "pagerank": 0.007264731738367421,
       "title": "Headings and Page Design for Hierarchy"
+    },
+    {
+      "concept_id": "highlight-saturation-and-deemphasis",
+      "description": "Limit visual highlights to a small percentage of a document or chart,  using de-emphasis of background elements to create high-utility contrast.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0011682211832483279,
+      "title": "Highlight Saturation and De-Emphasis"
     },
     {
       "concept_id": "highlighting-what-matters-in-a-visual-display",
       "description": "What deserves attention permanently should be marked by a fixed position a reader learns to expect; what deserves attention only right now should be marked by a visual attribute that stands out from its neighbors \u2014 and either kind of highlighting fails once overused.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.001677965490237117,
+      "pagerank": 0.0014992172170302175,
       "title": "Highlighting What Matters in a Visual Display"
     },
     {
@@ -366,7 +390,7 @@
       "description": "An inductive grouping needs an order that reflects the kind of analysis that produced it \u2014 time order, structural order, or degree order \u2014 and a list that resists any of the three is probably an invalid or incomplete grouping.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.021691716147036657,
+      "pagerank": 0.020928095479725076,
       "title": "Imposing Logical Order on Groupings"
     },
     {
@@ -374,15 +398,23 @@
       "description": "Choose deliberately between summarizing, paraphrasing, and quoting a source based on whether the reader needs its overall point, its information, or its exact words \u2014 and use each to advance your own argument rather than to replace it.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Incorporating Sources: Summarize, Paraphrase, or Quote"
+    },
+    {
+      "concept_id": "informal-sketching-while-unpacking-complex-material",
+      "description": "When dense material resists linear reading, draw deliberately informal blobs-and-lines sketches while naming what you just saw and what comes next \u2014 the sketch supports live conversation and preserves mental state, not polished documentation.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0011682211832483279,
+      "title": "Informal Sketching While Unpacking Complex Material"
     },
     {
       "concept_id": "keeping-comparable-information-within-one-view",
       "description": "Information a reader needs to compare or relate has to be visible at the same time, because working memory can't reliably hold what has scrolled or paged out of view while the reader looks at something else.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0018631954621138695,
+      "pagerank": 0.0016647152339211626,
       "title": "Keeping Comparable Information Within One View"
     },
     {
@@ -390,7 +422,7 @@
       "description": "A label is a compressed representation that lets a reader decide whether to pursue a larger chunk of content without reading it first, so labels need to be built from the reader's own language and tested for consistency, not assembled from whatever term the writer already had in mind.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.015406270292151511,
+      "pagerank": 0.014344720886934292,
       "title": "Labeling Systems for Clarity"
     },
     {
@@ -398,15 +430,23 @@
       "description": "A landing page's only job is to state its purpose and route readers to the right next page \u2014 any content that does more than link onward belongs on a destination page instead.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.008603572238559258,
+      "pagerank": 0.008089368024885659,
       "title": "Landing Pages as Traffic Cops"
+    },
+    {
+      "concept_id": "layered-documentation-from-requirements-to-detail",
+      "description": "Document a single system design in three progressively detailed layers \u2014 business requirements, top-level design for review, column-level specs for builders \u2014 so each reader gets the level they need without wading through the others.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 5,
+      "pagerank": 0.0011682211832483279,
+      "title": "Layered Documentation from Requirements to Detail"
     },
     {
       "concept_id": "layered-editing-passes",
       "description": "Edit a draft in a fixed order \u2014 accuracy, then completeness, then structure, then clarity and brevity \u2014 so each pass has a narrow enough focus to actually catch its category of problem.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.006321245013769131,
+      "pagerank": 0.00583908084955218,
       "title": "Layered Editing Passes for Documentation"
     },
     {
@@ -414,15 +454,15 @@
       "description": "The largest cause of documentation failure is not bad writing but unmaintained writing \u2014 a page that was once correct becomes actively harmful once the product it describes changes underneath it \u2014 and deprecating a page is a reader migration to manage, not just a deletion.",
       "inbound_link_count": 7,
       "outbound_link_count": 2,
-      "pagerank": 0.00777256725658565,
+      "pagerank": 0.0070561944842343835,
       "title": "Maintaining and Deprecating Documentation"
     },
     {
       "concept_id": "maintaining-style-consistency-across-a-document-set",
       "description": "Consistency means similar things are presented the same way and different things are visibly different \u2014 a trust guarantee that lets a reader's pattern-matching from one document transfer safely to the next, and one that erodes on its own unless it's documented, enforced, and defended against well-meaning \"improvements.\"",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 0,
-      "pagerank": 0.00347581994598746,
+      "pagerank": 0.0035771668717283515,
       "title": "Maintaining Style Consistency Across a Document Set"
     },
     {
@@ -430,15 +470,15 @@
       "description": "Which channel a message goes out on should follow from how long it needs to persist and how much emotional nuance it carries, not from whichever channel happens to be open \u2014 real-time chat, persistent email, and a lasting document each fit a different kind of message.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Matching Communication Channel to Message Type"
     },
     {
       "concept_id": "matching-document-structure-to-reader-patience",
       "description": "The same underlying story needs a different structural shape depending on how much patience and prior context the intended reader brings to it.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 5,
       "outbound_link_count": 1,
-      "pagerank": 0.0031028858455933233,
+      "pagerank": 0.004640592239583163,
       "title": "Matching Document Structure to Reader Patience"
     },
     {
@@ -446,7 +486,7 @@
       "description": "Readers look for information in different modes \u2014 a known item, an exploratory trawl, exhaustive research, or refinding something seen before \u2014 and a document set's organization should support movement between these modes rather than assume every reader follows the same path.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Matching Organization to Information-Seeking Behavior"
     },
     {
@@ -454,7 +494,7 @@
       "description": "Every mark on a graphic should earn its place by carrying information; the ratio of information-bearing ink to total ink is a concrete metric for deciding what to remove and what to visually mute instead.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Maximizing the Data-Ink Ratio"
     },
     {
@@ -462,7 +502,7 @@
       "description": "Measure documentation against the user and business outcome it was written to serve, using a stated baseline and hypothesis, and treat raw pageview-style numbers with suspicion since they can mean success or widespread failure equally well.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0018332620020774153,
+      "pagerank": 0.0016607464217813254,
       "title": "Measuring Documentation Quality"
     },
     {
@@ -470,31 +510,47 @@
       "description": "Metadiscourse is language that refers to the writer's own thinking, the reader, or the structure of the text rather than to the subject matter, and while some is necessary, excess buries the actual content.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.007612375474721473,
+      "pagerank": 0.0072169938950607995,
       "title": "Metadiscourse"
     },
     {
       "concept_id": "motivating-the-reader-with-a-problem",
       "description": "Readers engage attentively with a document when its introduction frames the content as the answer to a problem they already care about, not as a topic that merely happens to interest the writer.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 1,
-      "pagerank": 0.007272875477962968,
+      "pagerank": 0.007253751360763385,
       "title": "Motivating the Reader with a Problem"
+    },
+    {
+      "concept_id": "naked-crc-for-narrated-system-explanation",
+      "description": "Explain a system's runtime behavior by narrating while laying blank index cards on a table \u2014 each card an instance, overlapping cards a collection \u2014 so motion and spatial position carry meaning static diagrams cannot.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.0032266456474160194,
+      "title": "Naked CRC for Narrated System Explanation"
     },
     {
       "concept_id": "naming-the-recipient-and-requiring-acknowledgment",
       "description": "A spoken directive to a group is only reliably received if it names who it's for, states the objective and a timeframe, and asks for an explicit acknowledgment back \u2014 a request addressed to no one in particular is easy for everyone to assume someone else will handle.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Naming the Recipient and Requiring Acknowledgment"
+    },
+    {
+      "concept_id": "narrative-versus-rhetoric-in-persuasion",
+      "description": "Persuade readers by structuring technical arguments as narratives with conflict and resolution, rather than relying on dry statistics and bullet-pointed facts.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0011682211832483279,
+      "title": "Narrative versus Rhetoric in Persuasion"
     },
     {
       "concept_id": "navigation-systems-for-wayfinding",
       "description": "Navigation has to answer four questions for a reader at any point in a document set \u2014 where am I, what else is here, where can I go, how do I get back \u2014 combining global, local, and contextual navigation rather than relying on any one of them alone.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Navigation Systems for Wayfinding"
     },
     {
@@ -502,7 +558,7 @@
       "description": "Every level of a document \u2014 the whole piece, its sections, subsections, paragraphs, and sentences \u2014 should form one complete, resolved arc rather than leaving readers carrying an unresolved thought into the next unit.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Nested Story Arcs"
     },
     {
@@ -510,7 +566,7 @@
       "description": "A bare number communicates almost nothing on its own \u2014 it becomes meaningful only when paired with something the reader can measure it against, so every reported figure should carry or point to its comparison.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.005087451458636432,
+      "pagerank": 0.0047432931505740974,
       "title": "Numbers Need Comparative Context"
     },
     {
@@ -518,7 +574,7 @@
       "description": "A technical document reads clearly when it is shaped as a story with four parts \u2014 Opening, Challenge, Action, Resolution \u2014 rather than a flat report of what was done and found.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.012376690812745445,
+      "pagerank": 0.01332944348295416,
       "title": "OCAR Story Structure"
     },
     {
@@ -526,7 +582,7 @@
       "description": "Content can be organized by an exact scheme (alphabetical, chronological) that suits readers who already know what they want, or an ambiguous scheme (topical, task-based, audience-based) that supports browsing \u2014 and mixing the two inside one structure destroys the reader's mental model.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.002245104327373858,
+      "pagerank": 0.0021301820989208515,
       "title": "Organization Schemes and Structures"
     },
     {
@@ -534,7 +590,7 @@
       "description": "Structure a documentation set around the tasks and mental models readers actually bring to it, not around the internal org chart or implementation structure, since most readers arrive by search rather than by following a planned path.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.012943574529121028,
+      "pagerank": 0.012025680802780651,
       "title": "Organizing Documentation by User Goals"
     },
     {
@@ -542,23 +598,47 @@
       "description": "State a technical definition twice in the same place \u2014 once as a plain sentence any stakeholder can parse, once as the exact formula or query a specialist can verify \u2014 rather than forcing every reader through whichever version wasn't written for them.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Pairing Plain-Language and Precise Definitions"
+    },
+    {
+      "concept_id": "perceived-difficulty-in-information-design",
+      "description": "Minimize visual complexity and fussy formatting in documents because readers  equate visual complexity with cognitive and operational difficulty.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0011682211832483279,
+      "title": "Perceived Difficulty in Information Design"
+    },
+    {
+      "concept_id": "perspective-guided-prewriting",
+      "description": "Construct a comprehensive document outline by systematically researching and questioning the topic from multiple distinct reader perspectives or roles.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.001333719200139273,
+      "title": "Perspective-Guided Pre-Writing"
     },
     {
       "concept_id": "phrasing-disagreement-to-stay-collaborative",
       "description": "How a disagreement, correction, or piece of critical feedback is worded determines whether the other person can actually hear it \u2014 four specific phrasing habits keep a reader receptive instead of defensive.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0024188853777441276,
+      "pagerank": 0.0021612092845939967,
       "title": "Phrasing Disagreement to Stay Collaborative"
+    },
+    {
+      "concept_id": "pity-the-reader",
+      "description": "Approach writing with empathy for the audience, prioritizing simplicity, ruthless editing, and clarity over self-indulgence or impressiveness.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 5,
+      "pagerank": 0.0015242855362406801,
+      "title": "Pity the Reader"
     },
     {
       "concept_id": "point-first-and-point-last-paragraphs",
       "description": "A paragraph is a complete mini-story, and a writer should deliberately choose whether it states its point first and then develops it, or develops evidence first and resolves with the point at the end.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.00457201198261963,
+      "pagerank": 0.004175886644453108,
       "title": "Point-First and Point-Last Paragraphs"
     },
     {
@@ -566,31 +646,31 @@
       "description": "The clarity principle that a short, graspable segment should introduce a longer, more complex one applies recursively from sentences up through paragraphs, sections, and whole documents.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.012538010771117743,
+      "pagerank": 0.011379346112536444,
       "title": "Point Sentences and Document-Level Coherence"
     },
     {
       "concept_id": "preattentive-attributes-for-rapid-visual-perception",
       "description": "A small set of visual properties \u2014 position, length, color hue and intensity, shape, orientation, size \u2014 are recognized by the brain in a fraction of a second, before conscious attention engages, and only some of them can carry an accurate sense of \"more than / less than.\"",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.010092862339272259,
+      "pagerank": 0.010121286812985669,
       "title": "Preattentive Attributes for Rapid Visual Perception"
     },
     {
       "concept_id": "precise-and-consistent-naming",
       "description": "A name is a miniature piece of documentation that a reader trusts without checking, so it needs to create an accurate mental image on its own and mean exactly the same thing every time it recurs \u2014 a merely \"close enough\" name is a latent bug or misunderstanding.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.012754780218415553,
+      "pagerank": 0.01124970753905515,
       "title": "Precise and Consistent Naming"
     },
     {
       "concept_id": "problem-definition-framework",
       "description": "Before writing about a problem, define it with a fixed structure \u2014 the existing situation, what disturbed it, the undesired and desired results, and the gap between them \u2014 which both clarifies the reader's real question and supplies the introduction's raw material directly.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0158449049301125,
+      "pagerank": 0.0154103640000183,
       "title": "The Problem-Definition Framework"
     },
     {
@@ -598,7 +678,7 @@
       "description": "Where and how a document is published \u2014 the channel, the launch timing, the findability of the page \u2014 determines whether well-written content ever actually reaches its reader.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0024741473157774306,
+      "pagerank": 0.002317765225432521,
       "title": "Publishing Is Part of the User Experience"
     },
     {
@@ -606,7 +686,7 @@
       "description": "Punctuation is better treated as a set of choices about how readers experience a sentence's connections than as a fixed set of grammar rules to obey.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Punctuation as a Functional Choice"
     },
     {
@@ -614,7 +694,7 @@
       "description": "An explanation recorded only in a change log, chat thread, or meeting note is effectively lost the moment the person who needs it doesn't know to go searching there \u2014 durable rationale belongs in the artifact itself.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Put Explanations Where Future Readers Will Actually Look"
     },
     {
@@ -622,7 +702,7 @@
       "description": "Organize a document as a pyramid \u2014 the governing point stated first, then the grouped ideas that support it, then the evidence beneath those \u2014 so the reader receives the answer before being asked to reconstruct the writer's reasoning.",
       "inbound_link_count": 14,
       "outbound_link_count": 5,
-      "pagerank": 0.11429444692828632,
+      "pagerank": 0.11090917872056827,
       "title": "Pyramid Structure"
     },
     {
@@ -630,15 +710,39 @@
       "description": "Reading a draft aloud surfaces clutter, monotony, and rhythm problems that a silent read of the same text does not catch.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.010498396752497708,
+      "pagerank": 0.010629307358463012,
       "title": "Reading Prose Aloud to Revise"
+    },
+    {
+      "concept_id": "repetitive-structure-for-message-retention",
+      "description": "Structure a technical communication in three parts\u2014introduction, body, and  conclusion\u2014to reinforce the core message and aid reader memory retention.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0021612092845939967,
+      "title": "Repetitive Structure for Message Retention"
+    },
+    {
+      "concept_id": "replacing-unreadable-diagrams-with-coverage-matrices",
+      "description": "When pairwise relationships grow past what a diagram can show legibly, replace the diagram with a matrix whose rows and columns enumerate the two sides and whose cells mark valid pairings, so any shared column directly identifies a legal combination without extra inference.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0013668188035174617,
+      "title": "Replacing Unreadable Diagrams with Coverage Matrices"
+    },
+    {
+      "concept_id": "reverse-storyboarding",
+      "description": "Evaluate narrative flow by extracting the main point of each section of a completed draft and reading the resulting list as a single continuous outline.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0011682211832483279,
+      "title": "Reverse Storyboarding"
     },
     {
       "concept_id": "reviewing-documentation-for-fitness-of-purpose",
       "description": "A structured documentation review checks correctness, completeness, consistency, understandability, and fitness for the reader's actual task, driven by concrete questions built from stakeholder needs rather than a passive read-through.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.0036361184698662915,
+      "pagerank": 0.0032594472217696256,
       "title": "Reviewing Documentation for Fitness of Purpose"
     },
     {
@@ -646,7 +750,7 @@
       "description": "Revise an argumentative document's global frame \u2014 title, introduction, section order, claim hierarchy \u2014 before its sentences, and check specifically whether a reader skimming only its structural signals could recover the line of reasoning.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Revising for Argument Visibility"
     },
     {
@@ -654,7 +758,7 @@
       "description": "Function-level reference comments should open with an indicative verb so a seeker scanning a file can judge relevance quickly, and a single clear prose sentence often beats artificially separated boilerplate sections.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.007700753131619054,
+      "pagerank": 0.007257610899623476,
       "title": "Scan-Friendly Function Comments"
     },
     {
@@ -662,15 +766,15 @@
       "description": "A complex draft has faults that interact, so revise it in repeated, top-down passes \u2014 Structure, Clarity, Flow, Language \u2014 rather than trying to fix everything in one read.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "SCFL Editing Procedure"
     },
     {
       "concept_id": "seekers-versus-stumblers",
       "description": "Seekers know what they want and scan for a match; stumblers have only a vague goal and need orienting overviews \u2014 reference material should optimize consistency for seekers, introductions and TL;DRs for stumblers.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0033091715217990515,
+      "pagerank": 0.003395155583120803,
       "title": "Seekers Versus Stumblers"
     },
     {
@@ -678,7 +782,7 @@
       "description": "Choose what a technical document covers by mapping each intended reader to their specific concerns and the questions or tasks they need the document to support, then covering the smallest set of content that answers all of them.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0029745752933743857,
+      "pagerank": 0.0026577033352668316,
       "title": "Selecting Content by Stakeholder Concerns"
     },
     {
@@ -686,7 +790,7 @@
       "description": "A clear piece of writing is defined as much by what the writer deliberately leaves out as by what it includes, held together by one sustained organizing point of view.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Selection and Unity"
     },
     {
@@ -694,7 +798,7 @@
       "description": "Because a reader processes words one at a time through a narrow channel, a sentence should be composed by first forming a clear mental image of what it describes and then setting the words down in the order that lets the reader reconstruct that same image without having to revise it partway through.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Sentence Order for Reader Visualization"
     },
     {
@@ -702,15 +806,15 @@
       "description": "A long sentence stays clear when it reaches its point quickly through a short subject-verb-object core and then extends that core with modifiers and parallel coordination instead of a chain of tacked-on clauses.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.025633394383174204,
+      "pagerank": 0.02371618760450512,
       "title": "Sentence Shape for Long Sentences"
     },
     {
       "concept_id": "separating-drafting-from-revision",
       "description": "Write a rough first draft to get material onto the page, then treat shaping, cutting, and refining it as a distinct later pass, rather than trying to produce a finished sentence on the first attempt.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.00868651308028935,
+      "pagerank": 0.009722886309552845,
       "title": "Separating Drafting from Revision"
     },
     {
@@ -718,7 +822,7 @@
       "description": "When a document has one primary path and several minor exceptions, pull the exceptions out to their own clearly marked spot instead of weaving them into the main explanation at equal weight, so the reader's model of \"what this is really about\" isn't interrupted.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.005720624523781501,
+      "pagerank": 0.005432348985664024,
       "title": "Separate Exceptional Cases From the Main Line, Don't Interleave Them"
     },
     {
@@ -726,7 +830,7 @@
       "description": "Keep durable, slow-changing orientation material \u2014 goals, vision, stable concepts \u2014 physically separate from fast-changing implementation detail, and make the volatile material depend on the stable material rather than the reverse.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Separating Stable from Volatile Content"
     },
     {
@@ -734,15 +838,23 @@
       "description": "A compact checklist for any technical document \u2014 write for the reader, avoid repetition and ambiguity, use a standard organization, record rationale, keep it current without being exhaustive, and review it for fitness of purpose.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Seven Rules for Technical Documentation"
+    },
+    {
+      "concept_id": "shared-architectural-understanding-across-a-team",
+      "description": "A system's architecture is too important to live only in a few specialists' heads \u2014 every contributor needs enough shared mental model to extend the system without silently diverging from what the team can still honestly say the system does.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.004216178715508081,
+      "title": "Shared Architectural Understanding Across a Team"
     },
     {
       "concept_id": "single-source-with-pointer-references",
       "description": "When several places need the same explanation, write it once at whichever spot is the most natural anchor and point every other location back to it \u2014 a broken pointer fails loudly, where a duplicated copy fails silently by quietly drifting out of sync.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.007835333699641645,
+      "pagerank": 0.007275462617068467,
       "title": "Single Source With Pointer References"
     },
     {
@@ -750,15 +862,15 @@
       "description": "An effective introduction is a short narrative \u2014 Situation, Complication, Question \u2014 that reminds the reader of what they already know rather than informing them of something new, and that narrative determines what question the rest of the document has to answer.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0342056947279943,
+      "pagerank": 0.03312155771783954,
       "title": "The Situation-Complication-Question Introduction"
     },
     {
       "concept_id": "sketching-competing-outlines-before-committing",
       "description": "A document's first structural idea is rarely its best one, so a hard structuring decision deserves two or three deliberately different outline sketches, compared before any is drafted into prose.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002045247601876508,
+      "pagerank": 0.002343075194683337,
       "title": "Sketching Competing Outlines Before Committing"
     },
     {
@@ -766,7 +878,7 @@
       "description": "Repeating the same simple chart once per category, stripped of redundant chrome, lets a reader compare an extra variable that wouldn't fit as another dimension inside a single chart.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Small Multiples for Added-Variable Comparison"
     },
     {
@@ -774,7 +886,7 @@
       "description": "A tiny, axis-less line graph can give a reader the shape of a value's history at a glance, trading away precise readout for a compactness that fits directly inline with the current figure it explains.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Sparklines for Inline Historical Context"
     },
     {
@@ -782,7 +894,7 @@
       "description": "For material with many interlocking parts, revisiting the same core elements across several passes of increasing depth teaches more reliably than a single linear pass that goes deep on each part in turn.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Spiral Structure for Teaching Complex Systems"
     },
     {
@@ -790,7 +902,7 @@
       "description": "A recommendation or forecast written as a flat assertion hides the confidence behind it and invites a reader to judge it \"wrong\" whenever the less likely outcome happens \u2014 stating the actual probability instead lets both the decision and its later evaluation stay honest.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0018631954621138695,
+      "pagerank": 0.0016647152339211626,
       "title": "Stating Forecasts as Calibrated Probabilities, Not Binary Claims"
     },
     {
@@ -798,15 +910,15 @@
       "description": "An idea is more likely to be remembered and acted on when it is Simple, Unexpected, Concrete, Credible, Emotional, and delivered as a Story \u2014 used as a diagnostic checklist, not a requirement to force every element into every piece.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "The SUCCES Stickiness Framework"
     },
     {
       "concept_id": "storyboarding-an-argument",
       "description": "Plan a document that makes a case \u2014 not just presents information \u2014 with a flexible storyboard of its claim, reasons, evidence, warrants, and anticipated objections, rearranged as the underlying research changes rather than committed to prose too early.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.005730884737482261,
+      "pagerank": 0.007601006560486323,
       "title": "Storyboarding an Argument"
     },
     {
@@ -814,7 +926,7 @@
       "description": "The last few words of a sentence are where readers naturally hear emphasis, which makes sentence endings the right place for unfamiliar technical terms, new information, and whatever the writer most wants remembered.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.009300447228542301,
+      "pagerank": 0.008409242798582154,
       "title": "Stress Position and Sentence Emphasis"
     },
     {
@@ -822,7 +934,7 @@
       "description": "An opening's only job is to make the reader want the next sentence, which favors a surprising, specific detail over a generic scene-setting preamble.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.006566237116530501,
+      "pagerank": 0.006011866224760742,
       "title": "Strong Opening Technique"
     },
     {
@@ -830,7 +942,7 @@
       "description": "Plan content as small, structured chunks tied to a defined type rather than as one bespoke document per channel, so the same underlying content can be assembled into a website, an app, a voice response, or any future format without being rewritten for each.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.002571700200100377,
+      "pagerank": 0.002508755224192318,
       "title": "Structuring Content for Multi-Channel Reuse"
     },
     {
@@ -838,15 +950,15 @@
       "description": "Documentation for a callable unit reads best in a fixed order \u2014 behavior, then parameters, then side effects, exceptions, and preconditions \u2014 and must stay confined to what a caller needs, never leaking how the thing works internally.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.004964615403229622,
+      "pagerank": 0.004560199754840608,
       "title": "Structuring Interface Documentation"
     },
     {
       "concept_id": "subject-matter-expert-interview-technique",
       "description": "A structured approach to interviewing a subject-matter expert to extract a domain's key concepts and their relationships \u2014 timed phases, deliberate naivety, and listening specifically for the nouns an expert uses without being asked to.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.0029745752933743857,
+      "pagerank": 0.0031541973859396657,
       "title": "Subject-Matter Expert Interview Technique"
     },
     {
@@ -854,23 +966,39 @@
       "description": "The point placed above a group of ideas must be a genuine insight derived from that group, not a category label like \"three reasons\" \u2014 and action items specifically need wording concrete enough that a reader can picture someone actually doing them.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.023405663456786244,
+      "pagerank": 0.02258294103832177,
       "title": "Summarizing Grouped Ideas"
     },
     {
       "concept_id": "telling-the-simplest-honest-story-of-a-system",
       "description": "Force yourself to explain a complex system using only its handful of most essential concepts, as if to someone who knows nothing about it, then add detail back in layers \u2014 the discomfort of what you have to leave out reveals what's actually essential versus merely accumulated.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 4,
+      "pagerank": 0.004065126857916173,
+      "title": "Telling the Simplest Honest Story of a System"
+    },
+    {
+      "concept_id": "test-code-naming-for-navigation-ergonomics",
+      "description": "Name and place test code so a developer can move between production and test artifacts with minimal friction \u2014 alphabetical adjacency and predictable prefixes matter more than any particular dogmatic scheme.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013075055464836114,
-      "title": "Telling the Simplest Honest Story of a System"
+      "pagerank": 0.0011682211832483279,
+      "title": "Test Code Naming for Navigation Ergonomics"
+    },
+    {
+      "concept_id": "the-big-idea-distillation",
+      "description": "Condense a technical message into a single complete sentence that states a unique point of view and explains what is at stake.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.003231040073736444,
+      "title": "The Big Idea Distillation"
     },
     {
       "concept_id": "the-funnel-technique",
       "description": "An introduction should narrow from a broad, engaging opening to a precise question one paragraph at a time, with each paragraph building on the one before rather than stacking background facts.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.008350672682432798,
+      "pagerank": 0.00826485705858275,
       "title": "The Funnel Technique"
     },
     {
@@ -878,7 +1006,7 @@
       "description": "In order of preference \u2014 eliminate the need for a piece of information entirely, let the reader's existing knowledge of convention supply it for free, or, only when neither is possible, state it explicitly.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0020993637081093723,
+      "pagerank": 0.0018757252314889512,
       "title": "Three Ways to Reduce What a Reader Must Be Told"
     },
     {
@@ -886,15 +1014,15 @@
       "description": "Readers process a sentence more easily when it opens with information they already have and saves new or difficult material for the end, and a passage reads as coherent when a consistent topic occupies that opening position sentence after sentence.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.010366904813289743,
+      "pagerank": 0.009481152031493481,
       "title": "Topic Position and Old-Before-New Information"
     },
     {
       "concept_id": "translating-technical-material-for-general-readers",
       "description": "Explaining specialist work to a non-specialist reader means starting from the human question the work answers, separating essential content from technical debris, and explaining process and uncertainty, not just results.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.003261681813488638,
+      "pagerank": 0.003112822933780598,
       "title": "Translating Technical Material for General Readers"
     },
     {
@@ -902,7 +1030,7 @@
       "description": "Reporting more decimal places or finer units than a reader will ever act on costs reading time without adding information, so precision should be trimmed to whatever the reader's actual decision requires.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.010914831838049257,
+      "pagerank": 0.010226832319182302,
       "title": "Trimming Precision to What the Decision Needs"
     },
     {
@@ -910,7 +1038,7 @@
       "description": "Number only steps that require the reader to act, fold system-side effects into the step they belong to, and show input and output on separate lines so a procedural tutorial reads as a sequence of real user interventions.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.005577858085164292,
+      "pagerank": 0.0051922876913690925,
       "title": "Tutorial Step Numbering"
     },
     {
@@ -918,7 +1046,7 @@
       "description": "When a system can act on its own initiative in ways an operator would need to recognize and respond to, leaving that behavior out of the operator-facing documentation isn't an incomplete manual \u2014 it is itself the defect that turns a survivable failure into a fatal one.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Undocumented Automated Behavior Is a Safety Defect, Not Just a Gap"
     },
     {
@@ -926,23 +1054,23 @@
       "description": "A well-chosen metaphor can make an abstract or technical idea graspable in a way literal restatement can't, but a metaphor pursued past the point where its own literal meaning still fits will mislead or read as silly.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0018631954621138695,
+      "pagerank": 0.0016647152339211626,
       "title": "Using Metaphor to Explain"
     },
     {
       "concept_id": "using-visuals-effectively",
       "description": "A visual belongs in documentation only if it passes three tests \u2014 comprehension, accessibility, performance \u2014 and each visual type (screenshot, diagram, video) has its own failure modes to check for.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 7,
       "outbound_link_count": 2,
-      "pagerank": 0.01667937754249618,
+      "pagerank": 0.020166000394675938,
       "title": "Using Visuals Effectively in Documentation"
     },
     {
       "concept_id": "vertical-question-answer-relationship",
       "description": "Every point in a document should raise a specific question in the reader's mind that the points immediately beneath it answer, and a writer should never answer a question the reader hasn't yet been led to ask.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.02407599913605173,
+      "pagerank": 0.023441277292241876,
       "title": "The Vertical Question-Answer Relationship"
     },
     {
@@ -950,15 +1078,15 @@
       "description": "Engineers can document for their own team; technical writers earn their place on documentation that must work for readers outside the authoring team's assumptions \u2014 especially cross-team or external API audiences.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.002210324653423816,
+      "pagerank": 0.001999978308510511,
       "title": "When to Involve Technical Writers"
     },
     {
       "concept_id": "who-what-when-where-why-for-documents",
       "description": "Beyond explaining how something works, a technical document should answer who it is for, what job it does, when it was last reviewed, where it canonically lives, and why a reader should care \u2014 usually in the opening paragraphs.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.002118270622424827,
+      "pagerank": 0.0020807730750833113,
       "title": "WHO WHAT WHEN WHERE WHY for Documents"
     },
     {
@@ -966,15 +1094,15 @@
       "description": "For material a reader needs to internalize as a skill rather than just look up, one extended concrete example that builds intuition first makes the generalized definitions and rules that follow actually stick, instead of landing as abstract vocabulary with nothing yet to attach to.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0029745752933743857,
+      "pagerank": 0.0026577033352668316,
       "title": "Lead With a Worked Example Before Stating Principles"
     },
     {
       "concept_id": "write-for-the-reader-not-the-writer",
       "description": "A shortcut that saves the writer a few minutes but costs every future reader more than that to decode is a bad trade nearly every time \u2014 the side that's outnumbered should be the one who spends the effort.",
-      "inbound_link_count": 1,
-      "outbound_link_count": 3,
-      "pagerank": 0.0015853505042987405,
+      "inbound_link_count": 2,
+      "outbound_link_count": 4,
+      "pagerank": 0.0016755967771100745,
       "title": "Write for the Reader, Not the Writer"
     },
     {
@@ -982,7 +1110,7 @@
       "description": "A code sample is documentation that a reader will copy and run, which makes it a promise about the product \u2014 it needs its own correctness, testing, and maintenance discipline beyond ordinary prose.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Writing Code Samples as Executable Explanations"
     },
     {
@@ -990,7 +1118,7 @@
       "description": "Grammatical correctness does not guarantee comprehension for readers who don't share the writer's linguistic and cultural background, so writing for a global audience needs deliberately overt structure and plain vocabulary.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Writing for Non-Native and Global Readers"
     },
     {
@@ -998,7 +1126,7 @@
       "description": "A public, non-specialist audience follows a different concern path than a specialist one \u2014 they ask \"how does this affect me?\" before anything else \u2014 which a message box (issue, problem, so-what, solution, benefit) can force a writer to answer explicitly.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0013075055464836114,
+      "pagerank": 0.0011682211832483279,
       "title": "Writing for Public Audiences"
     }
   ],
@@ -1463,6 +1591,15 @@
       "title": null
     },
     {
+      "source_concept_id": "conversational-vocabulary-as-a-documentation-diagnostic",
+      "source_path": "conversational-vocabulary-as-a-documentation-diagnostic.md",
+      "target": "shared-architectural-understanding-across-a-team.md",
+      "target_concept_id": "shared-architectural-understanding-across-a-team",
+      "target_path": "shared-architectural-understanding-across-a-team.md",
+      "text": "shared architectural understanding across a team",
+      "title": null
+    },
+    {
       "source_concept_id": "correctness-versus-clarity",
       "source_path": "correctness-versus-clarity.md",
       "target": "characters-as-subjects.md",
@@ -1877,6 +2014,24 @@
       "title": null
     },
     {
+      "source_concept_id": "explanatory-versus-exploratory-communication",
+      "source_path": "explanatory-versus-exploratory-communication.md",
+      "target": "matching-document-structure-to-reader-patience.md",
+      "target_concept_id": "matching-document-structure-to-reader-patience",
+      "target_path": "matching-document-structure-to-reader-patience.md",
+      "text": "matching document structure to reader patience",
+      "title": null
+    },
+    {
+      "source_concept_id": "explanatory-versus-exploratory-communication",
+      "source_path": "explanatory-versus-exploratory-communication.md",
+      "target": "the-big-idea-distillation.md",
+      "target_concept_id": "the-big-idea-distillation",
+      "target_path": "the-big-idea-distillation.md",
+      "text": "three-minute story or a single-sentence big idea",
+      "title": null
+    },
+    {
       "source_concept_id": "flow-linking-stress-to-topic",
       "source_path": "flow-linking-stress-to-topic.md",
       "target": "stress-position-and-emphasis.md",
@@ -1922,6 +2077,60 @@
       "title": null
     },
     {
+      "source_concept_id": "from-topic-to-research-question",
+      "source_path": "from-topic-to-research-question.md",
+      "target": "curse-of-knowledge-and-audience-research.md",
+      "target_concept_id": "curse-of-knowledge-and-audience-research",
+      "target_path": "curse-of-knowledge-and-audience-research.md",
+      "text": "the curse of knowledge and audience research",
+      "title": null
+    },
+    {
+      "source_concept_id": "from-topic-to-research-question",
+      "source_path": "from-topic-to-research-question.md",
+      "target": "motivating-the-reader-with-a-problem.md",
+      "target_concept_id": "motivating-the-reader-with-a-problem",
+      "target_path": "motivating-the-reader-with-a-problem.md",
+      "text": "motivating the reader with a problem",
+      "title": null
+    },
+    {
+      "source_concept_id": "from-topic-to-research-question",
+      "source_path": "from-topic-to-research-question.md",
+      "target": "perspective-guided-prewriting.md",
+      "target_concept_id": "perspective-guided-prewriting",
+      "target_path": "perspective-guided-prewriting.md",
+      "text": "perspective-guided pre-writing",
+      "title": null
+    },
+    {
+      "source_concept_id": "from-topic-to-research-question",
+      "source_path": "from-topic-to-research-question.md",
+      "target": "problem-definition-framework.md",
+      "target_concept_id": "problem-definition-framework",
+      "target_path": "problem-definition-framework.md",
+      "text": "the problem-definition framework",
+      "title": null
+    },
+    {
+      "source_concept_id": "from-topic-to-research-question",
+      "source_path": "from-topic-to-research-question.md",
+      "target": "subject-matter-expert-interview-technique.md",
+      "target_concept_id": "subject-matter-expert-interview-technique",
+      "target_path": "subject-matter-expert-interview-technique.md",
+      "text": "subject-matter expert interview technique",
+      "title": null
+    },
+    {
+      "source_concept_id": "from-topic-to-research-question",
+      "source_path": "from-topic-to-research-question.md",
+      "target": "who-what-when-where-why-for-documents.md",
+      "target_concept_id": "who-what-when-where-why-for-documents",
+      "target_path": "who-what-when-where-why-for-documents.md",
+      "text": "WHO WHAT WHEN WHERE WHY for documents",
+      "title": null
+    },
+    {
       "source_concept_id": "gestalt-principles-for-visual-grouping",
       "source_path": "gestalt-principles-for-visual-grouping.md",
       "target": "preattentive-attributes-for-rapid-visual-perception.md",
@@ -1955,6 +2164,33 @@
       "target_concept_id": "vertical-question-answer-relationship",
       "target_path": "vertical-question-answer-relationship.md",
       "text": "the vertical question-answer relationship",
+      "title": null
+    },
+    {
+      "source_concept_id": "highlight-saturation-and-deemphasis",
+      "source_path": "highlight-saturation-and-deemphasis.md",
+      "target": "consistent-visual-encoding-across-a-document.md",
+      "target_concept_id": "consistent-visual-encoding-across-a-document",
+      "target_path": "consistent-visual-encoding-across-a-document.md",
+      "text": "consistent visual encoding across a document",
+      "title": null
+    },
+    {
+      "source_concept_id": "highlight-saturation-and-deemphasis",
+      "source_path": "highlight-saturation-and-deemphasis.md",
+      "target": "gestalt-principles-for-visual-grouping.md",
+      "target_concept_id": "gestalt-principles-for-visual-grouping",
+      "target_path": "gestalt-principles-for-visual-grouping.md",
+      "text": "gestalt principles for visual grouping",
+      "title": null
+    },
+    {
+      "source_concept_id": "highlight-saturation-and-deemphasis",
+      "source_path": "highlight-saturation-and-deemphasis.md",
+      "target": "preattentive-attributes-for-rapid-visual-perception.md",
+      "target_concept_id": "preattentive-attributes-for-rapid-visual-perception",
+      "target_path": "preattentive-attributes-for-rapid-visual-perception.md",
+      "text": "preattentive attributes",
       "title": null
     },
     {
@@ -2003,6 +2239,33 @@
       "title": null
     },
     {
+      "source_concept_id": "informal-sketching-while-unpacking-complex-material",
+      "source_path": "informal-sketching-while-unpacking-complex-material.md",
+      "target": "subject-matter-expert-interview-technique.md",
+      "target_concept_id": "subject-matter-expert-interview-technique",
+      "target_path": "subject-matter-expert-interview-technique.md",
+      "text": "subject-matter expert interview technique",
+      "title": null
+    },
+    {
+      "source_concept_id": "informal-sketching-while-unpacking-complex-material",
+      "source_path": "informal-sketching-while-unpacking-complex-material.md",
+      "target": "telling-the-simplest-honest-story-of-a-system.md",
+      "target_concept_id": "telling-the-simplest-honest-story-of-a-system",
+      "target_path": "telling-the-simplest-honest-story-of-a-system.md",
+      "text": "telling the simplest honest story of a system",
+      "title": null
+    },
+    {
+      "source_concept_id": "informal-sketching-while-unpacking-complex-material",
+      "source_path": "informal-sketching-while-unpacking-complex-material.md",
+      "target": "using-visuals-effectively.md",
+      "target_concept_id": "using-visuals-effectively",
+      "target_path": "using-visuals-effectively.md",
+      "text": "using visuals effectively",
+      "title": null
+    },
+    {
       "source_concept_id": "keeping-comparable-information-within-one-view",
       "source_path": "keeping-comparable-information-within-one-view.md",
       "target": "communicating-evidence-visually.md",
@@ -2045,6 +2308,51 @@
       "target_concept_id": "organizing-documentation-by-user-goals",
       "target_path": "organizing-documentation-by-user-goals.md",
       "text": "keep each page focused on one purpose",
+      "title": null
+    },
+    {
+      "source_concept_id": "layered-documentation-from-requirements-to-detail",
+      "source_path": "layered-documentation-from-requirements-to-detail.md",
+      "target": "choosing-documentation-types.md",
+      "target_concept_id": "choosing-documentation-types",
+      "target_path": "choosing-documentation-types.md",
+      "text": "choosing documentation types",
+      "title": null
+    },
+    {
+      "source_concept_id": "layered-documentation-from-requirements-to-detail",
+      "source_path": "layered-documentation-from-requirements-to-detail.md",
+      "target": "matching-document-structure-to-reader-patience.md",
+      "target_concept_id": "matching-document-structure-to-reader-patience",
+      "target_path": "matching-document-structure-to-reader-patience.md",
+      "text": "matching structure to reader patience",
+      "title": null
+    },
+    {
+      "source_concept_id": "layered-documentation-from-requirements-to-detail",
+      "source_path": "layered-documentation-from-requirements-to-detail.md",
+      "target": "replacing-unreadable-diagrams-with-coverage-matrices.md",
+      "target_concept_id": "replacing-unreadable-diagrams-with-coverage-matrices",
+      "target_path": "replacing-unreadable-diagrams-with-coverage-matrices.md",
+      "text": "coverage matrix",
+      "title": null
+    },
+    {
+      "source_concept_id": "layered-documentation-from-requirements-to-detail",
+      "source_path": "layered-documentation-from-requirements-to-detail.md",
+      "target": "translating-technical-material-for-general-readers.md",
+      "target_concept_id": "translating-technical-material-for-general-readers",
+      "target_path": "translating-technical-material-for-general-readers.md",
+      "text": "translating technical material for general readers",
+      "title": null
+    },
+    {
+      "source_concept_id": "layered-documentation-from-requirements-to-detail",
+      "source_path": "layered-documentation-from-requirements-to-detail.md",
+      "target": "using-visuals-effectively.md",
+      "target_concept_id": "using-visuals-effectively",
+      "target_path": "using-visuals-effectively.md",
+      "text": "using visuals effectively",
       "title": null
     },
     {
@@ -2174,12 +2482,39 @@
       "title": null
     },
     {
+      "source_concept_id": "naked-crc-for-narrated-system-explanation",
+      "source_path": "naked-crc-for-narrated-system-explanation.md",
+      "target": "telling-the-simplest-honest-story-of-a-system.md",
+      "target_concept_id": "telling-the-simplest-honest-story-of-a-system",
+      "target_path": "telling-the-simplest-honest-story-of-a-system.md",
+      "text": "telling the simplest honest story of a system",
+      "title": null
+    },
+    {
+      "source_concept_id": "naked-crc-for-narrated-system-explanation",
+      "source_path": "naked-crc-for-narrated-system-explanation.md",
+      "target": "using-visuals-effectively.md",
+      "target_concept_id": "using-visuals-effectively",
+      "target_path": "using-visuals-effectively.md",
+      "text": "using visuals effectively",
+      "title": null
+    },
+    {
       "source_concept_id": "naming-the-recipient-and-requiring-acknowledgment",
       "source_path": "naming-the-recipient-and-requiring-acknowledgment.md",
       "target": "labeling-systems-for-clarity.md",
       "target_concept_id": "labeling-systems-for-clarity",
       "target_path": "labeling-systems-for-clarity.md",
       "text": "labeling systems for clarity",
+      "title": null
+    },
+    {
+      "source_concept_id": "narrative-versus-rhetoric-in-persuasion",
+      "source_path": "narrative-versus-rhetoric-in-persuasion.md",
+      "target": "repetitive-structure-for-message-retention.md",
+      "target_concept_id": "repetitive-structure-for-message-retention",
+      "target_path": "repetitive-structure-for-message-retention.md",
+      "text": "call to action",
       "title": null
     },
     {
@@ -2309,6 +2644,60 @@
       "title": null
     },
     {
+      "source_concept_id": "perceived-difficulty-in-information-design",
+      "source_path": "perceived-difficulty-in-information-design.md",
+      "target": "expert-versus-audience-vocabulary.md",
+      "target_concept_id": "expert-versus-audience-vocabulary",
+      "target_path": "expert-versus-audience-vocabulary.md",
+      "text": "expert versus audience vocabulary",
+      "title": null
+    },
+    {
+      "source_concept_id": "perceived-difficulty-in-information-design",
+      "source_path": "perceived-difficulty-in-information-design.md",
+      "target": "formatting-for-scanning.md",
+      "target_concept_id": "formatting-for-scanning",
+      "target_path": "formatting-for-scanning.md",
+      "text": "formatting for scanning",
+      "title": null
+    },
+    {
+      "source_concept_id": "perceived-difficulty-in-information-design",
+      "source_path": "perceived-difficulty-in-information-design.md",
+      "target": "seekers-versus-stumblers.md",
+      "target_concept_id": "seekers-versus-stumblers",
+      "target_path": "seekers-versus-stumblers.md",
+      "text": "seekers versus stumblers",
+      "title": null
+    },
+    {
+      "source_concept_id": "perspective-guided-prewriting",
+      "source_path": "perspective-guided-prewriting.md",
+      "target": "documentation-research-artifacts.md",
+      "target_concept_id": "documentation-research-artifacts",
+      "target_path": "documentation-research-artifacts.md",
+      "text": "documentation research artifacts",
+      "title": null
+    },
+    {
+      "source_concept_id": "perspective-guided-prewriting",
+      "source_path": "perspective-guided-prewriting.md",
+      "target": "drafting-with-outline-first.md",
+      "target_concept_id": "drafting-with-outline-first",
+      "target_path": "drafting-with-outline-first.md",
+      "text": "drafting from an outline",
+      "title": null
+    },
+    {
+      "source_concept_id": "perspective-guided-prewriting",
+      "source_path": "perspective-guided-prewriting.md",
+      "target": "sketching-competing-outlines-before-committing.md",
+      "target_concept_id": "sketching-competing-outlines-before-committing",
+      "target_path": "sketching-competing-outlines-before-committing.md",
+      "text": "sketching competing outlines before committing",
+      "title": null
+    },
+    {
       "source_concept_id": "phrasing-disagreement-to-stay-collaborative",
       "source_path": "phrasing-disagreement-to-stay-collaborative.md",
       "target": "metadiscourse.md",
@@ -2324,6 +2713,51 @@
       "target_concept_id": "stress-position-and-emphasis",
       "target_path": "stress-position-and-emphasis.md",
       "text": "stress position and sentence emphasis",
+      "title": null
+    },
+    {
+      "source_concept_id": "pity-the-reader",
+      "source_path": "pity-the-reader.md",
+      "target": "curse-of-knowledge-and-audience-research.md",
+      "target_concept_id": "curse-of-knowledge-and-audience-research",
+      "target_path": "curse-of-knowledge-and-audience-research.md",
+      "text": "curse of knowledge",
+      "title": null
+    },
+    {
+      "source_concept_id": "pity-the-reader",
+      "source_path": "pity-the-reader.md",
+      "target": "cutting-clutter.md",
+      "target_concept_id": "cutting-clutter",
+      "target_path": "cutting-clutter.md",
+      "text": "cutting clutter",
+      "title": null
+    },
+    {
+      "source_concept_id": "pity-the-reader",
+      "source_path": "pity-the-reader.md",
+      "target": "explanatory-versus-exploratory-communication.md",
+      "target_concept_id": "explanatory-versus-exploratory-communication",
+      "target_path": "explanatory-versus-exploratory-communication.md",
+      "text": "explanatory versus exploratory communication",
+      "title": null
+    },
+    {
+      "source_concept_id": "pity-the-reader",
+      "source_path": "pity-the-reader.md",
+      "target": "separating-drafting-from-revision.md",
+      "target_concept_id": "separating-drafting-from-revision",
+      "target_path": "separating-drafting-from-revision.md",
+      "text": "separating drafting from revision",
+      "title": null
+    },
+    {
+      "source_concept_id": "pity-the-reader",
+      "source_path": "pity-the-reader.md",
+      "target": "write-for-the-reader-not-the-writer.md",
+      "target_concept_id": "write-for-the-reader-not-the-writer",
+      "target_path": "write-for-the-reader-not-the-writer.md",
+      "text": "write for the reader, not the writer",
       "title": null
     },
     {
@@ -2567,6 +3001,69 @@
       "target_concept_id": "separating-drafting-from-revision",
       "target_path": "separating-drafting-from-revision.md",
       "text": "separating drafting from revision",
+      "title": null
+    },
+    {
+      "source_concept_id": "repetitive-structure-for-message-retention",
+      "source_path": "repetitive-structure-for-message-retention.md",
+      "target": "explanatory-versus-exploratory-communication.md",
+      "target_concept_id": "explanatory-versus-exploratory-communication",
+      "target_path": "explanatory-versus-exploratory-communication.md",
+      "text": "explanatory versus exploratory communication",
+      "title": null
+    },
+    {
+      "source_concept_id": "repetitive-structure-for-message-retention",
+      "source_path": "repetitive-structure-for-message-retention.md",
+      "target": "storyboarding-an-argument.md",
+      "target_concept_id": "storyboarding-an-argument",
+      "target_path": "storyboarding-an-argument.md",
+      "text": "storyboarding an argument",
+      "title": null
+    },
+    {
+      "source_concept_id": "repetitive-structure-for-message-retention",
+      "source_path": "repetitive-structure-for-message-retention.md",
+      "target": "the-big-idea-distillation.md",
+      "target_concept_id": "the-big-idea-distillation",
+      "target_path": "the-big-idea-distillation.md",
+      "text": "distilled Big Idea",
+      "title": null
+    },
+    {
+      "source_concept_id": "replacing-unreadable-diagrams-with-coverage-matrices",
+      "source_path": "replacing-unreadable-diagrams-with-coverage-matrices.md",
+      "target": "exhaustive-matrices-for-unambiguous-logic.md",
+      "target_concept_id": "exhaustive-matrices-for-unambiguous-logic",
+      "target_path": "exhaustive-matrices-for-unambiguous-logic.md",
+      "text": "exhaustive matrix for conditional logic",
+      "title": null
+    },
+    {
+      "source_concept_id": "reverse-storyboarding",
+      "source_path": "reverse-storyboarding.md",
+      "target": "separating-drafting-from-revision.md",
+      "target_concept_id": "separating-drafting-from-revision",
+      "target_path": "separating-drafting-from-revision.md",
+      "text": "separating drafting from revision",
+      "title": null
+    },
+    {
+      "source_concept_id": "reverse-storyboarding",
+      "source_path": "reverse-storyboarding.md",
+      "target": "storyboarding-an-argument.md",
+      "target_concept_id": "storyboarding-an-argument",
+      "target_path": "storyboarding-an-argument.md",
+      "text": "storyboard",
+      "title": null
+    },
+    {
+      "source_concept_id": "reverse-storyboarding",
+      "source_path": "reverse-storyboarding.md",
+      "target": "vertical-question-answer-relationship.md",
+      "target_concept_id": "vertical-question-answer-relationship",
+      "target_path": "vertical-question-answer-relationship.md",
+      "text": "the vertical question-answer relationship",
       "title": null
     },
     {
@@ -2822,6 +3319,33 @@
       "title": null
     },
     {
+      "source_concept_id": "shared-architectural-understanding-across-a-team",
+      "source_path": "shared-architectural-understanding-across-a-team.md",
+      "target": "conversational-vocabulary-as-a-documentation-diagnostic.md",
+      "target_concept_id": "conversational-vocabulary-as-a-documentation-diagnostic",
+      "target_path": "conversational-vocabulary-as-a-documentation-diagnostic.md",
+      "text": "conversational vocabulary as a documentation diagnostic",
+      "title": null
+    },
+    {
+      "source_concept_id": "shared-architectural-understanding-across-a-team",
+      "source_path": "shared-architectural-understanding-across-a-team.md",
+      "target": "naked-crc-for-narrated-system-explanation.md",
+      "target_concept_id": "naked-crc-for-narrated-system-explanation",
+      "target_path": "naked-crc-for-narrated-system-explanation.md",
+      "text": "naked CRC for narrated system explanation",
+      "title": null
+    },
+    {
+      "source_concept_id": "shared-architectural-understanding-across-a-team",
+      "source_path": "shared-architectural-understanding-across-a-team.md",
+      "target": "telling-the-simplest-honest-story-of-a-system.md",
+      "target_concept_id": "telling-the-simplest-honest-story-of-a-system",
+      "target_path": "telling-the-simplest-honest-story-of-a-system.md",
+      "text": "Telling the simplest honest story of a system",
+      "title": null
+    },
+    {
       "source_concept_id": "single-source-with-pointer-references",
       "source_path": "single-source-with-pointer-references.md",
       "target": "curating-guides-over-duplicating-content.md",
@@ -3074,6 +3598,60 @@
       "title": null
     },
     {
+      "source_concept_id": "telling-the-simplest-honest-story-of-a-system",
+      "source_path": "telling-the-simplest-honest-story-of-a-system.md",
+      "target": "naked-crc-for-narrated-system-explanation.md",
+      "target_concept_id": "naked-crc-for-narrated-system-explanation",
+      "target_path": "naked-crc-for-narrated-system-explanation.md",
+      "text": "naked CRC for narrated system explanation",
+      "title": null
+    },
+    {
+      "source_concept_id": "telling-the-simplest-honest-story-of-a-system",
+      "source_path": "telling-the-simplest-honest-story-of-a-system.md",
+      "target": "shared-architectural-understanding-across-a-team.md",
+      "target_concept_id": "shared-architectural-understanding-across-a-team",
+      "target_path": "shared-architectural-understanding-across-a-team.md",
+      "text": "shared architectural understanding across a team",
+      "title": null
+    },
+    {
+      "source_concept_id": "test-code-naming-for-navigation-ergonomics",
+      "source_path": "test-code-naming-for-navigation-ergonomics.md",
+      "target": "maintaining-style-consistency-across-a-document-set.md",
+      "target_concept_id": "maintaining-style-consistency-across-a-document-set",
+      "target_path": "maintaining-style-consistency-across-a-document-set.md",
+      "text": "maintaining style consistency across a document set",
+      "title": null
+    },
+    {
+      "source_concept_id": "test-code-naming-for-navigation-ergonomics",
+      "source_path": "test-code-naming-for-navigation-ergonomics.md",
+      "target": "precise-and-consistent-naming.md",
+      "target_concept_id": "precise-and-consistent-naming",
+      "target_path": "precise-and-consistent-naming.md",
+      "text": "precise and consistent naming",
+      "title": null
+    },
+    {
+      "source_concept_id": "the-big-idea-distillation",
+      "source_path": "the-big-idea-distillation.md",
+      "target": "explanatory-versus-exploratory-communication.md",
+      "target_concept_id": "explanatory-versus-exploratory-communication",
+      "target_path": "explanatory-versus-exploratory-communication.md",
+      "text": "explanatory versus exploratory communication",
+      "title": null
+    },
+    {
+      "source_concept_id": "the-big-idea-distillation",
+      "source_path": "the-big-idea-distillation.md",
+      "target": "storyboarding-an-argument.md",
+      "target_concept_id": "storyboarding-an-argument",
+      "target_path": "storyboarding-an-argument.md",
+      "text": "storyboarding",
+      "title": null
+    },
+    {
       "source_concept_id": "the-funnel-technique",
       "source_path": "the-funnel-technique.md",
       "target": "ocar-story-structure.md",
@@ -3260,6 +3838,15 @@
       "target_concept_id": "curse-of-knowledge-and-audience-research",
       "target_path": "curse-of-knowledge-and-audience-research.md",
       "text": "the curse of knowledge",
+      "title": null
+    },
+    {
+      "source_concept_id": "write-for-the-reader-not-the-writer",
+      "source_path": "write-for-the-reader-not-the-writer.md",
+      "target": "pity-the-reader.md",
+      "target_concept_id": "pity-the-reader",
+      "target_path": "pity-the-reader.md",
+      "text": "pity the reader",
       "title": null
     },
     {

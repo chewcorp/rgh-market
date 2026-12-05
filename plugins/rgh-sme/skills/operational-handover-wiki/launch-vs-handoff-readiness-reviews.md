@@ -13,10 +13,21 @@ When introducing new services or transitioning their operational ownership, orga
 
 ## Launch Readiness Review (LRR)
 
-An LRR is completed before a new service goes live to customers. 
+An LRR is completed before a new service goes live to customers.
+
 - **Ownership**: Typically self-reported and executed by the product development team.
 - **Goal**: Verifies that the service is functional, has basic monitoring, and does not pose immediate risks to customers.
-- **Engagement**: SRE or Operations engineers act in a consulting role to help teams prepare.
+- **Engagement**: SRE or Operations engineers act in a consulting role to help teams prepare. An SRE is assigned to every team going through LRR or HRR; teams that engage SREs earliest — from design through launch — tend to pass HRR fastest, because early advisory time is explicitly valued in SRE performance reviews ("good citizenship" / community service), not treated as unpaid overhead.
+
+Typical LRR checklist criteria (distinct from older static checklists because they demand evidence, not assertions):
+
+- Open defect counts and severity distribution
+- Pager alert type, frequency, and signal-to-noise ratio
+- Monitoring coverage for production failure modes
+- System architecture: loose coupling suitable for high change rate
+- Deployment process: predictable, deterministic, and automated
+- Production hygiene: could another operator manage the service without the original authors?
+- Regulatory and compliance exposure (SOX "significant account" thresholds, PCI-DSS, HIPAA, export controls) — for US public companies, SOX Section 404 treats any account exceeding roughly 5% of total revenue as significant
 
 ## Handoff Readiness Review (HRR)
 

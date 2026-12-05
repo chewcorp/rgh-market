@@ -2,30 +2,29 @@
 type: concept
 title: Psychological Safety and Performance Standards
 description: >
-  Two independent leadership dimensions — safety and standards — whose
-  combination defines apathy, comfort, anxiety, and learning zones.
+  Psychological safety and performance standards are independent dimensions
+  whose combination determines whether a team learns, coasts, withdraws, or
+  becomes anxious.
 sources:
   - title: The Fearless Organization
-    resource: "The Fearless Organization (Edmondson), ch. 1"
+    resource: "The Fearless Organization (Amy C. Edmondson), ch. 1"
+  - title: The Fearless Organization
+    resource: "The Fearless Organization (Amy C. Edmondson), ch. 8"
 ---
 
-[Psychological safety](psychological-safety.md) and performance standards are
-separate, independently important dimensions. Leaders who conflate high
-standards with fear-based management land in the anxiety zone.
+Low safety and low standards produce disengagement; high safety and low
+standards produce comfort without sufficient challenge. High standards without
+safety create an anxiety zone in which people conceal uncertainty and problems.
+High levels of both create the learning zone: demanding work is paired with the
+candour needed to coordinate, experiment, and correct mistakes.
 
-**Apathy zone** (low safety, low standards): people show up but disengage,
-self-protect, and withhold effort.
+This separation prevents two common errors: treating
+[psychological safety](psychological-safety.md) as lowered accountability, and
+treating pressure or fear as the necessary means of maintaining excellence.
+Leaders must build the learning climate and establish worthy, demanding goals as
+distinct pieces of work.
 
-**Comfort zone** (high safety, low standards): collegial and open, but
-under-challenged — little learning, innovation, or fulfillment.
-
-**Anxiety zone** (high standards, low safety): the quadrant Edmondson worries
-about most. Employees fear speaking up; quality and safety suffer. Especially
-dangerous when work is uncertain, interdependent, or volatile.
-
-**Learning zone** (high standards, high safety): also the high-performance
-zone for complex, innovative work. People collaborate, learn from each other,
-and meet demanding goals.
-
-Psychological safety [takes off the brakes](psychological-safety-not-enough.md);
-standards and purpose supply the fuel.
+If participation becomes unfocused or unhelpful, improve meeting process and
+give feedback on impact rather than reintroducing interpersonal fear. Safety
+does not guarantee strategy, skill, discipline, or motivation; it allows those
+capabilities and limitations to become visible enough to work on.

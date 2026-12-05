@@ -5,9 +5,11 @@ description: Embedding a lightweight debug server or endpoint directly in every 
 sources:
   - title: Building Secure and Reliable Systems
     resource: "Building Secure and Reliable Systems (Adkins, Beyer, Blankinship, Lewandowski, Oprea, Stubblefield), ch. 15"
+  - title: "Release It!: Design and Deploy Production-Ready Software, 2nd Edition"
+    resource: "Release It!: Design and Deploy Production-Ready Software, 2nd Edition (Michael T. Nygard), ch. 8"
 ---
 
-Embedding a simple web server or introspection endpoint in nearly every binary — exposing counters, a symbolized dump of all running threads, in-flight RPCs, and similar runtime state — gives every service a standard, low-effort way to answer "what is this process doing right now" without building bespoke diagnostic tooling per service. It's a form of [debug endpoint / crisis tool](observability-tool-selection-by-scenario.md) that lives inside the application itself rather than being a separate system-level utility.
+Embedding a simple web server or introspection endpoint in nearly every binary — exposing counters, a symbolized dump of all running threads, in-flight RPCs, and similar runtime state — gives every service a standard, low-effort way to answer "what is this process doing right now" without building bespoke diagnostic tooling per service. It's a form of [debug endpoint / crisis tool](observability-tool-selection-by-scenario.md) that lives inside the application itself rather than being a separate system-level utility. The design constraint is operational transparency without perturbation: exposing internal state must not itself alter process behavior, which is why these endpoints (and [liveness vs. readiness probes](liveness-vs-readiness-probes.md)) should be cheap, read-only, and side-effect-free.
 
 Sometimes improving observability this way is straightforward — adding [structured logging](structured-logging.md) around a code path that had none, for instance, once revealed that a spike in HTTP 404s was actually malware probing for files, not a bug. Other times it requires real engineering investment: wrapping a hot mutex to expose queue depth and hold-time stats let engineers see contention on a central coordinator that had become a scaling bottleneck, something no off-the-shelf tool could have surfaced without that purpose-built instrumentation.
 

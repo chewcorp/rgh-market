@@ -5,6 +5,8 @@ description: Quantifying, rather than assuming, how much an LLM-based pairwise j
 sources:
   - title: "From Local to Global: A GraphRAG Approach to Query-Focused Summarization"
     resource: "From Local to Global: A GraphRAG Approach to Query-Focused Summarization (Edge et al.), §5.2"
+  - title: Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models
+    resource: "Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models (Shao et al.), full paper, pp. 1–27"
 ---
 # Cross-Validating LLM-as-Judge Evaluations Against an Independent Metric
 
@@ -31,6 +33,13 @@ A threshold-based definition of "tie" for the independent metric (treat two coun
 - Check whether repeated-sampling stabilization (e.g., majority vote across several LLM-judge runs) is being presented as independent confirmation — it reduces noise in one method, but it is not a second method, and doesn't substitute for one.
 - Note the rate at which the primary method failed to produce a clear verdict at all (ties, non-convergence); a high non-convergence rate is itself evidence about that method's reliability, separate from its accuracy on the cases it did resolve.
 - Be skeptical of an analysis choice (a threshold, a binning rule) that was evaluated for sensitivity and then quietly dropped in favor of a cleaner-looking alternative — check whether the paper discloses that sensitivity, as this one does, or simply presents the final choice without comment.
+
+Human review can challenge an evaluator model even when no perfectly
+independent automatic metric exists. In STORM's evaluation, automatic rubric
+scores showed gains across several article qualities, while expert editors
+found only organisation significantly improved and found no verifiability gain.
+The discrepancy is evidence that evaluator-model judgments should be reported
+as one instrument rather than treated as the construct itself.
 
 ## See Also
 - [Verifying Generative AI Outputs](verifying-generative-ai-outputs.md)

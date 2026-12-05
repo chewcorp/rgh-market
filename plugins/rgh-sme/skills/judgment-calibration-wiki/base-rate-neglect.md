@@ -9,6 +9,8 @@ sources:
     resource: "Thinking, Fast and Slow (Kahneman), ch. 16"
   - title: Thinking, Fast and Slow
     resource: "Thinking, Fast and Slow (Kahneman), ch. 14"
+  - title: "Reliable Machine Learning: Applying SRE Principles to ML in Production"
+    resource: "Reliable Machine Learning (Chen, Murphy, Parisa, Sculley, Underwood), ch. 5"
 ---
 
 Base rates are the proportion of cases in each category in the relevant
@@ -36,6 +38,12 @@ but applies that knowledge only with extra effort.
 The formal corrective is [Bayesian updating with base rates](bayesian-updating-with-base-rates.md):
 prior beliefs combine with evidence diagnosticity. When evidence quality is
 doubtful, stay close to the base rate.
+
+Accuracy claims need the same context: 99% accuracy is terrible for
+street-crossing safety and 0.1% is amazing for predicting winning lottery
+numbers — a bare "better accuracy" without the distribution is dangerous
+(Reliable ML, ch. 5). And perfect performance on any metric is usually cause
+for concern (overfitting, label leakage), not celebration.
 
 See [causal versus statistical base rates](causal-vs-statistical-base-rates.md)
 for why some base rates are used and others ignored despite identical math.

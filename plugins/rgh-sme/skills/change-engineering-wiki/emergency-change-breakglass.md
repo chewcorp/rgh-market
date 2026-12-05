@@ -32,3 +32,7 @@ the actual change-approval mechanism, minus the safety properties the
 regular gate was providing — that is the signal to treat it as an incident
 in its own right and either raise the audit bar or fix the underlying gate
 so it doesn't need bypassing.
+
+Breakglass skips gates; when the emergency still allows validation, the
+alternative is to keep every stage and compress the timeline instead —
+see [expedited security patch rollout](expedited-security-patch-rollout.md).

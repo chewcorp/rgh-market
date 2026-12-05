@@ -22,12 +22,21 @@ name bound to the original concrete type — so existing production code
 needs zero changes, while test code can instantiate the same template with
 a fake type instead.
 
+**Worked example**: a class hardcoded to a real socket type becomes
+`template<typename SOCKET> class AsyncReceptionPortImpl`, with a type alias
+binding the original name to the original concrete type — production code
+needs zero changes, while tests instantiate the same template with a fake
+socket type directly.
+
 Praises the type-alias trick specifically as "the sweetest thing about this
 technique" — it avoids the otherwise-tedious task of updating every
 reference to the class throughout the codebase to add an explicit template
 argument; in generics-supporting languages without a type-aliasing
 mechanism, you're stuck [leaning on the compiler](lean-on-the-compiler.md)
-to find and fix every reference instead.
+to find and fix every reference instead. For code **already** templatized,
+changing which type parameter is passed — re-parameterizing an internal
+manager field to template directly on a concrete collaborator type — is a
+natural, low-cost move.
 
 Templates can also swap out *method* implementations, not just data
 members, but this is flagged as "a little messy" in C++ specifically, since

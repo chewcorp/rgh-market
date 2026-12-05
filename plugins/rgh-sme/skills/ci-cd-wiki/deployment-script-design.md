@@ -52,3 +52,24 @@ fewer moving parts per run. This mirrors
 of concerns: provisioning establishes the environment an artifact runs in;
 deployment places the artifact into it. Conflating the two into one script
 makes routine deploys pay the cost of full re-provisioning every time.
+
+## Version and configuration in version control
+
+Routine deploy inputs — which git tag, branch, or commit to deploy, which
+secrets and environment variables the application needs — belong in
+version-controlled variable files checked in alongside the deployment
+automation, not passed ad hoc on the command line or scattered across
+inventory files for every release. Keeping the full deploy state (automation
+*and* the parameters it consumes) in one version-controlled place makes every
+production deployment reconstructible from a commit hash and avoids "works on
+my laptop" deploy invocations that bypass the audited path described in
+[compliance through pipeline automation](compliance-through-pipeline-automation.md).
+
+## Conditional work on actual change
+
+Deployment steps that are expensive or disruptive (dependency installs,
+database migrations, asset compilation) should run only when the preceding
+checkout or copy step actually changed something — register whether the
+source update modified files and gate downstream tasks on that result. This
+keeps no-op redeploys fast and reduces unnecessary restarts when nothing
+changed.

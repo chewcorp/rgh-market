@@ -6,7 +6,7 @@
       "description": "Self-service distributed compute for one-off analyses needs quota guardrails because accidental over-consumption is easy, even when the engineering time saved almost always outweighs the compute cost.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.003260869565217392,
+      "pagerank": 0.0030000000000000005,
       "title": "Ad Hoc Compute Resource Governance"
     },
     {
@@ -14,15 +14,15 @@
       "description": "Humans who rely on automated tools for long enough lose the situational awareness and manual skill needed to intervene effectively when the automation fails or behaves unexpectedly.",
       "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.044356268290192506,
+      "pagerank": 0.04258456807791299,
       "title": "Automation Bias"
     },
     {
       "concept_id": "automation-maturity-spectrum",
       "description": "Operational automation progresses through recognizable stages \u2014 manual operation, playbook scripts, internal automation services, and autonomous self-healing systems \u2014 each trading operator control for consistency and scale.",
-      "inbound_link_count": 13,
+      "inbound_link_count": 15,
       "outbound_link_count": 9,
-      "pagerank": 0.06696157967344615,
+      "pagerank": 0.06780664766150378,
       "title": "Automation Maturity Spectrum"
     },
     {
@@ -30,7 +30,7 @@
       "description": "An operator is caught off guard by what automation just did because their mental model of its current mode or state has silently diverged from reality, not because they lack skill or attention.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.010801428463426873,
+      "pagerank": 0.01023937004542595,
       "title": "Automation Surprise"
     },
     {
@@ -38,15 +38,15 @@
       "description": "Autoscaling is automation deciding how much of a service to run, so it inherits every general safeguard automation needs, plus failure modes specific to using load or utilization as the signal that drives it.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.020768670519472412,
+      "pagerank": 0.019867636273501556,
       "title": "Autoscaling Safety Practices"
     },
     {
       "concept_id": "case-for-eliminating-toil",
       "description": "Eliminating toil prevents operator burnout, keeps headcount growth sublinear as the system it supports scales, and removes the manual-error risk that comes from doing operational tasks by hand.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.024601807929281617,
+      "pagerank": 0.027792923912213614,
       "title": "The Case for Eliminating Toil"
     },
     {
@@ -54,7 +54,7 @@
       "description": "A documented procedure only earns the reliability it promises if it is built to specific design rules \u2014 short, tested, and focused on the steps people actually forget \u2014 not just written down.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.013285083814778817,
+      "pagerank": 0.013184399837031572,
       "title": "Checklist Design Principles"
     },
     {
@@ -62,7 +62,7 @@
       "description": "Automation that retries a failing dependency needs a circuit breaker to stop retrying once failures pass a threshold, so a struggling downstream service gets relief instead of a retry storm that keeps it down.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.013692106393088151,
+      "pagerank": 0.013002756693411175,
       "title": "Circuit Breaker for Automated Retries"
     },
     {
@@ -70,15 +70,15 @@
       "description": "A countermeasure that only runs during a real emergency \u2014 a failover, a restore, a manual override \u2014 silently loses reliability between incidents, so it needs to be exercised deliberately rather than trusted on the strength of its last successful use.",
       "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.06013033275602084,
+      "pagerank": 0.05743695302029918,
       "title": "Confidence Decay in Unpracticed Safeguards"
     },
     {
       "concept_id": "convergent-vs-direct-orchestration",
       "description": "Automation that maintains a system's state can either continuously reconcile it toward a declared goal, or execute an explicit ordered sequence of steps \u2014 and the right choice depends on whether the procedure has invariants that must hold mid-flight, not just at the end.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.012880539222028453,
+      "pagerank": 0.013554460603478298,
       "title": "Convergent vs. Direct Orchestration"
     },
     {
@@ -86,7 +86,7 @@
       "description": "An automated process watcher that blindly restarts a crashing process forever can waste resources or mask a real problem, so it needs its own rate limit that converts repeated restarts into a human escalation.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.008216002695840408,
+      "pagerank": 0.007778712122259949,
       "title": "Crash-Loop Escalation Threshold"
     },
     {
@@ -94,7 +94,7 @@
       "description": "Deliberately omitting a graceful shutdown/startup path so the only way to stop or start a component is through its crash-recovery code, forcing that recovery path to be exercised \u2014 and hardened \u2014 on every run.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.01603855225482439,
+      "pagerank": 0.015205339726754172,
       "title": "Crash-Only Software"
     },
     {
@@ -102,7 +102,7 @@
       "description": "Batch work assigned in small, dynamically claimed chunks bounds how much progress a managed-compute scheduler can destroy when it kills a replica, instead of losing an entire static partition on every failure.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.007675406275423955,
+      "pagerank": 0.007490419227079419,
       "title": "Dynamic Work Chunking for Failure Resilience"
     },
     {
@@ -110,7 +110,7 @@
       "description": "A system tuned for high efficiency inside a narrow, predictable operating envelope becomes correspondingly brittle outside it, so standardizing for normal conditions trades away the adaptive range a system needs for abnormal ones.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.006379339121994235,
+      "pagerank": 0.005948142538057461,
       "title": "Efficiency-Flexibility Trade-off"
     },
     {
@@ -118,15 +118,15 @@
       "description": "Pairing a generic, high-level sensemaking framework with a real-time decision-support tool built into the automation itself lowers how much adaptive competence a sharp-end operator must supply unaided during a genuine surprise.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.006379339121994235,
+      "pagerank": 0.005948142538057461,
       "title": "Embedding Decision Support to Reduce Sharp-End Cognitive Load"
     },
     {
       "concept_id": "engineering-work-vs-toil",
       "description": "Operational work splits into three categories with different value \u2014 engineering work builds enduring, sublinearly-scaling improvements, toil is manual work that scales linearly and leaves nothing behind, and overhead is administrative work that isn't either.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.01374908993296324,
+      "pagerank": 0.015209061319990903,
       "title": "Engineering Work vs. Toil vs. Overhead"
     },
     {
@@ -134,7 +134,7 @@
       "description": "Centrally capturing every severe program-exiting failure keeps automated self-healing from silently hiding recurring crashes, and turns exception volume into a stop-the-rollout signal for automated deployment.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.011844538610534682,
+      "pagerank": 0.011215667964623005,
       "title": "Exception Collection as an Automation Health Signal"
     },
     {
@@ -142,7 +142,7 @@
       "description": "Automation reacting to a condition it can't fully verify has to choose a default direction \u2014 keep serving to maximize availability, or lock down to maximize security \u2014 and the two goals point opposite ways.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.013692106393088151,
+      "pagerank": 0.013002756693411175,
       "title": "Failing Safe vs. Failing Secure"
     },
     {
@@ -150,7 +150,7 @@
       "description": "Automation running at scale can apply a destructive bug to an entire fleet almost instantaneously, turning a small coding error into a global outage in the time it takes the automation to run.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.028180256959393465,
+      "pagerank": 0.027220805777500405,
       "title": "Failure Domain Amplification in Automation"
     },
     {
@@ -158,7 +158,7 @@
       "description": "Detailed planning and rule-writing create the illusion that all future operational states have been anticipated, when no realistic amount of upfront rules can actually cover every situation a system or its operators will eventually meet.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.016810575949864993,
+      "pagerank": 0.015950899231468633,
       "title": "Fallacy of Predetermination"
     },
     {
@@ -166,7 +166,7 @@
       "description": "A control-loop instance or leader that was presumed dead and superseded can wake up and keep acting on stale authority unless every action it takes is tagged with a monotonically increasing token the rest of the system can use to reject it.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.029086258471602268,
+      "pagerank": 0.028144906837988155,
       "title": "Fencing Tokens Against Zombie Actors"
     },
     {
@@ -174,23 +174,39 @@
       "description": "A programmable throttle that caps the maximum rate of an automated operation \u2014 batch processing, automated deploys, mass sends \u2014 so a bug or misconfiguration can't run away to its full damage before anyone can intervene.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.020645299193614547,
+      "pagerank": 0.01965565931945401,
       "title": "Governor Pattern"
     },
     {
       "concept_id": "idempotency-in-automation",
       "description": "Automation that isn't idempotent can leave a system in an inconsistent, half-configured state when it fails partway through, so anything designed to run unattended must be safe to retry or re-run from any point.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 8,
       "outbound_link_count": 7,
-      "pagerank": 0.04907998346824863,
+      "pagerank": 0.048426374482019224,
       "title": "Idempotency as a Requirement for Safe Automation"
+    },
+    {
+      "concept_id": "immutable-infrastructure",
+      "description": "Immutable infrastructure replaces patching servers in place with building, testing, and deploying fresh instances from versioned images while destroying the old ones.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0030000000000000005,
+      "title": "Immutable Infrastructure"
+    },
+    {
+      "concept_id": "infrastructure-as-code",
+      "description": "Infrastructure defined in version-controlled files that automation provisions from makes environments reproducible instead of hand-configured.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0038500000000000006,
+      "title": "Infrastructure as Code"
     },
     {
       "concept_id": "intent-based-automation",
       "description": "An automation pattern where the system is given a high-level goal \u2014 an SLO, a growth forecast, a target state \u2014 and computes the low-level operational decisions itself, instead of being told the steps to execute.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.01765916791763058,
+      "pagerank": 0.017337383787714666,
       "title": "Intent-Based Automation"
     },
     {
@@ -198,7 +214,7 @@
       "description": "Two automated systems that are each individually correct can still drive each other into a runaway feedback loop if they were built and tuned without a shared view of how their signals affect one another.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.021766252154989188,
+      "pagerank": 0.02093617599900043,
       "title": "Interacting Automated Control Loops"
     },
     {
@@ -206,7 +222,7 @@
       "description": "Blunt-end efforts to standardize and pre-plan every response strip sharp-end operators of exactly the autonomy and adaptability the system ends up depending on the one time an event falls outside what was anticipated.",
       "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.0220127449669624,
+      "pagerank": 0.020810436190124102,
       "title": "Irony of Resilience"
     },
     {
@@ -214,7 +230,7 @@
       "description": "A replica that needs to be taken out of service intentionally fails its own health checks so a load balancer stops routing new traffic to it, letting automation retire or replace it without losing in-flight work.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.012630539406046972,
+      "pagerank": 0.012269131349339369,
       "title": "Lame-Duck Mode (Queue Draining)"
     },
     {
@@ -222,7 +238,7 @@
       "description": "Automation that must have exactly one active owner at a time \u2014 a singleton scheduler, a leader-elected control loop \u2014 should grant that ownership as a time-bound lease renewed by heartbeat, not a permanent lock, so a crashed or hung owner can't block the system forever.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.005450560713291941,
+      "pagerank": 0.005304257760630999,
       "title": "Lease-Based Exclusive Coordination"
     },
     {
@@ -230,7 +246,7 @@
       "description": "Automating away a legacy system that can't simply be replaced outright moves through recognizable stages \u2014 avoidance, encapsulation, replacement, then retirement of the stragglers \u2014 rather than one big migration.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.00848876803971331,
+      "pagerank": 0.00890601063261833,
       "title": "Legacy System Automation Pathway"
     },
     {
@@ -238,15 +254,23 @@
       "description": "A safety-critical threshold erodes not through one bad decision but through many small, individually-defensible relaxations, each judged safe only because the previous relaxation happened to succeed \u2014 leaving the cumulative drift invisible to anyone reviewing changes one at a time.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.018647239523711168,
+      "pagerank": 0.017781468815671123,
       "title": "Normalization of Deviance via Decrementalism"
+    },
+    {
+      "concept_id": "operations-as-software-engineering-problem",
+      "description": "Site Reliability Engineering treats operations as a function to be designed by software engineers \u2014 building software systems that run and manage production automatically rather than performing manual operation.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 6,
+      "pagerank": 0.006025602822923144,
+      "title": "Operations as a Software Engineering Problem"
     },
     {
       "concept_id": "pets-vs-cattle",
       "description": "Managed compute treats replicas as interchangeable \"cattle\" that automation can replace without human nursing, which only works when every new instance can be stamped out with zero manual setup.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.020774290527410803,
+      "pagerank": 0.021131385069438485,
       "title": "Pets versus Cattle"
     },
     {
@@ -254,7 +278,7 @@
       "description": "Operating compute at organizational scale forces a recognizable ladder of automation \u2014 deployment, monitoring, process self-healing, then central scheduling \u2014 because manual SSH-and-deploy workflows collapse long before the fleet does.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.012632534820067598,
+      "pagerank": 0.012096747340345538,
       "title": "Progressive Compute Automation"
     },
     {
@@ -262,7 +286,7 @@
       "description": "Building automation as a reusable platform framework that many teams can build on captures more value than writing a one-off script tied to a single service, at the cost of needing genuine software-engineering investment to build.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.019501204942601543,
+      "pagerank": 0.01901314040248976,
       "title": "Reusable Platforms over Bespoke Scripts"
     },
     {
@@ -270,7 +294,7 @@
       "description": "The instinctive response to a risky procedure is to do it less often, but that concentrates more change into each attempt and lets skill decay between attempts \u2014 doing it smaller and more often is usually safer.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.022362704845336537,
+      "pagerank": 0.02160930420887958,
       "title": "Risk Reduction Through Repetition"
     },
     {
@@ -278,7 +302,7 @@
       "description": "Automation capable of acting at scale needs explicit rate limits, precondition checks, and an emergency stop built in, so a bug or bad input can't run to completion unchecked before a human can intervene.",
       "inbound_link_count": 21,
       "outbound_link_count": 10,
-      "pagerank": 0.12272049635390699,
+      "pagerank": 0.11767955471450363,
       "title": "Safeguards Against Runaway Automation"
     },
     {
@@ -286,7 +310,7 @@
       "description": "A system can automatically shed or throttle its own load to survive a spike without crashing, as long as it detects the overload itself rather than trusting a signal an attacker or a dependency could spoof.",
       "inbound_link_count": 9,
       "outbound_link_count": 6,
-      "pagerank": 0.03497742693631205,
+      "pagerank": 0.03373210163246578,
       "title": "Self-Healing Overload Response"
     },
     {
@@ -294,39 +318,47 @@
       "description": "Automation that quietly absorbs small deviations without surfacing them removes the early warning signs an operator would otherwise notice, letting a slowly growing problem go undetected until it fails all at once.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.012806605895087444,
+      "pagerank": 0.012130440615956304,
       "title": "Silent Correction Masks a Growing Failure"
     },
     {
       "concept_id": "software-engineering-rigor-for-ops-tooling",
       "description": "Internal tools, control planes, and automation platforms should be held to the same standards as production software \u2014 design docs, code review, automated testing, continuous integration \u2014 not treated as disposable scripts.",
-      "inbound_link_count": 3,
-      "outbound_link_count": 5,
-      "pagerank": 0.012966381178186543,
+      "inbound_link_count": 4,
+      "outbound_link_count": 6,
+      "pagerank": 0.01364992116841108,
       "title": "Software-Engineering Rigor for Operational Tooling"
+    },
+    {
+      "concept_id": "sysadmin-model-automation-ceiling",
+      "description": "The traditional split between development and operations teams creates organizational friction and an O(N) headcount scaling curve because ops skill develops toward manual intervention rather than building systemic automation.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.003853627613184748,
+      "title": "Sysadmin Model Automation Ceiling"
     },
     {
       "concept_id": "thinnest-viable-platform",
       "description": "Start an internal automation platform at the smallest scope that solves consumers' real problem \u2014 even just a documented convention \u2014 and grow it only as consuming teams' needs actually justify more investment.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.007404878557251825,
+      "pagerank": 0.007040295023561814,
       "title": "Thinnest Viable Platform"
     },
     {
       "concept_id": "toil",
       "description": "Toil is operational work that is manual, repetitive, automatable, reactive, produces no enduring value, and grows linearly with the system it supports.",
-      "inbound_link_count": 9,
+      "inbound_link_count": 10,
       "outbound_link_count": 5,
-      "pagerank": 0.03823670697691499,
+      "pagerank": 0.04033676439966131,
       "title": "Toil"
     },
     {
       "concept_id": "toil-budget",
       "description": "Capping toil and on-call at half of operational time, with a mechanism to push the surplus back to development teams when the cap is exceeded, protects the other half as guaranteed time for the engineering work that removes toil permanently.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.01876684882486186,
+      "pagerank": 0.020046708059730238,
       "title": "Toil Budget (the 50% Rule)"
     },
     {
@@ -334,7 +366,7 @@
       "description": "Not all toil is a live automation candidate \u2014 sorting it into not-yet automated, not worth automating, and impossible-to-automate-but-still streamlinable determines what to do with each kind instead of treating all manual work the same.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.013059016585027436,
+      "pagerank": 0.013342688978424503,
       "title": "Toil Triage Categories"
     },
     {
@@ -342,7 +374,7 @@
       "description": "Replicas treated as cattle lose all in-process and local-disk state on replacement or migration, so durable application state must live off-machine unless a local copy is explicitly disposable.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.003260869565217392,
+      "pagerank": 0.0030000000000000005,
       "title": "Transient Local State on Managed Compute"
     },
     {
@@ -350,15 +382,15 @@
       "description": "A drill that is pre-briefed, run once, and debriefed only rehearses matching a known scenario to a known procedure; building the ability to handle genuinely unanticipated events requires exposure to surprise without advance warning, plus deliberate counterfactual rehearsal.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.02805318950380661,
+      "pagerank": 0.026656831851224645,
       "title": "Unbriefed Surprise Builds Uncertainty-Management Competence"
     },
     {
       "concept_id": "uniformity-as-automation-prerequisite",
       "description": "Automation is cheapest to build and safest to run when the things it operates on are interchangeable, so converting special-cased \"snowflakes\" into uniform, identically-handled instances is often the real prerequisite work before automating at all.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.015519476926507663,
+      "pagerank": 0.01640198293888073,
       "title": "Uniformity as an Automation Prerequisite"
     },
     {
@@ -366,7 +398,7 @@
       "description": "Automation is worth building because it executes identically every time, runs faster than a human, hides low-level operational detail behind a declarative interface, and lets a small team manage a large, growing system without headcount growing to match.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.011786659762816867,
+      "pagerank": 0.012391434721377631,
       "title": "Value of Automation"
     }
   ],
@@ -1056,6 +1088,60 @@
       "title": null
     },
     {
+      "source_concept_id": "immutable-infrastructure",
+      "source_path": "immutable-infrastructure.md",
+      "target": "idempotency-in-automation.md",
+      "target_concept_id": "idempotency-in-automation",
+      "target_path": "idempotency-in-automation.md",
+      "text": "idempotency",
+      "title": null
+    },
+    {
+      "source_concept_id": "immutable-infrastructure",
+      "source_path": "immutable-infrastructure.md",
+      "target": "infrastructure-as-code.md",
+      "target_concept_id": "infrastructure-as-code",
+      "target_path": "infrastructure-as-code.md",
+      "text": "infrastructure as code",
+      "title": null
+    },
+    {
+      "source_concept_id": "immutable-infrastructure",
+      "source_path": "immutable-infrastructure.md",
+      "target": "pets-vs-cattle.md",
+      "target_concept_id": "pets-vs-cattle",
+      "target_path": "pets-vs-cattle.md",
+      "text": "pets versuscattle",
+      "title": null
+    },
+    {
+      "source_concept_id": "infrastructure-as-code",
+      "source_path": "infrastructure-as-code.md",
+      "target": "automation-maturity-spectrum.md",
+      "target_concept_id": "automation-maturity-spectrum",
+      "target_path": "automation-maturity-spectrum.md",
+      "text": "automation maturityspectrum",
+      "title": null
+    },
+    {
+      "source_concept_id": "infrastructure-as-code",
+      "source_path": "infrastructure-as-code.md",
+      "target": "convergent-vs-direct-orchestration.md",
+      "target_concept_id": "convergent-vs-direct-orchestration",
+      "target_path": "convergent-vs-direct-orchestration.md",
+      "text": "converge on a declaredstate",
+      "title": null
+    },
+    {
+      "source_concept_id": "infrastructure-as-code",
+      "source_path": "infrastructure-as-code.md",
+      "target": "uniformity-as-automation-prerequisite.md",
+      "target_concept_id": "uniformity-as-automation-prerequisite",
+      "target_path": "uniformity-as-automation-prerequisite.md",
+      "text": "uniformity an automationprerequisite",
+      "title": null
+    },
+    {
       "source_concept_id": "intent-based-automation",
       "source_path": "intent-based-automation.md",
       "target": "automation-maturity-spectrum.md",
@@ -1296,6 +1382,60 @@
       "target_concept_id": "safeguards-against-runaway-automation",
       "target_path": "safeguards-against-runaway-automation.md",
       "text": "safeguards against runawayautomation",
+      "title": null
+    },
+    {
+      "source_concept_id": "operations-as-software-engineering-problem",
+      "source_path": "operations-as-software-engineering-problem.md",
+      "target": "automation-maturity-spectrum.md",
+      "target_concept_id": "automation-maturity-spectrum",
+      "target_path": "automation-maturity-spectrum.md",
+      "text": "automation maturity spectrum",
+      "title": null
+    },
+    {
+      "source_concept_id": "operations-as-software-engineering-problem",
+      "source_path": "operations-as-software-engineering-problem.md",
+      "target": "case-for-eliminating-toil.md",
+      "target_concept_id": "case-for-eliminating-toil",
+      "target_path": "case-for-eliminating-toil.md",
+      "text": "the case for eliminatingtoil",
+      "title": null
+    },
+    {
+      "source_concept_id": "operations-as-software-engineering-problem",
+      "source_path": "operations-as-software-engineering-problem.md",
+      "target": "software-engineering-rigor-for-ops-tooling.md",
+      "target_concept_id": "software-engineering-rigor-for-ops-tooling",
+      "target_path": "software-engineering-rigor-for-ops-tooling.md",
+      "text": "software-engineering rigor for operationaltooling",
+      "title": null
+    },
+    {
+      "source_concept_id": "operations-as-software-engineering-problem",
+      "source_path": "operations-as-software-engineering-problem.md",
+      "target": "sysadmin-model-automation-ceiling.md",
+      "target_concept_id": "sysadmin-model-automation-ceiling",
+      "target_path": "sysadmin-model-automation-ceiling.md",
+      "text": "the sysadmin model's automationceiling",
+      "title": null
+    },
+    {
+      "source_concept_id": "operations-as-software-engineering-problem",
+      "source_path": "operations-as-software-engineering-problem.md",
+      "target": "toil-budget.md",
+      "target_concept_id": "toil-budget",
+      "target_path": "toil-budget.md",
+      "text": "the toil budget",
+      "title": null
+    },
+    {
+      "source_concept_id": "operations-as-software-engineering-problem",
+      "source_path": "operations-as-software-engineering-problem.md",
+      "target": "toil.md",
+      "target_concept_id": "toil",
+      "target_path": "toil.md",
+      "text": "toil",
       "title": null
     },
     {
@@ -1625,6 +1765,15 @@
     {
       "source_concept_id": "software-engineering-rigor-for-ops-tooling",
       "source_path": "software-engineering-rigor-for-ops-tooling.md",
+      "target": "operations-as-software-engineering-problem.md",
+      "target_concept_id": "operations-as-software-engineering-problem",
+      "target_path": "operations-as-software-engineering-problem.md",
+      "text": "operations as a software engineeringproblem",
+      "title": null
+    },
+    {
+      "source_concept_id": "software-engineering-rigor-for-ops-tooling",
+      "source_path": "software-engineering-rigor-for-ops-tooling.md",
       "target": "reusable-platforms-over-bespoke-scripts.md",
       "target_concept_id": "reusable-platforms-over-bespoke-scripts",
       "target_path": "reusable-platforms-over-bespoke-scripts.md",
@@ -1656,6 +1805,33 @@
       "target_concept_id": "toil",
       "target_path": "toil.md",
       "text": "toil",
+      "title": null
+    },
+    {
+      "source_concept_id": "sysadmin-model-automation-ceiling",
+      "source_path": "sysadmin-model-automation-ceiling.md",
+      "target": "case-for-eliminating-toil.md",
+      "target_concept_id": "case-for-eliminating-toil",
+      "target_path": "case-for-eliminating-toil.md",
+      "text": "the case for eliminating toil",
+      "title": null
+    },
+    {
+      "source_concept_id": "sysadmin-model-automation-ceiling",
+      "source_path": "sysadmin-model-automation-ceiling.md",
+      "target": "engineering-work-vs-toil.md",
+      "target_concept_id": "engineering-work-vs-toil",
+      "target_path": "engineering-work-vs-toil.md",
+      "text": "engineering work",
+      "title": null
+    },
+    {
+      "source_concept_id": "sysadmin-model-automation-ceiling",
+      "source_path": "sysadmin-model-automation-ceiling.md",
+      "target": "operations-as-software-engineering-problem.md",
+      "target_concept_id": "operations-as-software-engineering-problem",
+      "target_path": "operations-as-software-engineering-problem.md",
+      "text": "Treating operations as a software engineeringproblem",
       "title": null
     },
     {

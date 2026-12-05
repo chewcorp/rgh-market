@@ -9,6 +9,8 @@ description: >
 sources:
   - title: The Field Guide to Understanding 'Human Error'
     resource: "The Field Guide to Understanding 'Human Error' (Dekker), ch. 6"
+  - title: The DevOps Handbook
+    resource: "The DevOps Handbook (Kim, Humble, Debois, Willis, Forsgren), ch. 3"
 ---
 
 Safety bureaucracy is not merely wasteful; over-regulation has active
@@ -37,6 +39,11 @@ pathologies:
 8. **Creates structural secrecy** (Vaughan, 1996) — physical,
    organisational, and psychological barriers between safety staff and
    operations that block risk signals at department boundaries.
+9. **Decreases decision quality through distance** — adding inspection layers
+   and approval processes separates decision-making from the local, frontline
+   context where work is performed. Remote managers must decide with inadequate
+   context, leading to rubber-stamping or incorrect choices, while the
+   increased cycle time weakens cause-and-effect feedback and stalls learning.
 
 Clutter is also self-defeating on its own terms: in mature systems, adding
 rules and compliance directives yields no safety progress at all ([the

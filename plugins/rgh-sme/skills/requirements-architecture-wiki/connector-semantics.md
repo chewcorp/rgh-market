@@ -7,7 +7,7 @@ description: >
   stream — because that choice determines what can be reasoned about it.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), ch. 3"
 ---
 
 In a [component-and-connector view](component-and-connector-view.md), the

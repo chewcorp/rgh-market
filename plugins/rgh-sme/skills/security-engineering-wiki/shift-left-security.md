@@ -55,3 +55,6 @@ This is a scaling argument, not just a process preference — the same logic
 that justifies [secure-by-construction frameworks](secure-by-construction-frameworks.md)
 and early [design review](security-design-review.md) as *why* those
 practices exist, rather than restating what each does mechanically.
+
+At an organizational level, this scaling argument is formalized as [rugged DevOps](rugged-devops.md), which integrates security as a shared engineering responsibility rather than a downstream gate. To scale compliance specifically, organizations can leverage [inherited security controls](inherited-security-controls.md) to reuse verified platform-level protections across multiple applications.
+

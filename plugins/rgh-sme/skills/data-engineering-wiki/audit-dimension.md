@@ -8,6 +8,8 @@ description: >
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
     resource: "The Data Warehouse Toolkit (Kimball, Ross), ch. 19"
+  - title: "Star Schema: The Complete Reference"
+    resource: "Star Schema: The Complete Reference (Adamson), ch. 17"
 ---
 
 An audit dimension is assembled by the load process for each fact table, and
@@ -34,9 +36,12 @@ adding per-row creation/update metadata (process name, execution timestamp,
 records-processed counts) directly as fact columns multiplies that overhead
 across every single row. A dedicated audit/load-info dimension holding that
 metadata once per load, referenced from fact rows via a single foreign key,
-keeps the cost at one row per load instead of one copy per fact row — and if
-a fact row's provenance is later corrected, only its foreign key needs to
-change, not a set of inline columns.
+ keeps the cost at one row per load instead of one copy per fact row — and if
+ a fact row's provenance is later corrected, only its foreign key needs to
+ change, not a set of inline columns. Typical columns on the load-info row:
+ process name, process execution date, records processed, records rejected,
+ plus whatever other ETL execution statistics QA and data forensics actually
+ consult.
 
 **Resist generalizing this into a full change-log system.** A bitmap column
 tracking exactly which fields changed on a given row, or a comprehensive

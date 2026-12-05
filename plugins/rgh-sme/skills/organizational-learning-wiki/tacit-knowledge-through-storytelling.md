@@ -7,6 +7,8 @@ description: >
 sources:
   - title: "The Fifth Discipline: The Art and Practice of the Learning Organization"
     resource: "The Fifth Discipline (Senge), ch. 13"
+  - title: "Software Engineering at Google"
+    resource: "Software Engineering at Google (Winters, Manshreck, Wright, eds.), ch. 5"
 ---
 
 Organizational learning depends on **knowledge flow as a social phenomenon** —
@@ -29,6 +31,17 @@ quality of thinking improves."
 Storytelling complements [practice fields for management teams](practice-fields-for-management-teams.md)
 and [team learning](team-learning.md): tacit knowledge moves when people recount
 what happened under pressure, not when documents alone are filed.
+
+Tribal and documented knowledge complement rather than substitute for
+each other. Personalized knowledge from an expert is high-bandwidth
+but does not scale — if the expert leaves, the team is stuck — while
+documented knowledge scales across the organization at the cost of
+generality and maintenance. The gap between what individuals know
+and what is written down *is* tribal knowledge, and even perfect
+documentation would still need human experts to synthesize, judge
+applicability, and know where things live. No single sharing approach
+covers all learning types; the right mix evolves as the organization
+grows (Software Engineering at Google, ch. 5).
 
 Contrast with capture-and-disseminate knowledge management that ignores the
 social mechanics of who trusts whom enough to share what they know.

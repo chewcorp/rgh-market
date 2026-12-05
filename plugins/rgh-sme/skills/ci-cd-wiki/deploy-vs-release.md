@@ -8,6 +8,8 @@ description: >
 sources:
   - title: Continuous Delivery
     resource: "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation (Humble, Farley), ch. 10"
+  - title: The DevOps Handbook (2nd ed.)
+    resource: "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations (Kim, Humble, Debois, Willis, Forsgren), ch. 12"
 ---
 
 # Deploy vs. Release
@@ -24,6 +26,11 @@ invisible to users, because "deployed" no longer implies "released." This is
 the mechanism [feature toggles](feature-toggle.md) implement: deploy
 continuously, release on a separate schedule driven by business readiness
 rather than technical readiness.
+
+The two combinable pattern families that implement this split — traffic
+routing at the infrastructure layer versus selective exposure inside the
+application — are catalogued in [environment-based vs.
+application-based release patterns](environment-based-vs-application-based-release.md).
 
 It also reframes what
 [continuous delivery vs. continuous deployment](continuous-deployment.md)

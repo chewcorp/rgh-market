@@ -8,6 +8,8 @@ description: >
 sources:
   - title: "The DevOps Handbook"
     resource: "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations (Kim, Humble, Debois, Willis, Forsgren), ch. 23"
+  - title: "Infrastructure as Code, Patterns and Practices"
+    resource: "Infrastructure as Code, Patterns and Practices (Wang), ch. 7"
 ---
 
 # Standard Change Pre-Approval
@@ -41,3 +43,10 @@ pathology](change-approval-board-pathology.md): instead of arguing that
 CABs don't work in general, it takes the volume of changes a CAB would
 otherwise review down to the genuinely novel or risky ones, where human
 judgment has an actual chance of adding signal.
+
+Each class then maps to a delivery model: standard changes ride
+[continuous deployment](continuous-deployment-vs-continuous-delivery.md)
+with no manual gate, normal changes ride continuous delivery with peer
+review and subject-matter approvals at the gate, and urgent changes take
+the [breakglass](emergency-change-breakglass.md) path with approval and
+documentation after the fact.

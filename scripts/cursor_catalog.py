@@ -13,7 +13,7 @@ This module is the single translation step:
   (archive URLs, checksums, skill/agent inventories)
 - `plugins/<name>/.cursor-plugin/plugin.json` — per-plugin Cursor sidecar so
   Team Marketplace resolution finds a Cursor manifest without rewriting the
-  Agent Plugins `plugin.json` that Cloudsmith vendors.
+  Agent Plugins `plugin.json` the vendored release ships.
 """
 from __future__ import annotations
 
@@ -32,7 +32,6 @@ CURSOR_SIDECAR_DIR = ".cursor-plugin"
 MARKETPLACE_FILENAME = "marketplace.json"
 CATALOG_FILENAME = "catalog.json"
 PLUGIN_MANIFEST = "plugin.json"
-STAMP_FILENAME = ".cloudsmith-source.json"
 
 CURSOR_ENTRY_FIELDS = (
     "name",
@@ -180,17 +179,6 @@ def install_catalog_entry(entry: dict, plugin_dir: Path, market_repo: str) -> di
         "agents": components["agents"],
         "git": {"url": market_repo, "path": f"plugins/{plugin_source_name(entry)}"},
     }
-    stamp_path = plugin_dir / STAMP_FILENAME
-    if stamp_path.is_file():
-        stamp = load_json(stamp_path)
-        url = stamp.get("source_url")
-        sha256 = stamp.get("sha256")
-        if url and sha256:
-            out["archive"] = {
-                "url": url,
-                "sha256": sha256,
-                "version": stamp.get("version") or entry.get("version"),
-            }
     return {k: v for k, v in out.items() if v not in (None,)}
 
 

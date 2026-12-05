@@ -4,7 +4,7 @@
     "name": "Russell Heilling"
   },
   "metadata": {
-    "description": "Zettelkasten-style Agent Plugins wiki bundles. Cloudsmith is the artifact store; plugins/ vendors the latest package from it so stable Claude Code (which doesn't yet support the archive source type) can install directly from git.",
+    "description": "Zettelkasten-style Agent Plugins wiki bundles. plugins/ vendors the latest GitHub Release zip of each source repo so stable Claude Code (which doesn't yet support the archive source type) can install directly from git.",
     "pluginRoot": "plugins"
   },
   "plugins": [
@@ -12,7 +12,7 @@
       "name": "rgh-sme",
       "source": "rgh-sme",
       "description": "Zettelkasten-style LLM wikis across a set of subject-matter domains, built from reference texts and packaged as Open Knowledge Format (OKF) bundles.",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "homepage": "https://github.com/chewcorp/rgh-sme",
       "repository": "https://github.com/chewcorp/rgh-sme",
       "license": "MIT",
@@ -23,33 +23,6 @@
         "wiki",
         "llm",
         "sme"
-      ],
-      "category": "knowledge",
-      "author": {
-        "name": "Russell Heilling"
-      },
-      "skills": "skills"
-    },
-    {
-      "name": "rgh-pre",
-      "source": "rgh-pre",
-      "description": "Consumer wiki package for personal wellbeing and Personal Reliability Engineering: philosophy, mindset, telemetry-state, capacity-load, failure-modes, controls-design, incident-response, reliability-strategy.",
-      "version": "0.1.0",
-      "homepage": "https://github.com/chewcorp/rgh-pre",
-      "repository": "https://github.com/chewcorp/rgh-pre",
-      "keywords": [
-        "wellbeing",
-        "personal-reliability-engineering",
-        "wiki",
-        "agent-plugins",
-        "philosophy",
-        "mindset",
-        "telemetry-state",
-        "capacity-load",
-        "failure-modes",
-        "controls-design",
-        "incident-response",
-        "reliability-strategy"
       ],
       "category": "knowledge",
       "author": {
@@ -75,30 +48,6 @@
         "agent-plugins"
       ],
       "category": "knowledge",
-      "author": {
-        "name": "Russell Heilling"
-      },
-      "skills": "skills",
-      "agents": "agents"
-    },
-    {
-      "name": "rgh-mms",
-      "source": "rgh-mms",
-      "description": "Development control-plane agent surface for Russell's Mini-me Swarm: planner/implementor/reviewer/approver/researcher agents, delivery/review/research skills, and the canonical policy/roles/workflows they follow, self-contained with a layered per-repo config resolver.",
-      "version": "0.1.1",
-      "homepage": "https://github.com/chewcorp/rgh-mms",
-      "repository": "https://github.com/chewcorp/rgh-mms",
-      "license": "Apache-2.0",
-      "keywords": [
-        "agents",
-        "harness",
-        "delivery",
-        "code-review",
-        "milestone",
-        "control-plane",
-        "swarm"
-      ],
-      "category": "workflow",
       "author": {
         "name": "Russell Heilling"
       },

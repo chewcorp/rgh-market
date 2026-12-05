@@ -7,6 +7,10 @@ description: >
 sources:
   - title: "The Fifth Discipline: The Art and Practice of the Learning Organization"
     resource: "The Fifth Discipline (Senge), ch. 11"
+  - title: "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations"
+    resource: "The DevOps Handbook (Kim, Humble, Debois, Willis, Forsgren), ch. 19"
+  - title: "The Site Reliability Workbook: Practical Ways to Implement SRE"
+    resource: "The Site Reliability Workbook (Google SRE series), ch. 8, ch. 9"
 ---
 
 A group of talented individual learners will not necessarily produce a learning
@@ -62,3 +66,21 @@ organization-wide debate, experimentation, and testing of ideas. An idea crossin
 in the swirl for years even with senior champions. Pushing for official top-down
 adoption risks superficial buy-in without a way to legitimate exploration of
 radical ideas — sometimes better to let them stay in the swirl.
+
+Operations has its own practice fields. **Game days** rehearse
+catastrophic failure on purpose: schedule the destruction of a data
+center, give teams prep time to remove single points of failure and
+build failover procedures, run drills of increasing intensity until
+they feel like an average day. They surface **latent defects** —
+problems visible only under injected fault, such as recovery tooling
+that the orchestrated failure itself disables. Google's DiRT program
+(earthquake disconnects campus, data centers lose power) repeatedly
+taught the same meta-lesson: the overlooked area is business process
+and communication — bridges that hold fifty people, diesel purchases
+needing a personal credit card, engineers who never learned the
+conference bridge. Lighter-weight versions work too: **Wheel of
+Misfortune** mock-incident role-plays for on-call onboarding, and
+Failure Fridays that rotate responders through weekly injected
+failures. Debrief every drill — the report on what went well and
+poorly is where the value is captured (The DevOps Handbook, ch. 19;
+The Site Reliability Workbook, ch. 8–9).

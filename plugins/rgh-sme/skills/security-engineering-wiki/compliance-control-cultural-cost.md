@@ -60,8 +60,12 @@ as a line item, it shows up gradually as engineers stop being able to see
 past their own compartment — which is the same
 [compartmentalization](compartmentalization.md) tradeoff every
 granularity decision makes, just imposed here by a regulation instead of
-chosen deliberately, and worth noticing before it calcifies. Recognizing
-the pattern matters as much as fixing it: a policy adopted only to
+chosen deliberately, and worth noticing before it calcifies. An alternative
+strategy to manage this cost is using [inherited security controls](inherited-security-controls.md),
+offloading the compliance and verification burden of infrastructure controls to
+a trusted platform rather than forcing every application team to independently
+re-implement and prove them. Recognizing the pattern matters as much as fixing it:
+a policy adopted only to
 survive an audit, disconnected from the actual risk it's supposed to
 address, is exactly the failure
 [security theater vs. genuine practice](security-theater-vs-genuine-practice.md)

@@ -5,6 +5,8 @@ description: Principles for structuring on-call rotations to balance system reli
 sources:
   - title: "Site Reliability Engineering"
     resource: "Site Reliability Engineering (Betsy Beyer, Chris Jones, Jennifer Petoff, Niall Richard Murphy), ch. 11"
+  - title: "Site Reliability Engineering"
+    resource: "Site Reliability Engineering (Betsy Beyer, Chris Jones, Jennifer Petoff, Niall Richard Murphy), ch. 1"
   - title: "The Site Reliability Workbook"
     resource:
       "The Site Reliability Workbook: Practical Ways to Implement SRE (Betsy
@@ -12,14 +14,16 @@ sources:
       Thorne), ch. 8, ch. 21"
 ---
 
-Sustainable on-call rotations protect team well-being while ensuring rapid system defense against outages. Key design guidelines include:
+Sustainable on-call rotations protect team well-being while ensuring rapid system defense against outages. Google's SRE model caps operational work — tickets, on-call pages, manual interventions — at **50%** of an engineer's time; the remaining time must go to engineering work (automation, tooling, reliability improvements). When operational load persistently exceeds that cap, surplus operational work is redirected back to product development teams until reliability issues are resolved, rather than burning out the on-call rotation.
+
+Key design guidelines include:
 * **Rotation Caps**: Rotations must maintain a minimum of 6-8 engineers. This ensures reasonable shift frequencies and prevents cognitive fatigue.
 * **Page Volume Limits**: Shifts should average a maximum of 2 actionable pages per 12-hour shift — see [pager load management](pager-load-management.md) for how to actively drive that number down rather than just monitor it.
 * **Actionable Alerting**: Pages must require human intelligence and immediate action. Alerts that require no action or routine reboot scripts are noise and must be automated or silenced.
 * **On-Call Shadowing**: New SREs must shadow primary on-callers for several rotations before taking independent shifts, ensuring a gradual onboarding path.
 * **Compensation & Safety Nets**: Engineers must be compensated for availability. They must also have a clear escalation path to backup engineers or Dev managers if overwhelmed.
 
-On-call sustainability supports team health, reducing cognitive fatigue during incident triage and response. See [burnout risk factors](burnout-risk-factors.md) for the underlying organizational conditions these design choices are meant to counteract.
+On-call sustainability supports team health, reducing cognitive fatigue during incident triage and response. Large dedicated operations and security teams often run **follow-the-sun** shifts to limit overnight load on any one region. See [burnout risk factors](burnout-risk-factors.md) for the underlying organizational conditions these design choices are meant to counteract, and [operational overload recovery](operational-overload-recovery.md) for when the 50% cap has already been breached.
 
 ### Shift structure and staffing
 

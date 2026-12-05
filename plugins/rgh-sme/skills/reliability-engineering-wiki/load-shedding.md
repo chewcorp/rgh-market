@@ -7,9 +7,11 @@ sources:
     resource: "Release It!: Design and Deploy Production-Ready Software, 2nd Edition (Nygard), ch. 5"
   - title: The Practice of Cloud System Administration
     resource: "The Practice of Cloud System Administration (Limoncelli, Chalup, Hogan), ch. 6"
+  - title: Building Secure and Reliable Systems
+    resource: "Building Secure and Reliable Systems (Adkins, Beyer, Blankinship, Lewandowski, Oprea, Stubblefield), ch. 1"
 ---
 
-Load shedding is a stability pattern used to prevent [cascading failure](cascading-failure.md) when a service operates near or beyond its capacity limits. Rather than accepting all incoming requests and risking resource exhaustion (e.g., CPU, memory, thread starvation), the system actively rejects a portion of traffic.
+Load shedding is a stability pattern used to prevent [cascading failure](cascading-failure.md) when a service operates near or beyond its capacity limits. Without it, a benign traffic spike can take down a service that was never sized for the load — Google's internal password manager (BSRS ch. 1) collapsed when thousands of employees simultaneously fetched an updated WiFi password; poor load-balancing let the spike overwhelm the primary replica, failover to the secondary replicated the same failure, and recovery was further delayed because security controls (HSM smart cards in geographically distributed safes) were never exercised under outage conditions. Rather than accepting all incoming requests and risking resource exhaustion (e.g., CPU, memory, thread starvation), the system actively rejects a portion of traffic.
 
 By returning an immediate error (like HTTP 429 or 503) for low-priority requests, the service preserves its remaining capacity to successfully serve high-priority, critical requests (such as a [critical user journey](critical-user-journey.md)). This fast failure prevents the service from degrading into a state of slow responses, which would otherwise tie up resources across the architecture.
 

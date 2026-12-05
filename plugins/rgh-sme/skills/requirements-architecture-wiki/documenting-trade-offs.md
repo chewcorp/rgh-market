@@ -12,6 +12,8 @@ sources:
     resource: "The DevOps Handbook, 2nd Edition (Kim, Humble, Debois, Willis, Forsgren), ch. 13"
   - title: Software Architecture in Practice
     resource: "Software Architecture in Practice, 4th Edition (Bass, Clements, Kazman), ch. 23"
+  - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
+    resource: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition (Ralph Kimball, Margy Ross), ch. 1"
 ---
 
 A trade-off write-up documents the options that were considered for a
@@ -33,6 +35,22 @@ directly — for example, monolith-v1 vs. monolith-v2 vs. microservices,
 compared on scaling, coordination cost, and deployment granularity — as a
 template for structuring the options section of a larger [architectural
 decision record](architectural-decision-capture.md).
+
+Warehouse architectures show the same structure at enterprise scale.
+Independent data marts minimize short-term governance cost but produce
+incompatible departmental truths with redundant extracts; the
+hub-and-spoke Corporate Information Factory centralizes integration in
+a normalized enterprise store but locks atomic detail in
+difficult-to-query structures while downstream marts drift
+departmental and aggregated; the Kimball bus achieves integration
+through [conformed dimensions](conformance-matrix.md) without mandatory
+normalization; and a hybrid populates a user-invisible normalized store
+purely as a feed into a dimensional presentation area that honors the
+[presentation constraints](presentation-area-design-constraints.md) —
+at the price of moving and storing data twice. Record which archetype
+was chosen and which integration mechanism carries the burden, because
+that is the decision every later model either inherits or silently
+violates.
 
 A trade-off is only worth documenting formally when the complexity it
 weighs is [essential rather than accidental](essential-vs-accidental-complexity.md)

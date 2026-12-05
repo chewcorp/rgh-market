@@ -6,7 +6,7 @@ sources:
   - title: "Systems Performance, 2nd Edition"
     resource: "Systems Performance, 2nd Edition (Brendan Gregg), ch. 2"
   - title: "The DevOps Handbook"
-    resource: "The DevOps Handbook (Gene Kim, Jez Humble, Patrick Debois, John Willis, Nicole Forsgren), Appendix 4"
+    resource: "The DevOps Handbook (Gene Kim, Jez Humble, Patrick Debois, John Willis, Nicole Forsgren), Appendices 1-10"
 ---
 
 The **M/M/1 queue model** is a simple mathematical model of a queueing system used to analyze resource contention and latency. It represents a system with a single server, where requests arrive according to a Poisson process (random, independent intervals) and service times are exponentially distributed.

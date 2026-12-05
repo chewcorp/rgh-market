@@ -7,7 +7,7 @@ description: >
   control flow explicit at the cost of coupling and blocking.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), ch. 4"
 ---
 
 Call-return is a [component-and-connector style](component-and-connector-view.md)

@@ -11,9 +11,10 @@ To prevent the "throw it over the wall" anti-pattern, where newly written featur
 
 ## Definition of Done and Warranty
 
-An operational warranty period is a predefined timeframe (ranging from two weeks to six months depending on system complexity) during which the development team retains full operational responsibility for a new service in production.
+An operational warranty period is a predefined timeframe (ranging from two weeks to six months depending on system complexity) during which the development team retains full operational responsibility for a new service in production. At Google, development teams must **self-manage a new service in production for at least six months** before it becomes eligible for dedicated SRE assignment — proving stability under real traffic before [Handoff Readiness Review](launch-vs-handoff-readiness-reviews.md) standards apply.
 - **Warranty Rule**: A service is not considered complete (or "done" in Agile terms) simply because it was deployed. It is only "done" when it runs reliably in production without excessive interventions, manual workarounds, or page volume for the duration of the warranty.
-- **Shared Pager Duty**: During the warranty period, developers, development managers, and system architects share or own the on-call pager rotation. Waking up the engineers who wrote the code at 2:00 AM for production failures ensures that bugs and defects are prioritized and fixed immediately.
+- **Shared Pager Duty**: During the warranty period, developers, development managers, and system architects share or own the on-call pager rotation. Waking up the engineers who wrote the code at 2:00 AM for production failures ensures that bugs and defects are prioritized and fixed immediately — defects that would otherwise linger for weeks behind feature work when only operations feels the pain.
+- **Production Confirmation**: Work is not "done" at deploy time; actively monitor feature-relevant metrics during and after release until telemetry confirms expected behavior. See [Deployment Event Overlay on Metrics](deployment-event-overlay-on-metrics.md) for making that confirmation visible to future operators.
 
 ## Key Benefits
 

@@ -35,9 +35,9 @@ applying this to what a system chooses to collect).
 Making genuine practice durable, not just a one-time effort, is a cultural
 problem, not a policy-document problem: keep security review short,
 concrete, and recurring (e.g. monthly), and treat "everyone is
-responsible" as a working norm rather than a slogan — the same insight
-that motivates [shift-left security](shift-left-security.md) moving
-expertise into design time rather than a downstream gate, and
+responsible" as a working norm rather than a slogan — the core of
+[rugged DevOps](rugged-devops.md), which motivates [shift-left security](shift-left-security.md)
+moving expertise into design time rather than a downstream gate, and
 [security design review](security-design-review.md) asking teams to
 name specific attacks and countermeasures rather than checking a box.
 [Defense in depth](defense-in-depth.md) is the same principle applied to

@@ -10,6 +10,8 @@ sources:
     resource: "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation (Humble, Farley), ch. 1, ch. 5"
   - title: "Software Engineering at Google"
     resource: "Software Engineering at Google (Winters, Manshreck, Wright), ch. 25"
+  - title: "Site Reliability Engineering"
+    resource: "Site Reliability Engineering: How Google Runs Production Systems (Beyer, Jones, Petoff, Murphy), ch. 8"
 ---
 
 # Build Once, Promote the Artifact
@@ -33,6 +35,14 @@ same commit can produce a binary with different behavior — silently
 invalidating everything the pipeline verified. Environment-specific
 behavior belongs in configuration injected at deploy time or read at
 runtime, never baked in by rebuilding.
+
+Build-once only delivers this guarantee on top of **hermetic builds**:
+outputs must depend strictly on explicitly specified, version-controlled
+sources and toolchains — never on ambient host libraries or external
+network state at build time — so the same inputs reproducibly produce
+the same artifact. Without hermeticity, even a single nominal build is
+unreproducible, and rollback-by-rebuild ("re-run the build against the
+old commit") is hope rather than engineering.
 
 **Configuration belongs in the RC.** Static configuration should be
 promoted alongside its corresponding code so it undergoes testing together

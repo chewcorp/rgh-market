@@ -1,6 +1,6 @@
 ---
 name: evidence-verification-wiki
-description: "Retrieve evidence verification wiki concepts. Use when the question is about evidence verification: Substantiating claims; Verification method; Review process; Review workflows; Common failure modes. Scan concepts.json in this skill folder. Read only matching notes. Follow basename links hop by hop. Do not load every note. Do not answer from fleeting/ notes."
+description: "Retrieve evidence verification wiki concepts. Use when the question is about evidence verification: Substantiating claims; Verification method; Review process; Review workflows; Code and change review as an application of technical verification; Common failure modes. Scan concepts.json in this skill folder. Read only matching notes. Follow basename links hop by hop. Do not load every note. Do not answer from fleeting/ notes."
 ---
 
 # evidence verification wiki
@@ -20,6 +20,7 @@ In scope:
 - Verification method: reproducibility, cross-checking against source data or a second source, fact-checking practice, distinguishing verified from claimed.
 - Review process: structuring a document so an independent reviewer can actually check it (showing work, making assumptions explicit, providing the data/reasoning a claim rests on, not just the conclusion).
 - Review workflows: peer review and technical review practice, review checklists, review comment conventions, sign-off/approval trails, audit trails for what was reviewed and by whom.
+- Code and change review as an application of technical verification: pre-commit and pre-merge peer review, author and reviewer responsibilities, reviewer selection, review scope and batch size, comment resolution, approval roles, review latency, and the division of labour between automated checks and human judgment.
 - Common failure modes: circular sourcing, stale evidence, cherry-picking, confusing correlation with causation, and how document structure guards against them.
 
 Boundaries:
@@ -28,6 +29,10 @@ Boundaries:
 - Also retrieve from `requirements-architecture-wiki` for requirements and architecture documents are a _type_ of document that needs this discipline applied to it, but the content of what a requirements/design doc should capture
 - Also retrieve from `decision-alignment-wiki` for turning verified evidence into a recommendation and getting stakeholders to agree
 - Also retrieve from `operational-handover-wiki` for verifying that operational/handover documentation is accurate belongs at the boundary with
+- Also retrieve from `software-design-wiki` for the engineering criteria applied during code review
+- Also retrieve from `ci-cd-wiki` for automated delivery gates, merge enforcement, and pipeline integration
+- Also retrieve from `change-engineering-wiki` for release-risk governance, rollout decisions, and change-approval policy
+- Also retrieve from `organizational-learning-wiki` for psychological safety and knowledge flow as general organisational practices
 - Also retrieve from `judgment-calibration-wiki` for the psychology of miscalibrated judgment and forward-looking probability calibration (bias mechanisms, forecast scoring, debiasing technique)
 
 ## How to retrieve

@@ -46,3 +46,17 @@ long-lived test machine — catches platform-specific breakage the same way
 [capacity test environment fidelity](capacity-test-environment-fidelity.md)
 catches environment-specific performance problems: by testing against
 something close enough to every real target to be predictive.
+
+## Testability forces small, loosely-coupled components
+
+The four checks above are only feasible against small, loosely-coupled
+components with clean interfaces: a pipeline stage must be able to create
+and test each component in isolation, quickly, many times a day. A tangled
+codebase or a monolithic stack that takes half an hour to provision cannot
+be tested this way at pipeline speed — so the demand for automated pipeline
+testing drives modular design (low coupling, high cohesion) rather than
+merely verifying it. Keep each deployable unit small enough to provision
+and test in isolation, and parameterize heavy references (e.g. take a
+server-image ID as a parameter rather than hardcoding it) so test stages
+can substitute a stripped-down test double and validate the component
+without provisioning the full-weight dependency.

@@ -28,6 +28,11 @@ new abstract superclass, leaving the untouched, dependency-laden methods
 behind in the original concrete class. A test-only concrete subclass of the
 new abstract class can then be instantiated freely, since the bad
 dependencies never made it into the class hierarchy above the split point.
+Worked example: a scheduler method that computes dead time (plus its helper
+methods and shared state) moves into a new abstract `SchedulingServices`
+class; the original concrete class keeps database-dependent update/validate
+methods and extends the superclass; a testing subclass adds simple setup
+helpers and runs freely in the harness.
 
 Honest design assessment: explicitly judged "less than ideal" — the
 resulting split doesn't reflect a strong natural conceptual boundary, and

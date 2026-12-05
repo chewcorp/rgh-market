@@ -5,6 +5,8 @@ description: The distinction between superficial, low-quality quick fixes and ro
 sources:
   - title: "The Field Guide to Understanding 'Human Error'"
     resource: "The Field Guide to Understanding 'Human Error' (Sidney Dekker), ch. 8"
+  - title: "The DevOps Handbook"
+    resource: "The DevOps Handbook (Gene Kim, Jez Humble, Patrick Debois, John Willis, Nicole Forsgren), Appendices 1-10"
 ---
 
 Post-incident action items often suffer from low quality because organizations rely on superficial quick fixes:
@@ -18,6 +20,6 @@ Action items must follow **SMART** criteria:
 * **Realistic**: Feasible within organizational resource constraints.
 * **Time-bound**: Enforces strict implementation deadlines.
 
-High-quality action items focus on change factors (systemic levers for improvement) rather than simple explanatory factors, ensuring long-term resilience following [learning reviews](learning-reviews.md) and [blameless postmortems](blameless-postmortems.md).
+High-quality action items focus on change factors (systemic levers for improvement) rather than simple explanatory factors, ensuring long-term resilience following [learning reviews](learning-reviews.md) and [blameless postmortems](blameless-postmortems.md). Agree the smallest number of incremental countermeasures rather than Big Bang changes that delay improvement — and apply a priority test: if a corrective action is not important enough to be a top priority immediately after the review, it is not a corrective action. Lower-priority ideas still get an owner and a backlog entry as raw material if the problem recurs, rather than a place on the action list where they quietly die.
 
 **A specific way "measurable" and "realistic" can silently fail for ML monitoring action items**: a follow-up like "add an alert for this class of data anomaly" sounds SMART on paper, but real data and model behavior are naturally noisy — an overly sensitive monitor fires constantly on normal variation and gets ignored or disabled, while an overly broad one misses the next real partial outage. Tuning that threshold reliably can be genuinely hard, so these action items are prone to languishing open for years even when everyone agrees they're valuable, unlike a straightforward code fix. Treating "add monitoring" as done only once it's been tuned to a usable signal-to-noise ratio — not once the alert merely exists — keeps this failure mode from hiding inside an apparently-closed action item.

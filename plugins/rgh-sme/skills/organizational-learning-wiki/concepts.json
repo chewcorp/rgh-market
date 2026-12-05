@@ -2,11 +2,19 @@
   "bundle": "organizational-learning",
   "concepts": [
     {
+      "concept_id": "acting-into-values-culture-change",
+      "description": "Culture changes when public, irrevocable, voluntary acts come first and beliefs follow \u2014 symbols and deeds are the leverage for deeper assumptions.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.0016297008619169707,
+      "title": "Acting Into Values"
+    },
+    {
       "concept_id": "adaptive-vs-generative-learning",
       "description": "Survival learning adapts to change; generative learning enhances the capacity to create \u2014 both are needed, but survival alone is not enough.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.002428284920005394,
+      "pagerank": 0.0014571489530045756,
       "title": "Adaptive Versus Generative Learning"
     },
     {
@@ -14,7 +22,7 @@
       "description": "A three-question ritual linking what happened, what was expected, and what can be learned \u2014 moving from a culture of reports to a culture of review.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0026756283310105443,
+      "pagerank": 0.0018839030325362625,
       "title": "After Action Reviews"
     },
     {
@@ -22,23 +30,39 @@
       "description": "When a group's energies harmonize toward shared results \u2014 the precondition before empowering individuals empowers the whole team.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0067501896103465304,
+      "pagerank": 0.005015029901522632,
       "title": "Alignment in Teams"
+    },
+    {
+      "concept_id": "andon-cord-and-swarming",
+      "description": "A signal anyone can pull when something seems wrong plus a mobilize-everyone response that stops new work \u2014 converting inevitable ignorance into shared knowledge before it spreads.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.003967374664894855,
+      "title": "Andon Cord and Swarming"
     },
     {
       "concept_id": "asymmetry-of-voice-and-silence",
       "description": "Silence offers immediate, high-certainty self-protection while voice is effortful, delayed, and uncertain in benefit \u2014 biasing people toward holding back.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.004152595877610635,
+      "pagerank": 0.004814241011655111,
       "title": "Asymmetry of Voice and Silence"
+    },
+    {
+      "concept_id": "balancing-dialogue-and-discussion",
+      "description": "Learning teams alternate divergent dialogue with convergent discussion because understanding and decision require different conversational rules.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0018082294659671348,
+      "title": "Balancing Dialogue and Discussion"
     },
     {
       "concept_id": "balancing-feedback",
       "description": "Goal-oriented self-correction that maintains a target \u2014 the source of stability and the hidden resistance that frustrates organizational change efforts.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.003629958246511456,
+      "pagerank": 0.0022591578603546303,
       "title": "Balancing Feedback"
     },
     {
@@ -46,7 +70,7 @@
       "description": "Collaborative learning skill of making one's reasoning explicit while genuinely exploring others' views \u2014 neither pure advocacy nor pure inquiry.",
       "inbound_link_count": 7,
       "outbound_link_count": 2,
-      "pagerank": 0.006668546213157207,
+      "pagerank": 0.004315415830120901,
       "title": "Balancing Inquiry and Advocacy"
     },
     {
@@ -54,7 +78,7 @@
       "description": "Moving fluently between an open learning-oriented team culture and the traditional mainstream organization \u2014 respecting each world's ground rules.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.003241813090886658,
+      "pagerank": 0.0019295267545688974,
       "title": "Becoming Bicultural as Innovator"
     },
     {
@@ -62,31 +86,103 @@
       "description": "A learning disability of failing to sense slow, gradual threats because threat-detection is geared to sudden change.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.01552303927855623,
+      "pagerank": 0.010822334993686806,
       "title": "Boiled Frog"
+    },
+    {
+      "concept_id": "boiled-frog-blindness",
+      "description": "Organisations detect sudden shocks more readily than slow deterioration, allowing gradual threats to become severe before they trigger response.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Boiled-Frog Blindness"
+    },
+    {
+      "concept_id": "braintrust-feedback-ritual",
+      "description": "A Braintrust is a recurring peer-review practice that concentrates candid, constructive, expertise-based feedback on unfinished creative work.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001499482214715712,
+      "title": "Braintrust Feedback Ritual"
+    },
+    {
+      "concept_id": "capacity-building-intervention",
+      "description": "An intervention produces sustainable learning when it leaves local people better able to solve future problems without renewed central rescue.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0011550065707362123,
+      "title": "Capacity-Building Intervention"
     },
     {
       "concept_id": "cassandra-culture",
       "description": "A culture that fails to listen thoughtfully to those who speak up \u2014 especially with unpleasant news \u2014 making voice ineffective even when someone breaks silence.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0031763310183682203,
       "title": "Cassandra Culture"
+    },
+    {
+      "concept_id": "coaching-kata-for-improvement",
+      "description": "Leaders build disciplined problem-solving by cascading True North goals into short-horizon target conditions, each framed as a testable experiment.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0009827687487464624,
+      "title": "Coaching Kata for Improvement"
+    },
+    {
+      "concept_id": "committed-uncertainty",
+      "description": "Genuine commitment to purpose coexists with questioning, whereas certainty that one already has the answer turns commitment into rigidity.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.001499482214715712,
+      "title": "Committed Uncertainty"
+    },
+    {
+      "concept_id": "community-structures-for-spreading-practice",
+      "description": "Grassroots forums, immersive dojos, and internal conferences move know-how across teams more durably than top-down rollouts \u2014 the social layer of learning infrastructure.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.001850098075827246,
+      "title": "Community Structures for Spreading Practice"
+    },
+    {
+      "concept_id": "conditions-for-dialogue",
+      "description": "Dialogue requires suspended assumptions, colleague relationships across status, and facilitation that protects the inquiry context.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0018082294659671348,
+      "title": "Conditions for Dialogue"
+    },
+    {
+      "concept_id": "conflict-of-ideas-signals-team-learning",
+      "description": "Learning teams expose and work through competing ideas instead of suppressing conflict or freezing into polarised positions.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Conflict of Ideas Signals Team Learning"
     },
     {
       "concept_id": "connecting-innovation-to-organizational-core",
       "description": "Anchoring new learning practices in an organization's core identity and natural way of creating value \u2014 so radical ideas find fertile soil rather than being pushed in.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0025260881227688234,
+      "pagerank": 0.001503527341092809,
       "title": "Connecting Innovation to Organizational Core"
+    },
+    {
+      "concept_id": "cooperative-group-norms-for-learning",
+      "description": "Group help scales only where interactions are cooperative rather than adversarial \u2014 basic questions guided, explanations aimed at the asker, no winners or losers.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 4,
+      "pagerank": 0.002719916738294563,
+      "title": "Cooperative Group Norms for Learning"
     },
     {
       "concept_id": "countering-groupthink",
       "description": "Structural and leadership interventions that license skepticism, assign dissent roles, and reduce hierarchy so teams test assumptions instead of treating unanimity as proof.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.0025397344209040964,
+      "pagerank": 0.0015116496159407991,
       "title": "Countering Groupthink"
     },
     {
@@ -94,15 +190,23 @@
       "description": "The generative force from holding a vision while looking honestly at current reality \u2014 central to stewardship and organizational learning.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.011284643428282032,
+      "pagerank": 0.01122538490778527,
       "title": "Creative Tension"
+    },
+    {
+      "concept_id": "culture-views-integration-differentiation-fragmentation",
+      "description": "Integration, differentiation, and fragmentation views handle ambiguity differently \u2014 mindful cultures hold all three instead of imposing one.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.0016753916153129048,
+      "title": "Three Views of Organizational Culture"
     },
     {
       "concept_id": "dangerous-silence",
       "description": "When fear of speaking up about safety or wrongdoing leads to preventable physical harm \u2014 illustrated by high-risk industry accidents.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.0036631140810059973,
+      "pagerank": 0.0029868950141356556,
       "title": "Dangerous Silence"
     },
     {
@@ -110,23 +214,23 @@
       "description": "Five interlinked elements \u2014 beliefs, practices, skills, relationships, and awareness \u2014 that jointly develop organizational capacity rather than one-off results.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0023391716133313147,
+      "pagerank": 0.0017627332129436586,
       "title": "Deep Learning Cycle"
     },
     {
       "concept_id": "defensive-routines",
       "description": "Entrenched habits that protect people from embarrassment of exposing their thinking \u2014 blocking learning while feeling like protection of views or relations.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 9,
       "outbound_link_count": 1,
-      "pagerank": 0.02569226220595507,
+      "pagerank": 0.01949771116009724,
       "title": "Defensive Routines"
     },
     {
       "concept_id": "delays-in-systems",
       "description": "Gaps between actions and consequences that cause overshoot, oscillation, and misattribution \u2014 making aggressive intervention worsen outcomes under delay.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.0034819632728375896,
+      "pagerank": 0.0024957815236329177,
       "title": "Delays in Systems"
     },
     {
@@ -134,23 +238,47 @@
       "description": "Organizations can shift from fearful silence toward psychological safety through sustained norm-setting, practice, and leadership reinforcement \u2014 a long journey, not an overnight fix.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Deliberate Culture Recovery"
     },
     {
       "concept_id": "delusion-of-learning-from-experience",
       "description": "A learning disability where the most important organizational decisions have consequences beyond anyone's direct experience or learning horizon.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.009190858714896059,
+      "pagerank": 0.00703180624275285,
       "title": "Delusion of Learning from Experience"
+    },
+    {
+      "concept_id": "designing-incident-reporting-for-learning",
+      "description": "Reporting systems must fit their domain's pass criteria, standardization, visibility, community, and culture \u2014 aviation's ASRS and healthcare's NRLS show the contrast.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.001130973386323854,
+      "title": "Designing Incident Reporting for Learning"
+    },
+    {
+      "concept_id": "designing-spaces-for-learning",
+      "description": "A learning space uses carefully chosen participants, intention, and conversational conditions while leaving substantive outcomes open.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Designing Spaces for Learning"
+    },
+    {
+      "concept_id": "dialogue-for-collective-inquiry",
+      "description": "Dialogue is a divergent collective inquiry that exposes assumptions and creates meaning beyond any participant's existing view.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.002347525973525017,
+      "title": "Dialogue for Collective Inquiry"
     },
     {
       "concept_id": "dialogue-versus-discussion",
       "description": "Two distinct team conversation modes \u2014 dialogue diverges to access collective meaning; discussion converges to decide among alternative views.",
       "inbound_link_count": 11,
       "outbound_link_count": 2,
-      "pagerank": 0.03563208127904348,
+      "pagerank": 0.02551168820351711,
       "title": "Dialogue Versus Discussion"
     },
     {
@@ -158,23 +286,39 @@
       "description": "A bias toward immediate interpersonal safety that underweights delayed but important consequences of staying silent.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Discounting the Future for Interpersonal Risk"
+    },
+    {
+      "concept_id": "distancing-through-differencing",
+      "description": "Reviewers who fixate on surface differences between an incident's context and their own conclude it could not happen here \u2014 and learn nothing.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.0015892410739428353,
+      "title": "Distancing Through Differencing"
     },
     {
       "concept_id": "ecology-of-leadership",
       "description": "Three interdependent leadership types \u2014 local line, network, and executive \u2014 that together sustain organizational learning.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.013327625306163408,
+      "pagerank": 0.019545354403949538,
       "title": "Ecology of Leadership"
+    },
+    {
+      "concept_id": "enemy-is-out-there",
+      "description": "Externalising blame prevents an organisation from seeing how its own actions participate in the system producing the problem.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "The Enemy Is Out There"
     },
     {
       "concept_id": "enrollment-vs-compliance",
       "description": "A taxonomy of attitudes toward organizational vision \u2014 from commitment and enrollment through grudging compliance to apathy \u2014 where 90% of \"commitment\" is compliance.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0018973239796054473,
+      "pagerank": 0.0011374971480896288,
       "title": "Enrollment Versus Compliance"
     },
     {
@@ -182,39 +326,79 @@
       "description": "Widespread withholding of questions, ideas, and concerns even when people believe speaking up could matter for the organization or themselves.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.019940212429709347,
+      "pagerank": 0.01377423380412572,
       "title": "Epidemic of Workplace Silence"
+    },
+    {
+      "concept_id": "eroding-goals",
+      "description": "Eroding goals resolves a performance gap by lowering the standard rather than improving current reality, gradually normalising worse outcomes.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Eroding Goals"
     },
     {
       "concept_id": "error-reporting-paradox",
       "description": "Better teams often report more errors not because they make more mistakes but because their climate makes reporting safe.",
       "inbound_link_count": 1,
-      "outbound_link_count": 1,
-      "pagerank": 0.0019405356332274175,
+      "outbound_link_count": 3,
+      "pagerank": 0.0011550065707362123,
       "title": "Error-Reporting Paradox"
     },
     {
       "concept_id": "espoused-theory-vs-theory-in-use",
       "description": "The gap between what people say they believe and the mental models implied by their actions \u2014 a reflective entry point for organizational learning.",
       "inbound_link_count": 1,
-      "outbound_link_count": 3,
-      "pagerank": 0.0031829369880667837,
+      "outbound_link_count": 4,
+      "pagerank": 0.0019971515194543476,
       "title": "Espoused Theory versus Theory-in-Use"
+    },
+    {
+      "concept_id": "excessive-confidence-in-authority",
+      "description": "Prestige and expert authority can suppress routine checking by making anomalous evidence seem less credible than the institution or person it challenges.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Excessive Confidence in Authority"
+    },
+    {
+      "concept_id": "executive-leadership-for-learning",
+      "description": "Executive leaders enable organisational learning by shaping guiding ideas, removing structural impediments, and modelling the behaviour their visibility amplifies.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0013593810097141186,
+      "title": "Executive Leadership for Learning"
+    },
+    {
+      "concept_id": "explicit-authority-handoff",
+      "description": "A brief reciprocal handoff makes decision authority unambiguous while assigning control to the person best positioned for the immediate demand.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Explicit Authority Handoff"
     },
     {
       "concept_id": "failure-parties",
       "description": "A ritual honoring intelligent, high-quality experiments that failed \u2014 building safety, freeing resources, and spreading lessons.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.005290228679190085,
+      "pagerank": 0.005126017033827527,
       "title": "Failure Parties"
+    },
+    {
+      "concept_id": "failure-response-must-match-failure-type",
+      "description": "Organisational learning depends on distinguishing preventable, complex, intelligent, and blameworthy events before choosing a response.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.001499482214715712,
+      "title": "Failure Response Must Match Failure Type"
     },
     {
       "concept_id": "failure-taxonomy",
       "description": "Three failure types \u2014 preventable, complex, and intelligent \u2014 each requiring different leadership framing and response.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.007449342370592096,
+      "pagerank": 0.00660352224737269,
       "title": "Failure Taxonomy"
     },
     {
@@ -222,7 +406,7 @@
       "description": "Fear-based management may have suited simple repetitive tasks but impairs learning, creativity, and collaboration when work is uncertain.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Fear as an Ineffective Motivator for Knowledge Work"
     },
     {
@@ -230,39 +414,79 @@
       "description": "An organization that minimizes interpersonal fear so team performance can maximize in knowledge-intensive, interdependent work.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Fearless Organization"
+    },
+    {
+      "concept_id": "feedback-as-suggestion-not-prescription",
+      "description": "Candid review supports learning when reviewers expose problems and possibilities without taking decision ownership away from the person doing the work.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Feedback as Suggestion, Not Prescription"
+    },
+    {
+      "concept_id": "few-shared-values-enable-autonomy",
+      "description": "Committing to three or four core values lets management grant wide decision latitude, gaining centralization on values with decentralization elsewhere.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Few Shared Values Enable Autonomy"
     },
     {
       "concept_id": "five-disciplines-as-ensemble",
       "description": "Five personal learning disciplines must work together as an ensemble \u2014 like the DC-3's five component technologies \u2014 for the learning-organization innovation to succeed at scale.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0027787143344700956,
+      "pagerank": 0.0017131045837544974,
       "title": "Five Disciplines as Ensemble"
     },
     {
       "concept_id": "fixation-on-events",
       "description": "A learning disability where short-term events dominate attention, obscuring longer patterns needed for generative learning.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 8,
       "outbound_link_count": 2,
-      "pagerank": 0.014768088415127993,
+      "pagerank": 0.010901915187609506,
       "title": "Fixation on Events"
     },
     {
       "concept_id": "focused-event-analysis",
       "description": "A cross-disciplinary meeting after a failure to understand contributing factors and improve the system rather than assign blame.",
-      "inbound_link_count": 1,
-      "outbound_link_count": 3,
-      "pagerank": 0.0027937441666148854,
+      "inbound_link_count": 4,
+      "outbound_link_count": 4,
+      "pagerank": 0.005229717316700943,
       "title": "Focused Event Analysis"
+    },
+    {
+      "concept_id": "framing-work-for-learning",
+      "description": "Framing work for learning replaces assumptions of individual certainty and blame with an explicit account of system complexity and the need for contribution.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Framing Work for Learning"
+    },
+    {
+      "concept_id": "front-load-the-cost-of-intelligent-failure",
+      "description": "Innovative organisations make failure cheaper by moving experimentation into early stages where revision costs less than late production failure.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Front-Load the Cost of Intelligent Failure"
+    },
+    {
+      "concept_id": "frontline-experience-is-strategic-data",
+      "description": "Frontline observations about customers, competitors, and technical feasibility are evidence executives need to test strategy, not merely local execution detail.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.0017054681290144921,
+      "title": "Frontline Experience Is Strategic Data"
     },
     {
       "concept_id": "grassroots-learning-initiatives",
       "description": "Starting organizational learning where you are with whoever is present \u2014 without waiting for top-management sponsorship to drive every needed change.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.002739549955365371,
+      "pagerank": 0.0016305797977829517,
       "title": "Grassroots Learning Initiatives"
     },
     {
@@ -270,7 +494,7 @@
       "description": "A group-interaction failure mode where small cohesive teams develop shared illusions that suppress critical thinking and reality testing in pursuit of unanimity.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.0024006240388105126,
+      "pagerank": 0.0014288511335330142,
       "title": "Groupthink"
     },
     {
@@ -278,15 +502,31 @@
       "description": "A combined limits-to-growth and shifting-the-burden pattern where underinvestment in capacity or quality standards caps growth despite hard work and strong demand.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.005952492444771826,
+      "pagerank": 0.003633941354587046,
       "title": "Growth and Underinvestment Archetype"
+    },
+    {
+      "concept_id": "guiding-ideas-must-shape-decisions",
+      "description": "Purpose, vision, and values are useful organisational designs only when people engage with them and use them to make everyday choices.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 1,
+      "pagerank": 0.001499482214715712,
+      "title": "Guiding Ideas Must Shape Decisions"
+    },
+    {
+      "concept_id": "hierarchy-suppresses-voice",
+      "description": "Salient status differences can make lower-status members experience speaking up as unavailable even when they hold safety-critical information.",
+      "inbound_link_count": 5,
+      "outbound_link_count": 4,
+      "pagerank": 0.0047669851851594265,
+      "title": "Hierarchy Suppresses Voice"
     },
     {
       "concept_id": "i-am-my-position",
       "description": "A learning disability where people limit their sense of responsibility to job boundaries and confuse role with identity.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 6,
       "outbound_link_count": 1,
-      "pagerank": 0.013693974737165417,
+      "pagerank": 0.010901845544485884,
       "title": "I Am My Position"
     },
     {
@@ -294,31 +534,71 @@
       "description": "When fear blocks bad news from traveling upward, organizations can appear successful for years while strategic failure accumulates unseen.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.003966834162718684,
+      "pagerank": 0.002948466037414849,
       "title": "Illusion of Success from Silence"
+    },
+    {
+      "concept_id": "illusion-of-success-from-silenced-deviation",
+      "description": "When bad news is unsafe, hidden workarounds and fabricated compliance allow a failing strategy to appear successful until accumulated risk becomes visible.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Illusion of Success from Silenced Deviation"
     },
     {
       "concept_id": "illusion-of-taking-charge",
       "description": "A learning disability where aggressive \"proactiveness\" is reactiveness against an external enemy \u2014 not true proactiveness from seeing one's own contribution.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.005567579154422714,
+      "pagerank": 0.003922634096556297,
       "title": "Illusion of Taking Charge"
     },
     {
       "concept_id": "implicit-theories-of-voice",
       "description": "Taken-for-granted beliefs about when and how it is appropriate to speak up at work \u2014 often learned and rarely examined.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 0,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0027079268667280615,
       "title": "Implicit Theories of Voice"
+    },
+    {
+      "concept_id": "improvement-of-daily-work-over-daily-work",
+      "description": "Processes degrade without deliberate improvement, so high performers reserve time to fix work itself \u2014 and inject tension to keep learning cheap.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.0015486501046763424,
+      "title": "Improvement of Daily Work Over Daily Work"
+    },
+    {
+      "concept_id": "information-islands-and-spof-expertise",
+      "description": "Fragmented groups that do not share develop incomplete, duplicated, skewed knowledge \u2014 and experts who always do the work themselves become bottlenecks.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.0019389747969643374,
+      "title": "Information Islands and Single-Point-of-Failure Expertise"
+    },
+    {
+      "concept_id": "informed-culture-four-subcultures",
+      "description": "A culture whose members hold current knowledge of what determines system safety, sustained by reporting, just, flexible, and learning subcultures.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0008105309267567124,
+      "title": "Informed Culture and Its Four Subcultures"
+    },
+    {
+      "concept_id": "institutionalising-voice",
+      "description": "Reliable voice comes from routines that require concerns to be raised, heard, and resolved rather than from exhorting individuals to be courageous.",
+      "inbound_link_count": 6,
+      "outbound_link_count": 3,
+      "pagerank": 0.005918289802720733,
+      "title": "Institutionalising Voice"
     },
     {
       "concept_id": "institutionalized-candor",
       "description": "Organizations that embed structured, rule-governed forums for frank feedback \u2014 like Pixar's Braintrust \u2014 make candor a practice rather than a personality.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.00274110919634745,
+      "pagerank": 0.0016315078576154996,
       "title": "Institutionalized Candor"
     },
     {
@@ -326,55 +606,87 @@
       "description": "Connecting reflection to action within daily work \u2014 the antidote to treating learning as an add-on program separate from real operations.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.00211987410762582,
+      "pagerank": 0.001344303474373748,
       "title": "Integrating Learning and Work"
+    },
+    {
+      "concept_id": "internal-boards-for-assumption-testing",
+      "description": "An internal board gives local and senior managers a recurring forum to expose and challenge the reasoning behind business-unit decisions.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Internal Boards for Assumption Testing"
+    },
+    {
+      "concept_id": "interpersonal-risk-calculus",
+      "description": "People often suppress useful workplace information because the immediate social cost of speaking feels more salient than delayed organisational harm.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 2,
+      "pagerank": 0.004464460978976492,
+      "title": "Interpersonal Risk Calculus"
     },
     {
       "concept_id": "interpersonal-risk-taking-at-work",
       "description": "The social hazards people weigh when deciding whether to speak up \u2014 looking ignorant, incompetent, or disruptive.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.054527395874961214,
+      "pagerank": 0.053675320596288136,
       "title": "Interpersonal Risk-Taking at Work"
     },
     {
       "concept_id": "inviting-participation",
       "description": "Leadership practices that lower the bar for voice through humility, inquiry, and structures that elicit input.",
-      "inbound_link_count": 5,
-      "outbound_link_count": 2,
-      "pagerank": 0.0037637381564127196,
+      "inbound_link_count": 11,
+      "outbound_link_count": 3,
+      "pagerank": 0.007694351535099991,
       "title": "Inviting Participation"
+    },
+    {
+      "concept_id": "iterative-learning-infrastructure-design",
+      "description": "Learning infrastructures must be adapted through use, feedback, and local evolution rather than installed as finished programmes.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 1,
+      "pagerank": 0.0018439578586952115,
+      "title": "Iterative Learning-Infrastructure Design"
     },
     {
       "concept_id": "laws-of-systems-thinking",
       "description": "Eleven recurring principles showing why intuitive, nonsystemic responses to complex organizational problems tend to fail \u2014 and where leverage often lies.",
       "inbound_link_count": 2,
       "outbound_link_count": 10,
-      "pagerank": 0.002711770553961703,
+      "pagerank": 0.001671487545592964,
       "title": "Laws of Systems Thinking"
     },
     {
       "concept_id": "leader-as-designer",
       "description": "Leadership focused on shaping learning infrastructures, guiding ideas, and organizational artifacts that enable collective learning \u2014 not heroic command.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 8,
       "outbound_link_count": 3,
-      "pagerank": 0.008892958295637833,
+      "pagerank": 0.014113277373169595,
       "title": "Leader as Designer"
+    },
+    {
+      "concept_id": "leader-as-learner-first",
+      "description": "A leader can cultivate organisational learning credibly only by practising inquiry and remaining open to their own need to change.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Leader as Learner First"
     },
     {
       "concept_id": "leader-as-steward",
       "description": "Leadership in service of a larger purpose \u2014 balancing commitment with uncertainty, conservation with change, and sustainable results over ambition.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 8,
       "outbound_link_count": 2,
-      "pagerank": 0.014086165845949796,
+      "pagerank": 0.019122011059661763,
       "title": "Leader as Steward"
     },
     {
       "concept_id": "leader-as-teacher",
       "description": "Leadership that creates space for learning by helping people see reality and build capacity \u2014 starting from the leader's own learning.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 10,
       "outbound_link_count": 3,
-      "pagerank": 0.012210179870823571,
+      "pagerank": 0.014981699546348601,
       "title": "Leader as Teacher"
     },
     {
@@ -382,39 +694,79 @@
       "description": "Three interrelated leadership practices \u2014 setting the stage, inviting participation, responding productively \u2014 that build and restore candor.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.006674129538614172,
+      "pagerank": 0.006994174628552886,
       "title": "Leader's Toolkit for Psychological Safety"
+    },
+    {
+      "concept_id": "leadership-is-not-positional-authority",
+      "description": "Treating leadership as synonymous with senior authority obscures the distributed roles through which people create and sustain learning.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Leadership Is Not Positional Authority"
     },
     {
       "concept_id": "leaps-of-abstraction",
       "description": "Untested jumps from observation to generalization that freeze mental models and block learning when treated as fact.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.002263611897984756,
+      "pagerank": 0.001234925878202526,
       "title": "Leaps of Abstraction"
+    },
+    {
+      "concept_id": "learn-what-versus-learn-how",
+      "description": "Psychological safety particularly enables interdependent learn-how behaviours rather than private acquisition of factual knowledge.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Learn-What Versus Learn-How"
     },
     {
       "concept_id": "learning-communities",
       "description": "When personal aspiration connects with organizational essence, community forms as both strategy and outcome \u2014 through questions that have heart and meaning.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.001986869032001279,
+      "pagerank": 0.001182584204094541,
       "title": "Learning Communities"
+    },
+    {
+      "concept_id": "learning-from-what-goes-right",
+      "description": "Accidents are too rare, dissimilar, and unverifiable to be the main curriculum \u2014 resilient learning studies everyday success instead.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 3,
+      "pagerank": 0.002682991614336126,
+      "title": "Learning From What Goes Right"
+    },
+    {
+      "concept_id": "learning-horizon",
+      "description": "A learning horizon is the span of time and organisational space within which a decision-maker can observe consequences and revise action.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Learning Horizon"
     },
     {
       "concept_id": "learning-infrastructure-beyond-training",
       "description": "Organizational capacity for learning requires tools, institutionalized practice opportunities, and inquiry culture \u2014 connected, not isolated programs.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.0041953992731125255,
+      "pagerank": 0.004073447394279283,
       "title": "Learning Infrastructure Beyond Training"
+    },
+    {
+      "concept_id": "learning-norms-require-visible-enforcement",
+      "description": "Discussion rules become credible only when leaders promptly and visibly repair violations, including violations by powerful participants.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Learning Norms Require Visible Enforcement"
     },
     {
       "concept_id": "left-hand-column-technique",
       "description": "Argyris's method of writing unspoken thoughts beside actual dialogue to reveal how mental models drive unproductive exchanges.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.004909129664671234,
+      "pagerank": 0.003337068931122345,
       "title": "Left-Hand Column Technique"
     },
     {
@@ -422,7 +774,7 @@
       "description": "Intelligent collective action requires recognizing each network member as a legitimate participant \u2014 Maturana's \"love\" as the emotion that expands intelligence.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0018110145048069784,
+      "pagerank": 0.001432434324806799,
       "title": "Legitimacy of the Other"
     },
     {
@@ -430,31 +782,95 @@
       "description": "A reinforcing success process eventually hits a balancing limit \u2014 leverage lies in removing the constraint, not pushing harder on growth.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.004769705815946045,
+      "pagerank": 0.002914326612901574,
       "title": "Limits to Growth Archetype"
+    },
+    {
+      "concept_id": "local-discoveries-into-global-improvements",
+      "description": "Tacit local know-how becomes reusable organizational knowledge through searchable artifacts and shared repositories that compound over time.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.00244604032921663,
+      "title": "Local Discoveries Into Global Improvements"
+    },
+    {
+      "concept_id": "local-leaders-shape-psychological-safety",
+      "description": "Differences in local leadership behaviour create substantial variation in psychological safety between groups inside the same organisation.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Local Leaders Shape Psychological Safety"
+    },
+    {
+      "concept_id": "local-line-leadership-for-learning",
+      "description": "Local line leaders translate learning practices into daily work and test whether abstract ideas produce operational capability.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.001744538962613994,
+      "title": "Local Line Leadership for Learning"
+    },
+    {
+      "concept_id": "low-cost-repair-for-inappropriate-comments",
+      "description": "A brief invitation to redo an inappropriate remark gives less-powerful participants an actionable way to enforce cultural boundaries without escalating every lapse.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Low-Cost Repair for Inappropriate Comments"
+    },
+    {
+      "concept_id": "lowering-the-threshold-for-weak-signals",
+      "description": "As problem-solving improves, what counts as a problem must keep shrinking \u2014 or learning stalls exactly when vigilance feels least necessary.",
+      "inbound_link_count": 6,
+      "outbound_link_count": 4,
+      "pagerank": 0.004596599651267636,
+      "title": "Lowering the Threshold for Weak Signals"
     },
     {
       "concept_id": "machine-age-thinking",
       "description": "An implicit image of organizations as machines to be run and driven \u2014 language and design that block seeing companies as human communities capable of learning.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0018574871168783045,
+      "pagerank": 0.0011754109775232138,
       "title": "Machine-Age Thinking"
+    },
+    {
+      "concept_id": "managerial-certainty-facade",
+      "description": "Cultures that equate uncertainty with incompetence train managers to conceal doubt or become rigidly convinced that they already know.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Managerial Certainty Facade"
+    },
+    {
+      "concept_id": "managerial-resilience-for-safety-tradeoffs",
+      "description": "Managers protect safety under production pressure through diagnosis, sacrificial decisions, and upward assertiveness \u2014 skills that must be measured and trained, not assumed.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0008105309267567124,
+      "title": "Managerial Resilience for Safety Tradeoffs"
     },
     {
       "concept_id": "measuring-psychological-safety",
       "description": "Survey instruments \u2014 especially Edmondson's seven-item scale \u2014 are the most common way to assess group-level psychological safety.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Measuring Psychological Safety"
+    },
+    {
+      "concept_id": "mental-models",
+      "description": "Mental models are active images, assumptions, and stories that shape what organisational members notice and how they act.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001499482214715712,
+      "title": "Mental Models"
     },
     {
       "concept_id": "mental-models-as-organizational-routine",
       "description": "Surfacing and testing the assumptions behind positions \u2014 a collective inquiry practice that makes dialogue and learning possible.",
       "inbound_link_count": 13,
       "outbound_link_count": 5,
-      "pagerank": 0.021039228573609247,
+      "pagerank": 0.013889522077006425,
       "title": "Mental Models as Organizational Routine"
     },
     {
@@ -462,7 +878,7 @@
       "description": "A fundamental shift of mind \u2014 from seeing ourselves as separate from problems to seeing how our own actions create the reality we experience.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.0034135041964764605,
+      "pagerank": 0.0021413931137139832,
       "title": "Metanoia"
     },
     {
@@ -470,63 +886,143 @@
       "description": "A largely unconscious moment-by-moment calculation weighing interpersonal risk against the value of speaking up.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.02527862762407218,
+      "pagerank": 0.024064585808820756,
       "title": "Micro-Assessment of Interpersonal Risk"
+    },
+    {
+      "concept_id": "multi-competency-fora-for-weak-signals",
+      "description": "Diffuse, ambiguous symptoms get translated into recognized safety issues only where diverse competencies are required to attend, surface vagueness aloud, and challenge one another \u2014 otherwise the meeting is a barrier full of holes.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 3,
+      "pagerank": 0.003845362712384355,
+      "title": "Multi-Competency Fora for Weak Signals"
     },
     {
       "concept_id": "myth-of-the-management-team",
       "description": "A learning disability where management teams avoid embarrassment, producing watered-down compromises instead of collective inquiry.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.016696677022717467,
+      "pagerank": 0.01205253038145941,
       "title": "Myth of the Management Team"
+    },
+    {
+      "concept_id": "network-leadership-for-learning",
+      "description": "Network leaders connect practitioners, carry tested practices between groups, and build the relationships through which innovation diffuses.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.001937117939063932,
+      "title": "Network Leadership for Learning"
     },
     {
       "concept_id": "networks-of-collaboration",
       "description": "Knowledge flows through social collaboration networks \u2014 not capture-and- disseminate databases \u2014 and strengthens when people reflect on who they work with.",
+      "inbound_link_count": 5,
+      "outbound_link_count": 4,
+      "pagerank": 0.0029266041291147976,
+      "title": "Networks of Collaboration"
+    },
+    {
+      "concept_id": "normalization-of-deviance",
+      "description": "Repeated success with a small departure from safe practice redefines the departure as normal \u2014 each uneventful outcome becoming the baseline for the next step toward greater risk.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.002114047508022631,
-      "title": "Networks of Collaboration"
+      "pagerank": 0.002247910254655579,
+      "title": "Normalization of Deviance"
+    },
+    {
+      "concept_id": "organizational-listening-completes-voice",
+      "description": "A speaking-up system functions only when the organisation has credible structures and habits for receiving, considering, and acting on what people say.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Organizational Listening Completes Voice"
     },
     {
       "concept_id": "organizations-as-living-systems",
       "description": "Seeing organizations as capable of learning, evolving, and healing themselves \u2014 not machines whose parts are fixed separately \u2014 shifts both tools and leadership.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0029159274017491995,
+      "pagerank": 0.0021463528628187785,
       "title": "Organizations as Living Systems"
+    },
+    {
+      "concept_id": "parallel-meeting-conversations-undermine-safety",
+      "description": "Private side-channel commentary during a meeting signals that participants do not trust the shared forum and may be judging speakers outside their awareness.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Parallel Meeting Conversations Undermine Safety"
     },
     {
       "concept_id": "peacekeeping-circles",
       "description": "A collective reflective practice that builds transformative relationships through equal, supportive conversation rather than hierarchical intervention.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.001618339782882865,
+      "pagerank": 0.0010134591262786611,
       "title": "Peacekeeping Circles"
+    },
+    {
+      "concept_id": "peer-contributions-to-psychological-safety",
+      "description": "Any team member can create a local pocket of safety by asking, listening, acknowledging vulnerability, and framing uncertainty.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Peer Contributions to Psychological Safety"
+    },
+    {
+      "concept_id": "performance-gaps-are-strategic-data",
+      "description": "A gap between plan and result should first trigger inquiry into both execution and strategic assumptions rather than automatic pressure for more effort.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0011550065707362123,
+      "title": "Performance Gaps Are Strategic Data"
     },
     {
       "concept_id": "personal-mastery-as-organizational-commitment",
       "description": "Treating the organization as an environment where people genuinely grow as human beings \u2014 an act of faith that most companies espouse but rarely walk.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0037184815759336923,
+      "pagerank": 0.0023241177407872637,
       "title": "Personal Mastery as Organizational Commitment"
+    },
+    {
+      "concept_id": "planning-as-institutional-learning",
+      "description": "Planning creates adaptive value when it changes decision makers' shared mental models rather than merely documenting a preferred future.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Planning as Institutional Learning"
     },
     {
       "concept_id": "playing-to-win-mindset",
       "description": "A orientation toward upside, opportunity, and necessary risk-taking \u2014 contrasted with playing not to lose, which reliably forecloses growth and innovation.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Playing to Win Mindset"
+    },
+    {
+      "concept_id": "power-distance-raises-the-cost-of-voice",
+      "description": "Cultures that accept unequal power make candour harder to establish but increase rather than remove the need for explicit voice practices.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Power Distance Raises the Cost of Voice"
+    },
+    {
+      "concept_id": "practical-drift",
+      "description": "Local work groups quietly evolve their own efficient routines away from central procedure \u2014 harmless while loosely coupled, dangerous when tight coupling forces unreconciled practices to combine without warning.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.0013609924850349923,
+      "title": "Practical Drift"
     },
     {
       "concept_id": "practice-fields-for-management-teams",
       "description": "Virtual worlds where management teams can experiment, replay decisions, and develop joint learning skills \u2014 the rehearsal space most teams lack.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 8,
       "outbound_link_count": 6,
-      "pagerank": 0.011469161209752166,
+      "pagerank": 0.009222927218324836,
       "title": "Practice Fields for Management Teams"
     },
     {
@@ -534,7 +1030,7 @@
       "description": "A team technique for constructive confrontation \u2014 tactfully dissecting vague claims with specific questions that expose reasoning for testing rather than attacking the person.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.002740712444308668,
+      "pagerank": 0.0016312717108578436,
       "title": "Precision Questioning"
     },
     {
@@ -542,23 +1038,31 @@
       "description": "A structured team exercise that imagines a planned decision has already failed, surfacing suppressed doubts before commitment and countering post-decision groupthink.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0021879147537348714,
+      "pagerank": 0.0013022465931105047,
       "title": "Premortem Technique"
+    },
+    {
+      "concept_id": "proactive-inquiry",
+      "description": "Proactive inquiry uses genuine, open questions to surface other people's observations, reasoning, and dissent before decisions harden.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.0032063577178688242,
+      "title": "Proactive Inquiry"
     },
     {
       "concept_id": "productive-conflict-in-learning-teams",
       "description": "Visible conflict of ideas \u2014 not absence of conflict \u2014 signals a team that is continually learning when handled without defensive routines.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0075561991313771604,
+      "pagerank": 0.005494766669797587,
       "title": "Productive Conflict in Learning Teams"
     },
     {
       "concept_id": "psychological-safety",
       "description": "A group-level belief that the work environment is safe for interpersonal risk-taking \u2014 speaking up with ideas, questions, or concerns.",
-      "inbound_link_count": 34,
+      "inbound_link_count": 42,
       "outbound_link_count": 4,
-      "pagerank": 0.13228362337755778,
+      "pagerank": 0.1410065716633767,
       "title": "Psychological Safety"
     },
     {
@@ -566,15 +1070,23 @@
       "description": "Protocols and training only work when interpersonal fear does not crowd out speaking up \u2014 psychological safety is a precondition, not a substitute.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.001747616886064458,
+      "pagerank": 0.001040181356076379,
       "title": "Psychological Safety and Emergency Protocols"
+    },
+    {
+      "concept_id": "psychological-safety-and-engagement",
+      "description": "A safe interpersonal climate supports engagement by allowing people to contribute fully, seek help, and remain committed under demanding work.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Psychological Safety and Engagement"
     },
     {
       "concept_id": "psychological-safety-and-inclusion",
       "description": "Inclusion and belonging require psychological safety \u2014 the subjective goals cannot be achieved without broad input across groups.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.001499482214715712,
       "title": "Psychological Safety and Inclusion"
     },
     {
@@ -582,7 +1094,7 @@
       "description": "Research links psychological safety to interdependent learning \u2014 reporting errors, sharing knowledge, and fixing root problems rather than workarounds.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Psychological Safety and Learning Behavior"
     },
     {
@@ -590,23 +1102,31 @@
       "description": "In uncertain, interdependent work, psychological safety enables the voice, coordination, and innovation that performance depends on.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Psychological Safety and Performance"
     },
     {
       "concept_id": "psychological-safety-and-performance-standards",
-      "description": "Two independent leadership dimensions \u2014 safety and standards \u2014 whose combination defines apathy, comfort, anxiety, and learning zones.",
-      "inbound_link_count": 5,
-      "outbound_link_count": 2,
-      "pagerank": 0.048188798992506596,
+      "description": "Psychological safety and performance standards are independent dimensions whose combination determines whether a team learns, coasts, withdraws, or becomes anxious.",
+      "inbound_link_count": 7,
+      "outbound_link_count": 1,
+      "pagerank": 0.0446674008343241,
       "title": "Psychological Safety and Performance Standards"
+    },
+    {
+      "concept_id": "psychological-safety-as-a-moderator",
+      "description": "Psychological safety changes whether diversity, conflict, dispersion, and process innovation become learning assets or performance liabilities.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Psychological Safety as a Moderator"
     },
     {
       "concept_id": "psychological-safety-as-group-climate",
       "description": "Psychological safety is a shared property of a team or unit, shaped by local leadership \u2014 not an individual trait or dyadic relationship.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.03062953146735284,
+      "pagerank": 0.03146334494668116,
       "title": "Psychological Safety as Group Climate"
     },
     {
@@ -614,7 +1134,7 @@
       "description": "Psychological safety strengthens or weakens how other team attributes \u2014 diversity, dispersion, conflict \u2014 translate into outcomes.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.004081460836031473,
+      "pagerank": 0.0030046634392028415,
       "title": "Psychological Safety as Moderator"
     },
     {
@@ -622,15 +1142,47 @@
       "description": "Building candor requires continuous small and large corrections \u2014 like tacking upwind \u2014 not a one-time destination.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0028822189160470184,
+      "pagerank": 0.0022291910569566926,
       "title": "Psychological Safety as an Ongoing Process"
+    },
+    {
+      "concept_id": "psychological-safety-enables-knowledge-integration",
+      "description": "Expertise creates value only when people can contribute observations, questions, and dissent across professional and status boundaries.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0011550065707362123,
+      "title": "Psychological Safety Enables Knowledge Integration"
+    },
+    {
+      "concept_id": "psychological-safety-enables-protocol-use",
+      "description": "Emergency communication protocols work only when participants can assert concerns and leaders can receive them without interpersonal risk crowding out trained responses.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.0019346204300610468,
+      "title": "Psychological Safety Enables Protocol Use"
+    },
+    {
+      "concept_id": "psychological-safety-is-not-niceness",
+      "description": "Psychological safety enables candid disagreement and accountability rather than politeness, comfort, or unconditional approval.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Psychological Safety Is Not Niceness"
+    },
+    {
+      "concept_id": "psychological-safety-is-temporal",
+      "description": "Psychological safety is a maintained group condition that can be rapidly damaged by current conduct despite a long history of candid collaboration.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Psychological Safety Is Temporal"
     },
     {
       "concept_id": "psychological-safety-not-enough",
       "description": "Safety removes brakes on learning but does not replace high standards, purpose, or the motivation to reach them.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.05053099021703074,
+      "pagerank": 0.031118869302701656,
       "title": "Psychological Safety Is Not Enough"
     },
     {
@@ -638,15 +1190,23 @@
       "description": "Psychological safety enables candor and productive disagreement \u2014 not polite agreement or unconditional praise.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Psychological Safety Is Not Niceness"
+    },
+    {
+      "concept_id": "psychological-safety-permits-efficient-silence",
+      "description": "A psychologically safe team can work silently under pressure when roles and observations are already mutually legible, because members trust they can speak when needed.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Psychological Safety Permits Efficient Silence"
     },
     {
       "concept_id": "psychological-safety-vs-trust",
       "description": "Psychological safety is group-level and immediate; trust is dyadic and forward-looking \u2014 related but distinct constructs.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Psychological Safety Versus Trust"
     },
     {
@@ -654,7 +1214,7 @@
       "description": "Anyone can contribute to psychological safety through questions, listening, framing, and vulnerability \u2014 not only people with positional power.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.004193900534169968,
+      "pagerank": 0.00496391969419435,
       "title": "Psychological Safety Without Formal Authority"
     },
     {
@@ -662,39 +1222,79 @@
       "description": "Profitability is a performance requirement for staying in the game, not an organization's purpose \u2014 treating it as purpose tends toward financial mediocrity.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0025202095271498227,
+      "pagerank": 0.001538664289566341,
       "title": "Purpose Beyond Profit"
+    },
+    {
+      "concept_id": "purpose-sustains-learning-effort",
+      "description": "Repeated connection to whom the work serves and what is at stake helps people sustain the effort and interpersonal risk of learning.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Purpose Sustains Learning Effort"
+    },
+    {
+      "concept_id": "pushing-quality-closer-to-the-source",
+      "description": "Quality and safety decisions belong where the work is performed, because distance between deciders and doers degrades decision quality and weakens the feedback that drives learning.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Pushing Quality Closer to the Source"
     },
     {
       "concept_id": "radical-transparency-and-candor",
       "description": "Extreme openness norms \u2014 speaking every critical opinion, prohibiting talk behind backs, making assessments visible \u2014 as one path to learning culture.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Radical Transparency and Candor"
+    },
+    {
+      "concept_id": "reciprocal-inquiry",
+      "description": "Reciprocal inquiry combines clear advocacy of one's reasoning with genuine invitations for others to test it and offer different data or conclusions.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Reciprocal Inquiry"
     },
     {
       "concept_id": "reflective-openness",
       "description": "Looking inward so conversation reveals one's own biases and how one's thinking contributes to problems \u2014 the cornerstone of mental-models work, beyond merely speaking one's views aloud.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.006427611273832748,
+      "pagerank": 0.004188069135180824,
       "title": "Reflective Openness"
+    },
+    {
+      "concept_id": "reframing-the-boss",
+      "description": "In uncertain work, the boss creates direction and learning conditions rather than possessing answers and issuing sufficient instructions.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Reframing the Boss"
     },
     {
       "concept_id": "reinforcing-feedback",
       "description": "A feedback loop where a small change builds on itself in the same direction \u2014 the engine of growth, decline, or escalation in organizational systems.",
       "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.004517413430657082,
+      "pagerank": 0.0028942692684553965,
       "title": "Reinforcing Feedback"
+    },
+    {
+      "concept_id": "reported-errors-as-learning-signal",
+      "description": "A higher observed error count can indicate stronger learning behaviour when psychologically safe teams disclose more of the errors that already occur.",
+      "inbound_link_count": 5,
+      "outbound_link_count": 3,
+      "pagerank": 0.0032826679812167094,
+      "title": "Reported Errors as a Learning Signal"
     },
     {
       "concept_id": "responding-productively-to-voice",
       "description": "How leaders react when people speak up \u2014 appreciation, destigmatizing failure, and fair sanctions \u2014 determines whether safety persists.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 11,
       "outbound_link_count": 4,
-      "pagerank": 0.006738657741334773,
+      "pagerank": 0.010422765498685123,
       "title": "Responding Productively to Voice"
     },
     {
@@ -702,7 +1302,7 @@
       "description": "Rewarding teams for killing unpromising ideas early \u2014 making fast, evidence- based failure the path of least resistance in exploratory work.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0027431744256956048,
+      "pagerank": 0.001632737081838875,
       "title": "Safe-to-Fail Innovation Culture"
     },
     {
@@ -710,7 +1310,7 @@
       "description": "Systems thinking organizes overwhelming detail into coherent stories of cause and structure \u2014 enabling shared understanding, not just individual insight.",
       "inbound_link_count": 1,
       "outbound_link_count": 8,
-      "pagerank": 0.0019404042497439182,
+      "pagerank": 0.0011914163328169964,
       "title": "Seeing Patterns Amid Complexity"
     },
     {
@@ -718,15 +1318,23 @@
       "description": "Leadership practice of framing work and purpose so people understand why voice, failure reporting, and learning matter.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.0058882062317912875,
+      "pagerank": 0.004641305634975705,
       "title": "Setting the Stage for Candor"
+    },
+    {
+      "concept_id": "setting-the-stage-for-voice",
+      "description": "Leaders make voice necessary and meaningful by repeatedly framing the work's uncertainty, interdependence, failure modes, and purpose.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0011550065707362123,
+      "title": "Setting the Stage for Voice"
     },
     {
       "concept_id": "seven-learning-disabilities",
       "description": "Recurring organizational patterns that block learning despite bright, committed people \u2014 identified by Peter Senge as antidotes to the five disciplines.",
       "inbound_link_count": 7,
       "outbound_link_count": 8,
-      "pagerank": 0.0395839443734051,
+      "pagerank": 0.02929033191636759,
       "title": "Seven Learning Disabilities"
     },
     {
@@ -734,23 +1342,47 @@
       "description": "A shared vision is a force in people's hearts from common caring \u2014 not an imposed idea, and distinct from compliance-producing \"vision statements.\"",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.002703686702911107,
+      "pagerank": 0.0016209334663223342,
       "title": "Shared Vision as Common Caring"
+    },
+    {
+      "concept_id": "sharp-end-leading-indicators",
+      "description": "Lagging accident counts measure years-old decisions, so resilient learning runs on proactive frontline data about friction, awareness, and buffers.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.001130973386323854,
+      "title": "Sharp-End Leading Indicators"
     },
     {
       "concept_id": "shifting-the-burden-archetype",
       "description": "Symptomatic fixes relieve pressure quickly while fundamental solutions atrophy \u2014 addiction to palliatives masks worsening underlying problems.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.004194656529300061,
+      "pagerank": 0.002566092240442241,
       "title": "Shifting the Burden Archetype"
+    },
+    {
+      "concept_id": "silence-is-invisible",
+      "description": "Withheld questions and concerns leave no observable event, so leaders systematically underestimate how much knowledge fear keeps out of view.",
+      "inbound_link_count": 5,
+      "outbound_link_count": 2,
+      "pagerank": 0.005403458845845389,
+      "title": "Silence Is Invisible"
+    },
+    {
+      "concept_id": "situational-humility",
+      "description": "Situational humility is the confident recognition that uncertainty and interdependence make other people's knowledge necessary.",
+      "inbound_link_count": 6,
+      "outbound_link_count": 2,
+      "pagerank": 0.00401617765282547,
+      "title": "Situational Humility"
     },
     {
       "concept_id": "skilled-incompetence",
       "description": "Chris Argyris's term for teams proficient at defensive routines that prevent learning while appearing competent.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.03807880047840116,
+      "pagerank": 0.02797927244602183,
       "title": "Skilled Incompetence"
     },
     {
@@ -758,7 +1390,7 @@
       "description": "When internal psychological safety is absent, social media can make prolonged organizational silence unsustainable \u2014 with reputational and human costs.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Social Media as Silence Release Valve"
     },
     {
@@ -766,31 +1398,63 @@
       "description": "Worker physical safety depends on psychological safety first \u2014 people must feel able to report hazards before technical fixes can work.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Speaking Up for Physical Safety"
+    },
+    {
+      "concept_id": "stewardship-of-shared-vision",
+      "description": "A shared vision is stewarded as a purpose that participants serve and reshape, not owned as the leader's personal programme.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "Stewardship of Shared Vision"
     },
     {
       "concept_id": "strategy-as-hypothesis",
       "description": "Treating strategy as a hypothesis to be tested continuously \u2014 using front-line data to adapt rather than punishing disconfirming signals.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.0029520553902104185,
+      "pagerank": 0.0031391967050552424,
       "title": "Strategy as Hypothesis"
+    },
+    {
+      "concept_id": "structural-secrecy",
+      "description": "Organizational structure itself hides operational reality \u2014 information patterns and specialization keep bad news local, normal-looking, and unscrutinized until separately drifted practices must suddenly combine.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 4,
+      "pagerank": 0.002590407212248991,
+      "title": "Structural Secrecy"
     },
     {
       "concept_id": "structure-influences-behavior",
       "description": "When people in the same system produce similar results regardless of who they are \u2014 because behavior arises from structure, not individual character alone.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0024323763295885995,
+      "pagerank": 0.0014935859746713757,
       "title": "Structure Influences Behavior"
+    },
+    {
+      "concept_id": "structures-for-input",
+      "description": "Deliberate participation structures make contribution routine and reduce the social ease of remaining silent.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.001900050383165877,
+      "title": "Structures for Input"
+    },
+    {
+      "concept_id": "surfacing-defensive-routines",
+      "description": "Defensive routines become discussable when participants disclose their own threat response and inquire jointly into the pattern.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Surfacing Defensive Routines"
     },
     {
       "concept_id": "suspending-assumptions",
       "description": "A dialogue practice of holding assumptions visible and open to questioning rather than defending or suppressing them.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.021996282091821025,
+      "pagerank": 0.015493058474109506,
       "title": "Suspending Assumptions"
     },
     {
@@ -798,47 +1462,79 @@
       "description": "Recurring structural patterns \u2014 built from reinforcing loops, balancing loops, and delays \u2014 that give teams a shared language for diagnosing organizational learning failures.",
       "inbound_link_count": 9,
       "outbound_link_count": 8,
-      "pagerank": 0.007709046467886569,
+      "pagerank": 0.004853112643052733,
       "title": "Systems Archetypes"
+    },
+    {
+      "concept_id": "systems-archetypes-as-shared-language",
+      "description": "Systems archetypes name recurring feedback structures so teams can turn intuitive pattern recognition into a shared, depersonalised diagnostic language.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0008105309267567124,
+      "title": "Systems Archetypes as Shared Language"
     },
     {
       "concept_id": "systems-thinking-as-learning-language",
       "description": "Using systems archetypes in team conversation objectifies problems as structure rather than personality \u2014 enabling candid diagnosis of learning failures.",
       "inbound_link_count": 13,
       "outbound_link_count": 19,
-      "pagerank": 0.012933960910018224,
+      "pagerank": 0.008513902932594356,
       "title": "Systems Thinking as Learning Language"
     },
     {
       "concept_id": "tacit-knowledge-through-storytelling",
       "description": "Moving organizational know-how through narratives, experience-sharing, and review rituals rather than capture-and-disseminate databases alone.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.0035136374298995942,
+      "pagerank": 0.003111829132399275,
       "title": "Tacit Knowledge Through Storytelling"
+    },
+    {
+      "concept_id": "teachers-dilemma",
+      "description": "Solving an urgent problem with expert insight can deliver results while leaving the organisation no better able to solve the next one.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0008105309267567124,
+      "title": "The Teacher's Dilemma"
+    },
+    {
+      "concept_id": "team-alignment",
+      "description": "Alignment directs members' capabilities toward a shared result so that individual empowerment strengthens rather than fragments the whole.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Team Alignment"
     },
     {
       "concept_id": "team-collective-open-mindedness",
       "description": "How a group thinks collectively is an emergent property of communication patterns \u2014 not simply the sum of members' individual open-mindedness.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.002167788912769168,
+      "pagerank": 0.0012902676950316669,
       "title": "Team Collective Open-Mindedness"
     },
     {
       "concept_id": "team-learning",
       "description": "The collective discipline of aligning and developing a team's capacity to create results its members truly desire.",
-      "inbound_link_count": 9,
+      "inbound_link_count": 12,
       "outbound_link_count": 5,
-      "pagerank": 0.03169649371637561,
+      "pagerank": 0.024732311701187726,
       "title": "Team Learning"
+    },
+    {
+      "concept_id": "technology-reinforces-existing-learning-culture",
+      "description": "Knowledge technology is usually appropriated in ways that preserve existing incentives and social practices rather than transforming them by itself.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Technology Reinforces Existing Learning Culture"
     },
     {
       "concept_id": "the-enemy-is-out-there",
       "description": "A learning disability that locates blame externally when problems often straddle inside and outside the organization.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.008681183770861432,
+      "pagerank": 0.006049219913254493,
       "title": "The Enemy Is Out There"
     },
     {
@@ -846,7 +1542,7 @@
       "description": "Event, pattern-of-behavior, and structural explanations \u2014 equally true but vastly different in usefulness for generative organizational learning.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0028939528498401383,
+      "pagerank": 0.00177746795079312,
       "title": "Three Levels of Explanation"
     },
     {
@@ -854,43 +1550,109 @@
       "description": "Otto Scharmer's thresholds of head, heart, and will \u2014 inner orientations that determine whether learning interventions produce profound results.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0008105309267567124,
       "title": "Three Openings for Change"
+    },
+    {
+      "concept_id": "three-part-capacity-for-managing-mental-models",
+      "description": "Organisational capacity to examine mental models requires reflective skill, recurring practice infrastructure, and a culture that supports inquiry.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001499482214715712,
+      "title": "Three-Part Capacity for Managing Mental Models"
+    },
+    {
+      "concept_id": "transformation-through-conservation",
+      "description": "Change becomes safer and more generative when leaders identify the identity, relationships, or purpose that the organisation intends to conserve.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Transformation Through Conservation"
     },
     {
       "concept_id": "uncoupling-fear-and-failure",
       "description": "Separating the emotional terror of mistakes from the learning value of failure \u2014 so people innovate rather than repeat safe past successes.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.003668306067624816,
+      "pagerank": 0.0021833753218284966,
       "title": "Uncoupling Fear and Failure"
     },
     {
       "concept_id": "westrum-generative-culture",
       "description": "A performance-oriented culture where messengers are trained, failure triggers inquiry, and information flows transparently \u2014 prerequisites for learning at scale.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.0013617793917385386,
+      "pagerank": 0.0025380864693949037,
       "title": "Westrum Generative Culture"
+    },
+    {
+      "concept_id": "whistleblowing-signals-internal-learning-failure",
+      "description": "Resort to external disclosure often indicates that internal channels could not make serious concerns heard, examined, and acted upon.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Whistleblowing Signals Internal Learning Failure"
     },
     {
       "concept_id": "why-shared-visions-die",
       "description": "Limits-to-growth structures that arrest the reinforcing loop spreading a vision \u2014 and the levers that revive enrollment rather than compliance.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0033826426169849206,
+      "pagerank": 0.002048437251938493,
       "title": "Why Shared Visions Die"
+    },
+    {
+      "concept_id": "work-as-imagined-vs-work-as-done-gap",
+      "description": "The distance between managerial procedure and sharp-end practice is both the main source of brittleness and the buffer that keeps systems working.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.0014269936981853686,
+      "title": "Work as Imagined Versus Work as Done Gap"
+    },
+    {
+      "concept_id": "work-relevant-transparency",
+      "description": "Psychological safety supports disclosure of information needed for the work, not indiscriminate sharing of every thought.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008105309267567124,
+      "title": "Work-Relevant Transparency"
+    },
+    {
+      "concept_id": "workarounds-suppress-system-learning",
+      "description": "A workaround restores the immediate task while hiding the recurring system condition that made the workaround necessary.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0010997418363683838,
+      "title": "Workarounds Suppress System Learning"
     },
     {
       "concept_id": "working-across-difference",
       "description": "Embracing diversity as a strategic necessity for learning \u2014 not political correctness \u2014 because real community requires being stuck with one another.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.002206198730339082,
+      "pagerank": 0.0013131292136712987,
       "title": "Working Across Difference"
     }
   ],
   "links": [
+    {
+      "source_concept_id": "acting-into-values-culture-change",
+      "source_path": "acting-into-values-culture-change.md",
+      "target": "culture-views-integration-differentiation-fragmentation.md",
+      "target_concept_id": "culture-views-integration-differentiation-fragmentation",
+      "target_path": "culture-views-integration-differentiation-fragmentation.md",
+      "text": "culture view",
+      "title": null
+    },
+    {
+      "source_concept_id": "acting-into-values-culture-change",
+      "source_path": "acting-into-values-culture-change.md",
+      "target": "leader-as-designer.md",
+      "target_concept_id": "leader-as-designer",
+      "target_path": "leader-as-designer.md",
+      "text": "leader as designer",
+      "title": null
+    },
     {
       "source_concept_id": "adaptive-vs-generative-learning",
       "source_path": "adaptive-vs-generative-learning.md",
@@ -955,6 +1717,33 @@
       "title": null
     },
     {
+      "source_concept_id": "andon-cord-and-swarming",
+      "source_path": "andon-cord-and-swarming.md",
+      "target": "institutionalising-voice.md",
+      "target_concept_id": "institutionalising-voice",
+      "target_path": "institutionalising-voice.md",
+      "text": "institutionalised voice",
+      "title": null
+    },
+    {
+      "source_concept_id": "andon-cord-and-swarming",
+      "source_path": "andon-cord-and-swarming.md",
+      "target": "inviting-participation.md",
+      "target_concept_id": "inviting-participation",
+      "target_path": "inviting-participation.md",
+      "text": "invitation to participate",
+      "title": null
+    },
+    {
+      "source_concept_id": "andon-cord-and-swarming",
+      "source_path": "andon-cord-and-swarming.md",
+      "target": "psychological-safety-enables-protocol-use.md",
+      "target_concept_id": "psychological-safety-enables-protocol-use",
+      "target_path": "psychological-safety-enables-protocol-use.md",
+      "text": "psychological safety enables protocoluse",
+      "title": null
+    },
+    {
       "source_concept_id": "asymmetry-of-voice-and-silence",
       "source_path": "asymmetry-of-voice-and-silence.md",
       "target": "epidemic-of-workplace-silence.md",
@@ -970,6 +1759,24 @@
       "target_concept_id": "psychological-safety",
       "target_path": "psychological-safety.md",
       "text": "psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "balancing-dialogue-and-discussion",
+      "source_path": "balancing-dialogue-and-discussion.md",
+      "target": "dialogue-for-collective-inquiry.md",
+      "target_concept_id": "dialogue-for-collective-inquiry",
+      "target_path": "dialogue-for-collective-inquiry.md",
+      "text": "dialogue",
+      "title": null
+    },
+    {
+      "source_concept_id": "balancing-dialogue-and-discussion",
+      "source_path": "balancing-dialogue-and-discussion.md",
+      "target": "team-learning.md",
+      "target_concept_id": "team-learning",
+      "target_path": "team-learning.md",
+      "text": "team learning",
       "title": null
     },
     {
@@ -1063,6 +1870,24 @@
       "title": null
     },
     {
+      "source_concept_id": "boiled-frog-blindness",
+      "source_path": "boiled-frog-blindness.md",
+      "target": "fixation-on-events.md",
+      "target_concept_id": "fixation-on-events",
+      "target_path": "fixation-on-events.md",
+      "text": "fixation on events",
+      "title": null
+    },
+    {
+      "source_concept_id": "capacity-building-intervention",
+      "source_path": "capacity-building-intervention.md",
+      "target": "leader-as-steward.md",
+      "target_concept_id": "leader-as-steward",
+      "target_path": "leader-as-steward.md",
+      "text": "leader as steward",
+      "title": null
+    },
+    {
       "source_concept_id": "cassandra-culture",
       "source_path": "cassandra-culture.md",
       "target": "asymmetry-of-voice-and-silence.md",
@@ -1078,6 +1903,96 @@
       "target_concept_id": "psychological-safety",
       "target_path": "psychological-safety.md",
       "text": "Psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "coaching-kata-for-improvement",
+      "source_path": "coaching-kata-for-improvement.md",
+      "target": "improvement-of-daily-work-over-daily-work.md",
+      "target_concept_id": "improvement-of-daily-work-over-daily-work",
+      "target_path": "improvement-of-daily-work-over-daily-work.md",
+      "text": "improvement of dailywork",
+      "title": null
+    },
+    {
+      "source_concept_id": "coaching-kata-for-improvement",
+      "source_path": "coaching-kata-for-improvement.md",
+      "target": "leader-as-teacher.md",
+      "target_concept_id": "leader-as-teacher",
+      "target_path": "leader-as-teacher.md",
+      "text": "leader as teacher",
+      "title": null
+    },
+    {
+      "source_concept_id": "committed-uncertainty",
+      "source_path": "committed-uncertainty.md",
+      "target": "leader-as-steward.md",
+      "target_concept_id": "leader-as-steward",
+      "target_path": "leader-as-steward.md",
+      "text": "leader as steward",
+      "title": null
+    },
+    {
+      "source_concept_id": "committed-uncertainty",
+      "source_path": "committed-uncertainty.md",
+      "target": "situational-humility.md",
+      "target_concept_id": "situational-humility",
+      "target_path": "situational-humility.md",
+      "text": "situational humility",
+      "title": null
+    },
+    {
+      "source_concept_id": "community-structures-for-spreading-practice",
+      "source_path": "community-structures-for-spreading-practice.md",
+      "target": "learning-infrastructure-beyond-training.md",
+      "target_concept_id": "learning-infrastructure-beyond-training",
+      "target_path": "learning-infrastructure-beyond-training.md",
+      "text": "learninginfrastructure beyond training",
+      "title": null
+    },
+    {
+      "source_concept_id": "community-structures-for-spreading-practice",
+      "source_path": "community-structures-for-spreading-practice.md",
+      "target": "local-discoveries-into-global-improvements.md",
+      "target_concept_id": "local-discoveries-into-global-improvements",
+      "target_path": "local-discoveries-into-global-improvements.md",
+      "text": "local discoveries into globalimprovements",
+      "title": null
+    },
+    {
+      "source_concept_id": "community-structures-for-spreading-practice",
+      "source_path": "community-structures-for-spreading-practice.md",
+      "target": "networks-of-collaboration.md",
+      "target_concept_id": "networks-of-collaboration",
+      "target_path": "networks-of-collaboration.md",
+      "text": "networks ofcollaboration",
+      "title": null
+    },
+    {
+      "source_concept_id": "conditions-for-dialogue",
+      "source_path": "conditions-for-dialogue.md",
+      "target": "dialogue-for-collective-inquiry.md",
+      "target_concept_id": "dialogue-for-collective-inquiry",
+      "target_path": "dialogue-for-collective-inquiry.md",
+      "text": "dialogue",
+      "title": null
+    },
+    {
+      "source_concept_id": "conditions-for-dialogue",
+      "source_path": "conditions-for-dialogue.md",
+      "target": "hierarchy-suppresses-voice.md",
+      "target_concept_id": "hierarchy-suppresses-voice",
+      "target_path": "hierarchy-suppresses-voice.md",
+      "text": "hierarchical suppression",
+      "title": null
+    },
+    {
+      "source_concept_id": "conflict-of-ideas-signals-team-learning",
+      "source_path": "conflict-of-ideas-signals-team-learning.md",
+      "target": "proactive-inquiry.md",
+      "target_concept_id": "proactive-inquiry",
+      "target_path": "proactive-inquiry.md",
+      "text": "inquiry into underlying reasoning",
       "title": null
     },
     {
@@ -1105,6 +2020,42 @@
       "target_concept_id": "leader-as-steward",
       "target_path": "leader-as-steward.md",
       "text": "leader as steward",
+      "title": null
+    },
+    {
+      "source_concept_id": "cooperative-group-norms-for-learning",
+      "source_path": "cooperative-group-norms-for-learning.md",
+      "target": "information-islands-and-spof-expertise.md",
+      "target_concept_id": "information-islands-and-spof-expertise",
+      "target_path": "information-islands-and-spof-expertise.md",
+      "text": "informationislands",
+      "title": null
+    },
+    {
+      "source_concept_id": "cooperative-group-norms-for-learning",
+      "source_path": "cooperative-group-norms-for-learning.md",
+      "target": "inviting-participation.md",
+      "target_concept_id": "inviting-participation",
+      "target_path": "inviting-participation.md",
+      "text": "invite participation",
+      "title": null
+    },
+    {
+      "source_concept_id": "cooperative-group-norms-for-learning",
+      "source_path": "cooperative-group-norms-for-learning.md",
+      "target": "psychological-safety.md",
+      "target_concept_id": "psychological-safety",
+      "target_path": "psychological-safety.md",
+      "text": "psychologicalsafety",
+      "title": null
+    },
+    {
+      "source_concept_id": "cooperative-group-norms-for-learning",
+      "source_path": "cooperative-group-norms-for-learning.md",
+      "target": "responding-productively-to-voice.md",
+      "target_concept_id": "responding-productively-to-voice",
+      "target_path": "responding-productively-to-voice.md",
+      "text": "respondproductively",
       "title": null
     },
     {
@@ -1186,6 +2137,33 @@
       "target_concept_id": "psychological-safety-and-performance-standards",
       "target_path": "psychological-safety-and-performance-standards.md",
       "text": "psychological safety and performance standards",
+      "title": null
+    },
+    {
+      "source_concept_id": "culture-views-integration-differentiation-fragmentation",
+      "source_path": "culture-views-integration-differentiation-fragmentation.md",
+      "target": "acting-into-values-culture-change.md",
+      "target_concept_id": "acting-into-values-culture-change",
+      "target_path": "acting-into-values-culture-change.md",
+      "text": "acting into values",
+      "title": null
+    },
+    {
+      "source_concept_id": "culture-views-integration-differentiation-fragmentation",
+      "source_path": "culture-views-integration-differentiation-fragmentation.md",
+      "target": "networks-of-collaboration.md",
+      "target_concept_id": "networks-of-collaboration",
+      "target_path": "networks-of-collaboration.md",
+      "text": "networks of collaboration",
+      "title": null
+    },
+    {
+      "source_concept_id": "culture-views-integration-differentiation-fragmentation",
+      "source_path": "culture-views-integration-differentiation-fragmentation.md",
+      "target": "westrum-generative-culture.md",
+      "target_concept_id": "westrum-generative-culture",
+      "target_path": "westrum-generative-culture.md",
+      "text": "generative culture",
       "title": null
     },
     {
@@ -1297,6 +2275,69 @@
       "title": null
     },
     {
+      "source_concept_id": "designing-incident-reporting-for-learning",
+      "source_path": "designing-incident-reporting-for-learning.md",
+      "target": "cooperative-group-norms-for-learning.md",
+      "target_concept_id": "cooperative-group-norms-for-learning",
+      "target_path": "cooperative-group-norms-for-learning.md",
+      "text": "cooperative groupnorms",
+      "title": null
+    },
+    {
+      "source_concept_id": "designing-incident-reporting-for-learning",
+      "source_path": "designing-incident-reporting-for-learning.md",
+      "target": "reported-errors-as-learning-signal.md",
+      "target_concept_id": "reported-errors-as-learning-signal",
+      "target_path": "reported-errors-as-learning-signal.md",
+      "text": "reported errors as a learningsignal",
+      "title": null
+    },
+    {
+      "source_concept_id": "designing-incident-reporting-for-learning",
+      "source_path": "designing-incident-reporting-for-learning.md",
+      "target": "sharp-end-leading-indicators.md",
+      "target_concept_id": "sharp-end-leading-indicators",
+      "target_path": "sharp-end-leading-indicators.md",
+      "text": "sharp-end leadingindicators",
+      "title": null
+    },
+    {
+      "source_concept_id": "designing-spaces-for-learning",
+      "source_path": "designing-spaces-for-learning.md",
+      "target": "iterative-learning-infrastructure-design.md",
+      "target_concept_id": "iterative-learning-infrastructure-design",
+      "target_path": "iterative-learning-infrastructure-design.md",
+      "text": "iterative infrastructure design",
+      "title": null
+    },
+    {
+      "source_concept_id": "designing-spaces-for-learning",
+      "source_path": "designing-spaces-for-learning.md",
+      "target": "leader-as-teacher.md",
+      "target_concept_id": "leader-as-teacher",
+      "target_path": "leader-as-teacher.md",
+      "text": "teaching leadership",
+      "title": null
+    },
+    {
+      "source_concept_id": "dialogue-for-collective-inquiry",
+      "source_path": "dialogue-for-collective-inquiry.md",
+      "target": "balancing-dialogue-and-discussion.md",
+      "target_concept_id": "balancing-dialogue-and-discussion",
+      "target_path": "balancing-dialogue-and-discussion.md",
+      "text": "which mode it is using",
+      "title": null
+    },
+    {
+      "source_concept_id": "dialogue-for-collective-inquiry",
+      "source_path": "dialogue-for-collective-inquiry.md",
+      "target": "conditions-for-dialogue.md",
+      "target_concept_id": "conditions-for-dialogue",
+      "target_path": "conditions-for-dialogue.md",
+      "text": "conditions for dialogue",
+      "title": null
+    },
+    {
       "source_concept_id": "dialogue-versus-discussion",
       "source_path": "dialogue-versus-discussion.md",
       "target": "suspending-assumptions.md",
@@ -1321,6 +2362,24 @@
       "target_concept_id": "interpersonal-risk-taking-at-work",
       "target_path": "interpersonal-risk-taking-at-work.md",
       "text": "discount the future",
+      "title": null
+    },
+    {
+      "source_concept_id": "distancing-through-differencing",
+      "source_path": "distancing-through-differencing.md",
+      "target": "lowering-the-threshold-for-weak-signals.md",
+      "target_concept_id": "lowering-the-threshold-for-weak-signals",
+      "target_path": "lowering-the-threshold-for-weak-signals.md",
+      "text": "lowering the threshold for weaksignals",
+      "title": null
+    },
+    {
+      "source_concept_id": "distancing-through-differencing",
+      "source_path": "distancing-through-differencing.md",
+      "target": "reported-errors-as-learning-signal.md",
+      "target_concept_id": "reported-errors-as-learning-signal",
+      "target_path": "reported-errors-as-learning-signal.md",
+      "text": "reportingwhat is found",
       "title": null
     },
     {
@@ -1360,6 +2419,15 @@
       "title": null
     },
     {
+      "source_concept_id": "enemy-is-out-there",
+      "source_path": "enemy-is-out-there.md",
+      "target": "i-am-my-position.md",
+      "target_concept_id": "i-am-my-position",
+      "target_path": "i-am-my-position.md",
+      "text": "position-bounded identity",
+      "title": null
+    },
+    {
       "source_concept_id": "enrollment-vs-compliance",
       "source_path": "enrollment-vs-compliance.md",
       "target": "shared-vision-as-common-caring.md",
@@ -1396,6 +2464,24 @@
       "title": null
     },
     {
+      "source_concept_id": "error-reporting-paradox",
+      "source_path": "error-reporting-paradox.md",
+      "target": "reported-errors-as-learning-signal.md",
+      "target_concept_id": "reported-errors-as-learning-signal",
+      "target_path": "reported-errors-as-learning-signal.md",
+      "text": "reported errors as a learningsignal",
+      "title": null
+    },
+    {
+      "source_concept_id": "error-reporting-paradox",
+      "source_path": "error-reporting-paradox.md",
+      "target": "work-as-imagined-vs-work-as-done-gap.md",
+      "target_concept_id": "work-as-imagined-vs-work-as-done-gap",
+      "target_path": "work-as-imagined-vs-work-as-done-gap.md",
+      "text": "gap betweenwork as imagined and as done",
+      "title": null
+    },
+    {
       "source_concept_id": "espoused-theory-vs-theory-in-use",
       "source_path": "espoused-theory-vs-theory-in-use.md",
       "target": "creative-tension.md",
@@ -1423,6 +2509,51 @@
       "title": null
     },
     {
+      "source_concept_id": "espoused-theory-vs-theory-in-use",
+      "source_path": "espoused-theory-vs-theory-in-use.md",
+      "target": "normalization-of-deviance.md",
+      "target_concept_id": "normalization-of-deviance",
+      "target_path": "normalization-of-deviance.md",
+      "text": "normalization of deviance",
+      "title": null
+    },
+    {
+      "source_concept_id": "excessive-confidence-in-authority",
+      "source_path": "excessive-confidence-in-authority.md",
+      "target": "hierarchy-suppresses-voice.md",
+      "target_concept_id": "hierarchy-suppresses-voice",
+      "target_path": "hierarchy-suppresses-voice.md",
+      "text": "hierarchical suppression of voice",
+      "title": null
+    },
+    {
+      "source_concept_id": "executive-leadership-for-learning",
+      "source_path": "executive-leadership-for-learning.md",
+      "target": "ecology-of-leadership.md",
+      "target_concept_id": "ecology-of-leadership",
+      "target_path": "ecology-of-leadership.md",
+      "text": "ecology",
+      "title": null
+    },
+    {
+      "source_concept_id": "executive-leadership-for-learning",
+      "source_path": "executive-leadership-for-learning.md",
+      "target": "local-line-leadership-for-learning.md",
+      "target_concept_id": "local-line-leadership-for-learning",
+      "target_path": "local-line-leadership-for-learning.md",
+      "text": "local leaders",
+      "title": null
+    },
+    {
+      "source_concept_id": "executive-leadership-for-learning",
+      "source_path": "executive-leadership-for-learning.md",
+      "target": "network-leadership-for-learning.md",
+      "target_concept_id": "network-leadership-for-learning",
+      "target_path": "network-leadership-for-learning.md",
+      "text": "network leaders",
+      "title": null
+    },
+    {
       "source_concept_id": "failure-parties",
       "source_path": "failure-parties.md",
       "target": "failure-taxonomy.md",
@@ -1438,6 +2569,15 @@
       "target_concept_id": "responding-productively-to-voice",
       "target_path": "responding-productively-to-voice.md",
       "text": "destigmatizing failure",
+      "title": null
+    },
+    {
+      "source_concept_id": "failure-response-must-match-failure-type",
+      "source_path": "failure-response-must-match-failure-type.md",
+      "target": "responding-productively-to-voice.md",
+      "target_concept_id": "responding-productively-to-voice",
+      "target_path": "responding-productively-to-voice.md",
+      "text": "productive response",
       "title": null
     },
     {
@@ -1492,6 +2632,33 @@
       "target_concept_id": "psychological-safety",
       "target_path": "psychological-safety.md",
       "text": "Psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "feedback-as-suggestion-not-prescription",
+      "source_path": "feedback-as-suggestion-not-prescription.md",
+      "target": "braintrust-feedback-ritual.md",
+      "target_concept_id": "braintrust-feedback-ritual",
+      "target_path": "braintrust-feedback-ritual.md",
+      "text": "Braintrust",
+      "title": null
+    },
+    {
+      "source_concept_id": "few-shared-values-enable-autonomy",
+      "source_path": "few-shared-values-enable-autonomy.md",
+      "target": "acting-into-values-culture-change.md",
+      "target_concept_id": "acting-into-values-culture-change",
+      "target_path": "acting-into-values-culture-change.md",
+      "text": "acting into values",
+      "title": null
+    },
+    {
+      "source_concept_id": "few-shared-values-enable-autonomy",
+      "source_path": "few-shared-values-enable-autonomy.md",
+      "target": "leader-as-designer.md",
+      "target_concept_id": "leader-as-designer",
+      "target_path": "leader-as-designer.md",
+      "text": "leader as designer",
       "title": null
     },
     {
@@ -1569,10 +2736,46 @@
     {
       "source_concept_id": "focused-event-analysis",
       "source_path": "focused-event-analysis.md",
+      "target": "local-discoveries-into-global-improvements.md",
+      "target_concept_id": "local-discoveries-into-global-improvements",
+      "target_path": "local-discoveries-into-global-improvements.md",
+      "text": "local discoveries into globalimprovements",
+      "title": null
+    },
+    {
+      "source_concept_id": "focused-event-analysis",
+      "source_path": "focused-event-analysis.md",
       "target": "responding-productively-to-voice.md",
       "target_concept_id": "responding-productively-to-voice",
       "target_path": "responding-productively-to-voice.md",
       "text": "responding productively to voice",
+      "title": null
+    },
+    {
+      "source_concept_id": "framing-work-for-learning",
+      "source_path": "framing-work-for-learning.md",
+      "target": "failure-response-must-match-failure-type.md",
+      "target_concept_id": "failure-response-must-match-failure-type",
+      "target_path": "failure-response-must-match-failure-type.md",
+      "text": "failure-type-specific response",
+      "title": null
+    },
+    {
+      "source_concept_id": "frontline-experience-is-strategic-data",
+      "source_path": "frontline-experience-is-strategic-data.md",
+      "target": "institutionalising-voice.md",
+      "target_concept_id": "institutionalising-voice",
+      "target_path": "institutionalising-voice.md",
+      "text": "institutionalised voice",
+      "title": null
+    },
+    {
+      "source_concept_id": "frontline-experience-is-strategic-data",
+      "source_path": "frontline-experience-is-strategic-data.md",
+      "target": "strategy-as-hypothesis.md",
+      "target_concept_id": "strategy-as-hypothesis",
+      "target_path": "strategy-as-hypothesis.md",
+      "text": "strategy as hypothesis",
       "title": null
     },
     {
@@ -1693,6 +2896,51 @@
       "title": null
     },
     {
+      "source_concept_id": "guiding-ideas-must-shape-decisions",
+      "source_path": "guiding-ideas-must-shape-decisions.md",
+      "target": "leader-as-designer.md",
+      "target_concept_id": "leader-as-designer",
+      "target_path": "leader-as-designer.md",
+      "text": "leader as designer",
+      "title": null
+    },
+    {
+      "source_concept_id": "hierarchy-suppresses-voice",
+      "source_path": "hierarchy-suppresses-voice.md",
+      "target": "institutionalising-voice.md",
+      "target_concept_id": "institutionalising-voice",
+      "target_path": "institutionalising-voice.md",
+      "text": "institutionalise voice",
+      "title": null
+    },
+    {
+      "source_concept_id": "hierarchy-suppresses-voice",
+      "source_path": "hierarchy-suppresses-voice.md",
+      "target": "interpersonal-risk-calculus.md",
+      "target_concept_id": "interpersonal-risk-calculus",
+      "target_path": "interpersonal-risk-calculus.md",
+      "text": "interpersonal risk calculus",
+      "title": null
+    },
+    {
+      "source_concept_id": "hierarchy-suppresses-voice",
+      "source_path": "hierarchy-suppresses-voice.md",
+      "target": "normalization-of-deviance.md",
+      "target_concept_id": "normalization-of-deviance",
+      "target_path": "normalization-of-deviance.md",
+      "text": "normalization of deviance",
+      "title": null
+    },
+    {
+      "source_concept_id": "hierarchy-suppresses-voice",
+      "source_path": "hierarchy-suppresses-voice.md",
+      "target": "structural-secrecy.md",
+      "target_concept_id": "structural-secrecy",
+      "target_path": "structural-secrecy.md",
+      "text": "structuralsecrecy",
+      "title": null
+    },
+    {
       "source_concept_id": "i-am-my-position",
       "source_path": "i-am-my-position.md",
       "target": "seven-learning-disabilities.md",
@@ -1729,6 +2977,24 @@
       "title": null
     },
     {
+      "source_concept_id": "illusion-of-success-from-silenced-deviation",
+      "source_path": "illusion-of-success-from-silenced-deviation.md",
+      "target": "frontline-experience-is-strategic-data.md",
+      "target_concept_id": "frontline-experience-is-strategic-data",
+      "target_path": "frontline-experience-is-strategic-data.md",
+      "text": "frontline evidence",
+      "title": null
+    },
+    {
+      "source_concept_id": "illusion-of-success-from-silenced-deviation",
+      "source_path": "illusion-of-success-from-silenced-deviation.md",
+      "target": "performance-gaps-are-strategic-data.md",
+      "target_concept_id": "performance-gaps-are-strategic-data",
+      "target_path": "performance-gaps-are-strategic-data.md",
+      "text": "performance gaps discussable",
+      "title": null
+    },
+    {
       "source_concept_id": "illusion-of-taking-charge",
       "source_path": "illusion-of-taking-charge.md",
       "target": "seven-learning-disabilities.md",
@@ -1744,6 +3010,123 @@
       "target_concept_id": "the-enemy-is-out-there",
       "target_path": "the-enemy-is-out-there.md",
       "text": "enemy out there",
+      "title": null
+    },
+    {
+      "source_concept_id": "improvement-of-daily-work-over-daily-work",
+      "source_path": "improvement-of-daily-work-over-daily-work.md",
+      "target": "learning-infrastructure-beyond-training.md",
+      "target_concept_id": "learning-infrastructure-beyond-training",
+      "target_path": "learning-infrastructure-beyond-training.md",
+      "text": "learninginfrastructure beyond training",
+      "title": null
+    },
+    {
+      "source_concept_id": "improvement-of-daily-work-over-daily-work",
+      "source_path": "improvement-of-daily-work-over-daily-work.md",
+      "target": "lowering-the-threshold-for-weak-signals.md",
+      "target_concept_id": "lowering-the-threshold-for-weak-signals",
+      "target_path": "lowering-the-threshold-for-weak-signals.md",
+      "text": "lowering the threshold for weaksignals",
+      "title": null
+    },
+    {
+      "source_concept_id": "improvement-of-daily-work-over-daily-work",
+      "source_path": "improvement-of-daily-work-over-daily-work.md",
+      "target": "practice-fields-for-management-teams.md",
+      "target_concept_id": "practice-fields-for-management-teams",
+      "target_path": "practice-fields-for-management-teams.md",
+      "text": "practicefields",
+      "title": null
+    },
+    {
+      "source_concept_id": "information-islands-and-spof-expertise",
+      "source_path": "information-islands-and-spof-expertise.md",
+      "target": "cooperative-group-norms-for-learning.md",
+      "target_concept_id": "cooperative-group-norms-for-learning",
+      "target_path": "cooperative-group-norms-for-learning.md",
+      "text": "group norms",
+      "title": null
+    },
+    {
+      "source_concept_id": "information-islands-and-spof-expertise",
+      "source_path": "information-islands-and-spof-expertise.md",
+      "target": "networks-of-collaboration.md",
+      "target_concept_id": "networks-of-collaboration",
+      "target_path": "networks-of-collaboration.md",
+      "text": "networks of collaboration",
+      "title": null
+    },
+    {
+      "source_concept_id": "information-islands-and-spof-expertise",
+      "source_path": "information-islands-and-spof-expertise.md",
+      "target": "tacit-knowledge-through-storytelling.md",
+      "target_concept_id": "tacit-knowledge-through-storytelling",
+      "target_path": "tacit-knowledge-through-storytelling.md",
+      "text": "tacit knowledgethrough storytelling",
+      "title": null
+    },
+    {
+      "source_concept_id": "informed-culture-four-subcultures",
+      "source_path": "informed-culture-four-subcultures.md",
+      "target": "culture-views-integration-differentiation-fragmentation.md",
+      "target_concept_id": "culture-views-integration-differentiation-fragmentation",
+      "target_path": "culture-views-integration-differentiation-fragmentation.md",
+      "text": "subcultures",
+      "title": null
+    },
+    {
+      "source_concept_id": "informed-culture-four-subcultures",
+      "source_path": "informed-culture-four-subcultures.md",
+      "target": "distancing-through-differencing.md",
+      "target_concept_id": "distancing-through-differencing",
+      "target_path": "distancing-through-differencing.md",
+      "text": "precursor discounting",
+      "title": null
+    },
+    {
+      "source_concept_id": "informed-culture-four-subcultures",
+      "source_path": "informed-culture-four-subcultures.md",
+      "target": "reported-errors-as-learning-signal.md",
+      "target_concept_id": "reported-errors-as-learning-signal",
+      "target_path": "reported-errors-as-learning-signal.md",
+      "text": "reported errors as a learningsignal",
+      "title": null
+    },
+    {
+      "source_concept_id": "informed-culture-four-subcultures",
+      "source_path": "informed-culture-four-subcultures.md",
+      "target": "westrum-generative-culture.md",
+      "target_concept_id": "westrum-generative-culture",
+      "target_path": "westrum-generative-culture.md",
+      "text": "generative culture",
+      "title": null
+    },
+    {
+      "source_concept_id": "institutionalising-voice",
+      "source_path": "institutionalising-voice.md",
+      "target": "cassandra-culture.md",
+      "target_concept_id": "cassandra-culture",
+      "target_path": "cassandra-culture.md",
+      "text": "Cassandra culture",
+      "title": null
+    },
+    {
+      "source_concept_id": "institutionalising-voice",
+      "source_path": "institutionalising-voice.md",
+      "target": "hierarchy-suppresses-voice.md",
+      "target_concept_id": "hierarchy-suppresses-voice",
+      "target_path": "hierarchy-suppresses-voice.md",
+      "text": "hierarchical suppression",
+      "title": null
+    },
+    {
+      "source_concept_id": "institutionalising-voice",
+      "source_path": "institutionalising-voice.md",
+      "target": "multi-competency-fora-for-weak-signals.md",
+      "target_concept_id": "multi-competency-fora-for-weak-signals",
+      "target_path": "multi-competency-fora-for-weak-signals.md",
+      "text": "multi-competency forafor weak signals",
       "title": null
     },
     {
@@ -1792,6 +3175,33 @@
       "title": null
     },
     {
+      "source_concept_id": "internal-boards-for-assumption-testing",
+      "source_path": "internal-boards-for-assumption-testing.md",
+      "target": "three-part-capacity-for-managing-mental-models.md",
+      "target_concept_id": "three-part-capacity-for-managing-mental-models",
+      "target_path": "three-part-capacity-for-managing-mental-models.md",
+      "text": "capacity for managing mentalmodels",
+      "title": null
+    },
+    {
+      "source_concept_id": "interpersonal-risk-calculus",
+      "source_path": "interpersonal-risk-calculus.md",
+      "target": "implicit-theories-of-voice.md",
+      "target_concept_id": "implicit-theories-of-voice",
+      "target_path": "implicit-theories-of-voice.md",
+      "text": "implicit theories of voice",
+      "title": null
+    },
+    {
+      "source_concept_id": "interpersonal-risk-calculus",
+      "source_path": "interpersonal-risk-calculus.md",
+      "target": "silence-is-invisible.md",
+      "target_concept_id": "silence-is-invisible",
+      "target_path": "silence-is-invisible.md",
+      "text": "silence remains invisible",
+      "title": null
+    },
+    {
       "source_concept_id": "interpersonal-risk-taking-at-work",
       "source_path": "interpersonal-risk-taking-at-work.md",
       "target": "micro-assessment-of-interpersonal-risk.md",
@@ -1812,6 +3222,15 @@
     {
       "source_concept_id": "inviting-participation",
       "source_path": "inviting-participation.md",
+      "target": "andon-cord-and-swarming.md",
+      "target_concept_id": "andon-cord-and-swarming",
+      "target_path": "andon-cord-and-swarming.md",
+      "text": "Andon-cord analogue",
+      "title": null
+    },
+    {
+      "source_concept_id": "inviting-participation",
+      "source_path": "inviting-participation.md",
       "target": "asymmetry-of-voice-and-silence.md",
       "target_concept_id": "asymmetry-of-voice-and-silence",
       "target_path": "asymmetry-of-voice-and-silence.md",
@@ -1825,6 +3244,15 @@
       "target_concept_id": "leaders-toolkit-for-psychological-safety",
       "target_path": "leaders-toolkit-for-psychological-safety.md",
       "text": "leader's toolkit",
+      "title": null
+    },
+    {
+      "source_concept_id": "iterative-learning-infrastructure-design",
+      "source_path": "iterative-learning-infrastructure-design.md",
+      "target": "leader-as-designer.md",
+      "target_concept_id": "leader-as-designer",
+      "target_path": "leader-as-designer.md",
+      "text": "leader-as-designer",
       "title": null
     },
     {
@@ -1945,6 +3373,24 @@
       "title": null
     },
     {
+      "source_concept_id": "leader-as-learner-first",
+      "source_path": "leader-as-learner-first.md",
+      "target": "committed-uncertainty.md",
+      "target_concept_id": "committed-uncertainty",
+      "target_path": "committed-uncertainty.md",
+      "text": "committed uncertainty",
+      "title": null
+    },
+    {
+      "source_concept_id": "leader-as-learner-first",
+      "source_path": "leader-as-learner-first.md",
+      "target": "leader-as-teacher.md",
+      "target_concept_id": "leader-as-teacher",
+      "target_path": "leader-as-teacher.md",
+      "text": "leader-as-teacher",
+      "title": null
+    },
+    {
       "source_concept_id": "leader-as-steward",
       "source_path": "leader-as-steward.md",
       "target": "creative-tension.md",
@@ -2035,6 +3481,15 @@
       "title": null
     },
     {
+      "source_concept_id": "leadership-is-not-positional-authority",
+      "source_path": "leadership-is-not-positional-authority.md",
+      "target": "ecology-of-leadership.md",
+      "target_concept_id": "ecology-of-leadership",
+      "target_path": "ecology-of-leadership.md",
+      "text": "ecology of leadership",
+      "title": null
+    },
+    {
       "source_concept_id": "leaps-of-abstraction",
       "source_path": "leaps-of-abstraction.md",
       "target": "balancing-inquiry-and-advocacy.md",
@@ -2053,6 +3508,24 @@
       "title": null
     },
     {
+      "source_concept_id": "learn-what-versus-learn-how",
+      "source_path": "learn-what-versus-learn-how.md",
+      "target": "psychological-safety.md",
+      "target_concept_id": "psychological-safety",
+      "target_path": "psychological-safety.md",
+      "text": "psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "learn-what-versus-learn-how",
+      "source_path": "learn-what-versus-learn-how.md",
+      "target": "team-learning.md",
+      "target_concept_id": "team-learning",
+      "target_path": "team-learning.md",
+      "text": "team learning",
+      "title": null
+    },
+    {
       "source_concept_id": "learning-communities",
       "source_path": "learning-communities.md",
       "target": "dialogue-versus-discussion.md",
@@ -2068,6 +3541,42 @@
       "target_concept_id": "working-across-difference",
       "target_path": "working-across-difference.md",
       "text": "working across difference",
+      "title": null
+    },
+    {
+      "source_concept_id": "learning-from-what-goes-right",
+      "source_path": "learning-from-what-goes-right.md",
+      "target": "focused-event-analysis.md",
+      "target_concept_id": "focused-event-analysis",
+      "target_path": "focused-event-analysis.md",
+      "text": "focused eventanalysis",
+      "title": null
+    },
+    {
+      "source_concept_id": "learning-from-what-goes-right",
+      "source_path": "learning-from-what-goes-right.md",
+      "target": "lowering-the-threshold-for-weak-signals.md",
+      "target_concept_id": "lowering-the-threshold-for-weak-signals",
+      "target_path": "lowering-the-threshold-for-weak-signals.md",
+      "text": "lowering the threshold for weaksignals",
+      "title": null
+    },
+    {
+      "source_concept_id": "learning-from-what-goes-right",
+      "source_path": "learning-from-what-goes-right.md",
+      "target": "westrum-generative-culture.md",
+      "target_concept_id": "westrum-generative-culture",
+      "target_path": "westrum-generative-culture.md",
+      "text": "generativeculture",
+      "title": null
+    },
+    {
+      "source_concept_id": "learning-horizon",
+      "source_path": "learning-horizon.md",
+      "target": "i-am-my-position.md",
+      "target_concept_id": "i-am-my-position",
+      "target_path": "i-am-my-position.md",
+      "text": "position-bounded identity",
       "title": null
     },
     {
@@ -2215,6 +3724,96 @@
       "title": null
     },
     {
+      "source_concept_id": "local-discoveries-into-global-improvements",
+      "source_path": "local-discoveries-into-global-improvements.md",
+      "target": "community-structures-for-spreading-practice.md",
+      "target_concept_id": "community-structures-for-spreading-practice",
+      "target_path": "community-structures-for-spreading-practice.md",
+      "text": "ASREDS learningloop",
+      "title": null
+    },
+    {
+      "source_concept_id": "local-discoveries-into-global-improvements",
+      "source_path": "local-discoveries-into-global-improvements.md",
+      "target": "cooperative-group-norms-for-learning.md",
+      "target_concept_id": "cooperative-group-norms-for-learning",
+      "target_path": "cooperative-group-norms-for-learning.md",
+      "text": "cooperativegroup norms",
+      "title": null
+    },
+    {
+      "source_concept_id": "local-leaders-shape-psychological-safety",
+      "source_path": "local-leaders-shape-psychological-safety.md",
+      "target": "interpersonal-risk-calculus.md",
+      "target_concept_id": "interpersonal-risk-calculus",
+      "target_path": "interpersonal-risk-calculus.md",
+      "text": "interpersonal risk calculus",
+      "title": null
+    },
+    {
+      "source_concept_id": "local-leaders-shape-psychological-safety",
+      "source_path": "local-leaders-shape-psychological-safety.md",
+      "target": "silence-is-invisible.md",
+      "target_concept_id": "silence-is-invisible",
+      "target_path": "silence-is-invisible.md",
+      "text": "silence is invisible",
+      "title": null
+    },
+    {
+      "source_concept_id": "local-line-leadership-for-learning",
+      "source_path": "local-line-leadership-for-learning.md",
+      "target": "ecology-of-leadership.md",
+      "target_concept_id": "ecology-of-leadership",
+      "target_path": "ecology-of-leadership.md",
+      "text": "ecology of leadership",
+      "title": null
+    },
+    {
+      "source_concept_id": "local-line-leadership-for-learning",
+      "source_path": "local-line-leadership-for-learning.md",
+      "target": "network-leadership-for-learning.md",
+      "target_concept_id": "network-leadership-for-learning",
+      "target_path": "network-leadership-for-learning.md",
+      "text": "network leaders",
+      "title": null
+    },
+    {
+      "source_concept_id": "lowering-the-threshold-for-weak-signals",
+      "source_path": "lowering-the-threshold-for-weak-signals.md",
+      "target": "andon-cord-and-swarming.md",
+      "target_concept_id": "andon-cord-and-swarming",
+      "target_path": "andon-cord-and-swarming.md",
+      "text": "Andonpulls",
+      "title": null
+    },
+    {
+      "source_concept_id": "lowering-the-threshold-for-weak-signals",
+      "source_path": "lowering-the-threshold-for-weak-signals.md",
+      "target": "focused-event-analysis.md",
+      "target_concept_id": "focused-event-analysis",
+      "target_path": "focused-event-analysis.md",
+      "text": "focused eventanalysis",
+      "title": null
+    },
+    {
+      "source_concept_id": "lowering-the-threshold-for-weak-signals",
+      "source_path": "lowering-the-threshold-for-weak-signals.md",
+      "target": "learning-from-what-goes-right.md",
+      "target_concept_id": "learning-from-what-goes-right",
+      "target_path": "learning-from-what-goes-right.md",
+      "text": "learning from whatgoes right",
+      "title": null
+    },
+    {
+      "source_concept_id": "lowering-the-threshold-for-weak-signals",
+      "source_path": "lowering-the-threshold-for-weak-signals.md",
+      "target": "reported-errors-as-learning-signal.md",
+      "target_concept_id": "reported-errors-as-learning-signal",
+      "target_path": "reported-errors-as-learning-signal.md",
+      "text": "reported errors reading as learningsignal",
+      "title": null
+    },
+    {
       "source_concept_id": "machine-age-thinking",
       "source_path": "machine-age-thinking.md",
       "target": "leader-as-designer.md",
@@ -2239,6 +3838,60 @@
       "target_concept_id": "purpose-beyond-profit",
       "target_path": "purpose-beyond-profit.md",
       "text": "purpose beyond profit",
+      "title": null
+    },
+    {
+      "source_concept_id": "managerial-certainty-facade",
+      "source_path": "managerial-certainty-facade.md",
+      "target": "defensive-routines.md",
+      "target_concept_id": "defensive-routines",
+      "target_path": "defensive-routines.md",
+      "text": "defensive routines",
+      "title": null
+    },
+    {
+      "source_concept_id": "managerial-certainty-facade",
+      "source_path": "managerial-certainty-facade.md",
+      "target": "situational-humility.md",
+      "target_concept_id": "situational-humility",
+      "target_path": "situational-humility.md",
+      "text": "Situational humility",
+      "title": null
+    },
+    {
+      "source_concept_id": "managerial-resilience-for-safety-tradeoffs",
+      "source_path": "managerial-resilience-for-safety-tradeoffs.md",
+      "target": "coaching-kata-for-improvement.md",
+      "target_concept_id": "coaching-kata-for-improvement",
+      "target_path": "coaching-kata-for-improvement.md",
+      "text": "coachingkata",
+      "title": null
+    },
+    {
+      "source_concept_id": "managerial-resilience-for-safety-tradeoffs",
+      "source_path": "managerial-resilience-for-safety-tradeoffs.md",
+      "target": "inviting-participation.md",
+      "target_concept_id": "inviting-participation",
+      "target_path": "inviting-participation.md",
+      "text": "invitingparticipation",
+      "title": null
+    },
+    {
+      "source_concept_id": "managerial-resilience-for-safety-tradeoffs",
+      "source_path": "managerial-resilience-for-safety-tradeoffs.md",
+      "target": "psychological-safety.md",
+      "target_concept_id": "psychological-safety",
+      "target_path": "psychological-safety.md",
+      "text": "psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "managerial-resilience-for-safety-tradeoffs",
+      "source_path": "managerial-resilience-for-safety-tradeoffs.md",
+      "target": "situational-humility.md",
+      "target_concept_id": "situational-humility",
+      "target_path": "situational-humility.md",
+      "text": "situationalhumility",
       "title": null
     },
     {
@@ -2332,6 +3985,33 @@
       "title": null
     },
     {
+      "source_concept_id": "multi-competency-fora-for-weak-signals",
+      "source_path": "multi-competency-fora-for-weak-signals.md",
+      "target": "institutionalising-voice.md",
+      "target_concept_id": "institutionalising-voice",
+      "target_path": "institutionalising-voice.md",
+      "text": "voice",
+      "title": null
+    },
+    {
+      "source_concept_id": "multi-competency-fora-for-weak-signals",
+      "source_path": "multi-competency-fora-for-weak-signals.md",
+      "target": "lowering-the-threshold-for-weak-signals.md",
+      "target_concept_id": "lowering-the-threshold-for-weak-signals",
+      "target_path": "lowering-the-threshold-for-weak-signals.md",
+      "text": "lowering the threshold",
+      "title": null
+    },
+    {
+      "source_concept_id": "multi-competency-fora-for-weak-signals",
+      "source_path": "multi-competency-fora-for-weak-signals.md",
+      "target": "structures-for-input.md",
+      "target_concept_id": "structures-for-input",
+      "target_path": "structures-for-input.md",
+      "text": "structure forinput",
+      "title": null
+    },
+    {
       "source_concept_id": "myth-of-the-management-team",
       "source_path": "myth-of-the-management-team.md",
       "target": "seven-learning-disabilities.md",
@@ -2347,6 +4027,33 @@
       "target_concept_id": "skilled-incompetence",
       "target_path": "skilled-incompetence.md",
       "text": "skilled incompetence",
+      "title": null
+    },
+    {
+      "source_concept_id": "network-leadership-for-learning",
+      "source_path": "network-leadership-for-learning.md",
+      "target": "ecology-of-leadership.md",
+      "target_concept_id": "ecology-of-leadership",
+      "target_path": "ecology-of-leadership.md",
+      "text": "leadership ecology",
+      "title": null
+    },
+    {
+      "source_concept_id": "network-leadership-for-learning",
+      "source_path": "network-leadership-for-learning.md",
+      "target": "executive-leadership-for-learning.md",
+      "target_concept_id": "executive-leadership-for-learning",
+      "target_path": "executive-leadership-for-learning.md",
+      "text": "executive leaders",
+      "title": null
+    },
+    {
+      "source_concept_id": "network-leadership-for-learning",
+      "source_path": "network-leadership-for-learning.md",
+      "target": "local-line-leadership-for-learning.md",
+      "target_concept_id": "local-line-leadership-for-learning",
+      "target_path": "local-line-leadership-for-learning.md",
+      "text": "local line leaders",
       "title": null
     },
     {
@@ -2383,6 +4090,42 @@
       "target_concept_id": "tacit-knowledge-through-storytelling",
       "target_path": "tacit-knowledge-through-storytelling.md",
       "text": "tacit knowledge through storytelling",
+      "title": null
+    },
+    {
+      "source_concept_id": "normalization-of-deviance",
+      "source_path": "normalization-of-deviance.md",
+      "target": "delusion-of-learning-from-experience.md",
+      "target_concept_id": "delusion-of-learning-from-experience",
+      "target_path": "delusion-of-learning-from-experience.md",
+      "text": "delusion of learning fromexperience",
+      "title": null
+    },
+    {
+      "source_concept_id": "normalization-of-deviance",
+      "source_path": "normalization-of-deviance.md",
+      "target": "hierarchy-suppresses-voice.md",
+      "target_concept_id": "hierarchy-suppresses-voice",
+      "target_path": "hierarchy-suppresses-voice.md",
+      "text": "hierarchy suppressesvoice",
+      "title": null
+    },
+    {
+      "source_concept_id": "normalization-of-deviance",
+      "source_path": "normalization-of-deviance.md",
+      "target": "lowering-the-threshold-for-weak-signals.md",
+      "target_concept_id": "lowering-the-threshold-for-weak-signals",
+      "target_path": "lowering-the-threshold-for-weak-signals.md",
+      "text": "threshold for weaksignals",
+      "title": null
+    },
+    {
+      "source_concept_id": "normalization-of-deviance",
+      "source_path": "normalization-of-deviance.md",
+      "target": "structural-secrecy.md",
+      "target_concept_id": "structural-secrecy",
+      "target_path": "structural-secrecy.md",
+      "text": "structuralsecrecy",
       "title": null
     },
     {
@@ -2467,6 +4210,42 @@
       "title": null
     },
     {
+      "source_concept_id": "peer-contributions-to-psychological-safety",
+      "source_path": "peer-contributions-to-psychological-safety.md",
+      "target": "responding-productively-to-voice.md",
+      "target_concept_id": "responding-productively-to-voice",
+      "target_path": "responding-productively-to-voice.md",
+      "text": "productive response to voice",
+      "title": null
+    },
+    {
+      "source_concept_id": "peer-contributions-to-psychological-safety",
+      "source_path": "peer-contributions-to-psychological-safety.md",
+      "target": "situational-humility.md",
+      "target_concept_id": "situational-humility",
+      "target_path": "situational-humility.md",
+      "text": "situational humility",
+      "title": null
+    },
+    {
+      "source_concept_id": "performance-gaps-are-strategic-data",
+      "source_path": "performance-gaps-are-strategic-data.md",
+      "target": "psychological-safety-and-performance-standards.md",
+      "target_concept_id": "psychological-safety-and-performance-standards",
+      "target_path": "psychological-safety-and-performance-standards.md",
+      "text": "standards without fear",
+      "title": null
+    },
+    {
+      "source_concept_id": "performance-gaps-are-strategic-data",
+      "source_path": "performance-gaps-are-strategic-data.md",
+      "target": "strategy-as-hypothesis.md",
+      "target_concept_id": "strategy-as-hypothesis",
+      "target_path": "strategy-as-hypothesis.md",
+      "text": "strategy-as-hypothesis",
+      "title": null
+    },
+    {
       "source_concept_id": "personal-mastery-as-organizational-commitment",
       "source_path": "personal-mastery-as-organizational-commitment.md",
       "target": "five-disciplines-as-ensemble.md",
@@ -2512,6 +4291,15 @@
       "title": null
     },
     {
+      "source_concept_id": "planning-as-institutional-learning",
+      "source_path": "planning-as-institutional-learning.md",
+      "target": "mental-models.md",
+      "target_concept_id": "mental-models",
+      "target_path": "mental-models.md",
+      "text": "mental models",
+      "title": null
+    },
+    {
       "source_concept_id": "playing-to-win-mindset",
       "source_path": "playing-to-win-mindset.md",
       "target": "psychological-safety.md",
@@ -2536,6 +4324,51 @@
       "target_concept_id": "uncoupling-fear-and-failure",
       "target_path": "uncoupling-fear-and-failure.md",
       "text": "uncoupling fear and failure",
+      "title": null
+    },
+    {
+      "source_concept_id": "power-distance-raises-the-cost-of-voice",
+      "source_path": "power-distance-raises-the-cost-of-voice.md",
+      "target": "institutionalising-voice.md",
+      "target_concept_id": "institutionalising-voice",
+      "target_path": "institutionalising-voice.md",
+      "text": "institutionalising voice",
+      "title": null
+    },
+    {
+      "source_concept_id": "practical-drift",
+      "source_path": "practical-drift.md",
+      "target": "learning-from-what-goes-right.md",
+      "target_concept_id": "learning-from-what-goes-right",
+      "target_path": "learning-from-what-goes-right.md",
+      "text": "what goesright",
+      "title": null
+    },
+    {
+      "source_concept_id": "practical-drift",
+      "source_path": "practical-drift.md",
+      "target": "structural-secrecy.md",
+      "target_concept_id": "structural-secrecy",
+      "target_path": "structural-secrecy.md",
+      "text": "structuralsecrecy",
+      "title": null
+    },
+    {
+      "source_concept_id": "practical-drift",
+      "source_path": "practical-drift.md",
+      "target": "work-as-imagined-vs-work-as-done-gap.md",
+      "target_concept_id": "work-as-imagined-vs-work-as-done-gap",
+      "target_path": "work-as-imagined-vs-work-as-done-gap.md",
+      "text": "work-as-imagined versus work-as-donegap",
+      "title": null
+    },
+    {
+      "source_concept_id": "practical-drift",
+      "source_path": "practical-drift.md",
+      "target": "workarounds-suppress-system-learning.md",
+      "target_concept_id": "workarounds-suppress-system-learning",
+      "target_path": "workarounds-suppress-system-learning.md",
+      "text": "workaround",
       "title": null
     },
     {
@@ -2683,6 +4516,24 @@
       "title": null
     },
     {
+      "source_concept_id": "proactive-inquiry",
+      "source_path": "proactive-inquiry.md",
+      "target": "responding-productively-to-voice.md",
+      "target_concept_id": "responding-productively-to-voice",
+      "target_path": "responding-productively-to-voice.md",
+      "text": "productive response",
+      "title": null
+    },
+    {
+      "source_concept_id": "proactive-inquiry",
+      "source_path": "proactive-inquiry.md",
+      "target": "situational-humility.md",
+      "target_concept_id": "situational-humility",
+      "target_path": "situational-humility.md",
+      "text": "situational humility",
+      "title": null
+    },
+    {
       "source_concept_id": "productive-conflict-in-learning-teams",
       "source_path": "productive-conflict-in-learning-teams.md",
       "target": "defensive-routines.md",
@@ -2764,6 +4615,15 @@
       "title": null
     },
     {
+      "source_concept_id": "psychological-safety-and-engagement",
+      "source_path": "psychological-safety-and-engagement.md",
+      "target": "psychological-safety-and-inclusion.md",
+      "target_concept_id": "psychological-safety-and-inclusion",
+      "target_path": "psychological-safety-and-inclusion.md",
+      "text": "inclusion",
+      "title": null
+    },
+    {
       "source_concept_id": "psychological-safety-and-inclusion",
       "source_path": "psychological-safety-and-inclusion.md",
       "target": "psychological-safety-as-moderator.md",
@@ -2820,19 +4680,28 @@
     {
       "source_concept_id": "psychological-safety-and-performance-standards",
       "source_path": "psychological-safety-and-performance-standards.md",
-      "target": "psychological-safety-not-enough.md",
-      "target_concept_id": "psychological-safety-not-enough",
-      "target_path": "psychological-safety-not-enough.md",
-      "text": "takes off the brakes",
-      "title": null
-    },
-    {
-      "source_concept_id": "psychological-safety-and-performance-standards",
-      "source_path": "psychological-safety-and-performance-standards.md",
       "target": "psychological-safety.md",
       "target_concept_id": "psychological-safety",
       "target_path": "psychological-safety.md",
-      "text": "Psychological safety",
+      "text": "psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "psychological-safety-as-a-moderator",
+      "source_path": "psychological-safety-as-a-moderator.md",
+      "target": "psychological-safety-enables-knowledge-integration.md",
+      "target_concept_id": "psychological-safety-enables-knowledge-integration",
+      "target_path": "psychological-safety-enables-knowledge-integration.md",
+      "text": "knowledge integration",
+      "title": null
+    },
+    {
+      "source_concept_id": "psychological-safety-as-a-moderator",
+      "source_path": "psychological-safety-as-a-moderator.md",
+      "target": "psychological-safety.md",
+      "target_concept_id": "psychological-safety",
+      "target_path": "psychological-safety.md",
+      "text": "psychological safety",
       "title": null
     },
     {
@@ -2887,6 +4756,33 @@
       "target_concept_id": "psychological-safety",
       "target_path": "psychological-safety.md",
       "text": "psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "psychological-safety-enables-knowledge-integration",
+      "source_path": "psychological-safety-enables-knowledge-integration.md",
+      "target": "psychological-safety.md",
+      "target_concept_id": "psychological-safety",
+      "target_path": "psychological-safety.md",
+      "text": "Psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "psychological-safety-enables-knowledge-integration",
+      "source_path": "psychological-safety-enables-knowledge-integration.md",
+      "target": "silence-is-invisible.md",
+      "target_concept_id": "silence-is-invisible",
+      "target_path": "silence-is-invisible.md",
+      "text": "silence is invisible",
+      "title": null
+    },
+    {
+      "source_concept_id": "psychological-safety-is-not-niceness",
+      "source_path": "psychological-safety-is-not-niceness.md",
+      "target": "psychological-safety-and-performance-standards.md",
+      "target_concept_id": "psychological-safety-and-performance-standards",
+      "target_path": "psychological-safety-and-performance-standards.md",
+      "text": "high standards",
       "title": null
     },
     {
@@ -2998,6 +4894,42 @@
       "title": null
     },
     {
+      "source_concept_id": "purpose-sustains-learning-effort",
+      "source_path": "purpose-sustains-learning-effort.md",
+      "target": "guiding-ideas-must-shape-decisions.md",
+      "target_concept_id": "guiding-ideas-must-shape-decisions",
+      "target_path": "guiding-ideas-must-shape-decisions.md",
+      "text": "guiding ideas that shape decisions",
+      "title": null
+    },
+    {
+      "source_concept_id": "purpose-sustains-learning-effort",
+      "source_path": "purpose-sustains-learning-effort.md",
+      "target": "setting-the-stage-for-voice.md",
+      "target_concept_id": "setting-the-stage-for-voice",
+      "target_path": "setting-the-stage-for-voice.md",
+      "text": "setting the stage",
+      "title": null
+    },
+    {
+      "source_concept_id": "pushing-quality-closer-to-the-source",
+      "source_path": "pushing-quality-closer-to-the-source.md",
+      "target": "delays-in-systems.md",
+      "target_concept_id": "delays-in-systems",
+      "target_path": "delays-in-systems.md",
+      "text": "delays insystems",
+      "title": null
+    },
+    {
+      "source_concept_id": "pushing-quality-closer-to-the-source",
+      "source_path": "pushing-quality-closer-to-the-source.md",
+      "target": "lowering-the-threshold-for-weak-signals.md",
+      "target_concept_id": "lowering-the-threshold-for-weak-signals",
+      "target_path": "lowering-the-threshold-for-weak-signals.md",
+      "text": "threshold for weak signals",
+      "title": null
+    },
+    {
       "source_concept_id": "radical-transparency-and-candor",
       "source_path": "radical-transparency-and-candor.md",
       "target": "institutionalized-candor.md",
@@ -3061,6 +4993,24 @@
       "title": null
     },
     {
+      "source_concept_id": "reframing-the-boss",
+      "source_path": "reframing-the-boss.md",
+      "target": "hierarchy-suppresses-voice.md",
+      "target_concept_id": "hierarchy-suppresses-voice",
+      "target_path": "hierarchy-suppresses-voice.md",
+      "text": "hierarchical suppression of voice",
+      "title": null
+    },
+    {
+      "source_concept_id": "reframing-the-boss",
+      "source_path": "reframing-the-boss.md",
+      "target": "situational-humility.md",
+      "target_concept_id": "situational-humility",
+      "target_path": "situational-humility.md",
+      "text": "situational humility",
+      "title": null
+    },
+    {
       "source_concept_id": "reinforcing-feedback",
       "source_path": "reinforcing-feedback.md",
       "target": "balancing-feedback.md",
@@ -3112,6 +5062,33 @@
       "target_concept_id": "why-shared-visions-die",
       "target_path": "why-shared-visions-die.md",
       "text": "shared vision",
+      "title": null
+    },
+    {
+      "source_concept_id": "reported-errors-as-learning-signal",
+      "source_path": "reported-errors-as-learning-signal.md",
+      "target": "psychological-safety.md",
+      "target_concept_id": "psychological-safety",
+      "target_path": "psychological-safety.md",
+      "text": "psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "reported-errors-as-learning-signal",
+      "source_path": "reported-errors-as-learning-signal.md",
+      "target": "silence-is-invisible.md",
+      "target_concept_id": "silence-is-invisible",
+      "target_path": "silence-is-invisible.md",
+      "text": "invisible",
+      "title": null
+    },
+    {
+      "source_concept_id": "reported-errors-as-learning-signal",
+      "source_path": "reported-errors-as-learning-signal.md",
+      "target": "silence-is-invisible.md",
+      "target_concept_id": "silence-is-invisible",
+      "target_path": "silence-is-invisible.md",
+      "text": "silence is otherwise invisible",
       "title": null
     },
     {
@@ -3295,6 +5272,24 @@
       "title": null
     },
     {
+      "source_concept_id": "setting-the-stage-for-voice",
+      "source_path": "setting-the-stage-for-voice.md",
+      "target": "inviting-participation.md",
+      "target_concept_id": "inviting-participation",
+      "target_path": "inviting-participation.md",
+      "text": "inviting participation",
+      "title": null
+    },
+    {
+      "source_concept_id": "setting-the-stage-for-voice",
+      "source_path": "setting-the-stage-for-voice.md",
+      "target": "responding-productively-to-voice.md",
+      "target_concept_id": "responding-productively-to-voice",
+      "target_path": "responding-productively-to-voice.md",
+      "text": "productive response",
+      "title": null
+    },
+    {
       "source_concept_id": "seven-learning-disabilities",
       "source_path": "seven-learning-disabilities.md",
       "target": "boiled-frog.md",
@@ -3403,12 +5398,75 @@
       "title": null
     },
     {
+      "source_concept_id": "sharp-end-leading-indicators",
+      "source_path": "sharp-end-leading-indicators.md",
+      "target": "designing-incident-reporting-for-learning.md",
+      "target_concept_id": "designing-incident-reporting-for-learning",
+      "target_path": "designing-incident-reporting-for-learning.md",
+      "text": "designingincident reporting forlearning",
+      "title": null
+    },
+    {
+      "source_concept_id": "sharp-end-leading-indicators",
+      "source_path": "sharp-end-leading-indicators.md",
+      "target": "improvement-of-daily-work-over-daily-work.md",
+      "target_concept_id": "improvement-of-daily-work-over-daily-work",
+      "target_path": "improvement-of-daily-work-over-daily-work.md",
+      "text": "improvement of dailywork",
+      "title": null
+    },
+    {
+      "source_concept_id": "sharp-end-leading-indicators",
+      "source_path": "sharp-end-leading-indicators.md",
+      "target": "westrum-generative-culture.md",
+      "target_concept_id": "westrum-generative-culture",
+      "target_path": "westrum-generative-culture.md",
+      "text": "just culture",
+      "title": null
+    },
+    {
       "source_concept_id": "shifting-the-burden-archetype",
       "source_path": "shifting-the-burden-archetype.md",
       "target": "growth-and-underinvestment-archetype.md",
       "target_concept_id": "growth-and-underinvestment-archetype",
       "target_path": "growth-and-underinvestment-archetype.md",
       "text": "growth and underinvestment",
+      "title": null
+    },
+    {
+      "source_concept_id": "silence-is-invisible",
+      "source_path": "silence-is-invisible.md",
+      "target": "interpersonal-risk-calculus.md",
+      "target_concept_id": "interpersonal-risk-calculus",
+      "target_path": "interpersonal-risk-calculus.md",
+      "text": "interpersonal risk calculus",
+      "title": null
+    },
+    {
+      "source_concept_id": "silence-is-invisible",
+      "source_path": "silence-is-invisible.md",
+      "target": "psychological-safety.md",
+      "target_concept_id": "psychological-safety",
+      "target_path": "psychological-safety.md",
+      "text": "psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "situational-humility",
+      "source_path": "situational-humility.md",
+      "target": "inviting-participation.md",
+      "target_concept_id": "inviting-participation",
+      "target_path": "inviting-participation.md",
+      "text": "inviting participation",
+      "title": null
+    },
+    {
+      "source_concept_id": "situational-humility",
+      "source_path": "situational-humility.md",
+      "target": "proactive-inquiry.md",
+      "target_concept_id": "proactive-inquiry",
+      "target_path": "proactive-inquiry.md",
+      "text": "proactive inquiry",
       "title": null
     },
     {
@@ -3493,6 +5551,24 @@
       "title": null
     },
     {
+      "source_concept_id": "stewardship-of-shared-vision",
+      "source_path": "stewardship-of-shared-vision.md",
+      "target": "committed-uncertainty.md",
+      "target_concept_id": "committed-uncertainty",
+      "target_path": "committed-uncertainty.md",
+      "text": "committed uncertainty",
+      "title": null
+    },
+    {
+      "source_concept_id": "stewardship-of-shared-vision",
+      "source_path": "stewardship-of-shared-vision.md",
+      "target": "guiding-ideas-must-shape-decisions.md",
+      "target_concept_id": "guiding-ideas-must-shape-decisions",
+      "target_path": "guiding-ideas-must-shape-decisions.md",
+      "text": "guiding ideas that shape decisions",
+      "title": null
+    },
+    {
       "source_concept_id": "strategy-as-hypothesis",
       "source_path": "strategy-as-hypothesis.md",
       "target": "illusion-of-success-from-silence.md",
@@ -3508,6 +5584,42 @@
       "target_concept_id": "psychological-safety",
       "target_path": "psychological-safety.md",
       "text": "psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "structural-secrecy",
+      "source_path": "structural-secrecy.md",
+      "target": "frontline-experience-is-strategic-data.md",
+      "target_concept_id": "frontline-experience-is-strategic-data",
+      "target_path": "frontline-experience-is-strategic-data.md",
+      "text": "frontline experiencetreated as strategic data",
+      "title": null
+    },
+    {
+      "source_concept_id": "structural-secrecy",
+      "source_path": "structural-secrecy.md",
+      "target": "information-islands-and-spof-expertise.md",
+      "target_concept_id": "information-islands-and-spof-expertise",
+      "target_path": "information-islands-and-spof-expertise.md",
+      "text": "informationislands",
+      "title": null
+    },
+    {
+      "source_concept_id": "structural-secrecy",
+      "source_path": "structural-secrecy.md",
+      "target": "multi-competency-fora-for-weak-signals.md",
+      "target_concept_id": "multi-competency-fora-for-weak-signals",
+      "target_path": "multi-competency-fora-for-weak-signals.md",
+      "text": "multi-competencyfora",
+      "title": null
+    },
+    {
+      "source_concept_id": "structural-secrecy",
+      "source_path": "structural-secrecy.md",
+      "target": "practical-drift.md",
+      "target_concept_id": "practical-drift",
+      "target_path": "practical-drift.md",
+      "text": "practicaldrift",
       "title": null
     },
     {
@@ -3544,6 +5656,33 @@
       "target_concept_id": "three-levels-of-explanation",
       "target_path": "three-levels-of-explanation.md",
       "text": "three levels of explanation",
+      "title": null
+    },
+    {
+      "source_concept_id": "structures-for-input",
+      "source_path": "structures-for-input.md",
+      "target": "inviting-participation.md",
+      "target_concept_id": "inviting-participation",
+      "target_path": "inviting-participation.md",
+      "text": "inviting participation",
+      "title": null
+    },
+    {
+      "source_concept_id": "structures-for-input",
+      "source_path": "structures-for-input.md",
+      "target": "multi-competency-fora-for-weak-signals.md",
+      "target_concept_id": "multi-competency-fora-for-weak-signals",
+      "target_path": "multi-competency-fora-for-weak-signals.md",
+      "text": "multi-competency fora for weaksignals",
+      "title": null
+    },
+    {
+      "source_concept_id": "surfacing-defensive-routines",
+      "source_path": "surfacing-defensive-routines.md",
+      "target": "defensive-routines.md",
+      "target_concept_id": "defensive-routines",
+      "target_path": "defensive-routines.md",
+      "text": "defensiveness",
       "title": null
     },
     {
@@ -3835,6 +5974,33 @@
       "title": null
     },
     {
+      "source_concept_id": "teachers-dilemma",
+      "source_path": "teachers-dilemma.md",
+      "target": "capacity-building-intervention.md",
+      "target_concept_id": "capacity-building-intervention",
+      "target_path": "capacity-building-intervention.md",
+      "text": "capacity-building intervention",
+      "title": null
+    },
+    {
+      "source_concept_id": "teachers-dilemma",
+      "source_path": "teachers-dilemma.md",
+      "target": "leader-as-teacher.md",
+      "target_concept_id": "leader-as-teacher",
+      "target_path": "leader-as-teacher.md",
+      "text": "leader as teacher",
+      "title": null
+    },
+    {
+      "source_concept_id": "team-alignment",
+      "source_path": "team-alignment.md",
+      "target": "team-learning.md",
+      "target_concept_id": "team-learning",
+      "target_path": "team-learning.md",
+      "text": "team learning",
+      "title": null
+    },
+    {
       "source_concept_id": "team-collective-open-mindedness",
       "source_path": "team-collective-open-mindedness.md",
       "target": "dialogue-versus-discussion.md",
@@ -3934,6 +6100,15 @@
       "title": null
     },
     {
+      "source_concept_id": "technology-reinforces-existing-learning-culture",
+      "source_path": "technology-reinforces-existing-learning-culture.md",
+      "target": "iterative-learning-infrastructure-design.md",
+      "target_concept_id": "iterative-learning-infrastructure-design",
+      "target_path": "iterative-learning-infrastructure-design.md",
+      "text": "iterative learning-infrastructure design",
+      "title": null
+    },
+    {
       "source_concept_id": "the-enemy-is-out-there",
       "source_path": "the-enemy-is-out-there.md",
       "target": "i-am-my-position.md",
@@ -4024,6 +6199,15 @@
       "title": null
     },
     {
+      "source_concept_id": "transformation-through-conservation",
+      "source_path": "transformation-through-conservation.md",
+      "target": "leader-as-steward.md",
+      "target_concept_id": "leader-as-steward",
+      "target_path": "leader-as-steward.md",
+      "text": "leader as steward",
+      "title": null
+    },
+    {
       "source_concept_id": "uncoupling-fear-and-failure",
       "source_path": "uncoupling-fear-and-failure.md",
       "target": "failure-taxonomy.md",
@@ -4105,6 +6289,15 @@
       "title": null
     },
     {
+      "source_concept_id": "whistleblowing-signals-internal-learning-failure",
+      "source_path": "whistleblowing-signals-internal-learning-failure.md",
+      "target": "cassandra-culture.md",
+      "target_concept_id": "cassandra-culture",
+      "target_path": "cassandra-culture.md",
+      "text": "Cassandra culture",
+      "title": null
+    },
+    {
       "source_concept_id": "why-shared-visions-die",
       "source_path": "why-shared-visions-die.md",
       "target": "balancing-inquiry-and-advocacy.md",
@@ -4150,6 +6343,51 @@
       "title": null
     },
     {
+      "source_concept_id": "work-as-imagined-vs-work-as-done-gap",
+      "source_path": "work-as-imagined-vs-work-as-done-gap.md",
+      "target": "distancing-through-differencing.md",
+      "target_concept_id": "distancing-through-differencing",
+      "target_path": "distancing-through-differencing.md",
+      "text": "distancing through differencing",
+      "title": null
+    },
+    {
+      "source_concept_id": "work-as-imagined-vs-work-as-done-gap",
+      "source_path": "work-as-imagined-vs-work-as-done-gap.md",
+      "target": "learning-from-what-goes-right.md",
+      "target_concept_id": "learning-from-what-goes-right",
+      "target_path": "learning-from-what-goes-right.md",
+      "text": "learning fromwhat goes right",
+      "title": null
+    },
+    {
+      "source_concept_id": "work-relevant-transparency",
+      "source_path": "work-relevant-transparency.md",
+      "target": "psychological-safety.md",
+      "target_concept_id": "psychological-safety",
+      "target_path": "psychological-safety.md",
+      "text": "psychological safety",
+      "title": null
+    },
+    {
+      "source_concept_id": "workarounds-suppress-system-learning",
+      "source_path": "workarounds-suppress-system-learning.md",
+      "target": "focused-event-analysis.md",
+      "target_concept_id": "focused-event-analysis",
+      "target_path": "focused-event-analysis.md",
+      "text": "focused event analysis",
+      "title": null
+    },
+    {
+      "source_concept_id": "workarounds-suppress-system-learning",
+      "source_path": "workarounds-suppress-system-learning.md",
+      "target": "institutionalising-voice.md",
+      "target_concept_id": "institutionalising-voice",
+      "target_path": "institutionalising-voice.md",
+      "text": "institutionalised voice",
+      "title": null
+    },
+    {
       "source_concept_id": "working-across-difference",
       "source_path": "working-across-difference.md",
       "target": "balancing-inquiry-and-advocacy.md",
@@ -4178,6 +6416,16 @@
     }
   ],
   "orphans": [
-    "implicit-theories-of-voice"
+    "eroding-goals",
+    "explicit-authority-handoff",
+    "front-load-the-cost-of-intelligent-failure",
+    "learning-norms-require-visible-enforcement",
+    "low-cost-repair-for-inappropriate-comments",
+    "organizational-listening-completes-voice",
+    "parallel-meeting-conversations-undermine-safety",
+    "psychological-safety-is-temporal",
+    "psychological-safety-permits-efficient-silence",
+    "reciprocal-inquiry",
+    "systems-archetypes-as-shared-language"
   ]
 }

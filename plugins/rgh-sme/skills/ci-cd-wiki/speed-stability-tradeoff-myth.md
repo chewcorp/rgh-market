@@ -8,6 +8,8 @@ description: >
 sources:
   - title: Accelerate
     resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), ch. 1"
+  - title: Accelerate
+    resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), foreword"
   - title: Software Engineering at Google
     resource: "Software Engineering at Google (Winters, Manshreck, Wright), ch. 26"
 ---
@@ -20,6 +22,8 @@ score dramatically better on *both* tempo metrics (deployment frequency, lead
 time) and *both* stability metrics (MTTR, change failure rate) simultaneously
 — see [the DORA four key metrics](dora-four-key-metrics.md) for the
 magnitude of the gap.
+
+Martin Fowler's foreword to *Accelerate* highlights this temporal contrast: high-performing software organizations require only **about an hour** from commit-to-mainline to running-in-production, whereas low performers require weeks or months. Shifting from optimizing for cost to optimizing for speed (as seen in Nordstrom's 2011 transformation) drives both tempo and stability by forcing the organization to focus on cycle time, work in small batches, and maintain a single backlog combining features, non-functional requirements (NFRs), and technical debt.
 
 The trade-off only materializes when a team tries to increase tempo without
 also investing in the technical practices that make frequent, small changes

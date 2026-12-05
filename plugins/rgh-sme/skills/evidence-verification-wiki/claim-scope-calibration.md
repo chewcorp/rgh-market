@@ -9,6 +9,8 @@ sources:
     resource: "Calling Bullshit (Carl T. Bergstrom, Jevin D. West), ch. 6"
   - title: "Working Effectively with Legacy Code"
     resource: "Working Effectively with Legacy Code (Michael C. Feathers), ch. 3"
+  - title: "Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?"
+    resource: "Rethinking the Role of Demonstrations: What Makes In-Context Learning Work? (Min et al.), full paper, pp. 1–19"
 ---
 
 # Claim Scope Calibration
@@ -22,6 +24,13 @@ Every experimental or analytical method has structural limits:
 
 ## Study Population Generalizability
 A finding's scope is also bounded by *who or what it was studied on*. Research drawing on the most convenient, cheapest-to-recruit subject pool available (often a narrow, non-representative population) can produce results that don't generalize to the broader population a claim implies it covers — a phenomenon studied in one narrow population can even vary dramatically in strength across different populations for reasons that aren't yet well understood. A claim's scope should be stated relative to the population actually studied, not the broader population the reader might assume it covers by default.
+
+Model-behaviour claims need the same boundary discipline. Findings from
+established natural-language classification and multiple-choice benchmarks do
+not automatically establish behaviour on synthetic tasks, unfamiliar semantics,
+open-ended generation, rationales, or later instruction-following models. Large
+macro averages should also disclose material dataset-model exceptions rather
+than turning “often” into “always.”
 
 ## Structural Disclosure of Limitations
 Making limitations explicit allows reviewers to check assumptions and evaluate risk:

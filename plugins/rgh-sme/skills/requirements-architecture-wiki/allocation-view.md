@@ -7,7 +7,7 @@ description: >
   constraints that code and runtime diagrams alone conceal.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), ch. 5"
   - title: Software Architecture in Practice
     resource: "Software Architecture in Practice, 4th Edition (Bass, Clements, Kazman), ch. 1"
 ---

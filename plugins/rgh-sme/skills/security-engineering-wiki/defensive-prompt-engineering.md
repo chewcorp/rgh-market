@@ -10,7 +10,7 @@ sources:
   - title: AI Engineering
     resource: "AI Engineering: Building Applications With Foundation Models (Huyen), ch. 5"
   - title: "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering"
-    resource: "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering (Yang, Jimenez, Wettig, Lieret, Yao, Narasimhan, Press), Appendix E.1"
+    resource: "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering (Yang, Jimenez, Wettig, Lieret, Yao, Narasimhan, Press), pp. 106–118"
 ---
 
 # Defensive Prompt Engineering

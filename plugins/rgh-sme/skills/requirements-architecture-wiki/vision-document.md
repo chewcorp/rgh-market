@@ -8,7 +8,7 @@ description: >
   toward.
 sources:
   - title: "Agile Software Requirements: Lean Requirements Practices for Teams, Programs, and the Enterprise"
-    resource: "Agile Software Requirements: Lean Requirements Practices for Teams, Programs, and the Enterprise (Dean Leffingwell), ch. 13"
+    resource: "Agile Software Requirements: Lean Requirements Practices for Teams, Programs, and the Enterprise (Dean Leffingwell), ch. 13, Appendices A-D"
 ---
 
 Agile delivery drops the heavyweight up-front specification document, but

@@ -8,7 +8,7 @@ description: >
   the interviewer happened to think to ask.
 sources:
   - title: "Agile Software Requirements: Lean Requirements Practices for Teams, Programs, and the Enterprise"
-    resource: "Agile Software Requirements: Lean Requirements Practices for Teams, Programs, and the Enterprise (Dean Leffingwell), Appendix A"
+    resource: "Agile Software Requirements: Lean Requirements Practices for Teams, Programs, and the Enterprise (Dean Leffingwell), ch. 12, Appendices A-D"
 ---
 
 A "context-free" interview is structured so its question categories work

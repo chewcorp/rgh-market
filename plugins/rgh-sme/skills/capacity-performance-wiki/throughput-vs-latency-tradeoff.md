@@ -7,6 +7,8 @@ sources:
     resource: "Systems Performance, 2nd Edition (Brendan Gregg), ch. 2"
   - title: "AI Engineering: Building Applications With Foundation Models"
     resource: "AI Engineering: Building Applications With Foundation Models (Chip Huyen), ch. 9"
+  - title: "Software Engineering at Google"
+    resource: "Software Engineering at Google (Titus Winters, Tom Manshreck, Hyrum Wright, eds.), ch. 27"
 ---
 
 The **throughput vs. latency trade-off** is a fundamental constraint in systems design and capacity engineering. Optimizing a system to maximize the total volume of work processed per unit of time (throughput) typically increases the response time of individual operations (latency), and vice versa.
@@ -27,6 +29,8 @@ The **throughput vs. latency trade-off** is a fundamental constraint in systems 
 | **Inference/Compute Serving** | **Batch APIs:** accumulate requests over a long window (hours) to run them at full hardware efficiency; commonly offered at roughly half the per-request cost of the equivalent online API, at the price of hours- rather than seconds-scale turnaround. | **Online APIs:** process each request as soon as it arrives to minimize response latency, at higher per-request compute cost since the hardware can't be packed as efficiently. |
 
 ## Capacity Planning Takeaways
+
+At the **workload-class** level, managed-compute fleets split cleanly into batch jobs (optimize aggregate completion time) and serving jobs (optimize per-request latency and warm-state uptime) — see [batch vs. serving workload capacity](batch-vs-serving-workload-capacity.md) for how that split drives sizing and scheduling assumptions.
 
 When planning capacity, it is vital to define whether the primary constraint is a throughput target or a [latency budget](latency-first-unit-vs-per-unit-rate.md) — and, once a latency budget is chosen, whether raw throughput or [goodput](goodput-vs-throughput.md) (throughput that actually meets it) is the number being optimized:
 1.  **Utilization Headroom:** As demonstrated by the [M/M/1 Queue Model](mm1-queue-model.md), keeping resource utilization low guarantees low latency but requires overprovisioning (lower throughput relative to hardware capacity).

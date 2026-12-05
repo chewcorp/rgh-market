@@ -7,6 +7,8 @@ sources:
     resource: "The Chicago Guide to Fact-Checking, Second Edition (Brooke Borel), Introduction, ch. 2"
   - title: "The Craft of Research, Fifth Edition"
     resource: "The Craft of Research, Fifth Edition (Booth, Colomb, Williams, Bizup, FitzGerald), ch. 5, 7"
+  - title: Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models
+    resource: "Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models (Shao et al.), full paper, pp. 1–27"
 ---
 # Argument-Level Verification
 
@@ -40,6 +42,13 @@ A well-formed argument answers five predictable questions a skeptical audience w
 5. *But what about…?* — **acknowledgment and response** to predictable objections and alternatives (see [objection anticipation in argument construction](objection-anticipation-in-argument-construction.md)).
 
 Working through all five in order, for a document's central argument, is a fast way to locate which specific component (not just "the argument feels weak") is under-supported.
+
+Long-form grounded generation adds a related failure: individually sourced
+facts can be joined into an unsupported relationship that no cited passage
+asserts. Sentence-level citation checks may pass the component facts while the
+new causal, geographic, or temporal connection remains an inference invented by
+the writer. Review the scope and legitimacy of connections between facts, not
+only the entailment of isolated sentences.
 
 ## See Also
 - [Defining Checkable Claims](defining-checkable-claims.md)

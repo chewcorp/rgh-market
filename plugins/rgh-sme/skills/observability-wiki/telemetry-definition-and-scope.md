@@ -13,11 +13,13 @@ Telemetry is the automated process of collecting measurements and operational da
 
 A complete telemetry strategy spans five distinct layers, each answering different questions:
 
-* **Business** — Business outcomes and conversion rates (e.g., transactions, sign-ups, revenue, churn, A/B test splits). This layer is what turns a purely technical metric into a business one: Amazon's 2008 finding that every additional 100ms of latency cost roughly 1% of sales (later corroborated by Akamai, Google, and Zalando, among others) could only have been discovered — and could only be tracked as it improved or worsened afterward — because latency telemetry and business-outcome telemetry were both being collected and could be correlated against each other.
+* **Business** — Business outcomes and conversion rates (e.g., transactions, sign-ups, revenue, churn, A/B test splits). Organizing these around a [customer acquisition funnel](customer-acquisition-funnel-metrics.md) — sequential steps toward purchase or signup — makes business telemetry diagnosable stage by stage. This layer is what turns a purely technical metric into a business one: Amazon's 2008 finding that every additional 100ms of latency cost roughly 1% of sales (later corroborated by Akamai, Google, and Zalando, among others) could only have been discovered — and could only be tracked as it improved or worsened afterward — because latency telemetry and business-outcome telemetry were both being collected and could be correlated against each other.
 * **Application** — Code execution and user experience (e.g., transaction latency, response times, stack traces, exceptions). See [what to capture in a wide event](wide-event-attribute-checklist.md) for application event structure.
 * **Infrastructure** — System components and dependencies (e.g., database, OS metrics, network throughput, storage I/O). See [The Four Golden Signals](four-golden-signals.md) for resource-level and endpoint monitoring.
 * **Client software** — Frontend and mobile environments (e.g., errors, crashes, client-side load time). See [outcome-completion-rate as a UX proxy](outcome-completion-rate-as-ux-proxy.md).
-* **Deployment pipeline** — Software delivery performance (e.g., build times, deployment frequency, failure rates, promotions).
+* **Deployment pipeline** — Software delivery performance (e.g., build times, deployment frequency, failure rates, promotions). A build that normally takes ten minutes but suddenly takes twenty is an early-warning signal worth alerting on before the change reaches production — pipeline telemetry catches delivery-system regressions the same way application telemetry catches runtime regressions.
+
+Pre-production environments (dev, test, staging) deserve the same instrumentation discipline as production: catching ever-increasing database insert times from a missing index in staging is cheaper than discovering it under production load — see [production cannot be simulated in staging](production-cannot-be-simulated-in-staging.md) for why pre-production telemetry complements rather than replaces production observability.
 
 ## Telemetry as a Security and Compliance Signal
 

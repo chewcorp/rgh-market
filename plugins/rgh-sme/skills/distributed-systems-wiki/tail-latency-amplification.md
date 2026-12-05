@@ -10,6 +10,8 @@ sources:
     resource: "Software Architecture in Practice, 4th ed. (Bass, Clements, Kazman), ch. 17"
   - title: "Dynamo: Amazon's Highly Available Key-value Store"
     resource: "Dynamo: Amazon's Highly Available Key-value Store (DeCandia et al.), §2.2"
+  - title: Observability Engineering
+    resource: "Observability Engineering, 2nd ed. (Majors, Fong-Jones, Miranda), ch. 13"
 ---
 
 # Tail Latency Amplification
@@ -45,9 +47,15 @@ Two mitigations that trade extra work for a bounded wait:
   the minimum batch first, then issue a small number of follow-up requests
   once most of the original batch has completed (e.g. issue 10, then 2 more
   once 8 of the original 10 are back), cancelling stragglers once the
-  target count is reached. This spends fewer redundant requests than
-  hedging everything up front, at the cost of a small added delay before
-  the follow-ups are sent.
+   target count is reached. This spends fewer redundant requests than
+   hedging everything up front, at the cost of a small added delay before
+   the follow-ups are sent.
+
+A production instance of the same idea: Honeycomb's Retriever fans each
+query out per time-partitioned segment and practices "RPC impatience" —
+once 90% of the subqueries have returned, it races parallel retries
+against the slow 10% rather than waiting out the tail, on the grounds that
+cloud-provider tail latency can sit orders of magnitude above the median.
 
 Where completeness itself is negotiable rather than just delayable, [trading
 harvest for yield](yield-and-harvest.md) is the complementary move: return

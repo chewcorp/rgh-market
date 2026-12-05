@@ -6,7 +6,7 @@
       "description": "A set of reusable, composable stack components that let teams work with higher-level infrastructure concepts instead of assembling low-level platform resources directly, without hiding the underlying implementation from those who need to see it.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.011254713361364074,
+      "pagerank": 0.010911946568850814,
       "title": "Abstraction Layer for Infrastructure"
     },
     {
@@ -14,7 +14,7 @@
       "description": "The two basic ways to run redundant environments across regions or zones \u2014 one serving all live traffic with a standby ready to fail over, versus multiple environments simultaneously sharing live traffic.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0017576759846505015,
+      "pagerank": 0.0016814828263481286,
       "title": "Active-Passive vs Active-Active Redundancy Topology"
     },
     {
@@ -22,7 +22,7 @@
       "description": "Defining and provisioning a pool of servers that dynamically schedules and runs application instances, either as a managed service or a self-deployed packaged distribution, using infrastructure stack code.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.004171574332676552,
+      "pagerank": 0.003683006685055574,
       "title": "Application Clusters as Code"
     },
     {
@@ -30,7 +30,7 @@
       "description": "A stack that provisions the infrastructure for several related applications or services together, as an intermediate step between a monolithic stack and per-service stacks.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.00855063205429171,
+      "pagerank": 0.008249774918629927,
       "title": "Pattern: Application Group Stack"
     },
     {
@@ -38,7 +38,7 @@
       "description": "The layer of a system, assembled from infrastructure-platform resources, that provides the execution environment an application actually runs in \u2014 and the app-driven approach to designing it.",
       "inbound_link_count": 2,
       "outbound_link_count": 7,
-      "pagerank": 0.002882646010147758,
+      "pagerank": 0.002667032189280472,
       "title": "Application Runtime Layer"
     },
     {
@@ -46,7 +46,7 @@
       "description": "Only running server configuration code when there is a specific change to make, rather than reapplying it continuously, so it drifts silently between runs.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.007248164722791457,
+      "pagerank": 0.007136649079796797,
       "title": "Antipattern: Apply on Change"
     },
     {
@@ -54,15 +54,15 @@
       "description": "Pushing each dependent infrastructure project through its own delivery pipeline independently, integrating with whatever version of its dependencies happens to be live in a given environment at the moment code is applied.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.003395331219559725,
+      "pagerank": 0.0032677401945759056,
       "title": "Pattern: Apply-Time Project Integration"
     },
     {
       "concept_id": "applying-code-from-a-centralized-service",
       "description": "Why infrastructure code for any shared instance should always be applied by a single central service rather than from individual team members' workstations.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.010062520769517316,
+      "pagerank": 0.009961017631313938,
       "title": "Applying Code from a Centralized Service"
     },
     {
@@ -70,7 +70,7 @@
       "description": "Concrete Terraform mechanisms for provider authentication and resource secrets \u2014 environment variables, sensitive variables, encrypted files, and secrets-manager data sources \u2014 and why Terraform state and plan files still leak secrets in plaintext regardless.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.002080246716836362,
+      "pagerank": 0.001991530588451056,
       "title": "Authenticating and Passing Secrets in Terraform"
     },
     {
@@ -78,7 +78,7 @@
       "description": "The self-reinforcing cycle where inconsistent servers make teams afraid to run automation unattended, which prevents the automation from ever being run often enough to keep servers consistent.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.009283397734122886,
+      "pagerank": 0.009154433120938298,
       "title": "Automation Fear Spiral"
     },
     {
@@ -86,7 +86,7 @@
       "description": "Adding a new interface to a provider stack while temporarily keeping the old one pointing at it, so consumers can migrate to the new interface on their own schedule instead of all at once.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.002829815712999252,
+      "pagerank": 0.0026987316149136645,
       "title": "Backward Compatible Infrastructure Transformation"
     },
     {
@@ -94,7 +94,7 @@
       "description": "The trade-off between configuring servers into a reusable image ahead of time (\"baking\") versus applying configuration when each instance is created (\"frying\").",
       "inbound_link_count": 8,
       "outbound_link_count": 3,
-      "pagerank": 0.008864615321257634,
+      "pagerank": 0.008581628715612888,
       "title": "Baking vs Frying Server Configuration"
     },
     {
@@ -102,7 +102,7 @@
       "description": "The scope of infrastructure that a single change or command could affect \u2014 directly, the code included in that command's run, and indirectly, everything downstream that depends on it.",
       "inbound_link_count": 16,
       "outbound_link_count": 6,
-      "pagerank": 0.023803844307407653,
+      "pagerank": 0.022982246961788574,
       "title": "Blast Radius"
     },
     {
@@ -110,7 +110,7 @@
       "description": "Grouping a set of convergence tasks so a non-essential step's failure can be caught and handled without aborting the whole run, mirroring try/except/finally from general-purpose languages.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0016731580948297414,
+      "pagerank": 0.0016159758649259993,
       "title": "Pattern: Block/Rescue/Always Error Handling in Convergence Code"
     },
     {
@@ -118,7 +118,7 @@
       "description": "Delivering a disruptive change by building a complete new instance, switching live traffic over to it, and only then removing the old instance \u2014 rather than changing the running instance in place.",
       "inbound_link_count": 14,
       "outbound_link_count": 4,
-      "pagerank": 0.014585217011710401,
+      "pagerank": 0.013766562976539182,
       "title": "Blue-Green Infrastructure Change"
     },
     {
@@ -126,7 +126,7 @@
       "description": "Extending the blue-green change pattern to databases and other stateful resources with an explicit replicate, dual-write, then cut-over-reads-then-writes sequence, rather than a single traffic-switch moment.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002174980759343698,
+      "pagerank": 0.0020809753841107143,
       "title": "Blue-Green Migration for Stateful Infrastructure"
     },
     {
@@ -134,7 +134,7 @@
       "description": "The trade-off between short-lived feature branches with PR review and trunk-based development with frequent small merges, applied to infrastructure codebases specifically.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.001119402985074627,
+      "pagerank": 0.0010714285714285715,
       "title": "Branching Models for Infrastructure Code"
     },
     {
@@ -142,7 +142,7 @@
       "description": "Building and testing multiple dependent infrastructure projects together, producing a single artifact or artifact set that is versioned, promoted, and applied as one unit through the rest of delivery.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.005960591434699342,
+      "pagerank": 0.0058009711782495465,
       "title": "Pattern: Build-Time Project Integration"
     },
     {
@@ -150,7 +150,7 @@
       "description": "A declarative module that packages a cohesive collection of related infrastructure resources \u2014 centered on one core resource \u2014 behind a simplified interface.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.01583863401037766,
+      "pagerank": 0.015410321550622955,
       "title": "Pattern: Bundle Module"
     },
     {
@@ -158,15 +158,23 @@
       "description": "Applying an infrastructure change to a small subset of a large fleet first and watching it before widening, as a deployment-safety net rather than a substitute for pre-production testing.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001364236686586497,
+      "pagerank": 0.0013056525226708216,
       "title": "Canary Infrastructure Rollout"
+    },
+    {
+      "concept_id": "centralized-configuration-controller",
+      "description": "A central service that owns scheduling, access control, and audit for configuration runs by modeling organizations, inventories, credentials, and launchable job templates instead of letting operators run commands from workstations.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 6,
+      "pagerank": 0.0010714285714285715,
+      "title": "Centralized Configuration Controller"
     },
     {
       "concept_id": "change-assurance-mechanisms-by-tooling",
       "description": "The concrete evidence a tool or deployment model can actually give you about a change's effect before it lands \u2014 a reviewable plan, an idempotent dry-run, or replace-not-mutate with trivial rollback \u2014 versus giving you none.",
       "inbound_link_count": 2,
       "outbound_link_count": 11,
-      "pagerank": 0.0015298532846726987,
+      "pagerank": 0.0014642881439010116,
       "title": "Change Assurance Mechanisms by Tooling"
     },
     {
@@ -174,7 +182,7 @@
       "description": "A vocabulary of six distinct strategies for moving an infrastructure component to the cloud \u2014 rehost, replatform, repurchase, refactor, retain, or retire \u2014 each trading off migration effort against how much cloud-native benefit is captured.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.001119402985074627,
+      "pagerank": 0.0010714285714285715,
       "title": "Cloud Migration Strategies (the 6 R's)"
     },
     {
@@ -182,15 +190,15 @@
       "description": "The two nested groupings a cloud platform organizes its data centers into, and why choosing them is an explicit infrastructure design decision rather than an implementation detail.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0018853685667821036,
+      "pagerank": 0.0018043119690506228,
       "title": "Cloud Regions and Availability Zones"
     },
     {
       "concept_id": "configuration-drift",
       "description": "The gradual divergence of infrastructure instances that were once identical, caused by manual changes or by automation applied inconsistently across instances.",
-      "inbound_link_count": 13,
+      "inbound_link_count": 14,
       "outbound_link_count": 7,
-      "pagerank": 0.024255250031897112,
+      "pagerank": 0.0240513325815171,
       "title": "Configuration Drift"
     },
     {
@@ -198,15 +206,15 @@
       "description": "A service that stores configuration values for multiple purposes \u2014 stack parameters, service discovery, cross-stack integration \u2014 as a hierarchical or key-value store separate from any one project's code.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.013396356482375167,
+      "pagerank": 0.01233516482973732,
       "title": "Configuration Registry"
     },
     {
       "concept_id": "continuous-configuration-synchronization-pattern",
       "description": "Repeatedly and automatically reapplying server configuration code on a schedule, whether or not the code has changed, to catch and revert drift as soon as it appears.",
-      "inbound_link_count": 11,
+      "inbound_link_count": 12,
       "outbound_link_count": 6,
-      "pagerank": 0.019160133834295455,
+      "pagerank": 0.0189768981196115,
       "title": "Pattern: Continuous Configuration Synchronization"
     },
     {
@@ -214,7 +222,7 @@
       "description": "Treating disaster recovery as routine, frequently-exercised infrastructure rebuilding rather than an occasional, rarely-tested special procedure, and using chaos engineering to prove it actually works.",
       "inbound_link_count": 7,
       "outbound_link_count": 6,
-      "pagerank": 0.01068069396995472,
+      "pagerank": 0.010333667423544548,
       "title": "Continuous Disaster Recovery"
     },
     {
@@ -222,7 +230,7 @@
       "description": "Maintaining a separate, independently-copied stack source project for each environment instance, which avoids one stack's blast radius problem but reliably drifts environments apart over time.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.008444172177833645,
+      "pagerank": 0.008262542856580906,
       "title": "Antipattern: Copy-Paste Environments"
     },
     {
@@ -230,7 +238,7 @@
       "description": "Embedding cost governance directly into infrastructure code and its pipeline \u2014 policy gates on resource sizing, automated cost estimation on pull requests, and TTL-tagged ephemeral environments \u2014 rather than treating cost as a separate, after-the-fact concern.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0016535907476948634,
+      "pagerank": 0.0015826502993802713,
       "title": "Cost Controls in Infrastructure Code"
     },
     {
@@ -238,7 +246,7 @@
       "description": "Why using an integer position to identify a looped resource makes every later resource shift and get destroyed/recreated when an early item is removed, and why keying by a stable name avoids it.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001119402985074627,
+      "pagerank": 0.0010714285714285715,
       "title": "Count vs For-Each: Stable Identity for Looped Resources"
     },
     {
@@ -246,7 +254,7 @@
       "description": "Four complementary techniques \u2014 lock, segregate, replicate, and reload \u2014 for preserving data across the destruction and rebuilding of the infrastructure that hosts it.",
       "inbound_link_count": 7,
       "outbound_link_count": 5,
-      "pagerank": 0.007121672481719479,
+      "pagerank": 0.006891561290815887,
       "title": "Data Continuity Strategies"
     },
     {
@@ -254,7 +262,7 @@
       "description": "The trade-off between languages that state the desired end state of infrastructure (declarative) and languages that specify the steps to reach it (imperative), and guidance on which concerns each suits.",
       "inbound_link_count": 10,
       "outbound_link_count": 10,
-      "pagerank": 0.024933889688855064,
+      "pagerank": 0.0243601492581346,
       "title": "Declarative vs Imperative Infrastructure Code"
     },
     {
@@ -262,7 +270,7 @@
       "description": "Deferring a disruptive convergence action, such as a service restart, until the end of a run, and firing it at most once, only if a task that requests it actually reported a change.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.002605905313465845,
+      "pagerank": 0.0025625743514065017,
       "title": "Pattern: Deferred Handler Notification"
     },
     {
@@ -270,7 +278,7 @@
       "description": "The IaC core practice of specifying infrastructure elements in externalized, version-controlled text files rather than through closed-box tools, so the specification can be reviewed, tested, and delivered like software.",
       "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.010999453556693349,
+      "pagerank": 0.010669963645715723,
       "title": "Define Everything as Code (Core Practice)"
     },
     {
@@ -278,15 +286,15 @@
       "description": "Building and testing each dependent infrastructure project separately first, then combining tested versions of them at a dedicated integration stage in the pipeline, after which they progress together.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0031756162901903223,
+      "pagerank": 0.0030663917265183636,
       "title": "Pattern: Delivery-Time Project Integration"
     },
     {
       "concept_id": "dependency-injection-for-infrastructure",
       "description": "Separating a stack's core definition code from the mechanism used to discover its dependencies, by having an external script pass discovered values in as ordinary parameters.",
       "inbound_link_count": 5,
-      "outbound_link_count": 10,
-      "pagerank": 0.005936574370236926,
+      "outbound_link_count": 12,
+      "pagerank": 0.005796405479966304,
       "title": "Dependency Injection for Infrastructure"
     },
     {
@@ -294,15 +302,23 @@
       "description": "Five lenses \u2014 change patterns, component life cycle, organizational structure, resilience, and security/governance \u2014 for deciding where to split infrastructure into separate, independently deployable components.",
       "inbound_link_count": 11,
       "outbound_link_count": 3,
-      "pagerank": 0.018947110558762432,
+      "pagerank": 0.018316073959513637,
       "title": "Drawing Boundaries Between Infrastructure Components"
+    },
+    {
+      "concept_id": "dynamic-inventory-script-contract",
+      "description": "The executable interface and JSON shape a server-configuration tool expects from a dynamic inventory source, so any language or backing API can populate the tool's host list at apply time.",
+      "inbound_link_count": 5,
+      "outbound_link_count": 3,
+      "pagerank": 0.007515225862169024,
+      "title": "Dynamic Inventory Script Contract"
     },
     {
       "concept_id": "environment-vs-stack",
       "description": "The distinction between an environment (a conceptual collection of infrastructure serving a purpose, such as testing or a region) and a stack (the concrete code and tooling used to provision it).",
-      "inbound_link_count": 5,
-      "outbound_link_count": 8,
-      "pagerank": 0.01051181183009989,
+      "inbound_link_count": 7,
+      "outbound_link_count": 10,
+      "pagerank": 0.012990589833668435,
       "title": "Environment vs Stack"
     },
     {
@@ -310,7 +326,7 @@
       "description": "What to check before adopting an external module or provider plugin \u2014 secure defaults, supply-chain risk, and license obligations \u2014 and mirroring approved dependencies internally to reduce exposure to upstream changes.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.00393173326460971,
+      "pagerank": 0.0037593914763479645,
       "title": "Evaluating Third-Party Infrastructure Modules"
     },
     {
@@ -318,7 +334,7 @@
       "description": "Executing small, tightly-scoped infrastructure modules automatically in response to real-time operational events, rather than on a schedule or through a pipeline triggered by a code push.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001119402985074627,
+      "pagerank": 0.0010714285714285715,
       "title": "Event-Driven Infrastructure as Code"
     },
     {
@@ -326,7 +342,7 @@
       "description": "Changing a live provider's interface in three safe steps \u2014 add the new resource alongside the old one, migrate consumers over, then remove the old resource \u2014 rather than replacing it in a single risky operation.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.00630664526995133,
+      "pagerank": 0.005992128110733163,
       "title": "Pattern: Expand and Contract"
     },
     {
@@ -334,7 +350,7 @@
       "description": "A safe order and state-migration procedure for breaking a monolithic infrastructure codebase apart without destroying or recreating the live resources it already manages.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0019605815885139293,
+      "pagerank": 0.0018920375216449738,
       "title": "Extracting Resources from a Monolithic Stack"
     },
     {
@@ -342,7 +358,7 @@
       "description": "What still needs to be defined and provisioned as infrastructure code around Function-as-a-Service platforms, even though the servers running the code are invisible to the developer.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0015735238215486642,
+      "pagerank": 0.0014941151005691846,
       "title": "Infrastructure for FaaS Serverless"
     },
     {
@@ -350,7 +366,7 @@
       "description": "A declarative module that wraps a single infrastructure resource with a simplified interface, exposing only a few parameters and hardcoding the rest.",
       "inbound_link_count": 8,
       "outbound_link_count": 2,
-      "pagerank": 0.011410178259749916,
+      "pagerank": 0.011107854500139734,
       "title": "Pattern: Facade Module"
     },
     {
@@ -358,7 +374,7 @@
       "description": "A structured workshop technique for brainstorming plausible infrastructure failure scenarios and planning mitigations for each of their causes, failure mode, detection, and correction.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.004903942532622007,
+      "pagerank": 0.004712603548796286,
       "title": "Failure Scenario Mapping"
     },
     {
@@ -366,7 +382,7 @@
       "description": "Using a stack parameter to switch between old and new code paths within a single stack project, so a multi-day infrastructure change can be pushed incrementally without branching.",
       "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.0026135311290618533,
+      "pagerank": 0.0024986489791011036,
       "title": "Feature Toggles for Infrastructure"
     },
     {
@@ -374,7 +390,7 @@
       "description": "A cost inequality for deciding whether a change mechanism (a parameter, a factored-out module, a config option) is worth building versus hand-editing code each time a similar change recurs.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.003378708850405073,
+      "pagerank": 0.0034266306602838336,
       "title": "Flexibility Mechanism Cost Justification"
     },
     {
@@ -382,7 +398,7 @@
       "description": "The DORA Accelerate research's four metrics \u2014 lead time, deployment frequency, change fail percentage, and MTTR \u2014 used to measure and compare software delivery and operational performance.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.005855276067355509,
+      "pagerank": 0.0056399267424021475,
       "title": "Four Key Delivery and Stability Metrics"
     },
     {
@@ -390,7 +406,7 @@
       "description": "A variation of Infrastructure as Code that treats a source branch as the continuously-reconciled source of truth for an environment, applying code by merging rather than by triggering discrete pipeline runs.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.012225023306440388,
+      "pagerank": 0.011921939546054453,
       "title": "GitOps"
     },
     {
@@ -398,23 +414,31 @@
       "description": "How defining infrastructure as code and testing it continuously lets organizations replace up-front review gates with automated, shift-left compliance checks embedded in the delivery pipeline.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.010714394066683853,
+      "pagerank": 0.010414473082456032,
       "title": "Governance in a Pipeline-Based Workflow"
     },
     {
       "concept_id": "handling-secrets-in-infrastructure-code",
       "description": "Four complementary approaches \u2014 encryption, secretless authorization, runtime injection, and disposable secrets \u2014 for keeping passwords and keys out of infrastructure source code while still making them available where needed.",
-      "inbound_link_count": 12,
+      "inbound_link_count": 13,
       "outbound_link_count": 7,
-      "pagerank": 0.012228475094043687,
+      "pagerank": 0.012344052726136147,
       "title": "Handling Secrets in Infrastructure Code"
+    },
+    {
+      "concept_id": "host-inventory-as-topology",
+      "description": "How server-configuration tools use a version-controlled host inventory to declare which machines exist, how they are grouped by role and concern, and which cross-cutting sets they belong to.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 4,
+      "pagerank": 0.003048528719325474,
+      "title": "Host Inventory as Topology"
     },
     {
       "concept_id": "idempotent-infrastructure-code",
       "description": "The property that reapplying the same infrastructure code any number of times produces the same result, with no cumulative side effects \u2014 a prerequisite for safely applying code continuously.",
       "inbound_link_count": 10,
       "outbound_link_count": 4,
-      "pagerank": 0.011785241766415011,
+      "pagerank": 0.011642793566530264,
       "title": "Idempotent Infrastructure Code"
     },
     {
@@ -422,15 +446,23 @@
       "description": "A server instance whose running configuration is never changed in place; every change is delivered by building a new instance from updated source and replacing the old one.",
       "inbound_link_count": 11,
       "outbound_link_count": 8,
-      "pagerank": 0.021920924089173226,
+      "pagerank": 0.021321267117830656,
       "title": "Pattern: Immutable Server"
+    },
+    {
+      "concept_id": "in-playbook-state-verification",
+      "description": "Runtime checks baked directly into a configuration run \u2014 debug output, conditional failure, and multi-condition assertions \u2014 with an explicit check-mode override for tasks whose registered outputs later steps depend on.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0010714285714285715,
+      "title": "In-Playbook State Verification"
     },
     {
       "concept_id": "incremental-infrastructure-change",
       "description": "Delivering a large infrastructure redesign as a sequence of small, independently pushed changes, rather than as one big-bang cutover, using incremental, iterative, walking-skeleton, and refactoring techniques.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.002719657024428214,
+      "pagerank": 0.0025979718918069765,
       "title": "Incremental Infrastructure Change"
     },
     {
@@ -438,7 +470,7 @@
       "description": "An approach to infrastructure automation, based on software development practices, that defines and changes systems by applying versioned code rather than making changes by hand.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0012417383776999755,
+      "pagerank": 0.001188521018655691,
       "title": "Infrastructure as Code"
     },
     {
@@ -446,7 +478,7 @@
       "description": "Why provisioning tools and server-configuration tools emerged as historically separate tool categories, and how this bundle treats both as facets of one Infrastructure as Code discipline.",
       "inbound_link_count": 1,
       "outbound_link_count": 9,
-      "pagerank": 0.0012953159219154567,
+      "pagerank": 0.0012398023824047944,
       "title": "Infrastructure as Code vs Configuration Management"
     },
     {
@@ -454,7 +486,7 @@
       "description": "Classifying infrastructure changes as standard, normal, or emergency based on risk and routineness, and matching each category to how much automated delivery versus manual approval it goes through.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0013558348563422259,
+      "pagerank": 0.0012977276482132732,
       "title": "Infrastructure Change Taxonomy"
     },
     {
@@ -462,7 +494,7 @@
       "description": "The idea that, for many purposes, a system's infrastructure code is a more useful and trustworthy record of the system than separately maintained documentation.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.001119402985074627,
+      "pagerank": 0.0010714285714285715,
       "title": "Infrastructure Code as Documentation"
     },
     {
@@ -470,15 +502,15 @@
       "description": "The two properties \u2014 how often a change to one component forces a change to another, and how closely related a component's own elements are \u2014 that determine whether modularizing infrastructure actually makes it easier to change.",
       "inbound_link_count": 11,
       "outbound_link_count": 6,
-      "pagerank": 0.014371707918803874,
+      "pagerank": 0.013942864519699581,
       "title": "Coupling and Cohesion in Infrastructure Components"
     },
     {
       "concept_id": "infrastructure-delivery-pipeline",
       "description": "An automated sequence of pipeline stages that tests and promotes a version of infrastructure code from commit through to production, without manual intervention beyond review and approval.",
-      "inbound_link_count": 21,
+      "inbound_link_count": 22,
       "outbound_link_count": 4,
-      "pagerank": 0.0347176204399404,
+      "pagerank": 0.03395300084937136,
       "title": "Infrastructure Delivery Pipeline"
     },
     {
@@ -486,7 +518,7 @@
       "description": "Facade, Adapter, and Mediator patterns for how a high-level infrastructure module consumes a low-level one, chosen by how much schema translation or cross-tool orchestration the dependency actually needs.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0014365671641791045,
+      "pagerank": 0.001375,
       "title": "Infrastructure Dependency Patterns"
     },
     {
@@ -494,7 +526,7 @@
       "description": "A high-level, imperative-language component that dynamically provisions the lower-level infrastructure resources needed for a business concept, driven by Domain-Driven Design.",
       "inbound_link_count": 12,
       "outbound_link_count": 4,
-      "pagerank": 0.030181455363805346,
+      "pagerank": 0.02947047827983303,
       "title": "Pattern: Infrastructure Domain Entity"
     },
     {
@@ -502,7 +534,7 @@
       "description": "Why most infrastructure tools use a language purpose-built to model infrastructure concepts rather than a general-purpose programming language, and the trade-offs of each choice.",
       "inbound_link_count": 7,
       "outbound_link_count": 2,
-      "pagerank": 0.016557028835828096,
+      "pagerank": 0.016104209751522738,
       "title": "Domain-Specific Languages for Infrastructure"
     },
     {
@@ -510,7 +542,7 @@
       "description": "Five creational patterns \u2014 Singleton, Composite, Factory, Prototype, and Builder \u2014 adapted from software design to classify what kind of infrastructure module a given piece of code should be.",
       "inbound_link_count": 1,
       "outbound_link_count": 7,
-      "pagerank": 0.0013097014925373136,
+      "pagerank": 0.0012535714285714285,
       "title": "Infrastructure Module Design Patterns"
     },
     {
@@ -518,7 +550,7 @@
       "description": "A three-layer model \u2014 infrastructure platform, application runtime, and applications \u2014 used to reason about which tools and concerns belong at which level of a system.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.005855850861974099,
+      "pagerank": 0.005282719745167341,
       "title": "Infrastructure Platform Layering Model"
     },
     {
@@ -526,7 +558,7 @@
       "description": "Reviewing a Terraform plan's diff as a pull-request comment before merge, so a human approves the actual computed change rather than just the source diff.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0014707910195233815,
+      "pagerank": 0.0014077417610640775,
       "title": "Infrastructure Pull Request Workflow"
     },
     {
@@ -534,7 +566,7 @@
       "description": "A collection of infrastructure resources defined, provisioned, and changed together as a unit using a stack management tool such as Terraform or CloudFormation.",
       "inbound_link_count": 24,
       "outbound_link_count": 9,
-      "pagerank": 0.03563222920078757,
+      "pagerank": 0.034496391399847906,
       "title": "Infrastructure Stack"
     },
     {
@@ -542,7 +574,7 @@
       "description": "Directly editing a stack management tool's own data structures to move, rename, or reassign resources between stack instances without touching the real infrastructure \u2014 a powerful but high-risk, non-idempotent technique.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.003780738727046468,
+      "pagerank": 0.0036153387057007253,
       "title": "Infrastructure Surgery"
     },
     {
@@ -550,23 +582,31 @@
       "description": "A four-layer testing vocabulary for infrastructure code \u2014 unit, contract, integration, and end-to-end \u2014 with contract tests specifically catching breaking changes to a module's published interface before anything is provisioned.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.001119402985074627,
+      "pagerank": 0.0010714285714285715,
       "title": "Infrastructure Testing Pyramid: Unit, Contract, Integration, and E2E"
     },
     {
       "concept_id": "integration-registry-lookup-pattern",
       "description": "A consumer stack and a provider stack both reading and writing values in a shared configuration registry, decoupling stack integration from any specific stack management tool.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 7,
-      "pagerank": 0.010496410005246929,
+      "pagerank": 0.012285588079183491,
       "title": "Pattern: Integration Registry Lookup"
+    },
+    {
+      "concept_id": "inventory-variable-separation-pattern",
+      "description": "Keeping a host inventory file focused on architecture and group membership while pushing per-host and per-group configuration values into separate, named variable files.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.0021756286484179,
+      "title": "Pattern: Inventory Variable Separation"
     },
     {
       "concept_id": "legacy-infrastructure-code-dilemma",
       "description": "The circular problem of untested infrastructure code \u2014 you need tests in place before changing it safely, but adding tests often requires changing it first \u2014 and the conservative dependency-breaking approach that resolves it.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.0036989245752490135,
+      "pagerank": 0.003649675912014709,
       "title": "Legacy Infrastructure Code Dilemma"
     },
     {
@@ -574,7 +614,7 @@
       "description": "The distinction between stack code that maps directly to platform-provided resources and stack code that declares entities at a higher level of abstraction, letting a tool or library decide how to realize them.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.007832538644623945,
+      "pagerank": 0.007573357509721509,
       "title": "Low-Level vs High-Level Infrastructure Languages"
     },
     {
@@ -582,7 +622,7 @@
       "description": "Typing stack instance parameter values on the command line by hand each time the stack tool runs \u2014 simple for experimentation, unsafe for anything that matters.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0037790557652883994,
+      "pagerank": 0.003824716688101343,
       "title": "Antipattern: Manual Stack Parameters"
     },
     {
@@ -590,7 +630,7 @@
       "description": "Four characteristics of a workload \u2014 statefulness, lifecycle duration, pooling, and redundancy topology \u2014 that determine which infrastructure deployment pattern actually fits it.",
       "inbound_link_count": 1,
       "outbound_link_count": 12,
-      "pagerank": 0.001469438584593026,
+      "pagerank": 0.0013952825736013273,
       "title": "Matching Deployment Model to Workload Shape"
     },
     {
@@ -598,7 +638,7 @@
       "description": "Splitting the infrastructure for a single service across multiple stacks, typically along life-cycle boundaries, so pieces that change at different rates can be managed independently.",
       "inbound_link_count": 8,
       "outbound_link_count": 7,
-      "pagerank": 0.01908965770496583,
+      "pagerank": 0.018427622366574387,
       "title": "Pattern: Micro Stack"
     },
     {
@@ -606,15 +646,23 @@
       "description": "The design principle that infrastructure is easier to manage when it is composed of fewer distinct types of pieces, since work grows with both the number of pieces and the number of different kinds of pieces.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.00945360698394417,
+      "pagerank": 0.009398883612121637,
       "title": "Minimize Variation Principle"
+    },
+    {
+      "concept_id": "mixed-inventory-sources",
+      "description": "Combining multiple static inventory files and dynamic inventory executables in one directory so a server-configuration tool merges them into a single host list at apply time.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.004978476115710495,
+      "title": "Mixed Inventory Sources"
     },
     {
       "concept_id": "monolithic-stack-antipattern",
       "description": "An infrastructure stack that has grown to include too many unrelated elements, making changes to it slow, risky, and hard to coordinate across the people who need to work on it.",
       "inbound_link_count": 12,
       "outbound_link_count": 7,
-      "pagerank": 0.017446178969478962,
+      "pagerank": 0.016807847487049093,
       "title": "Antipattern: Monolithic Stack"
     },
     {
@@ -622,7 +670,7 @@
       "description": "Distinct terms for the ways organizations spread infrastructure across more than one platform \u2014 hybrid cloud, cloud agnostic, and polycloud \u2014 each with different motivations and trade-offs.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.004104388724335986,
+      "pagerank": 0.0037650167872540783,
       "title": "Multicloud Strategies"
     },
     {
@@ -630,7 +678,7 @@
       "description": "Defining and managing the infrastructure for several distinct environments as a single stack instance, so that a mistake affecting one environment can affect all of them.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.009154745977664237,
+      "pagerank": 0.008917511907643465,
       "title": "Antipattern: Multiple-Environment Stack"
     },
     {
@@ -638,7 +686,7 @@
       "description": "The Cloud Age argument that, because infrastructure changes constantly and cheaply, teams should optimize their capability to change it rapidly and reliably rather than trying to minimize change.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.007591576189768822,
+      "pagerank": 0.007315976575851599,
       "title": "Optimizing Infrastructure for Continuous Change"
     },
     {
@@ -646,7 +694,7 @@
       "description": "The trade-offs between a single repository for everything, one repository per project, and the more common middle ground, and how that choice interacts with project integration timing.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0028512825037358917,
+      "pagerank": 0.0027603712345272615,
       "title": "Organizing Infrastructure Code Across Repositories"
     },
     {
@@ -654,7 +702,7 @@
       "description": "The discipline of immediately backporting an emergency manual fix made directly to running infrastructure back into version-controlled code, so the fix doesn't become invisible, permanent configuration drift.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0021763149954109103,
+      "pagerank": 0.0020830443527504426,
       "title": "Out-of-Band Change Remediation"
     },
     {
@@ -662,7 +710,7 @@
       "description": "The trade-off between keeping a test stack instance running between pipeline runs (fast but prone to accumulating broken state) and recreating it every run (clean but slow).",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.005791339267527353,
+      "pagerank": 0.005755755656828706,
       "title": "Persistent vs Ephemeral Test Stack Instances"
     },
     {
@@ -670,7 +718,7 @@
       "description": "Giving each person working on infrastructure code their own disposable instance to test changes against before pushing, so pipeline feedback isn't the first signal a change might be broken.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.005395978416843232,
+      "pagerank": 0.005304865288619597,
       "title": "Personal Infrastructure Instances"
     },
     {
@@ -678,7 +726,7 @@
       "description": "Defining per-environment stack parameter values in the configuration of a delivery pipeline tool, rather than in the stack project itself.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.005078948944731103,
+      "pagerank": 0.0051391759961433355,
       "title": "Pattern: Pipeline Stack Parameters"
     },
     {
@@ -686,7 +734,7 @@
       "description": "Evaluating machine-readable policy rules against a Terraform plan's structured output before it's applied, catching governance violations automatically and before any real change is made.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0023062848040686546,
+      "pagerank": 0.002206612910932292,
       "title": "Policy as Code for Infrastructure"
     },
     {
@@ -694,7 +742,7 @@
       "description": "A planning technique that counters overconfidence in a change plan by assuming it has already failed and asking participants to explain why, rather than asking them to critique it as written.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0033300728147599174,
+      "pagerank": 0.0031929050813223466,
       "title": "Premortem for Infrastructure Changes"
     },
     {
@@ -702,23 +750,23 @@
       "description": "The ten operational dimensions a production infrastructure deployment needs to address beyond a working proof of concept, and why that gap routinely takes far longer than expected.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.0018914638820232217,
+      "pagerank": 0.001810328870808843,
       "title": "Production-Grade Infrastructure Checklist"
     },
     {
       "concept_id": "progressive-testing-for-infrastructure",
       "description": "Running infrastructure test suites in a sequence from fast, narrow-scoped, offline checks toward slower, broad, online checks, so failures surface at the smallest possible scope.",
-      "inbound_link_count": 14,
+      "inbound_link_count": 15,
       "outbound_link_count": 5,
-      "pagerank": 0.027280587817054502,
+      "pagerank": 0.026859413021505244,
       "title": "Progressive Testing for Infrastructure"
     },
     {
       "concept_id": "push-vs-pull-server-configuration",
       "description": "The two mechanisms for running server configuration code against an instance \u2014 a central process connecting out to servers, versus an agent on each server pulling and applying code itself.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.0055349348973934825,
+      "pagerank": 0.005527574742159969,
       "title": "Push vs Pull Server Configuration"
     },
     {
@@ -726,7 +774,7 @@
       "description": "The Cloud Age design principle that every part of a system should be rebuildable effortlessly and reliably, with no judgment calls required at rebuild time.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.016351205637078956,
+      "pagerank": 0.016032034307866677,
       "title": "Reproducibility Principle"
     },
     {
@@ -734,7 +782,7 @@
       "description": "A consumer stack discovering a provider stack's resource by looking for infrastructure that matches a naming pattern, tag, or other identifying characteristic, rather than a hardcoded reference.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.009733573256133452,
+      "pagerank": 0.009839574620666506,
       "title": "Pattern: Resource Matching"
     },
     {
@@ -742,7 +790,7 @@
       "description": "An infrastructure stack source project used, unmodified, to create and update multiple independent stack instances \u2014 the primary pattern for building consistent environments and production replicas.",
       "inbound_link_count": 10,
       "outbound_link_count": 8,
-      "pagerank": 0.016488107358433538,
+      "pagerank": 0.016284907832483687,
       "title": "Pattern: Reusable Stack"
     },
     {
@@ -750,7 +798,7 @@
       "description": "Deliberately favoring infrastructure and tooling choices that can be undone cheaply over ones that lock the organization in, so more decisions can be made and iterated on quickly.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0028984178393478364,
+      "pagerank": 0.0027749566202853694,
       "title": "Reversible Infrastructure Decisions"
     },
     {
@@ -758,7 +806,7 @@
       "description": "Restoring infrastructure after a bad change by committing a new, corrective change and letting the pipeline apply it forward, rather than attempting a declarative-engine \"undo.\"",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.001503801536756407,
+      "pagerank": 0.0014393528994668468,
       "title": "Roll-Forward Remediation"
     },
     {
@@ -766,7 +814,7 @@
       "description": "Updating a fleet's nodes or module instances one at a time \u2014 cordoning, draining, testing, and cutting over each before moving to the next \u2014 rather than replacing the whole fleet in one operation.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.0017282378862536656,
+      "pagerank": 0.0016533455195177197,
       "title": "Rolling Infrastructure Updates"
     },
     {
@@ -774,7 +822,7 @@
       "description": "Recording a resource rename or relocation explicitly in code so a stack tool updates its state bookkeeping without destroying and recreating the real underlying resource.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0019767163060240333,
+      "pagerank": 0.0019101124960856618,
       "title": "Safe Infrastructure Refactoring with Moved Blocks"
     },
     {
@@ -782,7 +830,7 @@
       "description": "Hardcoding per-instance stack parameter values into a version-controlled script that runs the stack tool, rather than typing them by hand each time.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.002632388720842257,
+      "pagerank": 0.0025896749361405784,
       "title": "Pattern: Scripted Parameters"
     },
     {
@@ -790,15 +838,15 @@
       "description": "Why provisioning a cluster and deploying workloads onto it need separate stacks and state, rather than one module configuring a workload-orchestration provider from the very cluster it just created.",
       "inbound_link_count": 2,
       "outbound_link_count": 7,
-      "pagerank": 0.0020956710818925348,
+      "pagerank": 0.0019703275430205443,
       "title": "Separating Cluster Provisioning from Workload Deployment"
     },
     {
       "concept_id": "server-configuration-code",
       "description": "Code that installs and configures the software, files, and accounts on a server instance, organized into modules and roles rather than sprawling ad hoc scripts.",
-      "inbound_link_count": 11,
+      "inbound_link_count": 12,
       "outbound_link_count": 8,
-      "pagerank": 0.013990603314979335,
+      "pagerank": 0.014034305968891115,
       "title": "Server Configuration Code"
     },
     {
@@ -806,7 +854,7 @@
       "description": "Building custom server images with an automated, code-driven, versioned, and tested pipeline, rather than by hand, so servers can be created quickly and consistently from a known-clean starting point.",
       "inbound_link_count": 14,
       "outbound_link_count": 6,
-      "pagerank": 0.020707373958930915,
+      "pagerank": 0.020023989568371425,
       "title": "Server Images as Code"
     },
     {
@@ -814,15 +862,15 @@
       "description": "A named grouping of server configuration modules and default parameters, applied to a server to define its purpose, often organized with a base role that others inherit from.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.002605905313465845,
+      "pagerank": 0.0025625743514065017,
       "title": "Server Roles"
     },
     {
       "concept_id": "service-discovery-mechanisms",
       "description": "The range of techniques applications and infrastructure use to find the current location of other services in a dynamic environment, from hardcoded addresses to a service mesh.",
-      "inbound_link_count": 5,
-      "outbound_link_count": 2,
-      "pagerank": 0.007538439039243257,
+      "inbound_link_count": 6,
+      "outbound_link_count": 4,
+      "pagerank": 0.0083658183429196,
       "title": "Service Discovery Mechanisms"
     },
     {
@@ -830,7 +878,7 @@
       "description": "A decentralized network of per-instance sidecar processes that dynamically manages connectivity, security, and observability for a distributed system, moving these concerns out of the infrastructure layer and into the application runtime layer.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.008013567984929906,
+      "pagerank": 0.00629631853868458,
       "title": "Service Mesh"
     },
     {
@@ -838,7 +886,7 @@
       "description": "Managing the infrastructure for each deployable application component in its own dedicated stack, aligning infrastructure boundaries to service boundaries.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.013746995083906033,
+      "pagerank": 0.01326630677467279,
       "title": "Pattern: Service Stack"
     },
     {
@@ -846,7 +894,7 @@
       "description": "An infrastructure instance that has drifted or been hand-built to the point that nobody is confident they can safely rebuild, change, or fix it.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0072143610438698946,
+      "pagerank": 0.007071510179238198,
       "title": "Snowflake System"
     },
     {
@@ -854,7 +902,7 @@
       "description": "A module, written in a declarative language, so heavily parameterized with conditionals that it produces significantly different infrastructure depending on inputs and becomes hard to understand, test, or safely change.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.012020560345745755,
+      "pagerank": 0.011700146885083735,
       "title": "Antipattern: Spaghetti Module"
     },
     {
@@ -862,15 +910,15 @@
       "description": "Adding new, separately-tested infrastructure code alongside an untested legacy stack rather than inlining the change into code that can't be safely verified.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0016434174094094518,
+      "pagerank": 0.0015884660930735451,
       "title": "Sprout and Wrap for Untested Infrastructure"
     },
     {
       "concept_id": "stack-configuration-files-pattern",
       "description": "Managing per-instance stack parameter values in dedicated files committed to version control with the stack code, one file per environment.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.009423616913219525,
+      "pagerank": 0.009931172388396413,
       "title": "Pattern: Stack Configuration Files"
     },
     {
@@ -878,7 +926,7 @@
       "description": "A consumer stack discovering a provider stack's resource by reading the provider stack management tool's own state data, such as a Terraform remote state file.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.00722191358898138,
+      "pagerank": 0.007289192654483534,
       "title": "Pattern: Stack Data Lookup"
     },
     {
@@ -886,15 +934,15 @@
       "description": "Setting stack instance parameter values as environment variables that the stack tool or its code reads, rather than passing them on the command line.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0017618416573543468,
+      "pagerank": 0.0017216295959194806,
       "title": "Pattern: Stack Environment Variables"
     },
     {
       "concept_id": "stack-parameter-design-principles",
       "description": "Guidance for keeping stack instance parameters simple, so configurability doesn't undermine the consistency that reusable stacks exist to provide.",
-      "inbound_link_count": 16,
+      "inbound_link_count": 18,
       "outbound_link_count": 8,
-      "pagerank": 0.01976727928184164,
+      "pagerank": 0.020733980844586743,
       "title": "Stack Parameter Design Principles"
     },
     {
@@ -902,7 +950,7 @@
       "description": "Storing stack instance parameter values in a central configuration registry that the stack tool queries at apply time, rather than in files or scripts bundled with the stack code.",
       "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.0136750795028159,
+      "pagerank": 0.013617959721023002,
       "title": "Pattern: Stack Parameter Registry"
     },
     {
@@ -910,7 +958,7 @@
       "description": "The choice between resolving an included file of infrastructure code before a run starts, so it can be fully inlined and analyzed ahead of time, versus resolving it during execution, so it can react to state established earlier in the same run.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.002605905313465845,
+      "pagerank": 0.0025625743514065017,
       "title": "Static vs Dynamic Code Inclusion"
     },
     {
@@ -918,7 +966,7 @@
       "description": "Migrating away from a tightly-coupled system by freezing it behind a stable API and building all new functionality in the new architecture around it, rather than attempting a full rewrite.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.001119402985074627,
+      "pagerank": 0.0010714285714285715,
       "title": "Strangler Fig Pattern"
     },
     {
@@ -926,7 +974,7 @@
       "description": "Using the four key delivery metrics as SLIs/SLOs to evaluate an infrastructure team's workflow, and using value stream mapping to target improvement effort at the actual bottleneck rather than the most visible one.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.004148364371801259,
+      "pagerank": 0.003997913905250817,
       "title": "Measuring Infrastructure Team Workflow Effectiveness"
     },
     {
@@ -934,7 +982,7 @@
       "description": "The standard file layout for a Terraform module's input/output contract, and two easy-to-hit mistakes \u2014 relative file paths and inline resource blocks \u2014 that break reuse.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.001119402985074627,
+      "pagerank": 0.0010714285714285715,
       "title": "Terraform Module Structure and Common Gotchas"
     },
     {
@@ -942,7 +990,7 @@
       "description": "Pinning a Terraform module consumer to a specific tagged version of the module's source, and rolling changes through environments by advancing that pin one environment at a time.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.002475377629161681,
+      "pagerank": 0.0023685073146686667,
       "title": "Terraform Module Versioning and Promotion"
     },
     {
@@ -950,7 +998,7 @@
       "description": "Why cloud-init-style boot scripts are usually preferable to Terraform's local-exec/remote-exec provisioners for configuring a new server instance.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.003238781874386993,
+      "pagerank": 0.0031420393352953628,
       "title": "Terraform Provisioners vs Boot-Time User Data"
     },
     {
@@ -958,7 +1006,7 @@
       "description": "Storing Terraform state in managed, encrypted cloud storage with distributed locking, rather than locally or in Git, so concurrent applies can't corrupt it.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.002288119859396866,
+      "pagerank": 0.0021916125200649814,
       "title": "Terraform Remote Backend and State Locking"
     },
     {
@@ -966,7 +1014,7 @@
       "description": "The JSON file Terraform uses to map resource declarations in code to the real-world identifiers of the infrastructure it created, and why it must never be treated as an ordinary version-controlled artifact.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0034077270953990066,
+      "pagerank": 0.0032700995288406035,
       "title": "Terraform State File"
     },
     {
@@ -974,7 +1022,7 @@
       "description": "Two ways to split a large Terraform codebase into multiple, independently-blast-radius-limited state files \u2014 workspaces and file-layout isolation \u2014 and how isolated states share data.",
       "inbound_link_count": 2,
       "outbound_link_count": 8,
-      "pagerank": 0.001981324342633619,
+      "pagerank": 0.001897874536916202,
       "title": "Terraform State Isolation Strategies"
     },
     {
@@ -982,7 +1030,7 @@
       "description": "The specific Terraform resource lifecycle configuration (name_prefix, create_before_destroy, ELB-aware capacity) needed to replace a launch configuration without an availability gap.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.001364236686586497,
+      "pagerank": 0.0013056525226708216,
       "title": "Zero-Downtime Autoscaling Group Deployment Pattern"
     },
     {
@@ -990,7 +1038,7 @@
       "description": "A wrapper tool that generates repeated Terraform boilerplate (backend config, dependency wiring) from a small root configuration, avoiding the code duplication plain HCL forces across environment directories.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0013299187006855407,
+      "pagerank": 0.0012730777447667251,
       "title": "Terragrunt: DRY Environment Configuration"
     },
     {
@@ -998,15 +1046,15 @@
       "description": "Using purpose-built infrastructure \u2014 test doubles standing in for a stack's upstream or downstream dependencies \u2014 to test a stack in isolation, without needing running instances of every stack it depends on.",
       "inbound_link_count": 9,
       "outbound_link_count": 4,
-      "pagerank": 0.011130870015804147,
+      "pagerank": 0.01076059788045744,
       "title": "Test Fixtures for Infrastructure Stacks"
     },
     {
       "concept_id": "testing-declarative-infrastructure-code",
       "description": "Why low-level assertions against declarative infrastructure code tend to have little value, and where testing such code actually pays off.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 9,
       "outbound_link_count": 7,
-      "pagerank": 0.00973919271154433,
+      "pagerank": 0.010113358414331036,
       "title": "Testing Declarative Infrastructure Code"
     },
     {
@@ -1014,7 +1062,7 @@
       "description": "Why pre-production testing has diminishing returns as systems scale, and how observability, zero-downtime deployment, and chaos engineering make deliberately testing in production a rational complement rather than a recklessness.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.011687286987501233,
+      "pagerank": 0.011288015364560748,
       "title": "Testing Infrastructure in Production"
     },
     {
@@ -1022,7 +1070,7 @@
       "description": "A Go testing library that applies a real Terraform example against a real cloud sandbox, asserts on live outcomes, and guarantees teardown \u2014 because infrastructure tests can't run against localhost or reliable local mocks.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0017728505500444094,
+      "pagerank": 0.001696635764864398,
       "title": "Testing Terraform with Terratest"
     },
     {
@@ -1030,7 +1078,7 @@
       "description": "A checklist of three likely root causes \u2014 drift, dependencies, and environment differences \u2014 to investigate systematically when an infrastructure change fails unexpectedly.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.001808934360855285,
+      "pagerank": 0.0017314086025329157,
       "title": "The Three D's: Infrastructure Failure Troubleshooting Framework"
     },
     {
@@ -1038,7 +1086,7 @@
       "description": "Testing, approving, and deploying a specific named combination of component versions as a single unit, rather than any component's latest version independently, when the components are too tightly coupled to vary separately.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0031553952466145865,
+      "pagerank": 0.0030466679804481596,
       "title": "Tuple-Versioned Deployment for Tightly Coupled Components"
     },
     {
@@ -1046,7 +1094,7 @@
       "description": "How to sequence upgrades of an infrastructure engine, provider plugins, or a whole tool, depending on whether the upgrade is backward compatible or changes the state file's schema.",
       "inbound_link_count": 0,
       "outbound_link_count": 6,
-      "pagerank": 0.001119402985074627,
+      "pagerank": 0.0010714285714285715,
       "title": "Upgrading Infrastructure Tooling and State"
     },
     {
@@ -1054,7 +1102,7 @@
       "description": "The specific benefits version-controlling infrastructure code provides \u2014 traceability, rollback, correlation, visibility, and actionability \u2014 and the rule against storing secrets in it.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.004474195886034302,
+      "pagerank": 0.004384242737299727,
       "title": "Version Control for Infrastructure Code"
     },
     {
@@ -1062,7 +1110,7 @@
       "description": "The custom scripting most teams write to orchestrate their infrastructure tools, and the design discipline needed to stop it becoming as complicated as the infrastructure code it supports.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.003567939835782378,
+      "pagerank": 0.0034165738301937705,
       "title": "Wrapper Scripts for Infrastructure Tools"
     },
     {
@@ -1070,7 +1118,7 @@
       "description": "Giving each stack instance its own thin stack project that only sets parameter values and imports a shared module containing the real infrastructure code.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.003502281394381822,
+      "pagerank": 0.0035449402944720404,
       "title": "Pattern: Wrapper Stack"
     }
   ],
@@ -1805,6 +1853,60 @@
       "title": null
     },
     {
+      "source_concept_id": "centralized-configuration-controller",
+      "source_path": "centralized-configuration-controller.md",
+      "target": "applying-code-from-a-centralized-service.md",
+      "target_concept_id": "applying-code-from-a-centralized-service",
+      "target_path": "applying-code-from-a-centralized-service.md",
+      "text": "applying code from a centralizedservice",
+      "title": null
+    },
+    {
+      "source_concept_id": "centralized-configuration-controller",
+      "source_path": "centralized-configuration-controller.md",
+      "target": "configuration-drift.md",
+      "target_concept_id": "configuration-drift",
+      "target_path": "configuration-drift.md",
+      "text": "configuration drift",
+      "title": null
+    },
+    {
+      "source_concept_id": "centralized-configuration-controller",
+      "source_path": "centralized-configuration-controller.md",
+      "target": "continuous-configuration-synchronization-pattern.md",
+      "target_concept_id": "continuous-configuration-synchronization-pattern",
+      "target_path": "continuous-configuration-synchronization-pattern.md",
+      "text": "continuous configurationsynchronization",
+      "title": null
+    },
+    {
+      "source_concept_id": "centralized-configuration-controller",
+      "source_path": "centralized-configuration-controller.md",
+      "target": "handling-secrets-in-infrastructure-code.md",
+      "target_concept_id": "handling-secrets-in-infrastructure-code",
+      "target_path": "handling-secrets-in-infrastructure-code.md",
+      "text": "Vault-backedvariables",
+      "title": null
+    },
+    {
+      "source_concept_id": "centralized-configuration-controller",
+      "source_path": "centralized-configuration-controller.md",
+      "target": "infrastructure-delivery-pipeline.md",
+      "target_concept_id": "infrastructure-delivery-pipeline",
+      "target_path": "infrastructure-delivery-pipeline.md",
+      "text": "infrastructure deliverypipeline",
+      "title": null
+    },
+    {
+      "source_concept_id": "centralized-configuration-controller",
+      "source_path": "centralized-configuration-controller.md",
+      "target": "push-vs-pull-server-configuration.md",
+      "target_concept_id": "push-vs-pull-server-configuration",
+      "target_path": "push-vs-pull-server-configuration.md",
+      "text": "push vs pull server configuration",
+      "title": null
+    },
+    {
       "source_concept_id": "change-assurance-mechanisms-by-tooling",
       "source_path": "change-assurance-mechanisms-by-tooling.md",
       "target": "baking-vs-frying-server-configuration.md",
@@ -2500,10 +2602,28 @@
     {
       "source_concept_id": "dependency-injection-for-infrastructure",
       "source_path": "dependency-injection-for-infrastructure.md",
+      "target": "dynamic-inventory-script-contract.md",
+      "target_concept_id": "dynamic-inventory-script-contract",
+      "target_path": "dynamic-inventory-script-contract.md",
+      "text": "dynamic inventory",
+      "title": null
+    },
+    {
+      "source_concept_id": "dependency-injection-for-infrastructure",
+      "source_path": "dependency-injection-for-infrastructure.md",
       "target": "evaluating-third-party-infrastructure-modules.md",
       "target_concept_id": "evaluating-third-party-infrastructure-modules",
       "target_path": "evaluating-third-party-infrastructure-modules.md",
       "text": "provisioning mechanism",
+      "title": null
+    },
+    {
+      "source_concept_id": "dependency-injection-for-infrastructure",
+      "source_path": "dependency-injection-for-infrastructure.md",
+      "target": "host-inventory-as-topology.md",
+      "target_concept_id": "host-inventory-as-topology",
+      "target_path": "host-inventory-as-topology.md",
+      "text": "inventory groups on the fly",
       "title": null
     },
     {
@@ -2615,6 +2735,33 @@
       "title": null
     },
     {
+      "source_concept_id": "dynamic-inventory-script-contract",
+      "source_path": "dynamic-inventory-script-contract.md",
+      "target": "integration-registry-lookup-pattern.md",
+      "target_concept_id": "integration-registry-lookup-pattern",
+      "target_path": "integration-registry-lookup-pattern.md",
+      "text": "integration registry lookup",
+      "title": null
+    },
+    {
+      "source_concept_id": "dynamic-inventory-script-contract",
+      "source_path": "dynamic-inventory-script-contract.md",
+      "target": "mixed-inventory-sources.md",
+      "target_concept_id": "mixed-inventory-sources",
+      "target_path": "mixed-inventory-sources.md",
+      "text": "mixed inventory sources",
+      "title": null
+    },
+    {
+      "source_concept_id": "dynamic-inventory-script-contract",
+      "source_path": "dynamic-inventory-script-contract.md",
+      "target": "service-discovery-mechanisms.md",
+      "target_concept_id": "service-discovery-mechanisms",
+      "target_path": "service-discovery-mechanisms.md",
+      "text": "ephemeral or autoscaled infrastructure",
+      "title": null
+    },
+    {
       "source_concept_id": "environment-vs-stack",
       "source_path": "environment-vs-stack.md",
       "target": "copy-paste-environments-antipattern.md",
@@ -2626,10 +2773,28 @@
     {
       "source_concept_id": "environment-vs-stack",
       "source_path": "environment-vs-stack.md",
+      "target": "host-inventory-as-topology.md",
+      "target_concept_id": "host-inventory-as-topology",
+      "target_path": "host-inventory-as-topology.md",
+      "text": "host inventory",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-vs-stack",
+      "source_path": "environment-vs-stack.md",
       "target": "infrastructure-stack.md",
       "target_concept_id": "infrastructure-stack",
       "target_path": "infrastructure-stack.md",
       "text": "stack",
+      "title": null
+    },
+    {
+      "source_concept_id": "environment-vs-stack",
+      "source_path": "environment-vs-stack.md",
+      "target": "inventory-variable-separation-pattern.md",
+      "target_concept_id": "inventory-variable-separation-pattern",
+      "target_path": "inventory-variable-separation-pattern.md",
+      "text": "inventory variable separation",
       "title": null
     },
     {
@@ -3137,6 +3302,42 @@
       "title": null
     },
     {
+      "source_concept_id": "host-inventory-as-topology",
+      "source_path": "host-inventory-as-topology.md",
+      "target": "dynamic-inventory-script-contract.md",
+      "target_concept_id": "dynamic-inventory-script-contract",
+      "target_path": "dynamic-inventory-script-contract.md",
+      "text": "dynamic inventory script contract",
+      "title": null
+    },
+    {
+      "source_concept_id": "host-inventory-as-topology",
+      "source_path": "host-inventory-as-topology.md",
+      "target": "environment-vs-stack.md",
+      "target_concept_id": "environment-vs-stack",
+      "target_path": "environment-vs-stack.md",
+      "text": "environment separation",
+      "title": null
+    },
+    {
+      "source_concept_id": "host-inventory-as-topology",
+      "source_path": "host-inventory-as-topology.md",
+      "target": "service-discovery-mechanisms.md",
+      "target_concept_id": "service-discovery-mechanisms",
+      "target_path": "service-discovery-mechanisms.md",
+      "text": "service discovery mechanisms",
+      "title": null
+    },
+    {
+      "source_concept_id": "host-inventory-as-topology",
+      "source_path": "host-inventory-as-topology.md",
+      "target": "stack-parameter-design-principles.md",
+      "target_concept_id": "stack-parameter-design-principles",
+      "target_path": "stack-parameter-design-principles.md",
+      "text": "instance configuration",
+      "title": null
+    },
+    {
       "source_concept_id": "idempotent-infrastructure-code",
       "source_path": "idempotent-infrastructure-code.md",
       "target": "automation-fear-spiral.md",
@@ -3242,6 +3443,33 @@
       "target_concept_id": "server-image-as-code",
       "target_path": "server-image-as-code.md",
       "text": "server images",
+      "title": null
+    },
+    {
+      "source_concept_id": "in-playbook-state-verification",
+      "source_path": "in-playbook-state-verification.md",
+      "target": "progressive-testing-for-infrastructure.md",
+      "target_concept_id": "progressive-testing-for-infrastructure",
+      "target_path": "progressive-testing-for-infrastructure.md",
+      "text": "progressivetesting",
+      "title": null
+    },
+    {
+      "source_concept_id": "in-playbook-state-verification",
+      "source_path": "in-playbook-state-verification.md",
+      "target": "testing-declarative-infrastructure-code.md",
+      "target_concept_id": "testing-declarative-infrastructure-code",
+      "target_path": "testing-declarative-infrastructure-code.md",
+      "text": "testing declarative infrastructure code",
+      "title": null
+    },
+    {
+      "source_concept_id": "in-playbook-state-verification",
+      "source_path": "in-playbook-state-verification.md",
+      "target": "testing-declarative-infrastructure-code.md",
+      "target_concept_id": "testing-declarative-infrastructure-code",
+      "target_path": "testing-declarative-infrastructure-code.md",
+      "text": "testing of declarative code",
       "title": null
     },
     {
@@ -3949,6 +4177,15 @@
     {
       "source_concept_id": "integration-registry-lookup-pattern",
       "source_path": "integration-registry-lookup-pattern.md",
+      "target": "dynamic-inventory-script-contract.md",
+      "target_concept_id": "dynamic-inventory-script-contract",
+      "target_path": "dynamic-inventory-script-contract.md",
+      "text": "dynamic inventory",
+      "title": null
+    },
+    {
+      "source_concept_id": "integration-registry-lookup-pattern",
+      "source_path": "integration-registry-lookup-pattern.md",
       "target": "resource-matching-pattern.md",
       "target_concept_id": "resource-matching-pattern",
       "target_path": "resource-matching-pattern.md",
@@ -3967,15 +4204,6 @@
     {
       "source_concept_id": "integration-registry-lookup-pattern",
       "source_path": "integration-registry-lookup-pattern.md",
-      "target": "service-discovery-mechanisms.md",
-      "target_concept_id": "service-discovery-mechanisms",
-      "target_path": "service-discovery-mechanisms.md",
-      "text": "dynamic inventory",
-      "title": null
-    },
-    {
-      "source_concept_id": "integration-registry-lookup-pattern",
-      "source_path": "integration-registry-lookup-pattern.md",
       "target": "stack-data-lookup-pattern.md",
       "target_concept_id": "stack-data-lookup-pattern",
       "target_path": "stack-data-lookup-pattern.md",
@@ -3989,6 +4217,42 @@
       "target_concept_id": "stack-parameter-registry-pattern",
       "target_path": "stack-parameter-registry-pattern.md",
       "text": "stack parameter registry pattern",
+      "title": null
+    },
+    {
+      "source_concept_id": "inventory-variable-separation-pattern",
+      "source_path": "inventory-variable-separation-pattern.md",
+      "target": "host-inventory-as-topology.md",
+      "target_concept_id": "host-inventory-as-topology",
+      "target_path": "host-inventory-as-topology.md",
+      "text": "groups",
+      "title": null
+    },
+    {
+      "source_concept_id": "inventory-variable-separation-pattern",
+      "source_path": "inventory-variable-separation-pattern.md",
+      "target": "server-configuration-code.md",
+      "target_concept_id": "server-configuration-code",
+      "target_path": "server-configuration-code.md",
+      "text": "reusable server-configuration modules",
+      "title": null
+    },
+    {
+      "source_concept_id": "inventory-variable-separation-pattern",
+      "source_path": "inventory-variable-separation-pattern.md",
+      "target": "stack-configuration-files-pattern.md",
+      "target_concept_id": "stack-configuration-files-pattern",
+      "target_path": "stack-configuration-files-pattern.md",
+      "text": "stack configuration files",
+      "title": null
+    },
+    {
+      "source_concept_id": "inventory-variable-separation-pattern",
+      "source_path": "inventory-variable-separation-pattern.md",
+      "target": "stack-parameter-design-principles.md",
+      "target_concept_id": "stack-parameter-design-principles",
+      "target_path": "stack-parameter-design-principles.md",
+      "text": "instance configuration",
       "title": null
     },
     {
@@ -4313,6 +4577,24 @@
       "target_concept_id": "reproducibility-principle",
       "target_path": "reproducibility-principle.md",
       "text": "reproducibility principle",
+      "title": null
+    },
+    {
+      "source_concept_id": "mixed-inventory-sources",
+      "source_path": "mixed-inventory-sources.md",
+      "target": "dynamic-inventory-script-contract.md",
+      "target_concept_id": "dynamic-inventory-script-contract",
+      "target_path": "dynamic-inventory-script-contract.md",
+      "text": "dynamic inventory scripts",
+      "title": null
+    },
+    {
+      "source_concept_id": "mixed-inventory-sources",
+      "source_path": "mixed-inventory-sources.md",
+      "target": "environment-vs-stack.md",
+      "target_concept_id": "environment-vs-stack",
+      "target_path": "environment-vs-stack.md",
+      "text": "version-controlled inventory per environment",
       "title": null
     },
     {
@@ -5411,6 +5693,24 @@
       "target_concept_id": "configuration-registry",
       "target_path": "configuration-registry.md",
       "text": "configuration registry",
+      "title": null
+    },
+    {
+      "source_concept_id": "service-discovery-mechanisms",
+      "source_path": "service-discovery-mechanisms.md",
+      "target": "dynamic-inventory-script-contract.md",
+      "target_concept_id": "dynamic-inventory-script-contract",
+      "target_path": "dynamic-inventory-script-contract.md",
+      "text": "dynamic inventory script contract",
+      "title": null
+    },
+    {
+      "source_concept_id": "service-discovery-mechanisms",
+      "source_path": "service-discovery-mechanisms.md",
+      "target": "mixed-inventory-sources.md",
+      "target_concept_id": "mixed-inventory-sources",
+      "target_path": "mixed-inventory-sources.md",
+      "text": "mixed inventory sources",
       "title": null
     },
     {

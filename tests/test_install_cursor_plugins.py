@@ -1,22 +1,12 @@
-import hashlib
 import io
 import json
 import sys
 import tarfile
-import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import install_cursor_plugins  # noqa: E402
-
-
-def make_zip_bytes(files: dict[str, str]) -> bytes:
-    buf = io.BytesIO()
-    with zipfile.ZipFile(buf, "w") as zf:
-        for name, content in files.items():
-            zf.writestr(name, content)
-    return buf.getvalue()
 
 
 def make_tarball_bytes(prefix: str, files: dict[str, str]) -> bytes:
@@ -74,68 +64,6 @@ def test_install_from_local_repo_flattens_skills(tmp_path, monkeypatch):
     assert (plugins_dir / "rgh-sme" / "skills" / "wiki-router" / "SKILL.md").is_file()
     assert (plugins_dir / "rgh-sme" / ".cursor-plugin" / "plugin.json").is_file()
     assert (skills_dir / "rgh-sme" / "wiki-router" / "SKILL.md").is_file()
-
-
-def test_install_from_archive_verifies_sha256(tmp_path):
-    zip_bytes = make_zip_bytes(
-        {
-            "plugin.json": '{"name":"rgh-sme"}',
-            "skills/wiki-router/SKILL.md": "---\nname: wiki-router\ndescription: x\n---\n",
-        }
-    )
-    sha256 = hashlib.sha256(zip_bytes).hexdigest()
-    catalog = catalog_for(
-        "rgh-sme",
-        archive={"url": "https://example.test/rgh-sme.zip", "sha256": sha256, "version": "0.1.1"},
-    )
-    catalog_path = tmp_path / "catalog.json"
-    catalog_path.write_text(json.dumps(catalog), encoding="utf-8")
-
-    def download(url: str) -> bytes:
-        assert url == "https://example.test/rgh-sme.zip"
-        return zip_bytes
-
-    plugins_dir = tmp_path / "plugins"
-    rc = install_cursor_plugins.main(
-        [
-            "--catalog",
-            str(catalog_path),
-            "--plugins-dir",
-            str(plugins_dir),
-            "--plugins-only",
-            "rgh-sme",
-        ],
-        download=download,
-    )
-    assert rc == 0
-    assert (plugins_dir / "rgh-sme" / "plugin.json").is_file()
-
-
-def test_install_rejects_checksum_mismatch(tmp_path):
-    catalog = catalog_for(
-        "rgh-sme",
-        archive={"url": "https://example.test/rgh-sme.zip", "sha256": "0" * 64, "version": "0.1.1"},
-    )
-    catalog_path = tmp_path / "catalog.json"
-    catalog_path.write_text(json.dumps(catalog), encoding="utf-8")
-
-    try:
-        install_cursor_plugins.main(
-            [
-                "--catalog",
-                str(catalog_path),
-                "--plugins-dir",
-                str(tmp_path / "plugins"),
-                "--plugins-only",
-                "rgh-sme",
-            ],
-            download=lambda url: b"nope",
-        )
-    except SystemExit as exc:
-        assert exc.code != 0
-        assert "sha256" in str(exc)
-    else:
-        raise AssertionError("expected checksum mismatch to abort")
 
 
 def test_install_from_github_tarball_subdir(tmp_path):

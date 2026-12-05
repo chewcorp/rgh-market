@@ -32,7 +32,11 @@ side while a deployment completes) and is unavoidable wherever data
 outlives the code that wrote it (a database row written years ago, read by
 whatever code is deployed today). A design that only considers backward
 compatibility silently assumes every reader has already upgraded, which is
-rarely true for as long as the design assumes.
+rarely true for as long as the design assumes. Knowing the directions is
+only half the work — deciding whether a specific change (a new field, a
+bug fix, a performance shift, a semantic tweak) counts as breaking at all
+is a separate judgment, covered in [backward-compatibility judgment
+calls](backward-compatibility-judgment-calls.md).
 
 This is the precise, two-directional version of what [interface
 evolution](interface-evolution-deprecation-versioning-extension.md)'s

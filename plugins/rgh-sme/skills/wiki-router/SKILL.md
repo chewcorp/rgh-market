@@ -1,6 +1,6 @@
 ---
 name: wiki-router
-description: "Route SME wiki questions to the matching domain wiki skills. Use when you do not know which bundle applies or the question spans multiple bundles: dimensional-modelling, observability, reliability-engineering, incident-management, automation-engineering, change-engineering, capacity-performance, technical-communication, evidence-verification, requirements-architecture, decision-alignment, operational-handover, infrastructure-as-code, ci-cd, resilience-engineering, data-engineering, data-visualization, distributed-systems, software-design, security-engineering, agentic-engineering, api-design, judgment-calibration, organizational-learning. Compact charter extracts are routing hints only — hand off to `<slug>-wiki` skills. Do not answer from the summaries."
+description: "Route SME wiki questions to the matching domain wiki skills. Use when you do not know which bundle applies or the question spans multiple bundles: dimensional-modelling, observability, reliability-engineering, incident-management, automation-engineering, change-engineering, capacity-performance, technical-communication, evidence-verification, requirements-architecture, decision-alignment, operational-handover, infrastructure-as-code, ci-cd, resilience-engineering, data-engineering, data-visualization, distributed-systems, software-design, security-engineering, api-design, judgment-calibration, organizational-learning. Compact charter extracts are routing hints only — hand off to `<slug>-wiki` skills. Do not answer from the summaries."
 ---
 
 # Wiki router
@@ -65,8 +65,8 @@ hints only. **Do not answer the user's question from these summaries.**
 
 ### `evidence-verification` — `evidence-verification-wiki`
 
-- In scope: Substantiating claims; Verification method; Review process; Review workflows; Common failure modes
-- Boundaries: `technical-communication-wiki`; `requirements-architecture-wiki`; `decision-alignment-wiki`; `operational-handover-wiki`; `judgment-calibration-wiki`
+- In scope: Substantiating claims; Verification method; Review process; Review workflows; Code and change review as an application of technical verification; Common failure modes
+- Boundaries: `technical-communication-wiki`; `requirements-architecture-wiki`; `decision-alignment-wiki`; `operational-handover-wiki`; `software-design-wiki`; `ci-cd-wiki`; `change-engineering-wiki`; `organizational-learning-wiki`; `judgment-calibration-wiki`
 
 ### `requirements-architecture` — `requirements-architecture-wiki`
 
@@ -122,11 +122,6 @@ hints only. **Do not answer the user's question from these summaries.**
 
 - In scope: Threat modelling; Secure-design principles; Identity, authentication and authorisation as design concepts; Vulnerability classes as concepts; Security and reliability as related system properties; Security assurance practice; Machine-agent identity and delegated authority; The LLM/agent threat surface as a vulnerability-class family
 - Boundaries: `ci-cd-wiki`; `infrastructure-as-code-wiki`; `incident-management-wiki`; `reliability-engineering-wiki`; `agentic-engineering-wiki`
-
-### `agentic-engineering` — `agentic-engineering-wiki`
-
-- In scope: Prompt and context engineering; Harness and agent-computer interface (ACI) design; Agent loop and orchestration design; External memory and knowledge architecture for agents; Agent failure modes and design-time evaluation; Maintenance and evolution
-- Boundaries: `observability-wiki`; `automation-engineering-wiki`; `ci-cd-wiki`; `requirements-architecture-wiki`; `security-engineering-wiki`; this skill does not cover model alignment manufacturing (RLHF / preference training pipelines) and chip-level or generic inference-service optimization
 
 ### `api-design` — `api-design-wiki`
 

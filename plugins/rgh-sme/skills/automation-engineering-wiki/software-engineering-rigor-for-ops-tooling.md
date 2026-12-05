@@ -8,6 +8,8 @@ description: >
   scripts.
 sources:
   - title: Site Reliability Engineering
+    resource: "Site Reliability Engineering (Beyer, Jones, Petoff, Murphy), ch. 1"
+  - title: Site Reliability Engineering
     resource: "Site Reliability Engineering (Beyer, Jones, Petoff, Murphy), ch. 18"
   - title: A Philosophy of Software Design
     resource: "A Philosophy of Software Design (Ousterhout), ch. 2-3"
@@ -28,7 +30,10 @@ Treating operations as a software engineering problem means applying the
 standard practices — design docs, code review, unit testing, continuous
 integration — to the tools, control planes, and automation frameworks built
 to operate the system, with the same seriousness as the production service
-itself. This is also what makes it practical to build [reusable platforms
+itself. That framing — operations designed by software engineers to be
+automated rather than performed manually — is the founding mandate of
+[operations as a software engineering
+problem](operations-as-software-engineering-problem.md). This is also what makes it practical to build [reusable platforms
 instead of bespoke scripts](reusable-platforms-over-bespoke-scripts.md): a
 one-off script doesn't need this rigor because only its author depends on
 it, but a platform other teams build on does.

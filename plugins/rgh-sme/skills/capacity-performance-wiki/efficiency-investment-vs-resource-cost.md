@@ -5,6 +5,8 @@ description: Deciding whether to pay for more capacity or pay engineering time t
 sources:
   - title: "The Site Reliability Workbook"
     resource: "The Site Reliability Workbook (Google SRE series), ch. 13"
+  - title: "Software Engineering at Google"
+    resource: "Software Engineering at Google (Titus Winters, Tom Manshreck, Hyrum Wright, eds.), ch. 27"
 ---
 
 Meeting growing demand has two competing levers: buy more capacity (more machines, more storage, more bandwidth) or invest engineering effort to make the existing capacity handle more load per unit (algorithmic improvements, reduced redundant work, better resource utilization). Neither lever is free, and the right choice depends on weighing the ongoing resource cost of *not* investing against the one-time (or ongoing) engineering cost of an efficiency project. Over-provisioning to avoid this trade-off entirely just for peak load defers the cost rather than avoiding it — capacity provisioned for a peak sits unused, and paid for, the rest of the time.
@@ -21,6 +23,12 @@ This trade-off is about [efficiency](utilization-vs-efficiency.md) — value pro
 ## Relationship to Utilization Targets
 
 This is the cost-accounting counterpart to the [utilization vs. latency trade-off](mm1-queue-model.md): running closer to full utilization is cheaper per unit of work but risks latency blowup under variance, while running with more [headroom](capacity-headroom-safety-margin.md) costs more per unit of work but buys latency safety margin. Efficiency investment shifts that curve — it lets the system do more useful work at the same utilization and the same latency risk, rather than trading one for the other — which is why it's often the better lever once headroom has already been tuned to its target and demand keeps growing.
+
+## Ad-Hoc Compute vs. Engineering Time
+
+The same trade-off applies to **one-off analyses and prototypes** on a shared compute platform: a workstation suffices for small jobs, but scaling to terabyte-scale data over a distributed service can turn a day-long wait into minutes of wall-clock time — the difference between iterating today and not iterating at all. In that regime, **a thousand core-hours rarely costs as much as a day of engineering time**, so default policy should favor running the job and measuring, not hoarding quota to avoid cloud spend.
+
+Compute is easier to over-consume *by accident* than office supplies, though — forgotten load tests, debug sessions spawning thousands of workers, or vacation-week batch jobs left running. Quotas and alerts belong on general resource usage; low-priority batch tiers can absorb most ad-hoc exploration cheaply while still bounding runaway spend. See [batch vs. serving workload capacity](batch-vs-serving-workload-capacity.md) for why batch-class scheduling is the natural home for deferrable exploratory work.
 
 ## Practical Levers
 

@@ -4,10 +4,12 @@ title: The Strategic Kernel
 description: The essential logical structure of a decision or strategy, comprising a diagnosis, a guiding policy, and coherent actions.
 sources:
   - title: "Good Strategy/Bad Strategy: The Difference and Why It Matters"
+    resource: "Good Strategy/Bad Strategy: The Difference and Why It Matters (Richard P. Rumelt), Introduction"
+  - title: "Good Strategy/Bad Strategy: The Difference and Why It Matters"
     resource: "Good Strategy/Bad Strategy: The Difference and Why It Matters (Richard P. Rumelt), ch. 5"
 ---
 
-The **Strategic Kernel** is the core logical structure of any good strategy or decision-making framework. It ensures that a decision is not merely a list of uncoordinated goals, but a coherent argument for action. 
+The **Strategic Kernel** is the core logical structure of any good strategy or decision-making framework. Rumelt's opening definition: strategy discovers the critical factors in a situation and designs a way of coordinating and focusing actions to deal with those factors — not a list of goals detached from obstacles. It ensures that a decision is not merely a list of uncoordinated goals, but a coherent argument for action. 
 
 Regardless of the scope or domain, the kernel consists of three closely linked components:
 1. **[Strategic Diagnosis](strategic-diagnosis.md)**: Naming and simplifying the challenge.

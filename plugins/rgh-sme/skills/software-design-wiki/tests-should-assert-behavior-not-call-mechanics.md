@@ -9,6 +9,8 @@ description: >
 sources:
   - title: Building Secure and Reliable Systems
     resource: "Building Secure and Reliable Systems (Adkins, Beyer, Blankinship, Lewandowski, Oprea, Stubblefield), ch. 13, How Unit Testing Affects Code"
+  - title: "Unit Testing Principles, Practices, and Patterns"
+    resource: "Khorikov, ch. 5"
 ---
 
 [Mock objects](mock-objects.md) and [fakes](fake-objects.md) let a test
@@ -20,6 +22,11 @@ system's observable behavior. Such a test "tests" the language's control
 flow implementation more than it tests anything a caller of the system
 actually cares about, and it provides little of the value a test is
 supposed to provide.
+
+Define observable behavior from the [client's goal](client-goal-defines-observable-behavior.md),
+not from access modifiers. A public collaborator collection or normalization
+helper can still be an implementation detail; testing it directly preserves
+accidental structure rather than the operation or state the client needs.
 
 The diagnostic symptom is fragility disproportionate to the risk: if a
 test has to be completely rewritten every time the method under test

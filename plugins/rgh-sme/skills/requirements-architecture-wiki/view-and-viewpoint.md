@@ -7,7 +7,7 @@ description: >
   conventions used to construct and interpret that view.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), Prologue"
 ---
 
 A **view** represents one structural aspect of a system — the set of

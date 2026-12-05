@@ -9,6 +9,8 @@ description: >
 sources:
   - title: Working Effectively with Legacy Code
     resource: "Working Effectively with Legacy Code (Feathers), ch. 3"
+  - title: "Software Engineering at Google"
+    resource: "Winters, Manshreck, and Wright, ch. 13"
 ---
 
 Where a [fake object](fake-objects.md) passively records what happened for
@@ -27,3 +29,5 @@ actual behavior. See [overabstracted tests: asserting call mechanics
 instead of behavior](tests-should-assert-behavior-not-call-mechanics.md),
 [mocks versus stubs taxonomy](mocks-vs-stubs-taxonomy.md), and [mock at system
 edges](mock-at-system-edges.md).
+Prefer [state testing](state-testing-over-interaction-testing.md) and use mocks
+as a fallback when neither a real dependency nor a faithful fake is practical.

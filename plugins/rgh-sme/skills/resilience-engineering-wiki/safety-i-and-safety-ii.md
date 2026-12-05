@@ -8,6 +8,8 @@ description: >
 sources:
   - title: The Field Guide to Understanding 'Human Error'
     resource: "The Field Guide to Understanding 'Human Error' (Dekker), ch. 5"
+  - title: Architecture for Flow
+    resource: "Architecture for Flow (Kaiser), ch. 11"
 ---
 
 Erik Hollnagel's contrast between two definitions of safety:
@@ -26,8 +28,11 @@ conflicts](goal-conflicts-and-production-pressure.md), compensating for design
 flaws — and these adaptations produce success almost all the time and failure
 occasionally. Suppressing variability to prevent the failures also removes
 the adaptive capacity that produces the successes. This aligns Safety-II with
-the [new view of human error](old-view-vs-new-view-of-human-error.md), and
-Safety-I with the old view's human-as-liability premise.
+the [new view of human error](old-view-vs-new-view-of-human-error.md) and a
+[generative culture](westrum-typology.md), where failure is treated as an
+opportunity for systemic inquiry rather than scapegoating, contrasting with
+Safety-I's alignment with the old view's human-as-liability premise.
+
 
 Operationally, Safety-II redirects attention from incident counts (whose
 predictive worthlessness the [Heinrich triangle

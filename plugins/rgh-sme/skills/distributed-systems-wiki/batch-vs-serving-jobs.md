@@ -25,7 +25,10 @@ targets and lifetimes:
 **Batch jobs** (Global WorkQueue, MapReduce, Flume) benefit from
 [dynamic work assignment](dynamic-work-assignment.md) because workers are
 [ephemeral](ephemeral-compute-instances.md) and failures are expected at
-fleet scale.
+fleet scale. The Global WorkQueue itself grew out of Jeff Dean's 2002 design
+to replace manual machine sign-up and SSH deployment across fifty-plus hosts
+— the batch pattern that motivated [central compute
+scheduling](central-compute-scheduler.md).
 
 **Serving jobs** are often naturally failure-resistant: requests are already
 small, independent units dynamically load-balanced across a cluster — the

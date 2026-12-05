@@ -32,9 +32,9 @@ instantiable via a separate, lightweight testing subclass. Worked example: a
 validator class with real, wanted validation logic alongside a display
 method riddled with UI framework calls. Fix: make the display method pure
 virtual on the now-abstract original class; move the real UI implementation
-into a new concrete subclass; add a separate testing subclass overriding the
-display method as a no-op, giving a fully UI-free class to exercise the
-validation logic against.
+into a new concrete `Windows…` subclass; add a separate testing subclass
+overriding the display method as a no-op, giving a fully UI-free class to
+exercise the validation logic against.
 
 Explicit design self-assessment: "is using inheritance in this way ideal?
 No, but it helps us get part of the logic of a class under test." The

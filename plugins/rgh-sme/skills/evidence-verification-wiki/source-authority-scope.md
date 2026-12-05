@@ -5,6 +5,8 @@ description: A source's status as primary and reliable is scoped to the specific
 sources:
   - title: "The Chicago Guide to Fact-Checking, Second Edition"
     resource: "The Chicago Guide to Fact-Checking, Second Edition (Brooke Borel), Appendix One"
+  - title: Superforecasting
+    resource: "Superforecasting (Philip E. Tetlock and Dan Gardner), ch. 2"
 ---
 # Source Authority Scope
 
@@ -18,6 +20,12 @@ The same person, interview, or document can be a strong primary source for one c
 
 ## Verification Action
 For any source cited in support of multiple claims, check each claim against that source's *specific* firsthand knowledge or expertise rather than treating the source's credibility as a single blanket rating. A source can be simultaneously an excellent primary source for one claim in a document and an inadequate one for another claim two sentences later.
+
+Relevant expertise still does not convert an unconfirmed judgment into evidence.
+A specialist's diagnosis before the pathology result, or a senior physician's
+conviction that a treatment works, remains a claim requiring the appropriate
+independent check. Authority can identify which evidence matters; it cannot
+stand in for evidence that has not yet arrived.
 
 ## See Also
 - [Primary vs. Secondary Sources](primary-vs-secondary-sources.md)

@@ -7,7 +7,7 @@ description: >
   access/transaction/concurrency rules, replication, and consistency.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), ch. 4"
 ---
 
 Repository and shared-data is a [component-and-connector

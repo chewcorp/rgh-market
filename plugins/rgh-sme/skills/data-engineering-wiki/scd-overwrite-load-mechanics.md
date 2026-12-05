@@ -50,7 +50,11 @@ key, not just the current version.** A dimension with prior Type 2 history
 has several surrogate-keyed rows for the same real-world entity; a corrected
 attribute value (a fixed typo in a product name, say) needs to land on all
 of them, or facts joined to an older version continue showing the
-stale/uncorrected value indefinitely.
+stale/uncorrected value indefinitely. Type 1 updates must also propagate
+forward from the earliest permanently stored staging tables through every
+downstream staging copy that feeds the presentation dimension, or an
+intermediate layer will keep reintroducing the pre-correction value on the
+next load pass.
 
 **A single incoming source record can trigger a Type 1 change and a Type 2
 change on the same load pass — check for both, never either/or.** Treating

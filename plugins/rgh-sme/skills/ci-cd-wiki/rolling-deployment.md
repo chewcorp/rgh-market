@@ -46,7 +46,17 @@ failure policy actually catch a bad release before it reaches every host,
 rather than after. Tune both settings against available infrastructure
 headroom: more spare capacity affords smaller batches (safer, slower); tight
 capacity pushes toward larger batches, which trades safety for speed unless
-additional capacity is provisioned instead.
+additional capacity is provisioned instead. In Ansible terms these map to
+`serial` (batch size, integer or percentage) and `max_fail_percentage`
+(how many hosts in a batch may fail a task before the play aborts); the
+underlying trade-off is the same regardless of orchestration tool.
+
+Deploying asynchronously to every host without batching or an abort policy
+is the failure mode this tuning prevents: one bad release reaches the entire
+fleet before anyone notices. See [deploy-time application test
+gate](deploy-time-application-test-gate.md) for why running the application's
+own tests as part of each batch's deploy step is what makes abort-on-failure
+actually catch a bad release mid-rollout.
 
 ## Draining and rejoining behind a load balancer
 

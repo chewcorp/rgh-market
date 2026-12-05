@@ -15,6 +15,8 @@ sources:
     resource: "Site Reliability Engineering (Beyer, Jones, Petoff, Murphy), ch. 8"
   - title: The DevOps Handbook (2nd ed.)
     resource: "The DevOps Handbook (Kim, Humble, Debois, Willis, Forsgren), ch. 23, Protecting the Deployment Pipeline"
+  - title: Accelerate
+    resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), ch. 7"
 ---
 
 # Compliance and Auditability Through Pipeline Automation
@@ -50,9 +52,16 @@ A specific, researched instance of this: separation of duties is commonly
 implemented by requiring a separate operations team to perform every
 deployment, so no single person controls a change end to end. Research
 findings instead link separation of duties most strongly to **mandatory code
-review** — another person must review and approve every change before it
-merges — paired with a mandatory-passing automated test suite. Once both are
-in place, *who* actually triggers the deployment stops being the control that
+review** (peer review where at least one non-author team member reviews and
+approves the change, e.g., via pull requests) paired with a mandatory-passing
+automated test suite.
+
+For regulated environments (such as PCI DSS, SOX, HIPAA, or FISMA), segregation of
+duties can be satisfied without a CAB or manual ops gatekeeper via two automated mechanisms:
+1. **Peer Review**: Requiring at least one non-author team member to approve the changes in version control.
+2. **Automated Deployment Pipelines**: Production changes are applied exclusively via automated pipelines. The pipeline generates an immutable, audited trail recording the commit SHA, author, peer reviewer approval, test execution results, and deployment timestamps.
+
+Once both are in place, *who* actually triggers the deployment stops being the control that
 matters, and deployment can be opened up to
 [self-service](self-service-deployment.md) without weakening the compliance
 posture the gatekeeper model was meant to provide.
@@ -91,3 +100,35 @@ which machines, when, who authorized them, and what the output was; the
 source-control version of every piece of configuration and script involved.
 This is the specific content that makes the audit trail described above
 actually usable for an auditor, not just theoretically traceable.
+
+## Compliance gates that block the release
+
+The same pipeline can enforce controls, not just record them: encode each
+regulatory or policy requirement as a gate that blocks the release when the
+control isn't met, so a non-compliant change cannot progress no matter who
+approves it by hand. Centralizing that pipeline as shared infrastructure
+(rather than letting each team build its own) keeps the enforcement
+consistent across teams while letting product teams focus on features —
+at peak, dozens of teams can ship through one centrally-gated pipeline
+without each reimplementing the controls.
+
+## Low-trust controls can erode delivery culture
+
+Compliance is achievable under DevOps, but the delivery culture is fragile:
+imposing classic low-trust controls (a single designated change approver,
+physically and logically separated toolchains per compliance scope) on a
+previously high-performing team can recreate the Dev/Ops wall — fear and
+reluctance around deployment, nobody able to reason about the full stack —
+even while producing a clean audit report. Prefer the peer-review plus
+automated-pipeline controls above, which achieve the regulatory outcome
+without compartmentalizing ownership.
+
+## Telemetry catches what review cannot
+
+Separation of duties and pre-release review cannot detect every malicious
+or faulty change — a sufficiently motivated insider's backdoor can survive
+both. Production telemetry closes that gap: anomalous runtime behavior
+(e.g. systems entering maintenance mode at unscheduled times) surfaces in
+operational monitoring even when review missed the cause. Treat runtime
+detection as a complement to pipeline gates, not as evidence that gates
+are unnecessary.

@@ -120,3 +120,15 @@ table without updating its own modification-timestamp metadata, so trusting
 that field to mark when a version became effective silently misdates rows —
 the pipeline's own clock at load time is the only timestamp guaranteed to
 reflect when the change was actually captured.
+
+**Standard Type 2 housekeeping columns** beyond bare begin/end timestamps
+make downstream loads and audits tractable: a change-date foreign key to the
+date dimension (an outrigger for reporting), row effective and row end
+date/time (end date often defaults to a far-future sentinel for the current
+row), an optional reason-for-change attribute, and a current-row flag. The
+SCD manager maintains these on every new version row and updates the
+[surrogate key map](surrogate-key-pipeline.md) the fact pipeline consumes.
+Type 2 changes applied "today" don't force [aggregate
+rebuilds](aggregate-table-load-consistency.md); backdating a Type 2 correction
+does — the same late-arrival discipline as facts keyed to historical
+dimension versions.

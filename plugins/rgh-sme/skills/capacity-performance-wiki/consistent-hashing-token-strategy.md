@@ -7,6 +7,8 @@ sources:
     resource: "Dynamo: Amazon's Highly Available Key-value Store (DeCandia et al.), §6.2, §6.6"
 ---
 
+This note covers **how tokens are assigned** once a [consistent-hashing ring](consistent-hashing-partitioning.md) exists — virtual nodes, ring walks, and incremental rebalance mechanics are there; here the question is random vs. deterministic placement and fixed vs. token-defined partition boundaries.
+
 A consistent-hashing ring needs a rule for mapping **tokens** (positions on the hash ring) to physical nodes, and that rule is a distinct design axis from how many partitions the key space is divided into. Production experience evolving one such system (Amazon's Dynamo) through three successive strategies shows the trade-offs are not obvious upfront.
 
 ## Three Strategies, Compared

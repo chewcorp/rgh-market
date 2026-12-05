@@ -8,6 +8,10 @@ description: >
 sources:
   - title: Data Modeling with Snowflake
     resource: "Data Modeling with Snowflake (Gershkovich), ch. 13"
+  - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), ch. 20"
+  - title: "Star Schema: The Complete Reference"
+    resource: "Star Schema: The Complete Reference (Adamson), ch. 17"
 ---
 
 When an [upsert or merge](table-load-patterns.md) needs to decide whether an

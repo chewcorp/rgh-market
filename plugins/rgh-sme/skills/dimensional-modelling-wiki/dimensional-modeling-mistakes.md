@@ -1,0 +1,32 @@
+---
+type: concept
+title: Common Dimensional Modeling Mistakes
+description: Kimball's ten explicit anti-patterns for dimensional design, ordered from most to least severe, as a checklist against which to review a schema.
+sources:
+  - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 16"
+---
+
+Rather than restating best practices positively, Kimball and Ross list explicit **not-to-dos** — presented in reverse order of importance in the source (Mistake 10 is least severe, Mistake 1 most severe), though even the "less important" entries can seriously compromise a DW/BI system. Use this list as a review checklist when auditing a [star-schema](star-schema.md) design.
+
+**Mistake 1 — Fail to conform facts and dimensions.** Two failures rolled into one: (a) **conformed facts** — if the same numeric measure (e.g., revenue) appears from different underlying systems, its technical definition must exactly match everywhere it is labeled the same, or it must be given a distinct name so users cannot combine incompatible numbers; see [conformed facts](conformed-facts.md). (b) **Conformed dimensions** — the single most important technique in the dimensional modeling arsenal; if two or more [fact-table](fact-table.md)s share a dimension, that dimension must be identical or a carefully chosen [shrunken dimension](shrunken-dimension.md) subset across them. [Conformed dimensions](conformed-dimensions.md) are what make [drilling across](drilling-across.md) valid and are described as the "secret sauce" for distributed DW/BI, absorbing new sources and enabling agile delivery without re-creating the wheel per fact table.
+
+**Mistake 2 — Expect users to query normalized atomic data.** The lowest-grain data is the most dimensional; aggregating strips away dimensionality. A dimensional model cannot be built from already-aggregated data with an expectation that users or BI tools will seamlessly drill down to third-normal-form atomic detail. Normalized models belong in ETL preparation ("the kitchen"), not as the presentation layer — see [Kimball versus Inmon architecture](kimball-vs-inmon-architecture.md).
+
+**Mistake 3 — Use a report to design the dimensional model.** A dimensional model represents a [business process](business-process.md) and its [grain](grain.md), not an intended report. Facts derive from numeric measurements; [dimension-table](dimension-table.md)s describe the circumstances of those measurements — independent of how any one user frames a report. Report-driven schema proliferation (hundreds of report-specific fact tables extracting the same operational data repeatedly) typically cannot fit into a nightly batch window; the fix is one well-designed atomic schema plus a handful of [aggregate fact table](aggregate-fact-table.md)s.
+
+**Mistake 4 — Neglect to declare and comply with the fact grain.** Every design must start by articulating the business process, then declaring the exact grain, then surrounding it with grain-true dimensions — see [four-step dimensional design process](four-step-dimensional-design-process.md). A subtle error: adding "helpful" facts describing totals over an extended timespan or wide geography onto rows at a finer grain — these get overcounted by automatic summation. Each distinct measurement grain requires its own fact table.
+
+**Mistake 5 — Use operational keys to join dimensions and facts.** Don't declare a dimension's primary key as a composite of descriptive attributes or as the operational key plus an effective date used directly for the fact-table join. Replace it with a simple sequentially numbered integer [surrogate key](surrogate-key.md); the [date dimension](date-dimension.md) is the sole exception.
+
+**Mistake 6 — Solve all performance problems with more hardware.** [Aggregate fact table](aggregate-fact-table.md)s are a cost-effective performance lever, with explicit support from most BI tool vendors. Hardware spend should be one part of a balanced program alongside aggregates, partitioning, indexing, query-efficient DBMS choice, memory, CPU, and parallelism — not a substitute for them.
+
+**Mistake 7 — Ignore the need to track dimension changes.** Business users rarely settle for dimensions that only ever reflect current state. Use the three basic [slowly changing dimension](slowly-changing-dimension.md) techniques ([type 1](slowly-changing-dimension-type-1.md), [type 2](slowly-changing-dimension-type-2.md), [type 3](slowly-changing-dimension-type-3.md)) rather than relying on type 1 exclusively; if a group of attributes changes rapidly, split them into a [type 4 mini-dimension](slowly-changing-dimension-type-4.md).
+
+**Mistake 8 — Split hierarchies into multiple dimensions.** A hierarchy is a cascaded series of many-to-one relationships; if the dimension is at the lowest grain, all higher levels belong as unique-valued columns on the same row — see [fixed-depth hierarchy](fixed-depth-hierarchy.md). Resist [snowflaking](snowflake-schema.md) a hierarchy into progressively smaller subdimension tables or pushing hierarchy levels onto the fact table as separate foreign keys ([centipede fact table](centipede-fact-table.md)). Multiple simultaneous rollups can coexist in one dimension as long as hierarchies are uniquely labeled.
+
+**Mistake 9 — Limit verbose descriptors to save space.** [Dimension-table](dimension-table.md)s are geometrically smaller than fact tables; conserving dimension space is a false economy. Supply maximum descriptive context; augment every code with readable text, since dimension attributes drive BI browsing, constraining, filtering, and report headers.
+
+**Mistake 10 — Place text attributes in a fact table.** Numeric measurements belong in the fact table; descriptive textual context belongs in dimensions. For leftover codes or pseudo-numeric items, decide field-by-field using the fact-versus-dimension-attribute test in [dimension-table](dimension-table.md). Don't leave true text, especially comment fields, in the fact table — move them into dimensions or a [text comments dimension](text-comments-dimension.md).
+
+For a complementary severity-ordered checklist used during agile model review against source data, see [model review severity checklist](model-review-severity-checklist.md). For Kimball's own ten-mistake anti-pattern list from the Data Warehouse Toolkit, see [common dimensional modeling mistakes](dimensional-modeling-mistakes.md).

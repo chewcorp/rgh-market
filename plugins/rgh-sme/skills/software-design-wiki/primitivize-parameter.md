@@ -21,7 +21,9 @@ representation** of the class's relevant data (a plain array of numbers
 instead of a collection of domain objects), fully test *that* function in
 isolation, then add a thin real method on the actual class that converts its
 own state into the primitive representation and delegates to the free
-function.
+function. Worked example: a gap-check on a sequence of events becomes a
+free function over plain duration vectors; the real method extracts
+duration copies from both sequences and delegates.
 
 Unusually candid self-critique, explicitly listed as "horrible": it exposes
 the internal representation of the original class; it makes the class's

@@ -4,7 +4,7 @@ title: Year-to-Date Facts
 description: A caution against storing year-to-date totals as fact table columns, since YTD variants proliferate and are better computed at query time.
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
-    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2, 11"
 ---
 
 Requests for year-to-date (YTD) metrics easily morph into variants — "YTD at close of fiscal period," "fiscal period to date," and similar — that a single stored YTD column cannot anticipate. It is more reliable and extensible to calculate YTD metrics in the BI application or [olap-cube](olap-cube.md) at query time, from the underlying [additive fact](additive-fact.md)s, rather than storing YTD facts directly in the [fact-table](fact-table.md).

@@ -5,6 +5,8 @@ description: An anti-pattern that collapses a sparse, wide fact row to one gener
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
     resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2"
+  - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 14"
 ---
 
 A measure type dimension collapses a long, sparsely populated [fact-table](fact-table.md) row down to a single generic fact column, identified by a foreign key to a dimension enumerating which measure that row represents. This removes empty columns from a sparse row, but multiplies the fact table's row count by the average number of occupied columns per original row, and complicates any computation across measures that now live on different physical rows instead of different columns of the same row.
