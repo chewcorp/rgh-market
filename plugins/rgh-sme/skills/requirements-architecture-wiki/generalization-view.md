@@ -8,7 +8,7 @@ description: >
   abstraction, not merely inheritance syntax.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), ch. 2"
 ---
 
 A generalization view shows one module as a specialization of a more

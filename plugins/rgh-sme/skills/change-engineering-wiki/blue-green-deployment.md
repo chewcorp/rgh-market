@@ -10,6 +10,8 @@ sources:
     resource: "Release It!: Design and Deploy Production-Ready Software, 2nd Edition (Nygard), ch. 13"
   - title: The Site Reliability Workbook
     resource: "The Site Reliability Workbook: Practical Ways to Implement SRE (Google SRE series), ch. 16"
+  - title: "The DevOps Handbook"
+    resource: "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations (Kim, Humble, Debois, Willis, Forsgren), ch. 12"
 ---
 
 # Blue-Green Deployment
@@ -36,3 +38,11 @@ Properties:
 Compare with [rolling deployment](rolling-deployment.md), which updates the
 existing fleet in place instead of maintaining a second environment, and
 trades instant rollback for lower resource cost.
+
+The pattern also works for fleets that can't be cut over centrally. For
+bandwidth-constrained point-of-sale systems across hundreds of stores,
+the two server versions ran side by side supporting old and new clients
+simultaneously: new client installers trickled out over slow links weeks
+ahead in an inactive state while the old version kept serving, and each
+store cut over locally once its clients were staged — decentralizing the
+cutover decision instead of imposing one big-bang window.

@@ -8,6 +8,8 @@ description: >
   removes toil permanently.
 sources:
   - title: Site Reliability Engineering
+    resource: "Site Reliability Engineering (Beyer, Jones, Petoff, Murphy), ch. 1"
+  - title: Site Reliability Engineering
     resource: "Site Reliability Engineering (Beyer, Jones, Petoff, Murphy), ch. 5"
   - title: Site Reliability Engineering
     resource: "Site Reliability Engineering (Beyer, Jones, Petoff, Murphy), ch. 18"

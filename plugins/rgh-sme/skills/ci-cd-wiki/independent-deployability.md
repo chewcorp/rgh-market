@@ -8,6 +8,8 @@ description: >
 sources:
   - title: Accelerate
     resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), ch. 5"
+  - title: Accelerate
+    resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), appendix B"
 ---
 
 # Independent Deployability
@@ -33,6 +35,10 @@ scales with the number of independently-deployable units, since teams stop
 queuing behind each other's release windows — the same mechanism
 [capacity utilization and lead time](capacity-utilization-antipattern.md)
 describes at the team level applies here at the service level.
+
+## Architectural Enablers
+
+A loosely coupled, well-encapsulated architecture was identified in the Accelerate research findings as the **single largest statistical contributor** to Continuous Delivery. A modular architecture where services can be designed, tested, and deployed independently of other services or systems is the primary technical enabler of delivery speed and reliability.
 
 Not every component set can honestly claim this property — some are coupled
 tightly enough that independent versioning is unsafe. See

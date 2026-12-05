@@ -8,6 +8,8 @@ description: >
 sources:
   - title: The Site Reliability Workbook
     resource: "The Site Reliability Workbook: Practical Ways to Implement SRE (Google SRE series), ch. 13"
+  - title: "Infrastructure as Code, Patterns and Practices"
+    resource: "Infrastructure as Code, Patterns and Practices (Wang), ch. 7"
 ---
 
 # Manual Approval Release Gates
@@ -28,6 +30,15 @@ widening of blast radius. It's the release-gating analogue of
 [peer review as change control](peer-review-as-change-control.md) — human
 judgment applied at the point of highest leverage rather than as a blanket
 policy on every change.
+
+A gate with a slow approval rate has a second failure mode beyond delay:
+unapproved changes queue up behind it and eventually ship as one large
+batch, with a wider blast radius and harder root-cause isolation than
+the same changes released incrementally. If the queue at a manual gate
+keeps growing, the gate is manufacturing the exact risk it was installed
+to prevent — the fix is to move more change classes to [pre-approved
+standard](standard-change-preapproval.md) status, not to approve batches
+faster.
 
 Because this gate trades speed for safety, it needs a narrow, audited
 [emergency change breakglass](emergency-change-breakglass.md) escape hatch

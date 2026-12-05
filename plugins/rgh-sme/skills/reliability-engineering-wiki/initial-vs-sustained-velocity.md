@@ -4,7 +4,7 @@ title: Initial vs. Sustained Velocity
 description: Prioritizing immediate feature output over reliability and architectural structure degrades systems over time, creating technical debt that slows long-term development.
 sources:
   - title: Building Secure and Reliable Systems
-    resource: "Building Secure and Reliable Systems (Adkins, Beyer, Blankinship, Lewandowski, Oprea, Stubblefield), ch. 4"
+    resource: "Building Secure and Reliable Systems (Adkins, Beyer, Blankinship, Lewandowski, Oprea, Stubblefield), ch. 1, ch. 4"
 ---
 
 A central challenge in service-level management is balancing development speed against system reliability. While empirical data shows a positive [speed-stability correlation](speed-stability-correlation.md) at the organizational level, individual product teams must distinguish between **initial velocity** (fast short-term delivery) and **sustained velocity** (stable, long-term delivery over a system's lifecycle).
@@ -17,7 +17,7 @@ A central challenge in service-level management is balancing development speed a
 ## The Retrofitting Penalty
 
 Sustained velocity decays when teams defer reliability and treat it as a task to be "bolted on" later. This happens because:
-1.  **Emergent Properties**: Reliability is an emergent property of overall system design (including dependencies, load shedding, and deployment automation), not a modular toggle. Retrofitting these properties into a mature system requires invasive design changes, major refactorings, or partial rewrites.
+1.  **Emergent Properties**: Reliability is an emergent property of overall system design (including dependencies, [load shedding](load-shedding.md), and deployment automation), not a modular toggle — the same is true of many cross-cutting safety properties, which is why they resist being "added later" without touching most of the architecture. Retrofitting these properties into a mature system requires invasive design changes, major refactorings, or partial rewrites. Complex systems also mean a small, apparently innocuous change in one component can alter reliability properties of the whole in ways that only surface under production load (the BSRS YouTube logging-library example: a granularity tweak passed review and tests yet exhausted memory fleet-wide at scale).
 2.  **Incident Tax**: Deferring reliability leads to operational overload and pager fatigue. The engineering team becomes trapped in reactive fire-fighting, paying a heavy tax in the form of [failure demand](failure-demand.md) that consumes time that would otherwise be spent on feature development.
 3.  **High-Risk Changes**: Making complex architectural changes to a live, fragile system under time pressure increases the risk of introducing further security and reliability defects.
 

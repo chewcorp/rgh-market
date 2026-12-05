@@ -6,7 +6,7 @@
       "description": "A client-side technique where each client locally estimates a backend's health from its own recent accept/reject history and probabilistically drops requests before sending them, to avoid amplifying an overload with retries.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.0029273524365546312,
+      "pagerank": 0.0031502216572540254,
       "title": "Adaptive Client-Side Throttling"
     },
     {
@@ -14,7 +14,7 @@
       "description": "Three orthogonal ways to add capacity to a system \u2014 replicating the whole thing, splitting by function, or splitting by data \u2014 that combine rather than compete, and that fail in different ways depending on how much coordination the split requires.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "AKF Scaling Cube"
     },
     {
@@ -22,7 +22,7 @@
       "description": "The serial (non-parallelizable) fraction of a workload caps the maximum speedup or scaleup achievable by adding processors or workers, no matter how many are added.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.024273111323592476,
+      "pagerank": 0.023643844576499783,
       "title": "Amdahl's Law"
     },
     {
@@ -30,7 +30,7 @@
       "description": "Moving heavy computational or I/O work out of the synchronous request path and into background workers, trading immediate completion for a smaller, more predictable synchronous capacity footprint.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.009261070842845994,
+      "pagerank": 0.0090514856815605,
       "title": "Asynchronous Offload for Capacity"
     },
     {
@@ -38,7 +38,7 @@
       "description": "Running capacity tests automatically against a stored performance baseline so that latency or resource-consumption regressions are caught as build failures rather than discovered in production.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Automated Capacity Regression Detection"
     },
     {
@@ -46,7 +46,7 @@
       "description": "Operational automation patterns \u2014 pre-merge cost gates, scheduled shutdown, TTL expiration, and orphan-resource sweeping \u2014 that catch and remove idle cloud spend before it accumulates.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.002226950275081701,
+      "pagerank": 0.0020942447373485874,
       "title": "Automated Cloud Cost Waste Elimination"
     },
     {
@@ -54,15 +54,15 @@
       "description": "Fully automatic partition rebalancing can turn a single overloaded or falsely-declared-dead node into a cluster-wide cascading failure, because the rebalancing traffic itself consumes the network and disk capacity the remaining nodes needed.",
       "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.014119981238338205,
+      "pagerank": 0.01427984493257729,
       "title": "Automated Rebalancing Failure Cascade"
     },
     {
       "concept_id": "automated-rightsizing-at-scale",
       "description": "Observing actual workload resource consumption and automatically adjusting declared CPU, memory, and replica counts can remove manual sizing toil for the majority of fleet configurations, though complex workloads still need human tuning.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.0015256912793533014,
+      "pagerank": 0.0028871416021609042,
       "title": "Automated Rightsizing at Scale"
     },
     {
@@ -70,7 +70,7 @@
       "description": "Policy guardrails \u2014 min/max limits, asymmetric reaction speed, and kill switches \u2014 that keep an autoscaler's scaling decisions safe even when its input signal is misleading.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.018364013934082584,
+      "pagerank": 0.018486852744315475,
       "title": "Autoscaling Safety Bounds"
     },
     {
@@ -78,7 +78,7 @@
       "description": "Choosing what metric drives an autoscaler's scaling decisions, and why naive utilization averages can silently defeat autoscaling when unhealthy instances are counted alongside healthy ones.",
       "inbound_link_count": 2,
       "outbound_link_count": 0,
-      "pagerank": 0.0046358282986267525,
+      "pagerank": 0.004582456798999942,
       "title": "Autoscaling Signal Selection"
     },
     {
@@ -86,7 +86,7 @@
       "description": "Instead of a downstream resource silently absorbing (or being crushed by) whatever rate an upstream sender chooses, backpressure lets the downstream signal its real capacity so the upstream can slow down before overload, rather than after.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.002223071269553882,
+      "pagerank": 0.0021473261589679427,
       "title": "Backpressure and Handshaking"
     },
     {
@@ -94,15 +94,23 @@
       "description": "A fundamental networking metric representing the volume of data in flight over a network link, which determines the socket buffer sizes required to achieve maximum throughput.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.004207708087699116,
+      "pagerank": 0.003918486234696408,
       "title": "Bandwidth-Delay Product (BDP)"
+    },
+    {
+      "concept_id": "batch-vs-serving-workload-capacity",
+      "description": "Batch and serving compute jobs optimize for different capacity metrics and lifecycles \u2014 aggregate throughput and completion time versus per-request latency and long-lived warm state \u2014 so they need different sizing, scheduling, and purchasing assumptions.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.004948612748389607,
+      "title": "Batch vs. Serving Workload Capacity"
     },
     {
       "concept_id": "benchmarking-pitfalls",
       "description": "Common methodology errors in performance benchmarking that produce invalid results, mask bottlenecks, or distort system capacity estimates.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.015549961926118693,
+      "pagerank": 0.015051369335328019,
       "title": "Benchmarking Pitfalls"
     },
     {
@@ -110,15 +118,15 @@
       "description": "Partitioning shared resource pools \u2014 threads, connections, hosts \u2014 by tenant, domain, or dependency so that one consumer's resource exhaustion cannot starve every other consumer sharing the same pool.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0017410561695236477,
+      "pagerank": 0.0016535327774043992,
       "title": "Bulkhead Pattern"
     },
     {
       "concept_id": "cache-hit-ratio-economics",
       "description": "Whether a cache is worth adding is a measurable question, not an assumption \u2014 a formula relating hit ratio to lookup times decides if it helps at all, and its cost must still be weighed against the capacity it actually saves.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.004100775629601137,
+      "pagerank": 0.004207106800545956,
       "title": "Cache Hit Ratio Economics"
     },
     {
@@ -126,31 +134,39 @@
       "description": "Which entry a full cache evicts to make room for a new one should match the workload's actual access pattern \u2014 recency-based, frequency-based, and hybrid policies each protect a hit ratio against a different kind of traffic.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0023836803370498177,
+      "pagerank": 0.002352387566635715,
       "title": "Cache Replacement Algorithms"
     },
     {
       "concept_id": "cache-stampede",
       "description": "A performance failure mode where the expiration of a highly popular cached item causes concurrent requests to saturate backend databases simultaneously.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.00510669356321932,
+      "pagerank": 0.005529799293192016,
       "title": "Cache Stampede"
+    },
+    {
+      "concept_id": "cache-vs-core-capacity-provisioning",
+      "description": "Size a local cache to meet latency goals, but size the uncached application path for full offered load \u2014 so losing cache capacity degrades latency instead of causing overload failure.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.001160373870310485,
+      "title": "Cache vs. Core Capacity Provisioning"
     },
     {
       "concept_id": "capacity-doubling-period",
       "description": "Fitting an exponential trend to periodic utilization measurements to forecast how soon consumed capacity will double, for demand that grows faster than linear procurement cycles can track.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0022280099860273158,
+      "pagerank": 0.0024605771565055345,
       "title": "Capacity Doubling Period"
     },
     {
       "concept_id": "capacity-headroom-safety-margin",
       "description": "Sizing demand forecasts and load tests with a safety multiplier above the best available estimate, because launch-day and viral demand routinely exceed pre-launch predictions by a wide margin.",
-      "inbound_link_count": 17,
+      "inbound_link_count": 18,
       "outbound_link_count": 2,
-      "pagerank": 0.023927049677537393,
+      "pagerank": 0.02413958120869618,
       "title": "Capacity Headroom Safety Margin"
     },
     {
@@ -158,7 +174,7 @@
       "description": "The measure-model-design-build-deploy cycle that connects capacity planning to actual architectural decisions, and how schedule pressure typically collapses it down to guesswork.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Capacity Planning Process Cycle"
     },
     {
@@ -166,7 +182,7 @@
       "description": "The taxonomy of load-based tests \u2014 baseline, load, stress, soak, and spike \u2014 each designed to answer a different question about a system's capacity limits.",
       "inbound_link_count": 11,
       "outbound_link_count": 6,
-      "pagerank": 0.018505428558294904,
+      "pagerank": 0.017982767898724397,
       "title": "Capacity Test Types"
     },
     {
@@ -174,7 +190,7 @@
       "description": "A client-side pattern that stops sending requests to a failing dependency for a cooldown period, protecting both the struggling backend's recovery and the caller's own resources from being spent on calls that are unlikely to succeed.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.008716301249818368,
+      "pagerank": 0.008816893458022883,
       "title": "Circuit Breaker Pattern"
     },
     {
@@ -182,7 +198,7 @@
       "description": "When every client task connects directly to every backend task it might use, connection count grows as the product of the two pool sizes, so a naive full mesh becomes a resource-overhead bottleneck long before either pool individually saturates.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Client-Side Load Balancing Mesh Overhead"
     },
     {
@@ -190,7 +206,7 @@
       "description": "Making the client responsible for tracking its own consumption progress, rather than having the server track per-client delivery state, keeps server-side cost independent of how many clients are attached instead of growing with client count.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0025994350985987335,
+      "pagerank": 0.002493355772781155,
       "title": "Client-Tracked Progress for Server Statelessness"
     },
     {
@@ -198,7 +214,7 @@
       "description": "Whether to model a workload as a closed queueing system (a fixed population of requesters) or an open one (an unbounded external arrival stream) depends on whether the request population is actually finite, and the two model families give different predictions at the same nominal load.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Closed vs. Open Queueing Model Selection"
     },
     {
@@ -206,7 +222,7 @@
       "description": "Bandwidth, latency, and cost between two cloud resources depend heavily on whether they sit in the same availability zone, the same region, or different regions, so placement is a capacity and cost lever independent of instance sizing.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0030100702260891163,
+      "pagerank": 0.0028257309403236655,
       "title": "Cloud Network Topology and Egress Cost Planning"
     },
     {
@@ -214,7 +230,7 @@
       "description": "How cloud providers enforce capacity limits on storage I/O and network bandwidth using token bucket credit models, leading to sudden performance drops.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Cloud Resource Throttling"
     },
     {
@@ -222,15 +238,15 @@
       "description": "Whether a workload's completion time is limited by how much arithmetic a processor can do or by how fast data can move to it determines which resource upgrade actually helps.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.0036014213302021786,
+      "pagerank": 0.0033521386306800244,
       "title": "Compute-Bound vs. Memory-Bandwidth-Bound Workloads"
     },
     {
       "concept_id": "compute-purchasing-model-spectrum",
       "description": "Cloud compute options form a spectrum trading developer effort and per-unit cost against utilization efficiency, from owned/reserved capacity through persistent and interruptible VMs to serverless.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.007258985155339189,
+      "pagerank": 0.008924516268155226,
       "title": "Compute Purchasing Model Spectrum"
     },
     {
@@ -238,7 +254,7 @@
       "description": "Deliberately capping how many requests a downstream resource is allowed to work on at once, queuing the rest, can raise overall throughput compared to letting unlimited concurrency reach that resource \u2014 because past a resource's optimal concurrency, additional simultaneous work adds contention overhead instead of useful progress.",
       "inbound_link_count": 5,
       "outbound_link_count": 7,
-      "pagerank": 0.008245812615505688,
+      "pagerank": 0.008127840672580579,
       "title": "Concurrency Limiting as Admission Control"
     },
     {
@@ -246,7 +262,7 @@
       "description": "How different application concurrency models (multi-process, multi-threaded, and event-driven asynchronous) influence resource consumption, context-switching overhead, and scaling limits.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Concurrency Models and Capacity Trade-Offs"
     },
     {
@@ -254,15 +270,23 @@
       "description": "A logical resource \u2014 a datastore connection pool \u2014 subject to the same USE Method analysis as a physical resource, where unnecessary per-query overhead can saturate the pool even under a light query workload.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.003456273353922024,
+      "pagerank": 0.003312973971246303,
       "title": "Connection Pool Saturation"
+    },
+    {
+      "concept_id": "consistent-hashing-partitioning",
+      "description": "A hash-ring partitioning scheme where each key maps to a node by walking clockwise from the key's position, so adding or removing a node reshuffles only its immediate neighbors' key ranges instead of the whole cluster.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0019415002532930032,
+      "title": "Consistent Hashing for Partitioning"
     },
     {
       "concept_id": "consistent-hashing-token-strategy",
       "description": "How a consistent-hashing ring assigns tokens to nodes is a separate design choice from the partition count itself, and different token strategies trade off load-balancing efficiency, per-node membership metadata size, and rebalance/bootstrap cost against each other.",
-      "inbound_link_count": 1,
-      "outbound_link_count": 3,
-      "pagerank": 0.003127687192021324,
+      "inbound_link_count": 2,
+      "outbound_link_count": 4,
+      "pagerank": 0.003675888165169145,
       "title": "Consistent-Hashing Token Strategy"
     },
     {
@@ -270,7 +294,7 @@
       "description": "How standard OS container CPU limit quotas (CFS quotas) throttle multi-threaded applications, causing severe latency spikes even when average CPU utilization remains low.",
       "inbound_link_count": 3,
       "outbound_link_count": 0,
-      "pagerank": 0.0026100173648142336,
+      "pagerank": 0.0024870715999870574,
       "title": "Container CPU Throttling"
     },
     {
@@ -278,7 +302,7 @@
       "description": "When multiple programs share a host via containers, a tenant whose actual resource use exceeds its declared allocation causes CPU latency blips and memory pressure that harm co-located serving jobs \u2014 and isolation failures extend beyond CPU and RAM to shared kernel namespaces.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.002057051822341037,
+      "pagerank": 0.002002234704942,
       "title": "Container Multitenancy Noisy-Neighbor Effects"
     },
     {
@@ -286,7 +310,7 @@
       "description": "Load balancing, autoscaling, and load shedding must be designed as one interacting system, because each one optimizes a local signal that the others can misread \u2014 miscoordination can create a feedback loop that concentrates load on an already-struggling target.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.005936998319778357,
+      "pagerank": 0.0059403175562218295,
       "title": "Coordinated Load Management"
     },
     {
@@ -294,7 +318,7 @@
       "description": "A load-testing measurement error where a closed-loop generator that waits for each response before sending the next request systematically undercounts tail latency.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.02996625751699003,
+      "pagerank": 0.028974634526045304,
       "title": "Coordinated Omission"
     },
     {
@@ -302,7 +326,7 @@
       "description": "A ballpark mental model of the relative cost of common operations (network calls, storage I/O, memory allocation, cache misses) that lets an engineer default toward the cheaper option without measuring every decision.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.002941926530404021,
+      "pagerank": 0.0028047460442987646,
       "title": "Cost of Common Operations"
     },
     {
@@ -310,7 +334,7 @@
       "description": "How hardware-managed CPU power-saving states (C-states) introduce exit/wakeup latencies, causing tail latency jitter in low-latency systems.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "CPU C-States and Latency Jitter"
     },
     {
@@ -318,7 +342,7 @@
       "description": "The percentage of time a guest virtual machine's vCPU waits for physical CPU allocation from the hypervisor, indicating host overcommit or noisy neighbor activity.",
       "inbound_link_count": 1,
       "outbound_link_count": 0,
-      "pagerank": 0.0017410561695236477,
+      "pagerank": 0.0016535327774043992,
       "title": "CPU Steal Time"
     },
     {
@@ -326,7 +350,7 @@
       "description": "When a confirmed hot spot has no algorithmic fix available, redesigning the code around an imagined minimal \"ideal\" implementation and collapsing special-case checks into a single upfront guard usually removes most of the overhead that accumulated special-casing added to the common case.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.007318315993478233,
+      "pagerank": 0.007109443947133695,
       "title": "Critical Path Redesign"
     },
     {
@@ -334,7 +358,7 @@
       "description": "A database's page/block size is the smallest unit of I/O it performs, so a small logical read or write still costs a full block, and misalignment between that block size and the underlying filesystem or RAID stripe size wastes I/O beyond what the database's own block size already costs.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.03590428231788895,
+      "pagerank": 0.034519492188872715,
       "title": "Database Block Size Misalignment"
     },
     {
@@ -342,7 +366,7 @@
       "description": "A corrective control loop with a lag between taking action and observing its effect tends to overshoot and oscillate, and reacting faster to the delayed signal often makes the oscillation worse rather than better.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.010893205986659386,
+      "pagerank": 0.011069969827013571,
       "title": "Delayed Feedback Loop Oscillation"
     },
     {
@@ -350,7 +374,7 @@
       "description": "A virtual memory failure mode where allocating threads block synchronously to free physical memory pages, causing severe latency spikes.",
       "inbound_link_count": 3,
       "outbound_link_count": 0,
-      "pagerank": 0.00486688555213868,
+      "pagerank": 0.004675929388703088,
       "title": "Direct Reclaim Stalls"
     },
     {
@@ -358,7 +382,7 @@
       "description": "A kernel write-throttling mechanism that blocks application write operations synchronously when dirty pages in the page cache exceed memory thresholds.",
       "inbound_link_count": 1,
       "outbound_link_count": 0,
-      "pagerank": 0.0017410561695236477,
+      "pagerank": 0.0016535327774043992,
       "title": "Dirty Page Write Throttling"
     },
     {
@@ -366,7 +390,7 @@
       "description": "Separating a data platform's storage tier from its compute tier lets each be sized and scaled independently, avoiding the contention-versus-tunability trade-off forced by older shared-disk and shared-nothing designs.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.008436381376864517,
+      "pagerank": 0.008366319979832067,
       "title": "Disaggregated Storage-Compute Architecture"
     },
     {
@@ -374,7 +398,7 @@
       "description": "Provisioning spare storage capacity and redundancy based on empirical drive failure rates over a device's lifetime, rather than treating disk failure as a rare edge case.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Disk Failure Rate Planning"
     },
     {
@@ -382,15 +406,15 @@
       "description": "An unbounded, regression-estimated measure of true resource demand \u2014 work actually serviced plus work that would have been serviced with more capacity \u2014 used to see past a saturated resource's artificial 100% utilization ceiling.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.002069926187620511,
+      "pagerank": 0.002021625459837019,
       "title": "Effective Demand"
     },
     {
       "concept_id": "efficiency-investment-vs-resource-cost",
       "description": "Deciding whether to pay for more capacity or pay engineering time to make the existing capacity more efficient is a cost trade-off that should be made explicitly, using per-stage cost visibility even when the SLO is end-to-end.",
-      "inbound_link_count": 7,
-      "outbound_link_count": 7,
-      "pagerank": 0.008277757286972293,
+      "inbound_link_count": 8,
+      "outbound_link_count": 8,
+      "pagerank": 0.008789370445982035,
       "title": "Efficiency Investment vs. Resource Cost"
     },
     {
@@ -398,7 +422,7 @@
       "description": "Power draw behaves like any other finite, costed resource \u2014 it needs the same measure-allocate-reduce-demand discipline as CPU or memory, and in mobile/IoT contexts it can be the binding constraint rather than an afterthought.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0017319953188046936,
+      "pagerank": 0.001635260326571414,
       "title": "Energy as a Capacity Resource"
     },
     {
@@ -406,7 +430,7 @@
       "description": "A capacity bottleneck where a system exhausts its pool of temporary source ports due to high rates of short-lived connections accumulating in the TIME_WAIT state.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Ephemeral Port Exhaustion"
     },
     {
@@ -414,15 +438,23 @@
       "description": "A performance-analysis discipline of root-causing unexplained improvements as rigorously as regressions, since an unexplained win can hide a latent risk that has not yet manifested as a loss.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.008980975342758735,
+      "pagerank": 0.008602880927483177,
       "title": "Explain Unexpected Performance Changes"
+    },
+    {
+      "concept_id": "fail-early-to-save-capacity",
+      "description": "Ordering each operation so its likely failure points are checked before its expensive steps run keeps failures cheap, because a failed request otherwise consumes full resources while delivering nothing.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.001160373870310485,
+      "title": "Fail Early to Save Capacity"
     },
     {
       "concept_id": "fair-share-scheduler-entitlement-capping",
       "description": "Fair-share schedulers give each tenant a resource entitlement proportional to their allocated shares of currently-active shares, not the whole pool \u2014 meaning uncapped tenants can silently receive far more than their nominal entitlement whenever other tenants are idle.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Fair-Share Scheduler Entitlement and Capping"
     },
     {
@@ -430,7 +462,7 @@
       "description": "A CPU cache performance pathology where independent threads writing to distinct variables that happen to share a cache line trigger repeated cache coherency invalidation, stalling both cores even though no logical data is actually shared.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "False Sharing"
     },
     {
@@ -438,7 +470,7 @@
       "description": "A capacity trade-off between precomputing a result at write time (cheap reads, expensive/spiky writes) and computing it on demand at read time (cheap writes, expensive reads).",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.010284197222949185,
+      "pagerank": 0.009951579057031501,
       "title": "Fan-Out on Write vs. Fan-Out on Read"
     },
     {
@@ -446,7 +478,7 @@
       "description": "Breaking an unmeasured demand or capacity quantity into a chain of smaller sub-quantities that can each be estimated from what's already known produces a usable range far faster than waiting for direct measurement, and reveals which sub-estimate is driving the uncertainty.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0014814249817508285,
+      "pagerank": 0.001406953323857442,
       "title": "Fermi Decomposition for Capacity Estimation"
     },
     {
@@ -454,7 +486,7 @@
       "description": "The distinction between latency experienced at the application file system layer (VFS) and latency at the physical block device, decoupled by the page cache.",
       "inbound_link_count": 5,
       "outbound_link_count": 1,
-      "pagerank": 0.01743395287421428,
+      "pagerank": 0.016783313840127004,
       "title": "File System vs. Disk Latency"
     },
     {
@@ -462,15 +494,15 @@
       "description": "How to estimate the contention and coherency parameters of the Universal Scalability Law from a handful of throughput measurements using ordinary linear regression, and the caveats that apply with sparse data.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.03147591489052108,
+      "pagerank": 0.03084290178848411,
       "title": "Fitting the Universal Scalability Law to Data"
     },
     {
       "concept_id": "fixed-partition-count-scaling-ceiling",
       "description": "Choosing a static number of partitions at cluster creation time caps how far that cluster can ever scale out, so the count must be picked with future growth headroom in mind, not just today's data volume.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.011211134670222542,
+      "pagerank": 0.011561305860244744,
       "title": "Fixed Partition Count as a Scaling Ceiling"
     },
     {
@@ -478,7 +510,7 @@
       "description": "A rightsizing effort should exhaust cheap, low-risk levers \u2014 shrinking allocations, raising autoscaling targets \u2014 before spending engineering effort on code optimization or architecture migration.",
       "inbound_link_count": 7,
       "outbound_link_count": 2,
-      "pagerank": 0.004703946798322661,
+      "pagerank": 0.004726470848566613,
       "title": "Fleet Rightsizing: Squeeze, Optimize, Migrate"
     },
     {
@@ -486,15 +518,23 @@
       "description": "Routing read-only traffic to replicas instead of the primary/leader trades a bounded amount of read staleness for read throughput and latency that scale with replica count rather than being capped by a single node.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0025994350985987335,
+      "pagerank": 0.002493355772781155,
       "title": "Follower Reads for Read Capacity"
+    },
+    {
+      "concept_id": "four-resource-throughput-ceiling",
+      "description": "Every server's request rate is capped by the tightest of its four physical resources \u2014 CPU, memory, network, disk \u2014 computable as resource bandwidth divided by per-request cost.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.001160373870310485,
+      "title": "Four-Resource Throughput Ceiling"
     },
     {
       "concept_id": "free-vs-available-memory",
       "description": "Free memory is RAM that is completely unused, while available memory adds back reclaimable page cache and slab memory \u2014 using the wrong one as a utilization metric misjudges real memory headroom.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.002158117415057927,
+      "pagerank": 0.0020800767035115174,
       "title": "Free vs. Available Memory"
     },
     {
@@ -502,7 +542,7 @@
       "description": "Raw throughput counts every completed request regardless of how slow it was, while goodput counts only the requests that met the latency SLO \u2014 a service can raise throughput while goodput falls.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.006544933836697851,
+      "pagerank": 0.005778592834546577,
       "title": "Goodput vs. Throughput"
     },
     {
@@ -510,23 +550,23 @@
       "description": "A capacity planning hazard where a load parameter's distribution is heavy-tailed rather than uniform, so average-case sizing misses the rare, extreme-cost events that actually break the system.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.009223764011781162,
+      "pagerank": 0.008844930937485621,
       "title": "Heavy-Tailed Load Skew"
     },
     {
       "concept_id": "horizontal-vs-vertical-scaling",
       "description": "The two fundamental strategies for adding capacity \u2014 a bigger single machine (vertical) or more machines sharing the load (horizontal) \u2014 and the trade-offs that determine which one a system can actually use.",
-      "inbound_link_count": 16,
+      "inbound_link_count": 17,
       "outbound_link_count": 2,
-      "pagerank": 0.01697549595656205,
+      "pagerank": 0.016955163180907867,
       "title": "Horizontal vs. Vertical Scaling"
     },
     {
       "concept_id": "hotspotting",
       "description": "A capacity failure mode where a workload pattern concentrates load onto a single resource instance (one worker, one record, one disk) instead of spreading it evenly across the available pool.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.007949020032094977,
+      "pagerank": 0.008385122761854139,
       "title": "Hotspotting"
     },
     {
@@ -534,7 +574,7 @@
       "description": "A hyperthreaded core presenting as two logical processors does not deliver two physical cores' worth of throughput, and treating it as such in a capacity model overstates available capacity and produces an early, unexplained saturation point.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Hyperthreading Capacity Illusion"
     },
     {
@@ -542,7 +582,7 @@
       "description": "A capacity planning bottleneck where a file system runs out of available metadata index nodes (inodes) and fails to write new files, despite having free disk space.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.002158117415057927,
+      "pagerank": 0.0020800767035115174,
       "title": "Inode Exhaustion"
     },
     {
@@ -550,7 +590,7 @@
       "description": "An architectural metric measuring the average number of instructions executed per CPU clock cycle, indicating whether CPU utilization is compute-bound or memory-stalled.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.0075127670274319465,
+      "pagerank": 0.007184063697904371,
       "title": "Instructions Per Cycle (IPC)"
     },
     {
@@ -558,7 +598,7 @@
       "description": "How the process of measuring a system alters its performance characteristics, and best practices to minimize diagnostic overhead.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.00461880368705967,
+      "pagerank": 0.004422533520317306,
       "title": "Instrumentation Overhead and the Observer Effect"
     },
     {
@@ -566,7 +606,7 @@
       "description": "Human-perceived responsiveness to latency is nonlinear \u2014 specific millisecond bands mark where an interactive operation feels instant, where attention starts to drift, and where users fully context-switch \u2014 and those bands should drive latency budget targets.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.001827599898781254,
+      "pagerank": 0.001735725928586718,
       "title": "Interactive Latency Thresholds"
     },
     {
@@ -574,7 +614,7 @@
       "description": "The Linux block-layer I/O scheduler should match the underlying storage's access characteristics \u2014 a scheduler optimizing for seek time actively hurts performance on media that has none.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "I/O Scheduler Selection"
     },
     {
@@ -582,7 +622,7 @@
       "description": "A back-of-the-envelope decomposition of aggregate user wait time against the cost of a dedicated latency-optimization team determines whether investing in latency engineering pays off at a given query volume.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Latency Engineering Investment Break-Even"
     },
     {
@@ -590,7 +630,7 @@
       "description": "For workloads that produce output incrementally, total latency splits into a fixed cost to produce the first unit plus a per-unit rate multiplied by how many units follow, and the two halves trade against each other.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.005094011461183932,
+      "pagerank": 0.004489628337612432,
       "title": "Latency Decomposition: First-Unit Cost vs. Per-Unit Rate"
     },
     {
@@ -598,15 +638,15 @@
       "description": "Why the arithmetic mean of a response-time distribution hides the outlier behavior that matters for user experience and SLAs, and why percentiles are used instead.",
       "inbound_link_count": 9,
       "outbound_link_count": 4,
-      "pagerank": 0.023409289164382726,
+      "pagerank": 0.022419243240990316,
       "title": "Latency Percentiles vs. Mean"
     },
     {
       "concept_id": "law-of-bottlenecks",
       "description": "Relieving a system's current bottleneck does not eliminate bottlenecks \u2014 it moves the constraint to whichever resource is next most limiting, so capacity work is never \"done,\" only relocated.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0020159778471440346,
+      "pagerank": 0.002177010782875524,
       "title": "Law of Bottlenecks"
     },
     {
@@ -614,15 +654,15 @@
       "description": "Under sustained overload, a FIFO queue lets every request age toward its deadline before being served, causing near-total failure, while a LIFO queue serves the freshest requests first and sheds the stale ones \u2014 trading fairness for a higher fraction of successful responses.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.004319143792765717,
+      "pagerank": 0.004731201603767891,
       "title": "LIFO vs. FIFO Queueing Under Overload"
     },
     {
       "concept_id": "littles-law",
       "description": "A fundamental queueing theory law relating the average number of items in a system to the arrival rate and average time spent in the system.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.002223071269553882,
+      "pagerank": 0.002393905612514899,
       "title": "Little's Law"
     },
     {
@@ -630,7 +670,7 @@
       "description": "Validating that new code or infrastructure holds up under real production load \u2014 via dark launches or staged traffic ramps \u2014 rather than relying solely on synthetic pre-launch load testing, trading test-harness fidelity risk for the operational risk of testing against a live system.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.008095524174503722,
+      "pagerank": 0.007881214048838125,
       "title": "Live-Traffic Capacity Validation"
     },
     {
@@ -638,7 +678,7 @@
       "description": "Load balancing algorithms differ in whether they use any signal about a backend's actual current load, and picking one that ignores capacity or in-flight work concentrates queueing delay on already-busy backends even when total offered load is well within the pool's aggregate capacity.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.010408892623321599,
+      "pagerank": 0.010285057789824822,
       "title": "Load Balancing Algorithm Capacity Awareness"
     },
     {
@@ -646,7 +686,7 @@
       "description": "A performance testing pitfall where the test harness itself becomes saturated, limiting test throughput and masking target system regressions.",
       "inbound_link_count": 5,
       "outbound_link_count": 1,
-      "pagerank": 0.021304006327315803,
+      "pagerank": 0.02061751168383856,
       "title": "Load Generator Bottlenecks"
     },
     {
@@ -654,15 +694,23 @@
       "description": "The quantitative, system-specific measures used to characterize workload demand as an input to capacity models and load tests.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.00968824901158366,
+      "pagerank": 0.009437665664878485,
       "title": "Load Parameters"
+    },
+    {
+      "concept_id": "load-shedding-vs-throttling",
+      "description": "Two complementary server-side overload responses \u2014 rejecting excess requests outright versus delaying responses to slow clients down \u2014 chosen by whether freed capacity or a reduced arrival rate is what the system needs most.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0016535327774043992,
+      "title": "Load Shedding vs. Throttling"
     },
     {
       "concept_id": "lock-contention-overhead",
       "description": "How thread synchronization primitives (mutexes, spinlocks, RW locks, and lock-free structures) introduce execution overhead and limit multi-core scalability.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.0037394783410569996,
+      "pagerank": 0.0035903072923858526,
       "title": "Lock Contention and Synchronization Overhead"
     },
     {
@@ -670,7 +718,7 @@
       "description": "LSM-tree storage engines rewrite the same data multiple times as background compaction merges segments, trading total disk write volume for higher sustained write throughput \u2014 but that same background work competes with foreground I/O for disk bandwidth and can spike tail latency or exhaust disk space if it falls behind.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.007642937433803288,
+      "pagerank": 0.007349128477125212,
       "title": "LSM-Tree Write Amplification and Compaction Tail Latency"
     },
     {
@@ -678,7 +726,7 @@
       "description": "Performance intuition is unreliable even for experienced engineers, so changes should be preceded by measurement that locates a real hot spot and followed by measurement that confirms the change actually helped \u2014 with unconfirmed changes backed out.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.009793004816998527,
+      "pagerank": 0.009449849373083337,
       "title": "Measure Before Optimizing"
     },
     {
@@ -686,7 +734,7 @@
       "description": "How operating system memory overcommit policies permit the over-allocation of virtual memory, creating capacity risks that can trigger the Out-Of-Memory (OOM) killer.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0015714926137229564,
+      "pagerank": 0.0015007537857992296,
       "title": "Memory Overcommit"
     },
     {
@@ -694,7 +742,7 @@
       "description": "When a read-heavy working set outgrows RAM, moving it to flash cuts cost by an order of magnitude but raises access latency by two \u2014 and data structures designed for in-memory random access often perform poorly on the slower tier without redesign.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Memory-to-Flash Read-Path Tiering"
     },
     {
@@ -702,7 +750,7 @@
       "description": "Building reusable infrastructure for isolating and measuring the cost of a single small operation is a one-time investment that turns future performance questions from days of ad-hoc setup into minutes of added test code.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.00449044842880179,
+      "pagerank": 0.004315116914484065,
       "title": "Micro-Benchmark Framework Investment"
     },
     {
@@ -710,7 +758,7 @@
       "description": "A basic queueing model demonstrating that response times increase non-linearly and asymptotically as resource utilization approaches 100%.",
       "inbound_link_count": 10,
       "outbound_link_count": 2,
-      "pagerank": 0.02100579855450297,
+      "pagerank": 0.02088965019652951,
       "title": "The M/M/1 Queue Model"
     },
     {
@@ -718,7 +766,7 @@
       "description": "How much spare capacity an N+M pool needs is a function of how often units fail (MTBF) relative to how long it takes to replace a failed one (MTTR), not a fixed rule of thumb \u2014 and pool granularity determines how expensive that spare capacity is to carry.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "MTBF/MTTR-Based Spare Capacity Sizing"
     },
     {
@@ -726,15 +774,15 @@
       "description": "Running one dedicated machine per program wastes capacity when job types outnumber machine types, acquisition is slow, and fleets grow heterogeneous \u2014 declaring resource requirements and bin-packing replicas onto a shared pool recovers utilization.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0018753900990982485,
+      "pagerank": 0.0018254139716622764,
       "title": "Multitenancy Bin-Packing Motivation"
     },
     {
       "concept_id": "n-plus-m-redundancy",
       "description": "A capacity-provisioning pattern that sizes a pool with M more units than the N required to serve peak load, so any M units can fail or be taken out of rotation without a capacity shortfall.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 9,
       "outbound_link_count": 3,
-      "pagerank": 0.02155268406104854,
+      "pagerank": 0.02178315713930766,
       "title": "N+M Redundancy"
     },
     {
@@ -742,7 +790,7 @@
       "description": "An iterative capacity-modelling methodology that grounds every design candidate in concrete, calculated resource estimates \u2014 machines, disks, RAM, network \u2014 rather than stopping at a whiteboard sketch.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Non-Abstract Large System Design (NALSD)"
     },
     {
@@ -750,7 +798,7 @@
       "description": "A multi-socket processor architecture where physical memory is partitioned into local nodes, making memory access times dependent on the physical distance between the CPU core and the RAM.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.002158117415057927,
+      "pagerank": 0.0020800767035115174,
       "title": "Non-Uniform Memory Access (NUMA)"
     },
     {
@@ -758,7 +806,7 @@
       "description": "A file access mode that bypasses the OS page cache entirely, giving an application direct control over disk I/O at the cost of requiring its buffers, offsets, and lengths to be aligned to storage block boundaries.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0038652889191143217,
+      "pagerank": 0.0037191082587232985,
       "title": "O_DIRECT I/O"
     },
     {
@@ -766,15 +814,23 @@
       "description": "A performance analysis methodology that measures the duration and stack traces of threads when they are blocked and not executing on a CPU.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.003996480189114536,
+      "pagerank": 0.003837832870322052,
       "title": "Off-CPU Analysis"
+    },
+    {
+      "concept_id": "organic-vs-inorganic-demand-growth",
+      "description": "Demand forecasts must model smooth organic traffic growth and inorganic step changes from launches or marketing separately, because the two kinds of growth stress capacity planning in different ways.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.001160373870310485,
+      "title": "Organic vs. Inorganic Demand Growth"
     },
     {
       "concept_id": "partition-metadata-lookup-bottleneck",
       "description": "Serving a sharded system's partition-to-node mapping from a single coordinator scales the coordinator's request rate with cluster-wide client traffic, turning a small piece of rarely-changing metadata into a capacity bottleneck independent of the data-serving nodes' own headroom.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.0064830167133856035,
+      "pagerank": 0.006272854880496661,
       "title": "Partition Metadata Lookup Bottleneck"
     },
     {
@@ -782,7 +838,7 @@
       "description": "Percentiles cannot be averaged; combining latency measurements from multiple servers or time windows requires merging histograms or streaming percentile estimators instead.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.00882968870031822,
+      "pagerank": 0.008442366827019324,
       "title": "Percentile Aggregation Across Nodes"
     },
     {
@@ -790,7 +846,7 @@
       "description": "A percentile computed from too few observations is statistically unstable \u2014 low-traffic systems should track the mean or raw utilization instead of a high percentile.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.006196271456152416,
+      "pagerank": 0.005924466670510005,
       "title": "Percentile Sample Size Requirement"
     },
     {
@@ -798,7 +854,7 @@
       "description": "Scaling capacity ahead of demand using a forecast of expected load rather than reacting only to current utilization, needed when instance startup time is too slow to react to spikes as they happen.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.003823363348990006,
+      "pagerank": 0.003779345613032652,
       "title": "Predictive Autoscaling"
     },
     {
@@ -806,7 +862,7 @@
       "description": "When a query operator's working set exceeds its allocated compute memory, the engine spills intermediate results to local disk and then to remote storage, silently converting an in-memory operation into a much slower one while still billing for the same compute.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.002158117415057927,
+      "pagerank": 0.0020800767035115174,
       "title": "Query Execution Spilling"
     },
     {
@@ -814,7 +870,7 @@
       "description": "Requiring more replicas to acknowledge a write before it counts as durable buys higher failure tolerance but degrades write throughput non-linearly, which is why real quorum-based systems converge on cluster sizes of three or five rather than scaling replica count up freely.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.00988746853116921,
+      "pagerank": 0.009802962661476879,
       "title": "Quorum Size vs. Write Throughput Trade-Off"
     },
     {
@@ -822,7 +878,7 @@
       "description": "The ratio of physical block device write operations required to service a single logical write request, which determines storage performance and capacity sizing.",
       "inbound_link_count": 5,
       "outbound_link_count": 1,
-      "pagerank": 0.023369116058799128,
+      "pagerank": 0.02246286533788735,
       "title": "RAID Write Penalty"
     },
     {
@@ -830,7 +886,7 @@
       "description": "Returning only the top-N ranked matches keeps interactive query latency bounded, but tooling tasks that need every match require a separate complete-scan mode \u2014 often implemented via priority sharding so the common case stays fast.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Ranked vs. Complete Retrieval Trade-Off"
     },
     {
@@ -838,7 +894,7 @@
       "description": "A workload-centric performance methodology focused on monitoring request rates, error rates, and request duration for service endpoints.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0035489164852217214,
+      "pagerank": 0.0033080282121535107,
       "title": "The RED Method"
     },
     {
@@ -846,7 +902,7 @@
       "description": "In MapReduce-style batch processing, the final reduce step must merge all mapper output in one place, making it the serial bottleneck that memory, disk, and time limits bind on \u2014 unlike the map phase, which scales by adding more parallel workers.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0038572025090990014,
+      "pagerank": 0.004265350199482942,
       "title": "Reduce-Phase Single-Node Bottleneck"
     },
     {
@@ -854,7 +910,7 @@
       "description": "Accumulating multiple small requests client-side and shipping them as one network call amortizes fixed per-request overhead, trading added queueing latency for higher sustainable throughput.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.01063147143702317,
+      "pagerank": 0.009607171580017275,
       "title": "Request Batching for Throughput"
     },
     {
@@ -862,15 +918,15 @@
       "description": "Sending multiple requests on a connection without waiting for each prior response keeps both the network and the receiver's queued-work capacity utilized, but the number of unacknowledged requests allowed in flight must be capped to avoid overwhelming the receiver.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.007528447408660453,
+      "pagerank": 0.00690878040241979,
       "title": "Request Pipelining and the In-Flight Request Limit"
     },
     {
       "concept_id": "request-priority-shedding",
       "description": "A server-side overload response that categorizes incoming requests into priority tiers and rejects the lowest tiers first, preserving capacity for the traffic that matters most under saturation.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.0031071925775981645,
+      "pagerank": 0.00464428919906419,
       "title": "Request Priority Shedding"
     },
     {
@@ -878,7 +934,7 @@
       "description": "Whenever multiple requests contend for one resource, some scheduling policy decides serving order \u2014 the choice trades off latency, fairness, and predictability, and no single policy optimizes all of them at once.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.003105829788234595,
+      "pagerank": 0.003487792623306107,
       "title": "Request Scheduling Policy Selection"
     },
     {
@@ -886,15 +942,15 @@
       "description": "Engineer-supplied CPU and memory declarations for scheduled workloads drift from actual usage as programs evolve, silently consuming the slack meant for spikes and outages until an incident exposes the gap.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0017876322174141407,
+      "pagerank": 0.0019097656225858946,
       "title": "Resource Declaration Drift"
     },
     {
       "concept_id": "resource-vs-workload-perspectives",
       "description": "Two complementary analytical approaches in systems performance that focus either on system components (resources) or client requests (workloads).",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 0,
-      "pagerank": 0.0035920393834933976,
+      "pagerank": 0.0037265459104089058,
       "title": "Resource vs. Workload Perspectives"
     },
     {
@@ -902,7 +958,7 @@
       "description": "Without an explicit deadline, a stalled request holds server-side resources (memory, connections, threads) for as long as a language or framework default allows, turning a slow dependency into a resource-exhaustion risk.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.0067379300217823125,
+      "pagerank": 0.007027027697654656,
       "title": "RPC Deadlines and Resource Holding"
     },
     {
@@ -910,7 +966,7 @@
       "description": "The size of the data corpus and the number of concurrent users determine which search or query architecture is viable \u2014 from brute-force scan through local index to distributed cloud service \u2014 and picking the wrong tier wastes resources or fails outright.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Scale-Driven Architecture Selection"
     },
     {
@@ -918,7 +974,7 @@
       "description": "How to build a cost-effective capacity test environment that still produces valid results, by proportionally scaling every dimension that could become a bottleneck rather than just running a smaller cluster.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.007609176512471428,
+      "pagerank": 0.007388099894923589,
       "title": "Scaled Capacity Test Environment"
     },
     {
@@ -926,7 +982,7 @@
       "description": "Giving the engineers who write performance-sensitive changes direct, automated access to a representative load test removes the cross-team latency and friction that otherwise turns capacity validation into an escalation instead of a routine step.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.004059537597429965,
+      "pagerank": 0.004116946308368235,
       "title": "Self-Serve Load-Test Tooling"
     },
     {
@@ -934,7 +990,7 @@
       "description": "Network and request traffic that is bursty at every time scale (long-range-dependent) violates the independent-arrivals assumption behind conventional queueing-based buffer sizing, and can drive unbounded queue growth at surprisingly low average utilization.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Self-Similar Traffic and Buffer Sizing"
     },
     {
@@ -942,7 +998,7 @@
       "description": "Functions-as-a-service platforms impose hard per-invocation limits on memory, ephemeral disk, and execution time that make serverless MapReduce viable only when the final reduced output fits in a single function's resources \u2014 mappers can subdivide work, but the reducer cannot.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0038572025090990014,
+      "pagerank": 0.004265350199482942,
       "title": "Serverless MapReduce Capacity Limits"
     },
     {
@@ -950,7 +1006,7 @@
       "description": "Rules for carrying measurement precision correctly through capacity arithmetic, so a calculation never reports more precision than its least-precise input actually supports.",
       "inbound_link_count": 1,
       "outbound_link_count": 0,
-      "pagerank": 0.001853063307964487,
+      "pagerank": 0.0018575374176275066,
       "title": "Significant Digits in Capacity Calculations"
     },
     {
@@ -958,7 +1014,7 @@
       "description": "Serializing all mutations of a piece of state through one dedicated thread reading from a queue eliminates lock contention on that state entirely, while a queue-plus-callback handoff keeps calling threads from blocking on the slower serialized work.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.002811072250794599,
+      "pagerank": 0.002686254616520469,
       "title": "Single-Writer Thread Pattern"
     },
     {
@@ -966,7 +1022,7 @@
       "description": "The kernel-level queues that manage incoming TCP connections during and after the three-way handshake before they are accepted by the application.",
       "inbound_link_count": 1,
       "outbound_link_count": 0,
-      "pagerank": 0.0015679687110084347,
+      "pagerank": 0.001489146475039761,
       "title": "Socket Backlog Queues"
     },
     {
@@ -974,7 +1030,7 @@
       "description": "Two distinct motivations for adding parallel processing capacity \u2014 finishing fixed work faster (speedup) versus handling proportionally more work at a fixed response time (scaleup) \u2014 that arrive at the same underlying scaling equation.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.008099184299774185,
+      "pagerank": 0.00785947198523527,
       "title": "Speedup vs. Scaleup"
     },
     {
@@ -982,15 +1038,15 @@
       "description": "An undesirable phenomenon in NAND flash storage (SSDs) where the physical volume of data written to flash memory is a multiple of the logical writes requested by the host.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.004470044111890605,
+      "pagerank": 0.004283755374935646,
       "title": "SSD Write Amplification"
     },
     {
       "concept_id": "synchronized-retry-storm",
       "description": "A client-side load amplification failure mode where many clients retry a failed request at nearly the same moment, producing a traffic spike far above normal peak when the shared backend recovers.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.012814177332201776,
+      "pagerank": 0.013792149314186868,
       "title": "Synchronized Retry Storm"
     },
     {
@@ -998,7 +1054,7 @@
       "description": "A system metric representing the average number of runnable and uninterruptible tasks, which serves as a coarse measure of system demand.",
       "inbound_link_count": 1,
       "outbound_link_count": 0,
-      "pagerank": 0.002158117415057927,
+      "pagerank": 0.0020800767035115174,
       "title": "System Load Average"
     },
     {
@@ -1006,15 +1062,15 @@
       "description": "In fan-out call chains, a single end-user request's latency is dictated by the slowest of its parallel backend calls, so tail latency compounds with the number of calls fanned out.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.03024880600852357,
+      "pagerank": 0.02960060514162912,
       "title": "Tail Latency Amplification"
     },
     {
       "concept_id": "throughput-vs-latency-tradeoff",
       "description": "The fundamental systems engineering trade-off where optimizing for throughput (rate of work) often increases latency (individual response time) and vice versa.",
-      "inbound_link_count": 13,
-      "outbound_link_count": 5,
-      "pagerank": 0.019776554942943194,
+      "inbound_link_count": 14,
+      "outbound_link_count": 6,
+      "pagerank": 0.020148469372844535,
       "title": "Throughput vs. Latency Trade-Off"
     },
     {
@@ -1022,7 +1078,7 @@
       "description": "How dynamic kernel allocation of 2MB memory pages (THP) can introduce severe latency jitter due to memory compaction and page allocation stalls.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.006323179024524936,
+      "pagerank": 0.006041715063531301,
       "title": "Transparent Huge Pages (THP)"
     },
     {
@@ -1030,7 +1086,7 @@
       "description": "In systems that let each request specify how many replicas must respond, three independently tunable numbers \u2014 replica count, read quorum, and write quorum \u2014 trade off latency, durability, and availability against each other, and durability and availability do not always move together the way intuition suggests.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.003421926296107696,
+      "pagerank": 0.0033200369153819124,
       "title": "Tunable Per-Request Quorum (N/R/W)"
     },
     {
@@ -1038,7 +1094,7 @@
       "description": "Scaling each tier of a multi-tier system independently, without coordinating their relative capacity, lets a well-scaled front end overwhelm a comparatively under-scaled back end even though neither tier individually looks broken.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Unbalanced Tier Capacity"
     },
     {
@@ -1046,7 +1102,7 @@
       "description": "A query or API call with no explicit limit on how many rows or records it can return works fine on a small dataset and becomes a resource-exhaustion risk once production data grows past what the caller silently assumed.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0017410561695236477,
+      "pagerank": 0.0016535327774043992,
       "title": "Unbounded Result Set Antipattern"
     },
     {
@@ -1054,15 +1110,15 @@
       "description": "A two-parameter model extending Amdahl's Law with a coherency term, explaining why real systems' throughput can peak and then decline (retrograde throughput) as concurrency keeps increasing.",
       "inbound_link_count": 9,
       "outbound_link_count": 5,
-      "pagerank": 0.039668184252438475,
+      "pagerank": 0.03883735787300539,
       "title": "Universal Scalability Law"
     },
     {
       "concept_id": "use-method",
       "description": "A resource-centric performance methodology that checks utilization, saturation, and errors for every hardware and system resource.",
-      "inbound_link_count": 13,
+      "inbound_link_count": 14,
       "outbound_link_count": 15,
-      "pagerank": 0.016523352407189853,
+      "pagerank": 0.016230044575391553,
       "title": "The USE Method"
     },
     {
@@ -1070,7 +1126,7 @@
       "description": "A fundamental queueing theory law relating resource utilization to throughput and service time.",
       "inbound_link_count": 7,
       "outbound_link_count": 1,
-      "pagerank": 0.02316780986255809,
+      "pagerank": 0.022728367775073186,
       "title": "The Utilization Law"
     },
     {
@@ -1078,7 +1134,7 @@
       "description": "Utilization measures how much of paid-for capacity is busy; efficiency measures how much value that busy capacity produces per unit of cost \u2014 a system can raise one while leaving the other flat or worse, so tracking only utilization misses whether the resource is being used well, not just used.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.008327455779285075,
+      "pagerank": 0.0080113552212509,
       "title": "Utilization vs. Efficiency"
     },
     {
@@ -1086,7 +1142,7 @@
       "description": "Using a fitted scalability model to project throughput at concurrency levels too expensive, impractical, or licensing-constrained to load-test directly, instead of extending the real test rig further.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.016883577755112164,
+      "pagerank": 0.01650156333418968,
       "title": "Virtual Load Testing via a Scalability Model"
     },
     {
@@ -1094,7 +1150,7 @@
       "description": "An edge-level admission queue that holds excess arriving users outside the transactional system and releases them at a rate the backend can sustain, instead of either rejecting them outright or letting them all through at once.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Virtual Waiting Room"
     },
     {
@@ -1102,7 +1158,7 @@
       "description": "The fixed metadata bytes a protocol or storage format attaches to every unit of data become, at scale, as significant a throughput limiter as raw processing speed \u2014 a leaner format directly raises the maximum sustainable message or record rate.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0034809823852636783,
+      "pagerank": 0.0032018986013585475,
       "title": "Wire/Storage Format Overhead as a Throughput Ceiling"
     },
     {
@@ -1110,7 +1166,7 @@
       "description": "A four-way taxonomy of workload types by whether they exhibit contention, coherency delay, both, or neither, used to build intuition for what a fitted Universal Scalability Law result should look like.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.007965393288627618,
+      "pagerank": 0.007762732744401506,
       "title": "Workload Classification by Contention and Coherency"
     },
     {
@@ -1118,7 +1174,7 @@
       "description": "Buffering writes in memory and flushing them asynchronously cuts tail write latency sharply, and the durability risk that buffering introduces can be bounded \u2014 without paying the buffer's latency cost on every write \u2014 by routing just one replica's copy of each write around the buffer.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001221793793978009,
+      "pagerank": 0.001160373870310485,
       "title": "Write Buffering With a Durability Escape Valve"
     }
   ],
@@ -1493,6 +1549,33 @@
       "title": null
     },
     {
+      "source_concept_id": "batch-vs-serving-workload-capacity",
+      "source_path": "batch-vs-serving-workload-capacity.md",
+      "target": "automated-rightsizing-at-scale.md",
+      "target_concept_id": "automated-rightsizing-at-scale",
+      "target_path": "automated-rightsizing-at-scale.md",
+      "text": "automated rightsizing",
+      "title": null
+    },
+    {
+      "source_concept_id": "batch-vs-serving-workload-capacity",
+      "source_path": "batch-vs-serving-workload-capacity.md",
+      "target": "compute-purchasing-model-spectrum.md",
+      "target_concept_id": "compute-purchasing-model-spectrum",
+      "target_path": "compute-purchasing-model-spectrum.md",
+      "text": "compute purchasing model spectrum",
+      "title": null
+    },
+    {
+      "source_concept_id": "batch-vs-serving-workload-capacity",
+      "source_path": "batch-vs-serving-workload-capacity.md",
+      "target": "throughput-vs-latency-tradeoff.md",
+      "target_concept_id": "throughput-vs-latency-tradeoff",
+      "target_path": "throughput-vs-latency-tradeoff.md",
+      "text": "throughput vs. latency trade-off",
+      "title": null
+    },
+    {
       "source_concept_id": "benchmarking-pitfalls",
       "source_path": "benchmarking-pitfalls.md",
       "target": "file-system-vs-disk-latency.md",
@@ -1598,6 +1681,42 @@
       "target_concept_id": "synchronized-retry-storm",
       "target_path": "synchronized-retry-storm.md",
       "text": "synchronized retry storm",
+      "title": null
+    },
+    {
+      "source_concept_id": "cache-vs-core-capacity-provisioning",
+      "source_path": "cache-vs-core-capacity-provisioning.md",
+      "target": "cache-hit-ratio-economics.md",
+      "target_concept_id": "cache-hit-ratio-economics",
+      "target_path": "cache-hit-ratio-economics.md",
+      "text": "cache hit ratio economics",
+      "title": null
+    },
+    {
+      "source_concept_id": "cache-vs-core-capacity-provisioning",
+      "source_path": "cache-vs-core-capacity-provisioning.md",
+      "target": "cache-stampede.md",
+      "target_concept_id": "cache-stampede",
+      "target_path": "cache-stampede.md",
+      "text": "cache stampede",
+      "title": null
+    },
+    {
+      "source_concept_id": "cache-vs-core-capacity-provisioning",
+      "source_path": "cache-vs-core-capacity-provisioning.md",
+      "target": "efficiency-investment-vs-resource-cost.md",
+      "target_concept_id": "efficiency-investment-vs-resource-cost",
+      "target_path": "efficiency-investment-vs-resource-cost.md",
+      "text": "efficiency investment vs. resource cost",
+      "title": null
+    },
+    {
+      "source_concept_id": "cache-vs-core-capacity-provisioning",
+      "source_path": "cache-vs-core-capacity-provisioning.md",
+      "target": "use-method.md",
+      "target_concept_id": "use-method",
+      "target_path": "use-method.md",
+      "text": "saturate",
       "title": null
     },
     {
@@ -2033,6 +2152,42 @@
       "title": null
     },
     {
+      "source_concept_id": "consistent-hashing-partitioning",
+      "source_path": "consistent-hashing-partitioning.md",
+      "target": "consistent-hashing-token-strategy.md",
+      "target_concept_id": "consistent-hashing-token-strategy",
+      "target_path": "consistent-hashing-token-strategy.md",
+      "text": "consistent-hashing token strategy",
+      "title": null
+    },
+    {
+      "source_concept_id": "consistent-hashing-partitioning",
+      "source_path": "consistent-hashing-partitioning.md",
+      "target": "fixed-partition-count-scaling-ceiling.md",
+      "target_concept_id": "fixed-partition-count-scaling-ceiling",
+      "target_path": "fixed-partition-count-scaling-ceiling.md",
+      "text": "fixed partition count as a scaling ceiling",
+      "title": null
+    },
+    {
+      "source_concept_id": "consistent-hashing-partitioning",
+      "source_path": "consistent-hashing-partitioning.md",
+      "target": "hotspotting.md",
+      "target_concept_id": "hotspotting",
+      "target_path": "hotspotting.md",
+      "text": "hotspotting",
+      "title": null
+    },
+    {
+      "source_concept_id": "consistent-hashing-token-strategy",
+      "source_path": "consistent-hashing-token-strategy.md",
+      "target": "consistent-hashing-partitioning.md",
+      "target_concept_id": "consistent-hashing-partitioning",
+      "target_path": "consistent-hashing-partitioning.md",
+      "text": "consistent-hashing ring",
+      "title": null
+    },
+    {
       "source_concept_id": "consistent-hashing-token-strategy",
       "source_path": "consistent-hashing-token-strategy.md",
       "target": "fixed-partition-count-scaling-ceiling.md",
@@ -2377,6 +2532,15 @@
     {
       "source_concept_id": "efficiency-investment-vs-resource-cost",
       "source_path": "efficiency-investment-vs-resource-cost.md",
+      "target": "batch-vs-serving-workload-capacity.md",
+      "target_concept_id": "batch-vs-serving-workload-capacity",
+      "target_path": "batch-vs-serving-workload-capacity.md",
+      "text": "batch vs. serving workload capacity",
+      "title": null
+    },
+    {
+      "source_concept_id": "efficiency-investment-vs-resource-cost",
+      "source_path": "efficiency-investment-vs-resource-cost.md",
       "target": "capacity-headroom-safety-margin.md",
       "target_concept_id": "capacity-headroom-safety-margin",
       "target_path": "capacity-headroom-safety-margin.md",
@@ -2498,6 +2662,24 @@
       "target_concept_id": "use-method",
       "target_path": "use-method.md",
       "text": "USE Method",
+      "title": null
+    },
+    {
+      "source_concept_id": "fail-early-to-save-capacity",
+      "source_path": "fail-early-to-save-capacity.md",
+      "target": "load-shedding-vs-throttling.md",
+      "target_concept_id": "load-shedding-vs-throttling",
+      "target_path": "load-shedding-vs-throttling.md",
+      "text": "load shedding vs. throttling",
+      "title": null
+    },
+    {
+      "source_concept_id": "fail-early-to-save-capacity",
+      "source_path": "fail-early-to-save-capacity.md",
+      "target": "synchronized-retry-storm.md",
+      "target_concept_id": "synchronized-retry-storm",
+      "target_path": "synchronized-retry-storm.md",
+      "text": "retry",
       "title": null
     },
     {
@@ -2696,6 +2878,42 @@
       "target_concept_id": "quorum-size-throughput-tradeoff",
       "target_path": "quorum-size-throughput-tradeoff.md",
       "text": "quorum size vs. write throughput trade-off",
+      "title": null
+    },
+    {
+      "source_concept_id": "four-resource-throughput-ceiling",
+      "source_path": "four-resource-throughput-ceiling.md",
+      "target": "horizontal-vs-vertical-scaling.md",
+      "target_concept_id": "horizontal-vs-vertical-scaling",
+      "target_path": "horizontal-vs-vertical-scaling.md",
+      "text": "horizontal scaling",
+      "title": null
+    },
+    {
+      "source_concept_id": "four-resource-throughput-ceiling",
+      "source_path": "four-resource-throughput-ceiling.md",
+      "target": "law-of-bottlenecks.md",
+      "target_concept_id": "law-of-bottlenecks",
+      "target_path": "law-of-bottlenecks.md",
+      "text": "the law of bottlenecks",
+      "title": null
+    },
+    {
+      "source_concept_id": "four-resource-throughput-ceiling",
+      "source_path": "four-resource-throughput-ceiling.md",
+      "target": "littles-law.md",
+      "target_concept_id": "littles-law",
+      "target_path": "littles-law.md",
+      "text": "queue",
+      "title": null
+    },
+    {
+      "source_concept_id": "four-resource-throughput-ceiling",
+      "source_path": "four-resource-throughput-ceiling.md",
+      "target": "resource-vs-workload-perspectives.md",
+      "target_concept_id": "resource-vs-workload-perspectives",
+      "target_path": "resource-vs-workload-perspectives.md",
+      "text": "resource perspective",
       "title": null
     },
     {
@@ -3203,6 +3421,15 @@
       "title": null
     },
     {
+      "source_concept_id": "load-shedding-vs-throttling",
+      "source_path": "load-shedding-vs-throttling.md",
+      "target": "request-priority-shedding.md",
+      "target_concept_id": "request-priority-shedding",
+      "target_path": "request-priority-shedding.md",
+      "text": "request priority shedding",
+      "title": null
+    },
+    {
       "source_concept_id": "lock-contention-overhead",
       "source_path": "lock-contention-overhead.md",
       "target": "amdahls-law.md",
@@ -3497,6 +3724,33 @@
       "target_concept_id": "instrumentation-overhead-and-observer-effect",
       "target_path": "instrumentation-overhead-and-observer-effect.md",
       "text": "dynamic tracing tools",
+      "title": null
+    },
+    {
+      "source_concept_id": "organic-vs-inorganic-demand-growth",
+      "source_path": "organic-vs-inorganic-demand-growth.md",
+      "target": "capacity-doubling-period.md",
+      "target_concept_id": "capacity-doubling-period",
+      "target_path": "capacity-doubling-period.md",
+      "text": "the capacity doubling period",
+      "title": null
+    },
+    {
+      "source_concept_id": "organic-vs-inorganic-demand-growth",
+      "source_path": "organic-vs-inorganic-demand-growth.md",
+      "target": "capacity-headroom-safety-margin.md",
+      "target_concept_id": "capacity-headroom-safety-margin",
+      "target_path": "capacity-headroom-safety-margin.md",
+      "text": "safety margin",
+      "title": null
+    },
+    {
+      "source_concept_id": "organic-vs-inorganic-demand-growth",
+      "source_path": "organic-vs-inorganic-demand-growth.md",
+      "target": "n-plus-m-redundancy.md",
+      "target_concept_id": "n-plus-m-redundancy",
+      "target_path": "n-plus-m-redundancy.md",
+      "text": "N+M redundancy",
       "title": null
     },
     {
@@ -4262,6 +4516,15 @@
       "target_concept_id": "throughput-vs-latency-tradeoff",
       "target_path": "throughput-vs-latency-tradeoff.md",
       "text": "latency budget",
+      "title": null
+    },
+    {
+      "source_concept_id": "throughput-vs-latency-tradeoff",
+      "source_path": "throughput-vs-latency-tradeoff.md",
+      "target": "batch-vs-serving-workload-capacity.md",
+      "target_concept_id": "batch-vs-serving-workload-capacity",
+      "target_path": "batch-vs-serving-workload-capacity.md",
+      "text": "batch vs. serving workload capacity",
       "title": null
     },
     {

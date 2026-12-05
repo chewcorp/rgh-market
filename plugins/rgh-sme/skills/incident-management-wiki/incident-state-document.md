@@ -4,7 +4,7 @@ title: Incident State Document
 description: A single live document maintained throughout an active incident that separates fixed facts from evolving hypotheses so responders share one picture of the incident.
 sources:
   - title: "Site Reliability Engineering"
-    resource: "Site Reliability Engineering (Betsy Beyer, Chris Jones, Jennifer Petoff, Niall Richard Murphy), Appendix C"
+    resource: "Site Reliability Engineering (Betsy Beyer, Chris Jones, Jennifer Petoff, Niall Richard Murphy), appendices"
 ---
 
 The **incident state document** is the artifact the [incident command

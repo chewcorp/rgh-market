@@ -31,3 +31,4 @@ A stated reason behind a self-report can itself be an on-the-spot fabrication th
 - [Claim Type Taxonomy](claim-type-taxonomy.md)
 - [Evidence Triangulation](evidence-triangulation.md)
 - [Confabulation in Testimony](confabulation-in-testimony.md)
+- [Telemetry vs. Survey in Sociotechnical Research](telemetry-vs-survey-in-sociotechnical-research.md)

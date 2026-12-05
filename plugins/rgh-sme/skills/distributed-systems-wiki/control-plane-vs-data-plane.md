@@ -10,6 +10,10 @@ sources:
     resource: "Release It!, 2nd ed. (Nygard), ch. 10"
   - title: "Software Architecture in Practice, 4th Edition"
     resource: "Software Architecture in Practice, 4th ed. (Bass, Clements, Kazman), ch. 4"
+  - title: Software Engineering at Google
+    resource: "Software Engineering at Google (Winters, Manshreck, Wright), ch. 27"
+  - title: Observability Engineering
+    resource: "Observability Engineering, 2nd ed. (Majors, Fong-Jones, Miranda), ch. 16"
 ---
 
 # Control Plane versus Data Plane
@@ -57,6 +61,21 @@ A [service mesh](service-mesh.md)'s fleet of per-instance sidecar proxies is
 a concrete, widely-deployed instance of this same split: the sidecars are
 the data plane, and a central controller pushing routing/security policy to
 all of them is the control plane.
+
+Telemetry pipelines repeat the split: lightweight collector agents sit near
+the source doing minimal processing, centralized gateway clusters do the
+heavy normalization, reduction, and routing, and a control plane owns fleet
+configuration, policy enforcement, and versioned rollouts (via OpAMP) —
+the standard production shape is agent-plus-gateway, growing into
+multi-tier regional gateways at large scale.
+
+On managed-compute fleets, the [central compute
+scheduler](central-compute-scheduler.md) is the control plane: it holds the
+machine inventory, places and replaces workers, and scans fleet health —
+while the programs those workers run form the data plane. Before such a
+scheduler exists, teams often coordinate placement through manual sign-up
+files and SSH deployment; that improvised control plane does not survive
+[scaling effects](scaling-effects.md) past a few dozen machines.
 
 ## Nonstop forwarding: decoupling the planes on purpose
 

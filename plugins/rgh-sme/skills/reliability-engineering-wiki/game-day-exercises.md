@@ -41,3 +41,28 @@ conscious coordination become closer to routine.
 Game days are best run with increasing intensity and complexity over time,
 until large-scale failure response feels like an unremarkable part of
 normal operations rather than an exceptional crisis.
+
+## Google's DiRT program
+
+Google's **Disaster Recovery Testing (DiRT)** program — run for many years
+under Kripa Krishnan — extends game-day thinking beyond pure infrastructure
+faults into business process and communications. Scenarios have included
+a Silicon Valley earthquake isolating the Mountain View campus, entire
+data centers losing power, and even deliberately absurd premises ("aliens
+attacking cities where engineers lived") to force creative failure planning.
+
+Concrete defects DiRT surfaced include: engineer-workstation failover that
+failed when connectivity was lost; incident bridges capped at 50
+participants while hundreds tried to join; engineers who did not know how
+to reach the bridge; backup generators running out of diesel with no one
+knowing the emergency fuel-purchase procedure (resolved once by an engineer
+putting $50,000 of diesel on a personal credit card). These are failures of
+**response process and dependencies**, not application code — exactly the
+class of latent defect that smaller [chaos engineering](chaos-engineering.md)
+experiments miss because nobody had to actually run the human playbook under
+pressure.
+
+DiRT's lesson for reliability engineering: [failure domain](failure-domain.md)
+alignment and redundancy in systems are insufficient if the people, comms
+channels, and vendor runbooks needed to use that redundancy are themselves
+single points of failure.

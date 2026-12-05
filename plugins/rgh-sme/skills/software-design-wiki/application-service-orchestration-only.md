@@ -9,6 +9,8 @@ description: >
 sources:
   - title: "Architecture for Flow: Adaptive Systems with Domain-Driven Design, Wardley Mapping, and Team Topologies"
     resource: "Architecture for Flow (Kaiser), ch. 4"
+  - title: "Unit Testing Principles, Practices, and Patterns"
+    resource: "Khorikov, ch. 7"
 ---
 
 An application service is a thin client of the domain model: it invokes
@@ -39,3 +41,8 @@ data holders, and every actual decision migrates into "service" or
 service isn't wrong to exist — orchestration is a real, distinct
 responsibility from business logic — but its job is to call the domain
 model's behavior, not to reimplement it.
+
+Keeping this layer humble also preserves testability: it remains wide in
+collaborators but shallow in decisions, while the domain remains deep in
+business rules but narrow in collaborators. See
+[complexity-collaborator separation](complexity-collaborator-separation.md).

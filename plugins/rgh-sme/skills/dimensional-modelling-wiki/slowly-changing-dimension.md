@@ -9,6 +9,8 @@ sources:
     resource: "Star Schema: The Complete Reference (Christopher Adamson), ch. 3"
   - title: "Agile Data Warehouse Design"
     resource: "Agile Data Warehouse Design (Lawrence Corr with Jim Stagnitto), ch. 3"
+  - title: "Data Modeling with Snowflake"
+    resource: "Data Modeling with Snowflake (Serge Gershkovich), ch. 13"
 ---
 
 Dimension attributes are relatively static but not fixed forever — product hierarchies get restructured, customers move. A slowly changing dimension (SCD) technique is the deliberate strategy chosen for how a [dimension-table](dimension-table.md) responds when a real-world attribute value changes. It's common for a single dimension table to combine different SCD techniques across its different attributes — there is no single correct technique for an entire table.
@@ -42,3 +44,26 @@ During requirements gathering, an attribute's SCD policy is discovered one attri
 Treat a type 1 ("current value") answer as a *reporting* default, not a *storage* mandate — for most attributes it's entirely feasible to store full type 2 history while still defaulting reports to current-value behavior, satisfying stakeholders who asked for "current" without destroying the underlying history a later requirement might need. A type 2 attribute can likewise be **recast** back to a current-value ("as is") view, or to a specific fixed date ("as at," e.g. a financial year-end), without needing to store the data any differently — see [current-value view over a type 2 dimension](current-value-view-over-type-2-dimension.md) for the self-join technique this relies on. This flexibility is also what lets stakeholders change their mind about current-vs-historic reporting later without a warehouse reload.
 
 Documenting this discovery directly on each dimension's worked examples — writing the "before" and "after" value into two rows and asking whether both rows should show the same value (type 1) or genuinely different values (type 2) — makes the consequence of each choice visible to stakeholders before it's finalized, rather than settling it as an abstract policy question. A [natural key](natural-key.md) itself should generally be treated as type 0: if it's known to actually change, that calls for dedicated ETL to detect and handle the change, not an ordinary attribute-level SCD policy. See [group change rule](group-change-rule.md) for distinguishing a genuine change from a same-attribute correction once type 2 is chosen, and [profile changes as SCD attributes vs. fact events](profile-changes-as-scd-vs-fact-events.md) for when a change is frequent or detailed enough that it should become its own fact table instead of a dimension attribute.
+
+## Validity metadata and change detection
+
+A type 2 dimension needs temporal metadata to join each fact to the value
+correct *at that point in time*: validity-interval columns (`valid_from` /
+`valid_to`, also called `from_date` / `to_date`) supply both the extra
+primary-key component (business key repeats across rows, so the from-date
+disambiguates) and the change timestamp, with a surrogate high date such as
+`9999-12-31` conventionally flagging the open-ended current row. The
+data-quality invariant: for each business key, from-dates are unique and
+intervals never overlap.
+
+Comparing every tracked column on each load to detect changes is
+O(columns); hashing all tracked columns into one diff-hash column (e.g.,
+MD5 over the concatenation) reduces change detection to a single comparison
+per row — a Data-Vault-inspired technique that applies to type 1 loads as
+well as type 2. In a hybrid (type 6-style) configuration the diff-hash is
+computed over the full set of historically tracked attributes jointly.
+
+Practical ceiling: most real designs never go beyond type 3 — types 0–3
+already balance performance, maintainability, and historical-reporting needs
+for ordinary attributes, with types 4–7 reserved for the volume and
+flexibility pressures described in their own notes.

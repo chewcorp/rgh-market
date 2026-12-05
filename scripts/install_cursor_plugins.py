@@ -21,13 +21,12 @@ Typical Cloud Agent environment.json:
 From a clone of this repo:
 
     python3 scripts/install_cursor_plugins.py --all
-    python3 scripts/install_cursor_plugins.py rgh-sme rgh-pre
+    python3 scripts/install_cursor_plugins.py rgh-sme bundle-curator
     python3 scripts/install_cursor_plugins.py --project --skills-only rgh-sme
 """
 from __future__ import annotations
 
 import argparse
-import hashlib
 import io
 import json
 import shutil
@@ -36,7 +35,6 @@ import tarfile
 import tempfile
 import urllib.error
 import urllib.request
-import zipfile
 from pathlib import Path
 from typing import Any, Callable
 
@@ -108,12 +106,6 @@ def plugin_index(catalog: dict[str, Any]) -> dict[str, dict[str, Any]]:
     return {entry["name"]: entry for entry in catalog.get("plugins", []) if entry.get("name")}
 
 
-def extract_zip(data: bytes, dest: Path) -> None:
-    dest.mkdir(parents=True, exist_ok=True)
-    with zipfile.ZipFile(io.BytesIO(data)) as zf:
-        zf.extractall(dest)
-
-
 def extract_git_subdir(data: bytes, subdir: str, dest: Path) -> None:
     """Extract `<anything>/<subdir>/...` from a GitHub-style tarball into dest."""
     wanted = subdir.strip("/") + "/"
@@ -148,7 +140,7 @@ def copy_plugin_tree(src: Path, dest: Path) -> None:
     shutil.copytree(
         src,
         dest,
-        ignore=shutil.ignore_patterns(".cloudsmith-source.json", "__pycache__", "*.pyc"),
+        ignore=shutil.ignore_patterns(".release-source.json", "__pycache__", "*.pyc"),
     )
 
 
@@ -203,21 +195,6 @@ def materialize_plugin(
             local_src = candidate
     if local_src is not None:
         copy_plugin_tree(local_src, dest)
-        return dest
-
-    archive = entry.get("archive") or {}
-    if archive.get("url"):
-        data = download(archive["url"])
-        expected = archive.get("sha256")
-        if expected:
-            actual = hashlib.sha256(data).hexdigest()
-            if actual != expected:
-                raise SystemExit(
-                    f"error: {name} archive sha256 {actual} != catalog {expected}"
-                )
-        if dest.exists():
-            shutil.rmtree(dest)
-        extract_zip(data, dest)
         return dest
 
     git = entry.get("git") or {}
@@ -311,7 +288,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--tarball-url",
         default=DEFAULT_GITHUB_TARBALL,
-        help="GitHub tarball used when a plugin has no Cloudsmith archive",
+        help="GitHub tarball plugins are extracted from when not run from a clone",
     )
     return parser.parse_args(argv)
 

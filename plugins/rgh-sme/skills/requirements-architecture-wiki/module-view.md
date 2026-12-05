@@ -7,7 +7,7 @@ description: >
   them — as distinct from how the system behaves at runtime.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), ch. 1"
 ---
 
 A module is an implementation unit that provides its responsibilities

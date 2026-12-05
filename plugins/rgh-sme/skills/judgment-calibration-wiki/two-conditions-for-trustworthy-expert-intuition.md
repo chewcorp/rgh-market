@@ -7,6 +7,8 @@ description: >
 sources:
   - title: Thinking, Fast and Slow
     resource: "Thinking, Fast and Slow (Kahneman), ch. 22"
+  - title: "Sources of Power: How People Make Decisions"
+    resource: "Sources of Power (Gary Klein), ch. 16"
 ---
 
 Kahneman and Klein's joint conclusion: **the confidence people have in their
@@ -36,3 +38,14 @@ youngster still makes confident mistakes en route to expertise.
 In low-validity environments, System 1 still produces fast, confident answers
 via [substitution](substitution-heuristic.md), and substituted answers feel
 subjectively indistinguishable from genuine expert judgment.
+
+Shanteau (1992) lists the conditions under which real expertise fails to
+develop at all: a dynamic (constantly shifting) domain; tasks requiring
+predicting human behavior; limited feedback opportunities; too little
+repetition to build a sense of typicality; too few trials overall. Under these
+conditions years of "experience" produce only smooth surface routines without
+underlying expertise — Klein's caution against equating tenure with skill
+(Sources of Power, ch. 16). Cause-and-effect that cannot be traced (many
+intervening variables, long delays) risks "stamping in the wrong strategy" as
+if validated; even heavily scrutinized history (did FDR's policies end the
+Depression?) can stay irreducibly unresolved.

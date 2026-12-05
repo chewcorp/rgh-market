@@ -19,11 +19,13 @@ separations of concern make the target-setting problem more tractable:
 1. **Which layer** — serving, training, or the application built on top of
    the model, each of which needs its own SLO vocabulary. Serving looks like
    an ordinary service (error rates, latency). Training looks like a
-   [pipeline](pipeline-sli-types.md) with its own throughput and completion
+   [   pipeline](pipeline-sli-types.md) with its own throughput and completion
    targets (e.g. "95% of training runs finish within N seconds" — a
    [freshness](pipeline-sli-types.md)-style deadline SLO, see
    [catch-up-time deadline alerting](catch-up-time-deadline-alerting.md) for
-   how to alert on one without noise). The application layer is closer to a
+   how to alert on one without noise). See [ML training pipeline monitoring
+   SLIs](ml-training-pipeline-monitoring-slis.md) for the full input/processing/run
+   checklist. The application layer is closer to a
    product metric than a systems one — e.g. the count of recommendations
    actually shown, or the rate of successful calls to the model server as
    observed by the calling application, which can differ from the model
@@ -44,8 +46,10 @@ separations of concern make the target-setting problem more tractable:
    geography or customer segment), often necessarily measured over a longer
    window than a serving-layer SLO would use. See
    [ML SLOs scoped to business outcome](ml-slo-scoped-to-business-outcome.md)
-   for why this layer is the one that should anchor the others rather than
-   standing as just one more item in the set.
+   and [business KPI and model metric
+   traceability](business-kpi-model-metric-traceability.md) for why this
+   layer is the one that should anchor the others rather than standing as
+   just one more item in the set.
 
 Treating these as three separate axes — rather than one flat SLO list —
 keeps a serving-layer error-rate miss from being confused with an

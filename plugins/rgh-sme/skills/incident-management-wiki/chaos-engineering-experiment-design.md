@@ -5,7 +5,15 @@ description: The four-step method for designing a chaos experiment (steady state
 sources:
   - title: "Release It!"
     resource: "Release It!: Design and Deploy Production-Ready Software, 2nd Edition (Michael T. Nygard), ch. 17"
+  - title: "The DevOps Handbook"
+    resource: "The DevOps Handbook (Gene Kim, Jez Humble, Patrick Debois, John Willis, Nicole Forsgren), ch. 19"
 ---
+
+Michael Nygard (*Release It!*) compared deliberate failure modes to crumple
+zones in cars: decide which features are indispensable, then build in failure
+modes that keep cracks away from those features — if you do not design your
+failure modes, you get whatever unpredictable and usually dangerous ones emerge
+on their own.
 
 Chaos engineering as an organizational practice — deliberately injecting
 controlled failure into a system, in staging or production, to surface
@@ -49,4 +57,11 @@ availability zone, Latency Monkey injects artificial network latency to
 verify timeout and circuit-breaker behavior holds, and Conformity Monkey
 terminates instances that violate a defined operational/security baseline
 — each a narrow, repeatable instance of the same steady-state/hypothesis/
-inject/verify structure above.
+inject/verify structure above. The payoff shows up under real stress: during
+the 2014 emergency reboot of roughly 10% of the Amazon EC2 fleet (a Xen
+security patch), Netflix had 218 of 2,700+ production Cassandra nodes rebooted
+and 22 fail to come back — yet experienced zero downtime that weekend because
+Cassandra had repeatedly participated in Chaos Monkey exercises. Christos
+Kalantzis recalled: "When we got the news about the emergency EC2 reboots, our
+jaws dropped... Then I remembered all the Chaos Monkey exercises we've gone
+through. My reaction was, 'Bring it on!'"

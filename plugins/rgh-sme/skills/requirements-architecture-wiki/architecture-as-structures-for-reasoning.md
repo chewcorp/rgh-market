@@ -7,7 +7,7 @@ description: >
   and a system normally has several such structures at once.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), Prologue"
 ---
 
 Architecture is not a single diagram or a single decomposition. It is the

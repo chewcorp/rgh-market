@@ -10,6 +10,8 @@ sources:
     resource: "Refactoring: Improving the Design of Existing Code (Fowler, Beck), ch. 2"
   - title: "Software Engineering at Google"
     resource: "Software Engineering at Google (Winters, Manshreck, Wright), ch. 26"
+  - title: "Software Engineering at Google"
+    resource: "Software Engineering at Google (Winters, Manshreck, Wright), ch. 16"
 ---
 
 # Trunk-Based Development
@@ -19,6 +21,45 @@ branching off the shared codebase to avoid stepping on others — that
 defers integration pain and makes culprit-finding harder later. The
 preferred model is continued development at head in a shared codebase,
 backed by CI testing, automatic rollbacks, and culprit finding.
+
+The [one version rule](one-version-rule.md) reinforces this: long-lived dev
+branches re-introduce choice — a team's branch-only component means
+depending on it is depending on a branch, not trunk. The fix is commit new
+work to trunk, gate it at runtime until ready ([feature flag blast radius
+isolation](feature-flag-blast-radius-isolation.md)), and use visibility
+restrictions or coexistence-by-design rather than a parallel branch. DORA
+research (*Accelerate*) finds a predictive relationship between trunk-based
+development and high-performing organizations; at Google-scale only a
+handful of teams maintain long-lived dev branches, almost always for unusual
+data-at-rest or API compatibility-over-time requirements — deliberately rare
+and expensive.
+
+**Release branches** with limited cherry-picks remain common for monthly
+cadences or shipped devices where the field version must be known exactly —
+keep cherry-picks minimal and don't plan to remerge with trunk. DORA research
+finds release branches practically absent in the highest-functioning
+organizations with [continuous deployment vs continuous
+delivery](continuous-deployment-vs-continuous-delivery.md) — easier to fix
+and redeploy from trunk for digital products; tangible shipped products still
+need field-pinned snapshots. Release branches are benign when abandoned after
+support ends rather than merged back — unlike dev branches, the technology
+isn't the problem, the usage pattern is.
+
+**Dev branches** in the pre-CI era protected trunk stability but are
+inherently misguided today: the same commits merge eventually; small merges
+by the authoring engineer beat batched merges by someone else; isolating
+regressions is harder when many changes land in one large merge. Long-lived
+isolated branches make coordination expensive, and orgs often misdiagnose
+"merges are risky" as a reason to slow down — adding Build Master roles and
+merge-strategy meetings — instead of fixing root causes ([build quality
+in](build-quality-in.md), CI, code review). Non-merging teams repeatedly re-
+sync and retest — pure overhead. Uncommitted local work is conceptually a
+branch too; at scale, tracking every engineer's open files to coordinate
+refactors doesn't scale.
+
+Large-scale changes tooling depends on trunk too: codebase-wide refactors on
+trunk are already major; an unbounded hidden dev-branch population needing
+the same refactor would be unsustainable.
 
 Long-lived feature branches create a form of change risk that is easy to
 underestimate: integration pain grows faster than linearly with branch age,

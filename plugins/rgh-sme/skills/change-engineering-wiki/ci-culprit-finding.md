@@ -24,6 +24,14 @@ Two approaches speed identification:
 2. **Developer binary search** — tools let an engineer walk a batch to
    find the likely breaking change interactively.
 
+**Failure isolation across services:** in distributed architectures, stage
+combinations of a stable local server with upstream microservices' new
+servers to learn whether a failure originates locally or upstream.
+Version skew makes environments incompatible and produces false positives
+(problems in a staged combination that wouldn't surface in production).
+[Microservice hotswap isolation testing](microservice-hotswap-isolation-testing.md)
+is one post-submit pattern when full staging fan-out is too expensive.
+
 Culprit finding feeds [build cop rollback
 discipline](build-cop-rollback-discipline.md): fast isolation makes
 rollback or fix-forward decisions timely enough to restore [green head vs

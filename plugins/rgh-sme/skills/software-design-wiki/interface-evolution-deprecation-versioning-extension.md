@@ -8,6 +8,8 @@ description: >
 sources:
   - title: "Software Architecture in Practice, 4th Edition"
     resource: "Software Architecture in Practice, 4th ed. (Bass, Clements, Kazman, with Cesare Pautasso), ch. 15"
+  - title: "Patterns for API Design"
+    resource: "Patterns for API Design (Zimmermann et al.), ch. 8"
 ---
 
 A published interface is a contract, and unlike free-floating internal
@@ -26,7 +28,13 @@ interface anyway, each with a different cost profile:
   each actor specify which version it uses. The old version is deprecated
   (and eventually removed) only once nothing still depends on it. This
   costs ongoing maintenance of multiple live versions in exchange for never
-  forcing an actor to move on someone else's schedule.
+  forcing an actor to move on someone else's schedule. This presupposes an
+  explicit version identifier carried in the interface description and in
+  exchanged messages: without it, a consumer cannot detect an incompatible
+  version to reject it, and the producer cannot trace which consumers depend
+  on which version to know when retirement is safe. Number the identifier
+  with [semantic versioning](semantic-versioning-contract.md) so the number
+  itself signals compatibility impact.
 - **Extension** — leave the original interface completely untouched and
   add new resources alongside it for the desired change. If the new
   resources introduce no incompatibility with the old ones, the element can
@@ -56,7 +64,16 @@ Choosing among the three is a cost trade-off, not a search for a uniformly
 who miss the warning; versioning is safest for actors but means carrying
 multiple live implementations; extension-with-mediator is a middle ground
 that keeps both old and new actors served through one implementation, at
-the cost of writing and maintaining the translation layer itself.
+the cost of writing and maintaining the translation layer itself. Each
+technique refines into a concrete retirement policy once the interface has
+external consumers you cannot refactor: [two versions in
+production](two-versions-in-production.md) bounds versioning to a sliding
+window, a [limited lifetime guarantee](limited-lifetime-guarantee.md)
+replaces the open-ended window with a fixed expiry, [aggressive
+obsolescence](aggressive-obsolescence.md) makes deprecation's
+release-deprecate-remove sequence explicit and part-granular, and an
+[experimental preview](experimental-preview.md) precedes any of them while
+the new contract is still unstable.
 
 This applies beyond a single module's method signatures — a database
 schema is itself an interface, and the same three techniques (deprecate a

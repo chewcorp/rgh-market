@@ -8,6 +8,8 @@ description: >
 sources:
   - title: Working Effectively with Legacy Code
     resource: "Working Effectively with Legacy Code (Feathers), ch. 3"
+  - title: "Software Engineering at Google"
+    resource: "Winters, Manshreck, and Wright, ch. 13"
 ---
 
 Worked example, a point-of-sale `Sale` class whose `scan(barcode)` method
@@ -45,9 +47,12 @@ values into an accessible global data structure for the test to inspect.
 
 See [mock objects](mock-objects.md) for a heavier-weight escalation of the
 same idea, [dependency injection](dependency-injection-pattern.md) for the
-named roles in how a fake gets supplied to the code under test,
+named roles in how a fake gets supplied to the code under test, and
 [virtualizing external resources](virtualize-external-resources-for-testing.md)
 for applying the same substitution idea to a resource like time or a data
-source rather than a collaborator object, [contract tests for fakes](contract-tests-for-fakes.md)
-for keeping fakes aligned with real APIs, and [prefer real implementations in
-tests](prefer-real-implementations-in-tests.md) when fidelity and speed allow.
+source rather than a collaborator object.
+
+At organizational scale, the real implementation's owner should maintain a
+shared fake and protect it with [contract tests](fake-contract-tests.md). A fake
+is worthwhile when its productivity gain exceeds the ongoing cost of preserving
+[contract fidelity](fake-contract-fidelity.md).

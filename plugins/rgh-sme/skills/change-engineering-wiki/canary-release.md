@@ -38,7 +38,9 @@ A canary process needs three things:
 3. Integration of that evaluation into the release process itself —
    automatic pause/rollback, or escalation to a human — often implemented
    via [production prober testing](production-prober-testing.md) canary
-   analysis (prober assertions plus metric divergence vs baseline).
+   analysis (prober assertions plus metric divergence vs baseline). Taken
+   to full automation, this becomes a [cluster immune
+   system](cluster-immune-system.md).
 
 Why it matters more than testing alone: a full rollout of a bug that
 induces a 20% error rate produces a sustained 20% platform-wide error rate

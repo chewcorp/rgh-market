@@ -4,7 +4,7 @@ title: Enterprise Data Warehouse Bus Matrix
 description: The design and communication tool for the bus architecture, with business processes as rows and conformed dimensions as columns.
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
-    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2, 4"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 1, 2, 4"
   - title: "Star Schema: The Complete Reference"
     resource: "Star Schema: The Complete Reference (Christopher Adamson), ch. 5"
   - title: "Agile Data Warehouse Design"
@@ -18,6 +18,10 @@ A plain table diagram naming which stars share which dimensions (rather than a m
 Within a grouped rollup column, mark a process row under every rollup level its own dimension can validly reach, not just its most granular one — a fact table built at full salesrep detail should be checked under "salesrep," but also under the coarser "territory" and "region" columns it rolls up to. This turns the matrix into a direct lookup for valid [drilling across](drilling-across.md) pairings: any column with a shared checkmark between two process rows identifies a level both can be compared at (a fact table with only territory-level detail sharing a checkmark under "region" with a full-detail salesrep fact table, for instance), without requiring a reader to separately reason about which rollups are implied.
 
 A **detailed implementation bus matrix** expands each process row further into specific fact tables or OLAP cubes, at which level precise [grain](grain.md) statements and fact lists can be documented.
+
+## Agile alignment
+
+Many agile tenets align with Kimball practice — focus on business value, close business/dev collaboration, adapting to evolving requirements, iterative/incremental delivery. A common criticism of agile is weak planning, architecture, and governance; the bus matrix directly addresses this, providing a framework and master plan for agile development and identifying reusable [conformed dimensions](conformed-dimensions.md) that reduce time-to-market — new ETL work increasingly focuses on fact tables alone, since dimension tables are "already sitting on the shelf ready to go." Teams that claim conformed dimensions are "just not feasible" under agile pressure underestimate how conformance *enables* agile delivery; agile without this framework tends to produce standalone data stovepipes that don't tie to other analytic information. The recommended balance is to encourage agility while avoiding isolated data sets.
 
 ## Uses
 

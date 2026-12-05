@@ -5,6 +5,8 @@ description: Principles for designing concise, practical checklists that prevent
 sources:
   - title: "The Checklist Manifesto"
     resource: "The Checklist Manifesto (Atul Gawande), ch. 2, 6, 8"
+  - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
+    resource: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition (Kimball, Ross), ch. 11"
 ---
 
 # Verification Checklist Design

@@ -2,19 +2,43 @@
   "bundle": "api-design",
   "concepts": [
     {
+      "concept_id": "add-remove-association-methods",
+      "description": "Manage a metadata-free many-to-many relationship with custom add and remove methods instead of exposing each association as a resource.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001836976045810079,
+      "title": "Add/Remove Association Methods"
+    },
+    {
       "concept_id": "add-remove-custom-methods",
       "description": "Pair of custom methods that join or split a many-to-many relationship without exposing a third association resource, at the cost of relationship metadata.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0026498114708302717,
+      "pagerank": 0.002219398642444515,
       "title": "Add-Remove Custom Methods"
+    },
+    {
+      "concept_id": "additive-api-change-risk",
+      "description": "New fields, resources, and methods can break clients through capacity limits, enumeration assumptions, or new lifecycle dependencies.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Additive API Change Risk"
+    },
+    {
+      "concept_id": "advisory-page-size",
+      "description": "Treat the requested page size as an upper bound so the server can preserve latency under uneven or expensive scans.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Advisory Page Size"
     },
     {
       "concept_id": "aggressive-obsolescence",
       "description": "Deprecate and remove API parts or versions on a relative timeline after announcement, minimizing provider maintenance for low-value functionality.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.00726130786061211,
+      "pagerank": 0.006117989236978088,
       "title": "Aggressive Obsolescence"
     },
     {
@@ -22,7 +46,7 @@
       "description": "A sliding-window lifecycle with one Preview and one Current version, rapid promotion, and timed deprecation that trades long-term stability for fresh features.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.007766334051002158,
+      "pagerank": 0.006521880762976739,
       "title": "Agile Instability Versioning"
     },
     {
@@ -30,23 +54,39 @@
       "description": "A collection-scoped custom write method that ingests non-addressable entries for aggregate-only access instead of creating individually retrievable resources.",
       "inbound_link_count": 0,
       "outbound_link_count": 7,
-      "pagerank": 0.001195346152298442,
+      "pagerank": 0.0009929600228301548,
       "title": "Anonymous Write"
+    },
+    {
+      "concept_id": "api-access-control-list",
+      "description": "Ordered permit/deny entries with an explicit default that gate API access and tiered rate limits by client identity.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0009929600228301548,
+      "title": "API Access Control List"
     },
     {
       "concept_id": "api-description",
       "description": "The shared human- and machine-readable specification of message structures, behavior, quality policies, and organizational facts clients need to invoke an API correctly.",
       "inbound_link_count": 25,
       "outbound_link_count": 9,
-      "pagerank": 0.021542243375338662,
+      "pagerank": 0.01827425042375506,
       "title": "API Description"
+    },
+    {
+      "concept_id": "api-description-consistency",
+      "description": "Treat documentation changes as contract changes and keep schema, semantics, examples, versions, and policies synchronized.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "API Description Consistency"
     },
     {
       "concept_id": "api-design-challenges",
       "description": "Structural reasons API design is hard \u2014 diverse clients, market pressure, distribution realities, lost control, evolution lock-in, mismatched backends, and shifting technology.",
       "inbound_link_count": 2,
       "outbound_link_count": 7,
-      "pagerank": 0.002135156766409941,
+      "pagerank": 0.0017736496733966487,
       "title": "API Design Challenges"
     },
     {
@@ -54,7 +94,7 @@
       "description": "A reusable interface blueprint for recurring API problems, documented with motivation through trade-offs, chosen early because public contracts resist change.",
       "inbound_link_count": 0,
       "outbound_link_count": 8,
-      "pagerank": 0.001195346152298442,
+      "pagerank": 0.0009929600228301548,
       "title": "API Design Pattern"
     },
     {
@@ -62,15 +102,23 @@
       "description": "Five recurring endpoint and contract dimensions \u2014 specificity, granularity, richness, freshness, and stability \u2014 that designers balance on every API surface.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0015266191235748703,
+      "pagerank": 0.001268144593257203,
       "title": "API Design Recurring Trade-offs"
+    },
+    {
+      "concept_id": "api-documentation-depth",
+      "description": "Increase API-description detail as client teams become more distant, numerous, long-lived, or unknown to the provider.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "API Documentation Depth"
     },
     {
       "concept_id": "api-key-as-message-element",
       "description": "A long-lived client token in the message for identification and billing without transmitting full account credentials on every call.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 11,
       "outbound_link_count": 6,
-      "pagerank": 0.007871510366369662,
+      "pagerank": 0.006922737343404524,
       "title": "API Key as Message Element"
     },
     {
@@ -78,7 +126,7 @@
       "description": "The contract-layer decision space for balancing QoS, security, and economics through identification, metering, limits, SLAs, errors, and context packaging.",
       "inbound_link_count": 1,
       "outbound_link_count": 10,
-      "pagerank": 0.0012588489168747828,
+      "pagerank": 0.0010457110242664,
       "title": "API Quality Governance"
     },
     {
@@ -86,7 +134,7 @@
       "description": "Relative measures of API success \u2014 business value, discoverability, onboarding speed, support burden, and lifetime adaptability \u2014 that trade off against each other.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.001865786338589289,
+      "pagerank": 0.0015498868195080934,
       "title": "API Success Criteria"
     },
     {
@@ -94,7 +142,7 @@
       "description": "Splitting large partner-facing APIs by role and business process so changes affect only the clients that use that surface.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.001195346152298442,
+      "pagerank": 0.0009929600228301548,
       "title": "API Surface Segregation"
     },
     {
@@ -102,7 +150,7 @@
       "description": "Where an API is reachable \u2014 public internet, restricted community network, or solution-internal only \u2014 shaping security, funding, and lifecycle obligations.",
       "inbound_link_count": 6,
       "outbound_link_count": 7,
-      "pagerank": 0.0044437139302444155,
+      "pagerank": 0.0037250211937145043,
       "title": "API Visibility"
     },
     {
@@ -110,7 +158,7 @@
       "description": "Conventions for expressive, simple, predictable names on the public API surface \u2014 methods, resources, fields \u2014 including grammar, units, and case.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0037681970911902724,
+      "pagerank": 0.0031524531957351195,
       "title": "API Wire Naming"
     },
     {
@@ -118,7 +166,7 @@
       "description": "Quality goals \u2014 understandability, hiding, coupling autonomy, modifiability, performance, data parsimony, and security \u2014 that drive concrete API pattern choices.",
       "inbound_link_count": 4,
       "outbound_link_count": 7,
-      "pagerank": 0.0027463001619265695,
+      "pagerank": 0.0022813193214673722,
       "title": "Architecturally Significant API Requirements"
     },
     {
@@ -126,15 +174,47 @@
       "description": "Convenience list methods on parent resources that imply a filter on the underlying association collection.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.005422216601241292,
+      "pagerank": 0.004690546393524485,
       "title": "Association Alias List Methods"
+    },
+    {
+      "concept_id": "association-managing-side",
+      "description": "An add/remove relationship contract must choose one resource as the manager to keep mutation semantics and naming unambiguous.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001414968034320117,
+      "title": "Association Managing Side"
+    },
+    {
+      "concept_id": "association-membership-preconditions",
+      "description": "Adding an existing membership and removing an absent membership should return distinct precondition errors.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Association Membership Preconditions"
+    },
+    {
+      "concept_id": "association-pair-uniqueness",
+      "description": "Enforce at most one active association resource for a given pair of participant identifiers.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001836976045810079,
+      "title": "Association Pair Uniqueness"
+    },
+    {
+      "concept_id": "association-referential-integrity",
+      "description": "On participant deletion, either restrict deletion or leave association references dangling instead of triggering unbounded cascades.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Association Referential Integrity"
     },
     {
       "concept_id": "association-resource",
       "description": "A first-class resource representing a many-to-many join with its own metadata, created and deleted like any other resource.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.007616143909183846,
+      "pagerank": 0.006923204433167905,
       "title": "Association Resource"
     },
     {
@@ -142,31 +222,47 @@
       "description": "Treat inline list fields as wholes \u2014 replace entirely on update, never expose per-index mutation \u2014 to avoid dual entry points and ordering races.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.008431887570935248,
+      "pagerank": 0.00706568566812012,
       "title": "Atomic List Field"
+    },
+    {
+      "concept_id": "atomic-message-parameter",
+      "description": "Use one named primitive or binary value when a message exchanges a single unstructured datum.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Atomic Message Parameter"
     },
     {
       "concept_id": "atomic-parameter",
       "description": "A single scalar or binary value in a request or response \u2014 the simplest representation element with explicit type, cardinality, and meaning.",
       "inbound_link_count": 13,
       "outbound_link_count": 8,
-      "pagerank": 0.013904772929330544,
+      "pagerank": 0.012069843014456015,
       "title": "Atomic Parameter"
     },
     {
       "concept_id": "atomic-parameter-list",
       "description": "A flat grouping of related atomic parameters whose co-location makes relatedness explicit in the contract and on the wire.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.007664956414962049,
+      "pagerank": 0.007384720176094958,
       "title": "Atomic Parameter List"
+    },
+    {
+      "concept_id": "avoid-polymorphic-resource-methods",
+      "description": "Do not make one generic operation target unrelated resource types merely because their current method signatures coincide.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Avoid Polymorphic Resource Methods"
     },
     {
       "concept_id": "backend-integration-api",
       "description": "A message-based remote API consumed exclusively by other backends for B2B or in-application service decomposition without frontend coupling.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0019510029027821243,
+      "pagerank": 0.0016252742876181909,
       "title": "Backend Integration API"
     },
     {
@@ -174,7 +270,7 @@
       "description": "Explicit categories of server-side change \u2014 new functionality, bug fixes, mandated compliance, performance, semantics \u2014 and how each can break clients.",
       "inbound_link_count": 17,
       "outbound_link_count": 4,
-      "pagerank": 0.024218693892660494,
+      "pagerank": 0.020430002685552586,
       "title": "Backward Compatibility Policy"
     },
     {
@@ -182,7 +278,7 @@
       "description": "Definitions of when an old client works against a new provider and when a new client works against an older provider, and why both erode after launch.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.006341819461368068,
+      "pagerank": 0.00533433644512131,
       "title": "Backward and Forward Compatibility"
     },
     {
@@ -190,23 +286,47 @@
       "description": "Custom collection-scoped methods that apply standard get, create, update, or delete semantics atomically across multiple resources in one request.",
       "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.006479782353425907,
+      "pagerank": 0.0054595422710938535,
       "title": "Batch Operations"
+    },
+    {
+      "concept_id": "behavioral-api-description",
+      "description": "Document preconditions, postconditions, invariants, state changes, idempotency, consistency, freshness, and invocation sequences alongside wire syntax.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Behavioral API Description"
     },
     {
       "concept_id": "boolean-field-conventions",
       "description": "Naming and default-value rules for yes-no wire fields so clients parse intent without double negatives or ambiguous zero-value defaults.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.003263170791901089,
+      "pagerank": 0.002728253015102974,
       "title": "Boolean Field Conventions"
+    },
+    {
+      "concept_id": "bug-fix-api-compatibility",
+      "description": "A bug fix is compatible only when clients could not reasonably depend on the old observable behavior.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Bug-Fix API Compatibility"
+    },
+    {
+      "concept_id": "chunked-resource-read",
+      "description": "Apply cursor pagination within one oversized resource when a single representation is unsafe to transfer at once.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Chunked Resource Read"
     },
     {
       "concept_id": "client-retry-eligibility",
       "description": "Which HTTP failures and methods are safe to retry, grouped by whether the server likely never started work versus ambiguous or permanent errors.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.004578320902917257,
+      "pagerank": 0.0038435615107354597,
       "title": "Client Retry Eligibility"
     },
     {
@@ -214,7 +334,7 @@
       "description": "A resource id combined with a revision id using an @ separator so the standard get method can retrieve a specific revision without changing its request shape.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0033232271839170446,
+      "pagerank": 0.002780817910571558,
       "title": "Compound Revision Identifier"
     },
     {
@@ -222,15 +342,31 @@
       "description": "A side-effect-free remote function whose result depends only on request input and neither reads nor writes provider application state.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.005787198823623109,
+      "pagerank": 0.004856543785530906,
       "title": "Computation Function"
+    },
+    {
+      "concept_id": "concurrency-rate-limit",
+      "description": "Cap simultaneous in-flight requests separately from requests per time window when bursts threaten shared service capacity.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Concurrency Rate Limit"
+    },
+    {
+      "concept_id": "conditional-api-request",
+      "description": "Let a client attach a resource fingerprint so unchanged representations avoid redundant processing and transfer.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Conditional API Request"
     },
     {
       "concept_id": "conditional-request",
       "description": "Client-supplied version metadata that skips full response bodies when server data is unchanged, saving bandwidth on rarely mutating resources.",
       "inbound_link_count": 2,
       "outbound_link_count": 8,
-      "pagerank": 0.002204311868286841,
+      "pagerank": 0.0018586222811621308,
       "title": "Conditional Request"
     },
     {
@@ -238,7 +374,7 @@
       "description": "A payload-level grouping of metadata elements for invocation context that survives protocol translation and spans single requests or whole conversations.",
       "inbound_link_count": 7,
       "outbound_link_count": 12,
-      "pagerank": 0.007180070822596321,
+      "pagerank": 0.006109350877717914,
       "title": "Context Representation"
     },
     {
@@ -246,7 +382,7 @@
       "description": "POST custom methods that duplicate or relocate resources when identifiers and parents are otherwise immutable under standard update.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.001195346152298442,
+      "pagerank": 0.0009929600228301548,
       "title": "Copy and Move Custom Methods"
     },
     {
@@ -254,39 +390,79 @@
       "description": "A recommended ASCII encoding for resource ids with high density, forgiving decoding, and excluded confusable characters.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.01109965098450133,
+      "pagerank": 0.009382636964645166,
       "title": "Crockford Base32 Identifier"
     },
     {
       "concept_id": "cross-reference-field",
       "description": "A string identifier field on one resource pointing at another, decoupled from the target's lifetime and validated only by client convention.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.003988980880842482,
+      "pagerank": 0.004232960697385101,
       "title": "Cross-Reference Field"
+    },
+    {
+      "concept_id": "cursor-pagination",
+      "description": "Split a large repetitive result set into bounded responses linked by opaque continuation tokens.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Cursor Pagination"
     },
     {
       "concept_id": "custom-method",
       "description": "Non-standard RPC-style operations that may perform side effects and break standard-method guarantees when CRUD semantics would bend the interface.",
       "inbound_link_count": 14,
       "outbound_link_count": 8,
-      "pagerank": 0.01368908436847086,
+      "pagerank": 0.011542950742221354,
       "title": "Custom Method"
+    },
+    {
+      "concept_id": "custom-method-boundary",
+      "description": "Use a custom method when an operation cannot preserve the semantic guarantees of a standard resource method.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001836976045810079,
+      "title": "Custom Method Boundary"
+    },
+    {
+      "concept_id": "custom-method-target",
+      "description": "Attach a custom method to the resource or collection that is the operation's semantic focus.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Custom Method Target"
     },
     {
       "concept_id": "custom-method-targeting",
       "description": "Whether a custom method attaches to one resource, its parent collection, or a wildcard collection when acting on many related items.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002794960647004765,
+      "pagerank": 0.002339972360013076,
       "title": "Custom Method Targeting"
+    },
+    {
+      "concept_id": "custom-method-wire-shape",
+      "description": "Expose nonstandard resource actions with an explicit verb and an unambiguous action separator.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Custom Method Wire Shape"
+    },
+    {
+      "concept_id": "dangling-cross-reference",
+      "description": "Ordinary cross-references may remain after their target is deleted, and clients should treat target existence as a separate check.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 1,
+      "pagerank": 0.0033984056919557633,
+      "title": "Dangling Cross-Reference"
     },
     {
       "concept_id": "data-element",
       "description": "A domain payload field in a message, distinct from metadata, identifiers, and links, usually carried as atomic parameters or parameter trees.",
       "inbound_link_count": 6,
       "outbound_link_count": 12,
-      "pagerank": 0.00602837751083122,
+      "pagerank": 0.0051583296515693225,
       "title": "Data Element"
     },
     {
@@ -294,15 +470,31 @@
       "description": "A shared storage endpoint with creation and retrieval operations that lets parties exchange data without simultaneous availability or prior mutual knowledge.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0034518831565007076,
+      "pagerank": 0.0029066537190774876,
       "title": "Data Transfer Resource"
+    },
+    {
+      "concept_id": "deduplication-response-fidelity",
+      "description": "Replay the original response for a duplicate request even when underlying resource state has since changed.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Deduplication Response Fidelity"
+    },
+    {
+      "concept_id": "deduplication-window",
+      "description": "Bound request-response cache retention while covering realistic retry intervals.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Deduplication Window"
     },
     {
       "concept_id": "delete-revision",
       "description": "A dedicated custom method that hard-deletes one revision by compound id, kept separate from standard delete to avoid catastrophic confusion.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.005349378335116478,
+      "pagerank": 0.004510545602275241,
       "title": "Delete Revision"
     },
     {
@@ -310,15 +502,31 @@
       "description": "API DX as function, stability, ease of use, and clarity \u2014 with short-term adoption and long-term runtime quality facets for clients and provider-side teams.",
       "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.002902384569344971,
+      "pagerank": 0.002410976807520882,
       "title": "Developer Experience"
+    },
+    {
+      "concept_id": "dynamic-cross-reference-type",
+      "description": "Pair an identifier with an explicit resource-type field when one reference slot can target several resource kinds.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Dynamic Cross-Reference Type"
+    },
+    {
+      "concept_id": "embedded-entity",
+      "description": "Include selected related-resource data inside a representation when most clients need it immediately and one snapshot is worth the larger payload.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Embedded Entity"
     },
     {
       "concept_id": "embedded-entity-vs-linked-information-holder",
       "description": "Two ways to expose related data in a message \u2014 inline nested representation versus a link to a separate information-holder endpoint \u2014 trading call count, size, privacy, and evolution cost.",
       "inbound_link_count": 11,
       "outbound_link_count": 9,
-      "pagerank": 0.01078828429321088,
+      "pagerank": 0.009316193351220073,
       "title": "Embedded Entity vs Linked Information Holder"
     },
     {
@@ -326,7 +534,7 @@
       "description": "Competing forces \u2014 accuracy, autonomy, scale, consistency, idempotence, and auditability \u2014 that shape endpoint granularity and operation responsibility choices.",
       "inbound_link_count": 2,
       "outbound_link_count": 9,
-      "pagerank": 0.0016320100888289146,
+      "pagerank": 0.001355691631525794,
       "title": "Endpoint Operation Design Challenges"
     },
     {
@@ -334,7 +542,7 @@
       "description": "The contract-level structure for reporting failures \u2014 machine-readable code, human message, and optional structured details.",
       "inbound_link_count": 9,
       "outbound_link_count": 11,
-      "pagerank": 0.011492430249332964,
+      "pagerank": 0.009716654955237025,
       "title": "Error Report Shape"
     },
     {
@@ -342,15 +550,23 @@
       "description": "A best-effort API or version released outside normal governance with no stability, functionality, or longevity commitments, to gather early feedback.",
       "inbound_link_count": 4,
       "outbound_link_count": 7,
-      "pagerank": 0.006490105698281646,
+      "pagerank": 0.005503056762946043,
       "title": "Experimental Preview"
+    },
+    {
+      "concept_id": "explicit-api-compatibility-policy",
+      "description": "Publish which additive, corrective, semantic, and nonfunctional changes may occur within one API version.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 1,
+      "pagerank": 0.0026809920687900024,
+      "title": "Explicit API Compatibility Policy"
     },
     {
       "concept_id": "exponential-backoff-with-jitter",
       "description": "Client-side retry timing that doubles wait after each failure, caps delay and attempt count, and adds random jitter to desynchronize herds.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0038955887955971396,
+      "pagerank": 0.0032703987867546192,
       "title": "Exponential Backoff With Jitter"
     },
     {
@@ -358,7 +574,7 @@
       "description": "Permanent hard removal via a dedicated custom method when standard delete performs soft deletion only.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.006864965398868035,
+      "pagerank": 0.005798691228959277,
       "title": "Expunge Custom Method"
     },
     {
@@ -366,7 +582,7 @@
       "description": "A dotted-path list selecting which resource fields to return on get or apply on update, minimizing transfer without becoming a general query language.",
       "inbound_link_count": 9,
       "outbound_link_count": 3,
-      "pagerank": 0.01290523000299363,
+      "pagerank": 0.010871018544098932,
       "title": "Field Mask"
     },
     {
@@ -374,47 +590,103 @@
       "description": "Deleting a dynamic map entry by naming its path in an explicit field mask while keeping that key absent from the PATCH body.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.004484755199735168,
+      "pagerank": 0.003752959206894824,
       "title": "Field Mask Map Key Removal"
+    },
+    {
+      "concept_id": "field-mask-scope",
+      "description": "Use field masks for partial resource retrieval and update, not as a relational query or arbitrary document-transformation language.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Field-Mask Scope"
     },
     {
       "concept_id": "field-mask-unknown-path-tolerance",
       "description": "Silently ignore field-mask paths that do not match the current schema so clients survive API evolution without hard errors.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.00505484634920302,
+      "pagerank": 0.004241726977899333,
       "title": "Field Mask Unknown Path Tolerance"
+    },
+    {
+      "concept_id": "filter-extension-functions",
+      "description": "Add well-scoped named functions to a filter language instead of overloading its core operators with ambiguous wildcard behavior.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.002875892070045353,
+      "title": "Filter Extension Functions"
+    },
+    {
+      "concept_id": "filtering-repeated-fields",
+      "description": "Filter repeated fields by membership rather than array position unless order is an explicit part of the resource contract.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Filtering Repeated Fields"
+    },
+    {
+      "concept_id": "flatten-resource-hierarchies",
+      "description": "Remove hierarchy levels whose deletion and access do not truly cascade, representing them as fields or ordinary references instead.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Flatten Resource Hierarchies"
     },
     {
       "concept_id": "frontend-integration-api",
       "description": "A message-based remote API from backend to client-side UIs for displaying, updating, and invoking activities on behalf of end users.",
       "inbound_link_count": 2,
       "outbound_link_count": 9,
-      "pagerank": 0.0022877242300243035,
+      "pagerank": 0.0019057784933357719,
       "title": "Frontend Integration API"
+    },
+    {
+      "concept_id": "get-field-mask-defaults",
+      "description": "An omitted retrieval mask should return the normal complete representation, with documented opt-in exceptions for exceptionally costly fields.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Get Field-Mask Defaults"
     },
     {
       "concept_id": "good-api-design-qualities",
       "description": "Four contract-level goals \u2014 operational, expressive, simple, predictable \u2014 that guide surface design beyond bare functional correctness.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0020670021375560343,
+      "pagerank": 0.0017170344228436816,
       "title": "Good API Design Qualities"
+    },
+    {
+      "concept_id": "hermetic-filter-evaluation",
+      "description": "Evaluate a filter from one resource alone so matching never triggers remote lookups or unbounded cross-resource work.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0022152141600618354,
+      "title": "Hermetic Filter Evaluation"
     },
     {
       "concept_id": "hierarchical-resource-identifier",
       "description": "When parent collection segments belong in an id because ownership is permanent and implies cascading delete or security \u2014 not for mutable associations.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.006391478691069488,
+      "pagerank": 0.005408689136295506,
       "title": "Hierarchical Resource Identifier"
+    },
+    {
+      "concept_id": "human-and-machine-readable-api-contract",
+      "description": "Pair a machine-validatable interface definition with human semantic guidance so tooling and developers share one contract.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Human- and Machine-Readable API Contract"
     },
     {
       "concept_id": "id-element",
       "description": "A data element stereotype whose value identifies a resource or entity for lookup, update, or linking.",
       "inbound_link_count": 7,
       "outbound_link_count": 11,
-      "pagerank": 0.006733494537961019,
+      "pagerank": 0.0057447891575259655,
       "title": "Id Element"
     },
     {
@@ -422,23 +694,71 @@
       "description": "A trailing check character that distinguishes typos and invalid ids from ids that simply do not exist in the system.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.01666566904263598,
+      "pagerank": 0.01409762941044863,
       "title": "Identifier Checksum"
+    },
+    {
+      "concept_id": "identifier-only-association-mutation",
+      "description": "Add and remove relationship requests should carry only the managing parent and associated resource identifier.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Identifier-Only Association Mutation"
+    },
+    {
+      "concept_id": "identifier-uniqueness-scope",
+      "description": "Define an identifier's uniqueness across resource type, API, organization, space, and time rather than assuming every ID is global and permanent.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001836976045810079,
+      "title": "Identifier Uniqueness Scope"
+    },
+    {
+      "concept_id": "immutable-association-participants",
+      "description": "The two participant references of an association resource should not change after creation.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Immutable Association Participants"
+    },
+    {
+      "concept_id": "imperative-api-operation-names",
+      "description": "Name network operations as imperative verb-noun commands whose result shape and remote effect are clear.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Imperative API Operation Names"
+    },
+    {
+      "concept_id": "imperative-delete-semantics",
+      "description": "Treat standard deletion as an action on an existing resource rather than a declarative assertion of absence.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Imperative Delete Semantics"
     },
     {
       "concept_id": "implicit-field-mask-inference",
       "description": "Deriving an update field mask from the PATCH body by treating every set field path as selected, with explicit null distinct from omission.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0067578494959824,
+      "pagerank": 0.005668090151531224,
       "title": "Implicit Field Mask Inference"
+    },
+    {
+      "concept_id": "implicit-update-field-mask",
+      "description": "When a PATCH omits its mask, infer updated dotted paths recursively from fields present in the request body.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Implicit Update Field Mask"
     },
     {
       "concept_id": "implicit-vs-explicit-revision-creation",
       "description": "Two strategies for when a new resource revision is created \u2014 API-driven snapshots on change versus client-triggered snapshot methods.",
       "inbound_link_count": 0,
       "outbound_link_count": 0,
-      "pagerank": 0.001195346152298442,
+      "pagerank": 0.0009929600228301548,
       "title": "Implicit vs Explicit Revision Creation"
     },
     {
@@ -446,15 +766,31 @@
       "description": "Custom methods that move bulk data directly between an API and external storage, with separate transport and serialization config, distinct from backup/restore.",
       "inbound_link_count": 4,
       "outbound_link_count": 9,
-      "pagerank": 0.005083764971676422,
+      "pagerank": 0.004252987979958132,
       "title": "Import and Export as Contract"
+    },
+    {
+      "concept_id": "indirect-information-resource",
+      "description": "Introduce a lookup or transfer resource when participants must be decoupled from current location or simultaneous availability.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Indirect Information Resource"
+    },
+    {
+      "concept_id": "information-holder-lifecycle-role",
+      "description": "Refine a data endpoint according to the longevity, mutability, and reference patterns of the information it governs.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Information-Holder Lifecycle Role"
     },
     {
       "concept_id": "information-holder-resource",
       "description": "A data-oriented endpoint representing a domain entity with coordinated create/read/update/delete and search operations hiding implementation detail.",
       "inbound_link_count": 11,
       "outbound_link_count": 8,
-      "pagerank": 0.015828108527021982,
+      "pagerank": 0.013405658661223263,
       "title": "Information Holder Resource"
     },
     {
@@ -462,7 +798,7 @@
       "description": "Every remote API is implemented through client SDK, provider SDK, and a lower transport interface \u2014 three contract layers integrators must align.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0013724848367857889,
+      "pagerank": 0.0011401070496896996,
       "title": "Layered API Realization"
     },
     {
@@ -470,7 +806,7 @@
       "description": "A published promise not to break an API version until a fixed expiration date stated at release, letting clients plan migration years ahead.",
       "inbound_link_count": 11,
       "outbound_link_count": 9,
-      "pagerank": 0.021824859840786442,
+      "pagerank": 0.01839094721990298,
       "title": "Limited Lifetime Guarantee"
     },
     {
@@ -478,7 +814,7 @@
       "description": "A wire element carrying a dereferenceable address and local name for related information held at another endpoint.",
       "inbound_link_count": 13,
       "outbound_link_count": 10,
-      "pagerank": 0.0191271908487086,
+      "pagerank": 0.016435063997960676,
       "title": "Link Element"
     },
     {
@@ -486,15 +822,31 @@
       "description": "A specialized information holder that returns current link elements for referenced endpoints so messages stay decoupled from concrete URLs.",
       "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.009387516643895139,
+      "pagerank": 0.007971628401273984,
       "title": "Link Lookup Resource"
+    },
+    {
+      "concept_id": "linked-information-holder",
+      "description": "Represent related data with a typed link to another retrievable resource when clients benefit from smaller payloads and independent access.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.001836976045810079,
+      "title": "Linked Information Holder"
+    },
+    {
+      "concept_id": "list-contract-cost-traps",
+      "description": "Avoid list-response promises whose cost grows disproportionately as storage becomes distributed.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "List Contract Cost Traps"
     },
     {
       "concept_id": "list-filter",
       "description": "A server-evaluated string expression on standard list requests that returns only resources matching criteria without client-side full scans.",
       "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.005545840724180882,
+      "pagerank": 0.00466333617712597,
       "title": "List Filter"
     },
     {
@@ -502,7 +854,7 @@
       "description": "A standard list method with mandatory filtering so clients can rediscover operation ids lost after process crashes.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.00839750417894086,
+      "pagerank": 0.007048335280486616,
       "title": "List Operations"
     },
     {
@@ -510,7 +862,7 @@
       "description": "A custom list-style method that enumerates revisions of one resource rather than children of a parent, keyed by resource id with standard pagination.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0025009354140188306,
+      "pagerank": 0.0021092751769585445,
       "title": "List Revisions"
     },
     {
@@ -518,7 +870,7 @@
       "description": "How program-internal interfaces differ from network-exposed contracts in shared knowledge, failure modes, and strategic exposure when opening a system to clients.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0020948348489382394,
+      "pagerank": 0.0017401547294785902,
       "title": "Local Interface to Remote API"
     },
     {
@@ -526,7 +878,7 @@
       "description": "A persisted server resource that represents async work started by another method, returning immediately while the client polls or waits for completion.",
       "inbound_link_count": 11,
       "outbound_link_count": 5,
-      "pagerank": 0.027334303725670486,
+      "pagerank": 0.02294611468862172,
       "title": "Long-Running Operation"
     },
     {
@@ -534,7 +886,7 @@
       "description": "Rules for predefined struct grouping versus dynamic string-key maps, including UTF-8 key normalization, size bounds, and null-vs-empty semantics.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.0059660551934533,
+      "pagerank": 0.004992574555301436,
       "title": "Map Field Bounds and Defaults"
     },
     {
@@ -542,7 +894,7 @@
       "description": "An information holder for long-lived, widely referenced entities with infrequent change, strong quality requirements, and careful delete semantics.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.010746805158095412,
+      "pagerank": 0.009106282846804346,
       "title": "Master Data Holder"
     },
     {
@@ -550,31 +902,87 @@
       "description": "A representation element carrying contextual facts about the message or payload \u2014 version, timestamps, units \u2014 distinct from core domain data.",
       "inbound_link_count": 7,
       "outbound_link_count": 10,
-      "pagerank": 0.0067623535377397135,
+      "pagerank": 0.005756965216572311,
       "title": "Metadata Element"
+    },
+    {
+      "concept_id": "metadata-freshness-policy",
+      "description": "State whether each metadata value is immutable, recomputed per response, or valid only until a defined expiration condition.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.00255438966897584,
+      "title": "Metadata Freshness Policy"
+    },
+    {
+      "concept_id": "minimum-api-description",
+      "description": "Every published API must document endpoint addresses, operations, message shapes, field meanings, and error forms.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001836976045810079,
+      "title": "Minimum API Description"
     },
     {
       "concept_id": "missing-versus-null-policy",
       "description": "Wire conventions for absent fields, explicit null, and default application on create and update operations.",
       "inbound_link_count": 6,
       "outbound_link_count": 7,
-      "pagerank": 0.010434797503198897,
+      "pagerank": 0.008773853413339947,
       "title": "Missing Versus Null Policy"
+    },
+    {
+      "concept_id": "mixed-embedded-and-linked-representation",
+      "description": "Embed the related fields needed on the common path and link to the remaining resource for on-demand retrieval.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.001836976045810079,
+      "title": "Mixed Embedded and Linked Representation"
+    },
+    {
+      "concept_id": "name-contract-strength",
+      "description": "A field name must not imply a stronger guarantee than the server actually provides.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Name Contract Strength"
+    },
+    {
+      "concept_id": "nonfunctional-api-compatibility",
+      "description": "Large latency, consistency, ordering, or model-output changes can be breaking even when the wire schema is unchanged.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Nonfunctional API Compatibility"
+    },
+    {
+      "concept_id": "null-vs-absent-wire-values",
+      "description": "An explicit null sets a field to null, while omission leaves it unchanged or represents a missing dynamic key.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Null vs. Absent Wire Values"
     },
     {
       "concept_id": "numeric-field-bounds",
       "description": "Explicit min, max, and bit-width expectations for wire numbers so clients know allocation limits and arithmetic is meaningful.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.00246242884625007,
+      "pagerank": 0.0020583566477200303,
       "title": "Numeric Field Bounds"
+    },
+    {
+      "concept_id": "opaque-page-token",
+      "description": "Hide pagination resume state so storage and traversal strategies remain evolvable.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Opaque Page Token"
     },
     {
       "concept_id": "operation-cancel-pause-resume",
       "description": "Custom methods that stop, pause, or resume tracked async work, with pause state carried in metadata rather than on the generic Operation type.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.01532047654711869,
+      "pagerank": 0.012831422784374694,
       "title": "Operation Cancel, Pause, and Resume"
     },
     {
@@ -582,7 +990,7 @@
       "description": "A uniform rolling retention policy for completed operations, keyed off completion time rather than creation, with an expireTime field on the resource.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.006096188245205385,
+      "pagerank": 0.005104802911996761,
       "title": "Operation Expiration"
     },
     {
@@ -590,7 +998,7 @@
       "description": "Two client patterns for LRO completion \u2014 repeated GetOperation calls versus a blocking WaitOperation custom method kept separate for observability.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.01886458005411459,
+      "pagerank": 0.015800506030001493,
       "title": "Operation Polling vs Wait"
     },
     {
@@ -598,7 +1006,7 @@
       "description": "The generic Operation interface with done flag, parameterized result and metadata, and distinct error envelope for tracked work failures.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.011150942062962924,
+      "pagerank": 0.009338382707714905,
       "title": "Operation Resource Shape"
     },
     {
@@ -606,15 +1014,23 @@
       "description": "Four recurring read/write profiles for endpoint operations \u2014 computation, retrieval, state creation, and state transition \u2014 that classify how work touches provider state.",
       "inbound_link_count": 7,
       "outbound_link_count": 5,
-      "pagerank": 0.006664494089797157,
+      "pagerank": 0.005599878929354412,
       "title": "Operation Responsibility Patterns"
+    },
+    {
+      "concept_id": "operation-state-responsibility",
+      "description": "Classify each operation by how it reads or changes provider state before selecting its wire contract.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Operation State Responsibility"
     },
     {
       "concept_id": "operational-data-holder",
       "description": "An information holder tagged for short-lived transactional entities that change often and carry many outgoing relationships.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.006296595129174993,
+      "pagerank": 0.00532717210037995,
       "title": "Operational Data Holder"
     },
     {
@@ -622,7 +1038,7 @@
       "description": "Cursor-based chunking of large collections or oversized single resources via pageToken, maxPageSize, and nextPageToken.",
       "inbound_link_count": 13,
       "outbound_link_count": 7,
-      "pagerank": 0.0132796899184211,
+      "pagerank": 0.011214567685171862,
       "title": "Pagination"
     },
     {
@@ -630,7 +1046,7 @@
       "description": "A top-level message payload comprising multiple sibling parameter trees, common when HTTP combines query params and body as one logical input.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.003265364996560156,
+      "pagerank": 0.0027790003504885347,
       "title": "Parameter Forest"
     },
     {
@@ -638,7 +1054,7 @@
       "description": "A hierarchical message structure nesting atoms, lists, and subtrees to mirror containment in the domain model.",
       "inbound_link_count": 17,
       "outbound_link_count": 9,
-      "pagerank": 0.017320796258764593,
+      "pagerank": 0.014926446156023267,
       "title": "Parameter Tree"
     },
     {
@@ -646,15 +1062,23 @@
       "description": "JSON Patch and JSON Merge Patch as richer or simpler alternatives to explicit field masks for partial document mutation.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.004851828373977753,
+      "pagerank": 0.0040730823279301115,
       "title": "Partial Update Alternatives"
+    },
+    {
+      "concept_id": "partial-update-vs-replace",
+      "description": "Distinguish changing named fields from making a resource exactly match a complete representation.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Partial Update vs Replace"
     },
     {
       "concept_id": "pattern-language-navigation",
       "description": "Three axes \u2014 architectural scope, theme category, and project phase \u2014 for finding API patterns without reading the catalog linearly.",
       "inbound_link_count": 0,
       "outbound_link_count": 16,
-      "pagerank": 0.001195346152298442,
+      "pagerank": 0.0009929600228301548,
       "title": "Pattern Language Navigation"
     },
     {
@@ -662,7 +1086,7 @@
       "description": "A versioning strategy that folds compatible changes into the current major version and batches breaking work into the next numbered release.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.007337672685373339,
+      "pagerank": 0.0061619067545702205,
       "title": "Perpetual Stability Versioning"
     },
     {
@@ -670,7 +1094,7 @@
       "description": "A single custom method operating across unrelated resource types trades short-term convenience for lost per-type evolution flexibility.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.001398364127523709,
+      "pagerank": 0.0011616046727993762,
       "title": "Polymorphic Method Anti-Pattern"
     },
     {
@@ -678,23 +1102,79 @@
       "description": "One resource type whose wire shape varies by an explicit type field, letting standard methods apply uniformly across subtypes without duplicating endpoints.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0014330680548900517,
+      "pagerank": 0.0011904328180718216,
       "title": "Polymorphic Resource"
+    },
+    {
+      "concept_id": "polymorphic-resource-selection",
+      "description": "Unify subtypes as one resource when clients need the same lifecycle operations and naturally list the variants together.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001836976045810079,
+      "title": "Polymorphic Resource Selection"
+    },
+    {
+      "concept_id": "polymorphic-resource-validation",
+      "description": "Validate required fields and value rules according to the declared subtype.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Polymorphic Resource Validation"
+    },
+    {
+      "concept_id": "polymorphic-subtype-payload",
+      "description": "Model subtype-specific data with dedicated optional fields or a tagged union rather than erasing meaningful distinctions into generic slots.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Polymorphic Subtype Payload"
+    },
+    {
+      "concept_id": "polymorphic-type-discriminator",
+      "description": "Give a polymorphic resource an explicit string discriminator and normally keep its subtype immutable after creation.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.001836976045810079,
+      "title": "Polymorphic Type Discriminator"
+    },
+    {
+      "concept_id": "portable-api-names",
+      "description": "Avoid reserved language keywords and use conventional American-English names so generated clients remain interoperable across ecosystems.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Portable API Names"
     },
     {
       "concept_id": "precision-sensitive-number-as-string",
       "description": "Serialize large integers and exact decimals as strings so clients parse with arbitrary-precision libraries instead of lossy native JSON numbers.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0030396643700918054,
+      "pagerank": 0.0025340158290100296,
       "title": "Precision-Sensitive Number as String"
+    },
+    {
+      "concept_id": "predictable-wire-naming",
+      "description": "Use the same wire-visible name for the same concept and distinct names for distinct concepts throughout an API.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Predictable Wire Naming"
+    },
+    {
+      "concept_id": "preposition-name-smell",
+      "description": "Prepositions in resource or operation names often reveal a combinatorial representation problem that response shaping should solve instead.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Preposition Name Smell"
     },
     {
       "concept_id": "pricing-plan-as-contract",
       "description": "Published billing tiers and metering rules that fund API operations and define mutual provider\u2013client obligations alongside rate limits and SLAs.",
       "inbound_link_count": 10,
       "outbound_link_count": 10,
-      "pagerank": 0.01036208355335686,
+      "pagerank": 0.008822631948878112,
       "title": "Pricing Plan as Contract"
     },
     {
@@ -702,15 +1182,23 @@
       "description": "An activity-oriented endpoint that exposes operations bundling commands or business activities, often stateful, in contrast to data-holder endpoints.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.007494466720428905,
+      "pagerank": 0.006342154293125943,
       "title": "Processing Resource"
+    },
+    {
+      "concept_id": "processing-vs-information-resource",
+      "description": "Choose whether an endpoint primarily exposes application activity or mediates access to domain information.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Processing vs Information Resource"
     },
     {
       "concept_id": "public-key-registration",
       "description": "An API contract pattern where clients register a public key at account creation and later prove identity by signing requests rather than sending passwords.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0015202215636984228,
+      "pagerank": 0.0013076685667522147,
       "title": "Public Key Registration"
     },
     {
@@ -718,31 +1206,79 @@
       "description": "A filter-driven bulk delete that previews matching resources by default and requires an explicit force flag before removing data.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0057929416081617105,
+      "pagerank": 0.004844661055059728,
       "title": "Purge Custom Method"
+    },
+    {
+      "concept_id": "purposeful-resource-relationships",
+      "description": "Model a resource relationship only when it enables behavior fundamental to the API rather than merely mirroring a rich internal data model.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.001836976045810079,
+      "title": "Purposeful Resource Relationships"
     },
     {
       "concept_id": "rate-limit",
       "description": "A published cap on requests per time window (and optionally concurrency) enforced at the API contract layer to protect service quality and economics.",
-      "inbound_link_count": 15,
+      "inbound_link_count": 16,
       "outbound_link_count": 6,
-      "pagerank": 0.014212180271201181,
+      "pagerank": 0.012284741064169045,
       "title": "Rate Limit"
+    },
+    {
+      "concept_id": "rate-limit-contract",
+      "description": "Publish how many requests a client may make in a time window and the response returned when that allowance is exhausted.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 0,
+      "pagerank": 0.0020479800515550597,
+      "title": "Rate-Limit Contract"
+    },
+    {
+      "concept_id": "rate-limit-state-metadata",
+      "description": "Return the applicable quota, remaining allowance, and reset time so responsible clients can pace requests before rejection.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Rate-Limit State Metadata"
+    },
+    {
+      "concept_id": "read-your-writes-standard-methods",
+      "description": "Make a successfully created resource immediately available to subsequent standard operations.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Read-Your-Writes Standard Methods"
+    },
+    {
+      "concept_id": "reciprocal-association-listing",
+      "description": "Expose paginated list operations from both sides of a many-to-many relationship even when only one side manages mutation.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0009929600228301548,
+      "title": "Reciprocal Association Listing"
     },
     {
       "concept_id": "reference-data-holder",
       "description": "A read-only information holder serving immutable, widely shared lookup data such as country or status codes, designed for cache-friendly retrieval.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.008283733024611512,
+      "pagerank": 0.006987792367532252,
       "title": "Reference Data Holder"
+    },
+    {
+      "concept_id": "reference-vs-inline-resource-data",
+      "description": "Inline related data for a frequent bounded read, but reference it when the data is shared, large, independently mutable, or rarely needed.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Reference vs. Inline Resource Data"
     },
     {
       "concept_id": "remote-api-domain-model",
       "description": "Platform-neutral vocabulary \u2014 provider, client, endpoint, operation, message, and contract \u2014 that anchors API pattern decisions and coupling analysis.",
       "inbound_link_count": 4,
       "outbound_link_count": 12,
-      "pagerank": 0.0025007814172592893,
+      "pagerank": 0.0020773697807124317,
       "title": "Remote API Domain Model"
     },
     {
@@ -750,15 +1286,15 @@
       "description": "Major integration styles \u2014 sockets, RPC, messaging, HTTP, and streaming \u2014 and how their persistence or decline shapes API contract choices today.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0013724848367857889,
+      "pagerank": 0.0011401070496896996,
       "title": "Remoting Technology Landscape"
     },
     {
       "concept_id": "request-authentication-requirements",
       "description": "Three wire-level properties \u2014 origin, integrity, and nonrepudiation \u2014 that message authentication must satisfy beyond a binary allow/deny decision.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0015288254591799113,
+      "pagerank": 0.0014809813761812592,
       "title": "Request Authentication Requirements"
     },
     {
@@ -766,7 +1302,7 @@
       "description": "A single API operation that accepts multiple sub-requests or incident records in one message to amortize round-trip cost.",
       "inbound_link_count": 6,
       "outbound_link_count": 12,
-      "pagerank": 0.006129395340332314,
+      "pagerank": 0.005312753700346354,
       "title": "Request Bundle"
     },
     {
@@ -774,7 +1310,7 @@
       "description": "Wire mechanisms that let clients safely retry non-idempotent calls without duplicate side effects by supplying a unique client-generated token.",
       "inbound_link_count": 8,
       "outbound_link_count": 3,
-      "pagerank": 0.0069973716836587,
+      "pagerank": 0.005885925486088197,
       "title": "Request Deduplication and Idempotency Keys"
     },
     {
@@ -782,23 +1318,47 @@
       "description": "A canonical string built from selected request parts that becomes the payload signed for request authentication, avoiding fragile raw-body signing.",
       "inbound_link_count": 6,
       "outbound_link_count": 1,
-      "pagerank": 0.026339758530229598,
+      "pagerank": 0.022587145352045878,
       "title": "Request Fingerprint"
+    },
+    {
+      "concept_id": "request-id-collision-detection",
+      "description": "Distinguish a genuine retry from accidental reuse of a client-generated deduplication identifier.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Request-ID Collision Detection"
+    },
+    {
+      "concept_id": "request-id-deduplication",
+      "description": "Make non-idempotent operations safely retryable by associating a client request identifier with the original response.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Request-ID Deduplication"
     },
     {
       "concept_id": "rerunnable-job",
       "description": "A persisted Job resource that holds method configuration separately from a custom run invocation, enabling scheduled execution and split configure/execute permissions.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.001195346152298442,
+      "pagerank": 0.0009929600228301548,
       "title": "Rerunnable Job"
+    },
+    {
+      "concept_id": "resource-hierarchy-semantics",
+      "description": "Use parent-child resource hierarchy only when ownership, deletion, and access should cascade from one parent to its children.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.0038816048755255074,
+      "title": "Resource Hierarchy Semantics"
     },
     {
       "concept_id": "resource-hierarchy-vs-cross-reference",
       "description": "When parent-child URLs imply ownership and cascade semantics versus when relationships are mutable associations stored as fields or link elements.",
       "inbound_link_count": 6,
       "outbound_link_count": 7,
-      "pagerank": 0.009617366320213644,
+      "pagerank": 0.008227089796966666,
       "title": "Resource Hierarchy vs Cross-Reference"
     },
     {
@@ -806,7 +1366,7 @@
       "description": "A permanent, unique, unpredictable string that addresses exactly one resource in an API collection and supports reliable lookup.",
       "inbound_link_count": 20,
       "outbound_link_count": 8,
-      "pagerank": 0.03552280209909069,
+      "pagerank": 0.030171488436982193,
       "title": "Resource Identifier"
     },
     {
@@ -814,7 +1374,7 @@
       "description": "How resources, fields, and relationships are arranged in an API \u2014 analogous to schema design \u2014 with purposeful references and shallow hierarchy.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.003227028026700324,
+      "pagerank": 0.0027201281365738105,
       "title": "Resource Layout"
     },
     {
@@ -822,15 +1382,23 @@
       "description": "Over-promoting concepts to resources, deep parent chains, and over-inlining shared data that break API simplicity and integrity.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.003048912834137515,
+      "pagerank": 0.00256999118476814,
       "title": "Resource Modeling Anti-Patterns"
+    },
+    {
+      "concept_id": "resource-or-value-type",
+      "description": "Promote a concept to a resource only when clients need to identify and operate on it independently of its owner.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Resource or Value Type"
     },
     {
       "concept_id": "resource-orientation-vs-rpc",
       "description": "Modeling remote APIs as standard methods on named resources instead of bespoke procedure calls, trading perfect fit for learn-once composability.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0013223516814511236,
+      "pagerank": 0.0010984620257026454,
       "title": "Resource Orientation Versus RPC"
     },
     {
@@ -838,15 +1406,31 @@
       "description": "A timestamped snapshot of a resource that shares the resource's primary id but is distinguished by a unique revision identifier.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.005457749975818777,
+      "pagerank": 0.004585961130079969,
       "title": "Resource Revision"
+    },
+    {
+      "concept_id": "response-field-wish-list",
+      "description": "Let a client name the flat set of response fields it needs for one operation.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 1,
+      "pagerank": 0.015288078978419174,
+      "title": "Response Field Wish List"
+    },
+    {
+      "concept_id": "response-wish-template",
+      "description": "Mirror a nested response shape with optional inclusion markers so clients can select hierarchical subtrees.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.013987667640850986,
+      "title": "Response Wish Template"
     },
     {
       "concept_id": "restore-revision",
       "description": "A custom method that atomically creates a new revision whose data is copied from a specified older revision, making that copy the current representation.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.002332089197724061,
+      "pagerank": 0.0019514511115581242,
       "title": "Restore Revision"
     },
     {
@@ -854,7 +1438,7 @@
       "description": "A read-only operation that returns machine-readable data from provider state without changing application state except access logs.",
       "inbound_link_count": 11,
       "outbound_link_count": 11,
-      "pagerank": 0.014453583355858541,
+      "pagerank": 0.0121886461945805,
       "title": "Retrieval Operation"
     },
     {
@@ -862,7 +1446,7 @@
       "description": "Server-authoritative retry delay in seconds, preferred over absolute timestamps, when the provider knows when a retried request may succeed.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.00609652642558909,
+      "pagerank": 0.00515534699039845,
       "title": "Retry-After Header"
     },
     {
@@ -870,23 +1454,55 @@
       "description": "An opaque identifier that uniquely labels one revision of a resource, sized smaller than primary resource ids because far fewer revisions exist per resource.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.010053326203227112,
+      "pagerank": 0.008475070344653201,
       "title": "Revision Identifier"
+    },
+    {
+      "concept_id": "runtime-metadata-element",
+      "description": "Add wire metadata only when receivers need runtime context to interpret, control, or trace domain data correctly.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.001836976045810079,
+      "title": "Runtime Metadata Element"
+    },
+    {
+      "concept_id": "semantic-api-versioning",
+      "description": "Label incompatible changes as major, compatible features as minor, and compatible fixes as patch releases under a published compatibility policy.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Semantic API Versioning"
     },
     {
       "concept_id": "semantic-versioning-api",
       "description": "A three-part major.minor.patch scheme that encodes whether a release is backward compatible, additive, or breaking.",
       "inbound_link_count": 10,
       "outbound_link_count": 5,
-      "pagerank": 0.02208263963373883,
+      "pagerank": 0.018609713025749854,
       "title": "Semantic Versioning for APIs"
+    },
+    {
+      "concept_id": "server-side-list-filtering",
+      "description": "A standard list request should accept selection criteria so clients do not fetch every page merely to discard nonmatching resources.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 1,
+      "pagerank": 0.005281337739170961,
+      "title": "Server-Side List Filtering"
+    },
+    {
+      "concept_id": "server-swap-backward-compatibility",
+      "description": "A server change is backward compatible when existing clients continue to function after traffic moves from the old implementation to the new one.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.0032718032921416,
+      "title": "Server-Swap Backward Compatibility"
     },
     {
       "concept_id": "service-level-agreement-as-contract",
       "description": "Published, measurable service-level objectives with penalties and measurement rules, complementing the technical API description for QoS commitments.",
       "inbound_link_count": 12,
       "outbound_link_count": 10,
-      "pagerank": 0.012219624599859546,
+      "pagerank": 0.01033815590907738,
       "title": "Service Level Agreement as Contract"
     },
     {
@@ -894,7 +1510,7 @@
       "description": "Wire metadata that records how a request fingerprint was built and carries the digital signature for server-side verification.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.023908634930293573,
+      "pagerank": 0.020506528683262137,
       "title": "Signature Header"
     },
     {
@@ -902,7 +1518,7 @@
       "description": "A per-parent child endpoint with exactly one instance, split out for size, security, or update volatility while keeping get and update semantics.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.005645783177202611,
+      "pagerank": 0.004750276725847302,
       "title": "Singleton Sub-Resource"
     },
     {
@@ -910,23 +1526,47 @@
       "description": "Repurposing standard delete to mark resources deleted while keeping them recoverable, with list filtering and output-only deleted flags.",
       "inbound_link_count": 9,
       "outbound_link_count": 5,
-      "pagerank": 0.017241677160827935,
+      "pagerank": 0.014696099301186254,
       "title": "Soft Deletion"
+    },
+    {
+      "concept_id": "stability-vs-api-evolution",
+      "description": "An API versioning policy must deliberately balance long-lived client stability against delivery of features, fixes, and mandatory platform changes.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Stability vs. API Evolution"
     },
     {
       "concept_id": "standard-method-contract",
       "description": "The predictable get, list, create, update, delete, and replace methods with defined idempotency, side-effect, and error semantics for resource-oriented APIs.",
       "inbound_link_count": 16,
       "outbound_link_count": 14,
-      "pagerank": 0.021503821632506415,
+      "pagerank": 0.018386365764650008,
       "title": "Standard Method Contract"
+    },
+    {
+      "concept_id": "standard-method-side-effect-boundary",
+      "description": "Preserve predictable standard methods by excluding unrelated state changes and fallible external work.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Standard Method Side-Effect Boundary"
+    },
+    {
+      "concept_id": "standard-method-uniformity",
+      "description": "Keep each standard resource operation semantically identical across every resource that supports it.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Standard Method Uniformity"
     },
     {
       "concept_id": "state-creation-operation",
       "description": "A write-only operation where the client reports an incident or new facts and the provider appends provider-side state, usually returning an acknowledgment.",
       "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.005831579190023405,
+      "pagerank": 0.0049050899720113166,
       "title": "State Creation Operation"
     },
     {
@@ -934,7 +1574,7 @@
       "description": "An operation that reads current provider state and writes a new state, modeling business activities, entity updates, or process steps with visible execution state.",
       "inbound_link_count": 10,
       "outbound_link_count": 4,
-      "pagerank": 0.011405053322004468,
+      "pagerank": 0.009621390682750986,
       "title": "State Transition Operation"
     },
     {
@@ -942,23 +1582,39 @@
       "description": "Custom methods that process input without persisting application state, often anchored to a parent for billing or permissions when pure statelessness is rare.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0026498114708302717,
+      "pagerank": 0.002219398642444515,
       "title": "Stateless Custom Method"
+    },
+    {
+      "concept_id": "strict-filter-validation",
+      "description": "Reject unknown fields, invalid positions, and type-mismatched comparisons instead of guessing or silently treating them as nonmatches.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 0,
+      "pagerank": 0.006326113149988867,
+      "title": "Strict Filter Validation"
     },
     {
       "concept_id": "string-field-bounds-and-encoding",
       "description": "Max-length limits, UTF-8 encoding, and Unicode normalization rules for wire strings, with stricter requirements for identifier-bearing values.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0037542862692626416,
+      "pagerank": 0.003135313440151336,
       "title": "String Field Bounds and Encoding"
+    },
+    {
+      "concept_id": "string-filter-expression",
+      "description": "Represent collection filters as parsed strings when server-side grammar evolution and readable compound conditions matter more than schema typing.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0022152141600618354,
+      "title": "String Filter Expression"
     },
     {
       "concept_id": "string-instead-of-enumeration",
       "description": "Prefer string-typed value fields over numeric enums on the wire so new values stay self-describing and clients tolerate unknown values gracefully.",
       "inbound_link_count": 2,
       "outbound_link_count": 0,
-      "pagerank": 0.0037454222806996033,
+      "pagerank": 0.003141479637109677,
       "title": "String Instead of Enumeration"
     },
     {
@@ -966,23 +1622,55 @@
       "description": "A lifecycle policy keeping a bounded number of API versions deployed concurrently so clients migrate on their own schedule while provider effort stays capped.",
       "inbound_link_count": 10,
       "outbound_link_count": 8,
-      "pagerank": 0.015039358806907112,
+      "pagerank": 0.01271114005557781,
       "title": "Two in Production"
+    },
+    {
+      "concept_id": "typed-link-element",
+      "description": "A link should pair a network-addressable target with a documented relation that explains why and how a client may follow it.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Typed Link Element"
     },
     {
       "concept_id": "undelete-custom-method",
       "description": "A custom method restoring a soft-deleted resource by clearing its deleted flag, with explicit errors when the resource is not deleted.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004126431644542817,
+      "pagerank": 0.003491297276706312,
       "title": "Undelete Custom Method"
+    },
+    {
+      "concept_id": "units-in-wire-fields",
+      "description": "Encode a primitive measurement's unit in its field name or replace the primitive with a typed structured value.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Units in Wire Fields"
+    },
+    {
+      "concept_id": "unknown-field-mask-tolerance",
+      "description": "Ignore mask paths absent from the current schema so clients and servers from adjacent versions can interoperate.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Unknown Field-Mask Tolerance"
+    },
+    {
+      "concept_id": "unpredictable-identifiers-are-not-authorization",
+      "description": "Hard-to-guess resource IDs reduce enumeration but never replace authorization on the identified object.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Unpredictable Identifiers Are Not Authorization"
     },
     {
       "concept_id": "uuid-identifier-encoding",
       "description": "When RFC 4122 UUIDs fit internal storage but Base32-plus-checksum strings better serve the public wire format for density and typo detection.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.004969644454341032,
+      "pagerank": 0.004198681245027323,
       "title": "UUID Identifier Encoding"
     },
     {
@@ -990,15 +1678,23 @@
       "description": "A request flag that runs server-side validation and dependency checks without committing changes, defaulting to normal execution when omitted.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0024178681688189537,
+      "pagerank": 0.0020140252374282897,
       "title": "Validate-Only Request"
+    },
+    {
+      "concept_id": "version-granularity-tradeoff",
+      "description": "More versions increase client choice and provider burden, while fewer versions simplify operation but force more change on every client.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Version Granularity Tradeoff"
     },
     {
       "concept_id": "version-identifier",
       "description": "An explicit version indicator in the API description and on the wire so receivers can reject incompatible interpretations before silent semantic drift.",
       "inbound_link_count": 18,
       "outbound_link_count": 5,
-      "pagerank": 0.028623303189041282,
+      "pagerank": 0.024245561272032673,
       "title": "Version Identifier"
     },
     {
@@ -1006,7 +1702,7 @@
       "description": "Design axes \u2014 granularity, stability, and user satisfaction \u2014 that every API versioning and compatibility policy must balance consciously.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.005208920974485722,
+      "pagerank": 0.004372196646609668,
       "title": "Versioning Strategy Tradeoffs"
     },
     {
@@ -1014,15 +1710,31 @@
       "description": "Network-exposed interfaces whose implementations stay remote, forcing immediate contract changes on all clients unlike locally versioned libraries.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.001915888224521523,
+      "pagerank": 0.0015915058681298157,
       "title": "Web API Characteristics"
+    },
+    {
+      "concept_id": "weighted-operation-quota",
+      "description": "Charge different quota units for operations whose provider-side costs differ materially.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009929600228301548,
+      "title": "Weighted Operation Quota"
+    },
+    {
+      "concept_id": "wire-data-vocabulary",
+      "description": "Define message elements in a client-facing published language rather than exposing provider-internal data structures directly.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009929600228301548,
+      "title": "Wire Data Vocabulary"
     },
     {
       "concept_id": "wish-list",
       "description": "Client-supplied flat enumeration of desired response fields so retrieval returns only listed elements without per-client operation variants.",
       "inbound_link_count": 10,
       "outbound_link_count": 10,
-      "pagerank": 0.009916075173312085,
+      "pagerank": 0.00859028431409071,
       "title": "Wish List"
     },
     {
@@ -1030,7 +1742,7 @@
       "description": "A request-side mirror of the response parameter tree whose populated branches tell the provider which nested fields to include.",
       "inbound_link_count": 8,
       "outbound_link_count": 6,
-      "pagerank": 0.0075517222426510445,
+      "pagerank": 0.0064103293515924255,
       "title": "Wish Template"
     }
   ],
@@ -1051,6 +1763,15 @@
       "target_concept_id": "association-resource",
       "target_path": "association-resource.md",
       "text": "association resource",
+      "title": null
+    },
+    {
+      "source_concept_id": "additive-api-change-risk",
+      "source_path": "additive-api-change-risk.md",
+      "target": "explicit-api-compatibility-policy.md",
+      "target_concept_id": "explicit-api-compatibility-policy",
+      "target_path": "explicit-api-compatibility-policy.md",
+      "text": "published compatibility policy",
       "title": null
     },
     {
@@ -1186,6 +1907,42 @@
       "target_concept_id": "standard-method-contract",
       "target_path": "standard-method-contract.md",
       "text": "standard method contract",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-access-control-list",
+      "source_path": "api-access-control-list.md",
+      "target": "api-key-as-message-element.md",
+      "target_concept_id": "api-key-as-message-element",
+      "target_path": "api-key-as-message-element.md",
+      "text": "API key as message element",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-access-control-list",
+      "source_path": "api-access-control-list.md",
+      "target": "rate-limit-contract.md",
+      "target_concept_id": "rate-limit-contract",
+      "target_path": "rate-limit-contract.md",
+      "text": "rate-limit contract",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-access-control-list",
+      "source_path": "api-access-control-list.md",
+      "target": "rate-limit.md",
+      "target_concept_id": "rate-limit",
+      "target_path": "rate-limit.md",
+      "text": "rate limits",
+      "title": null
+    },
+    {
+      "source_concept_id": "api-access-control-list",
+      "source_path": "api-access-control-list.md",
+      "target": "request-authentication-requirements.md",
+      "target_concept_id": "request-authentication-requirements",
+      "target_path": "request-authentication-requirements.md",
+      "text": "request authentication requirements",
       "title": null
     },
     {
@@ -1819,6 +2576,15 @@
       "title": null
     },
     {
+      "source_concept_id": "association-referential-integrity",
+      "source_path": "association-referential-integrity.md",
+      "target": "dangling-cross-reference.md",
+      "target_concept_id": "dangling-cross-reference",
+      "target_path": "dangling-cross-reference.md",
+      "text": "dangling-reference contract",
+      "title": null
+    },
+    {
       "source_concept_id": "association-resource",
       "source_path": "association-resource.md",
       "target": "association-alias-list-methods.md",
@@ -1861,6 +2627,15 @@
       "target_concept_id": "resource-hierarchy-vs-cross-reference",
       "target_path": "resource-hierarchy-vs-cross-reference.md",
       "text": "subcollection resource",
+      "title": null
+    },
+    {
+      "source_concept_id": "atomic-message-parameter",
+      "source_path": "atomic-message-parameter.md",
+      "target": "atomic-parameter-list.md",
+      "target_concept_id": "atomic-parameter-list",
+      "target_path": "atomic-parameter-list.md",
+      "text": "atomic parameter list",
       "title": null
     },
     {
@@ -1969,6 +2744,15 @@
       "target_concept_id": "wish-list",
       "target_path": "wish-list.md",
       "text": "wish list",
+      "title": null
+    },
+    {
+      "source_concept_id": "avoid-polymorphic-resource-methods",
+      "source_path": "avoid-polymorphic-resource-methods.md",
+      "target": "polymorphic-resource-selection.md",
+      "target_concept_id": "polymorphic-resource-selection",
+      "target_path": "polymorphic-resource-selection.md",
+      "text": "resource",
       "title": null
     },
     {
@@ -2107,6 +2891,15 @@
       "title": null
     },
     {
+      "source_concept_id": "bug-fix-api-compatibility",
+      "source_path": "bug-fix-api-compatibility.md",
+      "target": "explicit-api-compatibility-policy.md",
+      "target_concept_id": "explicit-api-compatibility-policy",
+      "target_path": "explicit-api-compatibility-policy.md",
+      "text": "explicit compatibility policy",
+      "title": null
+    },
+    {
       "source_concept_id": "client-retry-eligibility",
       "source_path": "client-retry-eligibility.md",
       "target": "api-description.md",
@@ -2194,6 +2987,15 @@
       "target_concept_id": "state-transition-operation",
       "target_path": "state-transition-operation.md",
       "text": "state transition operation",
+      "title": null
+    },
+    {
+      "source_concept_id": "concurrency-rate-limit",
+      "source_path": "concurrency-rate-limit.md",
+      "target": "rate-limit-contract.md",
+      "target_concept_id": "rate-limit-contract",
+      "target_path": "rate-limit-contract.md",
+      "text": "rate-limit contract",
       "title": null
     },
     {
@@ -2485,6 +3287,15 @@
       "title": null
     },
     {
+      "source_concept_id": "cursor-pagination",
+      "source_path": "cursor-pagination.md",
+      "target": "server-side-list-filtering.md",
+      "target_concept_id": "server-side-list-filtering",
+      "target_path": "server-side-list-filtering.md",
+      "text": "server-side filtering",
+      "title": null
+    },
+    {
       "source_concept_id": "custom-method",
       "source_path": "custom-method.md",
       "target": "add-remove-custom-methods.md",
@@ -2572,6 +3383,15 @@
       "target_concept_id": "import-export-as-contract",
       "target_path": "import-export-as-contract.md",
       "text": "import and export as contract",
+      "title": null
+    },
+    {
+      "source_concept_id": "dangling-cross-reference",
+      "source_path": "dangling-cross-reference.md",
+      "target": "resource-hierarchy-semantics.md",
+      "target_concept_id": "resource-hierarchy-semantics",
+      "target_path": "resource-hierarchy-semantics.md",
+      "text": "hierarchical ownership",
       "title": null
     },
     {
@@ -2797,6 +3617,24 @@
       "target_concept_id": "service-level-agreement-as-contract",
       "target_path": "service-level-agreement-as-contract.md",
       "text": "service level agreement as contract",
+      "title": null
+    },
+    {
+      "source_concept_id": "dynamic-cross-reference-type",
+      "source_path": "dynamic-cross-reference-type.md",
+      "target": "cross-reference-field.md",
+      "target_concept_id": "cross-reference-field",
+      "target_path": "cross-reference-field.md",
+      "text": "cross-reference",
+      "title": null
+    },
+    {
+      "source_concept_id": "embedded-entity",
+      "source_path": "embedded-entity.md",
+      "target": "linked-information-holder.md",
+      "target_concept_id": "linked-information-holder",
+      "target_path": "linked-information-holder.md",
+      "text": "linked information holder",
       "title": null
     },
     {
@@ -3124,6 +3962,15 @@
       "title": null
     },
     {
+      "source_concept_id": "explicit-api-compatibility-policy",
+      "source_path": "explicit-api-compatibility-policy.md",
+      "target": "server-swap-backward-compatibility.md",
+      "target_concept_id": "server-swap-backward-compatibility",
+      "target_path": "server-swap-backward-compatibility.md",
+      "text": "server-swap compatibility",
+      "title": null
+    },
+    {
       "source_concept_id": "exponential-backoff-with-jitter",
       "source_path": "exponential-backoff-with-jitter.md",
       "target": "client-retry-eligibility.md",
@@ -3220,6 +4067,33 @@
       "target_concept_id": "field-mask",
       "target_path": "field-mask.md",
       "text": "field mask",
+      "title": null
+    },
+    {
+      "source_concept_id": "filter-extension-functions",
+      "source_path": "filter-extension-functions.md",
+      "target": "hermetic-filter-evaluation.md",
+      "target_concept_id": "hermetic-filter-evaluation",
+      "target_path": "hermetic-filter-evaluation.md",
+      "text": "hermetic evaluation",
+      "title": null
+    },
+    {
+      "source_concept_id": "filter-extension-functions",
+      "source_path": "filter-extension-functions.md",
+      "target": "string-filter-expression.md",
+      "target_concept_id": "string-filter-expression",
+      "target_path": "string-filter-expression.md",
+      "text": "string filter grammar",
+      "title": null
+    },
+    {
+      "source_concept_id": "flatten-resource-hierarchies",
+      "source_path": "flatten-resource-hierarchies.md",
+      "target": "purposeful-resource-relationships.md",
+      "target_concept_id": "purposeful-resource-relationships",
+      "target_path": "purposeful-resource-relationships.md",
+      "text": "cross-reference",
       "title": null
     },
     {
@@ -3328,6 +4202,15 @@
       "target_concept_id": "developer-experience",
       "target_path": "developer-experience.md",
       "text": "developer experience",
+      "title": null
+    },
+    {
+      "source_concept_id": "hermetic-filter-evaluation",
+      "source_path": "hermetic-filter-evaluation.md",
+      "target": "server-side-list-filtering.md",
+      "target_concept_id": "server-side-list-filtering",
+      "target_path": "server-side-list-filtering.md",
+      "text": "server-side filtering",
       "title": null
     },
     {
@@ -3481,6 +4364,24 @@
       "target_concept_id": "revision-identifier",
       "target_path": "revision-identifier.md",
       "text": "revision identifiers",
+      "title": null
+    },
+    {
+      "source_concept_id": "identifier-only-association-mutation",
+      "source_path": "identifier-only-association-mutation.md",
+      "target": "add-remove-association-methods.md",
+      "target_concept_id": "add-remove-association-methods",
+      "target_path": "add-remove-association-methods.md",
+      "text": "custom add/remove methods",
+      "title": null
+    },
+    {
+      "source_concept_id": "immutable-association-participants",
+      "source_path": "immutable-association-participants.md",
+      "target": "association-pair-uniqueness.md",
+      "target_concept_id": "association-pair-uniqueness",
+      "target_path": "association-pair-uniqueness.md",
+      "text": "pair uniqueness",
       "title": null
     },
     {
@@ -3907,6 +4808,15 @@
       "title": null
     },
     {
+      "source_concept_id": "linked-information-holder",
+      "source_path": "linked-information-holder.md",
+      "target": "dangling-cross-reference.md",
+      "target_concept_id": "dangling-cross-reference",
+      "target_path": "dangling-cross-reference.md",
+      "text": "cross-reference policy",
+      "title": null
+    },
+    {
       "source_concept_id": "list-filter",
       "source_path": "list-filter.md",
       "target": "association-alias-list-methods.md",
@@ -4282,6 +5192,15 @@
       "target_concept_id": "string-field-bounds-and-encoding",
       "target_path": "string-field-bounds-and-encoding.md",
       "text": "String fields",
+      "title": null
+    },
+    {
+      "source_concept_id": "mixed-embedded-and-linked-representation",
+      "source_path": "mixed-embedded-and-linked-representation.md",
+      "target": "response-field-wish-list.md",
+      "target_concept_id": "response-field-wish-list",
+      "target_path": "response-field-wish-list.md",
+      "text": "field wish list",
       "title": null
     },
     {
@@ -4897,6 +5816,24 @@
       "title": null
     },
     {
+      "source_concept_id": "polymorphic-resource-validation",
+      "source_path": "polymorphic-resource-validation.md",
+      "target": "polymorphic-type-discriminator.md",
+      "target_concept_id": "polymorphic-type-discriminator",
+      "target_path": "polymorphic-type-discriminator.md",
+      "text": "discriminator",
+      "title": null
+    },
+    {
+      "source_concept_id": "polymorphic-type-discriminator",
+      "source_path": "polymorphic-type-discriminator.md",
+      "target": "server-side-list-filtering.md",
+      "target_concept_id": "server-side-list-filtering",
+      "target_path": "server-side-list-filtering.md",
+      "text": "filtering",
+      "title": null
+    },
+    {
       "source_concept_id": "precision-sensitive-number-as-string",
       "source_path": "precision-sensitive-number-as-string.md",
       "target": "atomic-list-field.md",
@@ -4912,6 +5849,15 @@
       "target_concept_id": "string-field-bounds-and-encoding",
       "target_path": "string-field-bounds-and-encoding.md",
       "text": "string field bounds andencoding",
+      "title": null
+    },
+    {
+      "source_concept_id": "preposition-name-smell",
+      "source_path": "preposition-name-smell.md",
+      "target": "response-field-wish-list.md",
+      "target_concept_id": "response-field-wish-list",
+      "target_path": "response-field-wish-list.md",
+      "text": "field wish list",
       "title": null
     },
     {
@@ -5167,6 +6113,33 @@
       "title": null
     },
     {
+      "source_concept_id": "rate-limit-state-metadata",
+      "source_path": "rate-limit-state-metadata.md",
+      "target": "runtime-metadata-element.md",
+      "target_concept_id": "runtime-metadata-element",
+      "target_path": "runtime-metadata-element.md",
+      "text": "runtime metadata",
+      "title": null
+    },
+    {
+      "source_concept_id": "reciprocal-association-listing",
+      "source_path": "reciprocal-association-listing.md",
+      "target": "association-managing-side.md",
+      "target_concept_id": "association-managing-side",
+      "target_path": "association-managing-side.md",
+      "text": "association mutation",
+      "title": null
+    },
+    {
+      "source_concept_id": "reciprocal-association-listing",
+      "source_path": "reciprocal-association-listing.md",
+      "target": "association-resource.md",
+      "target_concept_id": "association-resource",
+      "target_path": "association-resource.md",
+      "text": "association resource",
+      "title": null
+    },
+    {
       "source_concept_id": "reference-data-holder",
       "source_path": "reference-data-holder.md",
       "target": "information-holder-resource.md",
@@ -5191,6 +6164,15 @@
       "target_concept_id": "string-instead-of-enumeration",
       "target_path": "string-instead-of-enumeration.md",
       "text": "string instead of enumeration",
+      "title": null
+    },
+    {
+      "source_concept_id": "reference-vs-inline-resource-data",
+      "source_path": "reference-vs-inline-resource-data.md",
+      "target": "mixed-embedded-and-linked-representation.md",
+      "target_concept_id": "mixed-embedded-and-linked-representation",
+      "target_path": "mixed-embedded-and-linked-representation.md",
+      "text": "mixed representation",
       "title": null
     },
     {
@@ -5788,6 +6770,24 @@
       "title": null
     },
     {
+      "source_concept_id": "response-field-wish-list",
+      "source_path": "response-field-wish-list.md",
+      "target": "response-wish-template.md",
+      "target_concept_id": "response-wish-template",
+      "target_path": "response-wish-template.md",
+      "text": "response wish template",
+      "title": null
+    },
+    {
+      "source_concept_id": "response-wish-template",
+      "source_path": "response-wish-template.md",
+      "target": "response-field-wish-list.md",
+      "target_concept_id": "response-field-wish-list",
+      "target_path": "response-field-wish-list.md",
+      "text": "field wish list",
+      "title": null
+    },
+    {
       "source_concept_id": "restore-revision",
       "source_path": "restore-revision.md",
       "target": "compound-revision-identifier.md",
@@ -5959,6 +6959,15 @@
       "title": null
     },
     {
+      "source_concept_id": "runtime-metadata-element",
+      "source_path": "runtime-metadata-element.md",
+      "target": "metadata-freshness-policy.md",
+      "target_concept_id": "metadata-freshness-policy",
+      "target_path": "metadata-freshness-policy.md",
+      "text": "freshness policy",
+      "title": null
+    },
+    {
       "source_concept_id": "semantic-versioning-api",
       "source_path": "semantic-versioning-api.md",
       "target": "agile-instability-versioning.md",
@@ -6001,6 +7010,15 @@
       "target_concept_id": "versioning-strategy-tradeoffs",
       "target_path": "versioning-strategy-tradeoffs.md",
       "text": "versioning strategy tradeoffs",
+      "title": null
+    },
+    {
+      "source_concept_id": "server-side-list-filtering",
+      "source_path": "server-side-list-filtering.md",
+      "target": "strict-filter-validation.md",
+      "target_concept_id": "strict-filter-validation",
+      "target_path": "strict-filter-validation.md",
+      "text": "strict validation",
       "title": null
     },
     {
@@ -6328,6 +7346,15 @@
       "title": null
     },
     {
+      "source_concept_id": "standard-method-side-effect-boundary",
+      "source_path": "standard-method-side-effect-boundary.md",
+      "target": "custom-method-boundary.md",
+      "target_concept_id": "custom-method-boundary",
+      "target_path": "custom-method-boundary.md",
+      "text": "custom method",
+      "title": null
+    },
+    {
       "source_concept_id": "state-creation-operation",
       "source_path": "state-creation-operation.md",
       "target": "error-report-shape.md",
@@ -6463,6 +7490,15 @@
       "title": null
     },
     {
+      "source_concept_id": "string-filter-expression",
+      "source_path": "string-filter-expression.md",
+      "target": "filter-extension-functions.md",
+      "target_concept_id": "filter-extension-functions",
+      "target_path": "filter-extension-functions.md",
+      "text": "named filter functions",
+      "title": null
+    },
+    {
       "source_concept_id": "two-in-production",
       "source_path": "two-in-production.md",
       "target": "aggressive-obsolescence.md",
@@ -6550,6 +7586,24 @@
       "target_concept_id": "soft-deletion",
       "target_path": "soft-deletion.md",
       "text": "soft-deleted",
+      "title": null
+    },
+    {
+      "source_concept_id": "unknown-field-mask-tolerance",
+      "source_path": "unknown-field-mask-tolerance.md",
+      "target": "strict-filter-validation.md",
+      "target_concept_id": "strict-filter-validation",
+      "target_path": "strict-filter-validation.md",
+      "text": "strictly validated",
+      "title": null
+    },
+    {
+      "source_concept_id": "unpredictable-identifiers-are-not-authorization",
+      "source_path": "unpredictable-identifiers-are-not-authorization.md",
+      "target": "identifier-uniqueness-scope.md",
+      "target_concept_id": "identifier-uniqueness-scope",
+      "target_path": "identifier-uniqueness-scope.md",
+      "text": "uniqueness scope",
       "title": null
     },
     {
@@ -6694,6 +7748,15 @@
       "target_concept_id": "backward-compatibility-policy",
       "target_path": "backward-compatibility-policy.md",
       "text": "backward-compatible",
+      "title": null
+    },
+    {
+      "source_concept_id": "weighted-operation-quota",
+      "source_path": "weighted-operation-quota.md",
+      "target": "minimum-api-description.md",
+      "target_concept_id": "minimum-api-description",
+      "target_path": "minimum-api-description.md",
+      "text": "API description",
       "title": null
     },
     {
@@ -6842,6 +7905,48 @@
     }
   ],
   "orphans": [
-    "implicit-vs-explicit-revision-creation"
+    "advisory-page-size",
+    "api-description-consistency",
+    "api-documentation-depth",
+    "association-membership-preconditions",
+    "behavioral-api-description",
+    "chunked-resource-read",
+    "conditional-api-request",
+    "custom-method-target",
+    "custom-method-wire-shape",
+    "deduplication-response-fidelity",
+    "deduplication-window",
+    "field-mask-scope",
+    "filtering-repeated-fields",
+    "get-field-mask-defaults",
+    "human-and-machine-readable-api-contract",
+    "imperative-api-operation-names",
+    "imperative-delete-semantics",
+    "implicit-update-field-mask",
+    "implicit-vs-explicit-revision-creation",
+    "indirect-information-resource",
+    "information-holder-lifecycle-role",
+    "list-contract-cost-traps",
+    "name-contract-strength",
+    "nonfunctional-api-compatibility",
+    "null-vs-absent-wire-values",
+    "opaque-page-token",
+    "operation-state-responsibility",
+    "partial-update-vs-replace",
+    "polymorphic-subtype-payload",
+    "portable-api-names",
+    "predictable-wire-naming",
+    "processing-vs-information-resource",
+    "read-your-writes-standard-methods",
+    "request-id-collision-detection",
+    "request-id-deduplication",
+    "resource-or-value-type",
+    "semantic-api-versioning",
+    "stability-vs-api-evolution",
+    "standard-method-uniformity",
+    "typed-link-element",
+    "units-in-wire-fields",
+    "version-granularity-tradeoff",
+    "wire-data-vocabulary"
   ]
 }

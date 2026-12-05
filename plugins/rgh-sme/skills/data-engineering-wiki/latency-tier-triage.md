@@ -59,3 +59,30 @@ the full daily pipeline overnight to correct whatever the faster path
 couldn't fully validate. Business users get low latency for the common case
 without the pipeline having to pretend intra-day data is as trustworthy as
 the reconciled daily batch.
+
+**Batch file vs. streaming extract trade-off:** a source-generated batch
+file often represents a clean, consistent view — completed transactions,
+foreign keys already resolved (a new customer's full identity arriving with
+the order). Message-queue or transaction-log extracts are raw and
+instantaneous: rows may be incomplete until follow-on transactions arrive,
+foreign keys may be unresolved, and the source's end-of-day correction jobs
+never ran on them. Real-time architectures therefore often run a **parallel
+batch correction path** on a daily cadence that overwrites or reconciles the
+hot path's provisional rows — see [real-time partition
+pattern](real-time-partition-pattern.md). If the source later applies complex
+business rules to the same events, reimplementing those rules in the ETL
+stream is usually the wrong answer; wait for or merge the source's own
+reconciled output instead.
+
+**Quality screens under time pressure:** as latency tightens, drop the
+expensive [structure and business-rule
+screens](quality-screens.md) first — keep column screens and simple decode
+lookups. Inform users when intra-day data is provisional, and rely on the
+slower fully-screened batch path to restate history. **Dimension posting:**
+when facts arrive before dimensions, post against the best available
+dimension version (stale copy or [inferred
+member](inferred-member-pattern.md)) rather than blocking fact visibility —
+users accept a brief window where dimensions don't exactly describe facts.
+**Staging elimination** in pure federation/stream-to-screen designs shifts
+backup, recovery, and compliance obligations — confirm explicitly who owns
+them before skipping durable pipeline storage.

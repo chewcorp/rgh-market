@@ -10,6 +10,8 @@ sources:
     resource: "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation (Humble, Farley), ch. 10"
   - title: "Release It!"
     resource: "Release It!: Design and Deploy Production-Ready Software, 2nd ed. (Nygard), ch. 13"
+  - title: The DevOps Handbook (2nd ed.)
+    resource: "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations (Kim, Humble, Debois, Willis, Forsgren), ch. 12"
 ---
 
 # Blue-Green Deployment
@@ -36,3 +38,30 @@ when the schema changes but the database instance itself doesn't, or
 whole stateful instance is being replaced. Compare with
 [canary release](canary-release.md), which verifies a new version against a
 fraction of real traffic instead of switching all traffic at once.
+
+## Not only for web services
+
+Blue-green applies wherever two production-capacity environments can run
+different software versions and traffic can be switched between them.
+Dixons Retail used it for thousands of point-of-sale systems across hundreds
+of stores: insufficient bandwidth for a simultaneous fleet-wide upgrade ruled
+out the traditional big-bang approach, so two server versions ran in
+production supporting old and new clients concurrently, new client installers
+were pushed to stores weeks ahead in an inactive state, and individual store
+managers chose their cutover timing once staging completed — a release
+decision distributed to the edge rather than centralized IT.
+
+## Stateful cutover options
+
+When the database cannot simply be shared unchanged between Blue and Green,
+two approaches:
+
+1. **Dual databases** — each environment owns a database; at cutover, Blue's
+   database goes read-only, is backed up, restored to Green, then traffic
+   switches. Rollback risks losing in-flight transactions unless manually
+   migrated back.
+2. **Decouple schema from application cutover** — make only additive schema
+   changes and never assume a specific database version is live; the
+   [expand-contract pattern](backward-compatible-schema-migration.md) lets
+   old and new application versions coexist against one database, which is
+   what enabled IMVU's ~50 deployments per day including schema changes.

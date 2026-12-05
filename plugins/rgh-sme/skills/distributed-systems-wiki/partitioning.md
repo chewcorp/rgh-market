@@ -7,6 +7,8 @@ description: >
 sources:
   - title: Designing Data-Intensive Applications
     resource: "Designing Data-Intensive Applications (Kleppmann), ch. 6"
+  - title: Observability Engineering
+    resource: "Observability Engineering, 2nd ed. (Majors, Fong-Jones, Miranda), ch. 14"
 ---
 
 # Partitioning (Sharding)
@@ -37,8 +39,14 @@ Design decisions that follow, each with its own note:
 Partitioning is combined with replication: each partition is replicated
 across several nodes, and with
 [single-leader replication](single-leader-replication.md) each node is leader
-for some partitions and follower for others. It also weakens cross-partition
-guarantees — partitions replicate independently, so there is no global write
+for some partitions and follower for others. Replication and partitioning
+answer different questions: replication buys durability and availability at
+the cost of write coordination, not additional capacity — partitioning
+(sharding) is the mechanism that actually adds capacity on a shared-nothing
+cluster. ClickHouse states the split explicitly: replication (via
+ReplicatedMergeTree plus Keeper) is for durability and high availability,
+while a Distributed table fanning out across shards is for capacity. It also
+weakens cross-partition guarantees — partitions replicate independently, so there is no global write
 order (see [consistent prefix reads](consistent-prefix-reads.md)), and
 transactions spanning partitions need
 [atomic commit machinery](two-phase-commit.md). Analytical (MPP) databases

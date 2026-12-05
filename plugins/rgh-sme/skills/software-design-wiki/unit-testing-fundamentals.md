@@ -9,13 +9,22 @@ description: >
 sources:
   - title: Working Effectively with Legacy Code
     resource: "Working Effectively with Legacy Code (Feathers), ch. 2"
+  - title: "Unit Testing Principles, Practices, and Patterns"
+    resource: "Khorikov, ch. 2"
 ---
 
-Units are the most atomic behavioral units of a system — functions in
-procedural code, classes in object-oriented code. True isolation is rare in
-practice, since classes almost always collaborate with other classes. A
+Units are small, cohesive pieces of behavior; they need not map one-to-one to
+functions or classes. True isolation is rare in practice, since classes almost
+always collaborate with other classes. A
 **test harness** is the generic term for the testing code written to
 exercise some piece of software, plus whatever code is needed to run it.
+
+The disputed part of the definition is isolation. The
+[classical school](classical-unit-test-isolation.md) isolates tests from each
+other and permits real collaborators, while the
+[London school](london-unit-test-isolation.md) isolates one class from its
+collaborators with doubles. Keep that choice explicit rather than assuming
+"unit" means class.
 
 Large, high-level tests matter too, but they have three specific problems
 compared to small ones: **error localization** — the further a test is from

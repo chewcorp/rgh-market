@@ -6,23 +6,31 @@
       "description": "Building an uncertainty range by starting from an impossibly wide bound and narrowing toward plausibility avoids the anchoring trap of starting from a single point-estimate and padding it.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0031249243402406224,
+      "pagerank": 0.002463002294624254,
       "title": "Absurdity Test for Range Estimation"
     },
     {
       "concept_id": "accuracy-first-review-ordering",
       "description": "Reviewing a document in a fixed pass order \u2014 technical accuracy, then completeness, then structure, then clarity \u2014 so effort on prose polish never gets wasted on content that turns out to be wrong.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.001653236333511038,
       "title": "Accuracy-First Review Ordering"
+    },
+    {
+      "concept_id": "active-design-review-with-tasks",
+      "description": "Reviewers verify documentation by performing concrete stakeholder tasks against it, not by passively receiving a presentation of it.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0006742170256927281,
+      "title": "Active Design Review with Tasks"
     },
     {
       "concept_id": "active-recall-verification",
       "description": "A verification methodology that avoids leading or yes/no questions, forcing sources or test systems to independently produce data to prevent passive confirmation bias.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Active Recall Verification"
     },
     {
@@ -30,7 +38,7 @@
       "description": "Having independent parties each search for and present the strongest evidence for opposing conclusions, rather than one party assembling a case for a single predetermined answer, so a judge sees the strongest evidence on both sides instead of only the side someone chose to look for.",
       "inbound_link_count": 3,
       "outbound_link_count": 8,
-      "pagerank": 0.003807404105332699,
+      "pagerank": 0.0036166175531056463,
       "title": "Adversarial Evidence Elicitation"
     },
     {
@@ -38,15 +46,15 @@
       "description": "Actively searching for a better or alternative explanation before accepting the first explanation offered for an observed pattern.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.004673825652012844,
+      "pagerank": 0.004359268194876623,
       "title": "Alternative Hypothesis Consideration"
     },
     {
       "concept_id": "argument-level-verification",
       "description": "Verifying not just individual facts but whether they collectively support the document's overarching argument and conclusions.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 9,
       "outbound_link_count": 15,
-      "pagerank": 0.013130057483637533,
+      "pagerank": 0.012762142636144409,
       "title": "Argument-Level Verification"
     },
     {
@@ -54,39 +62,71 @@
       "description": "Checking an assumed equivalence or invariant against live data with an assertion or log before committing to a change or claim that depends on it.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.006611613155590921,
+      "pagerank": 0.00586660728099027,
       "title": "Assumption Verification Via Runtime Instrumentation"
+    },
+    {
+      "concept_id": "atomic-publication-of-review-comments",
+      "description": "Reviewers should inspect the whole change before publishing a coherent batch of findings, rather than exposing partial reactions as they read.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Atomic Publication of Review Comments"
+    },
+    {
+      "concept_id": "auditor-critic-separation-in-review",
+      "description": "Splitting finding generation from finding validation \u2014 one party hypothesizes defects with reasoning paths, an independent critic scores them against strict criteria \u2014 suppresses false positives that single-pass review accepts.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0010695609026805098,
+      "title": "Auditor-Critic Separation in Review"
     },
     {
       "concept_id": "author-deference-in-technical-review",
       "description": "In peer review, the author owns approach choices among equally valid options; the reviewer verifies comprehension and material defects, not personal taste.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0012036978327088473,
+      "pagerank": 0.002003480315560615,
       "title": "Author Deference in Technical Review"
     },
     {
       "concept_id": "author-self-verification",
       "description": "Methods and mental strategies for individuals to effectively verify their own writing and technical claims.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.00690137157894124,
+      "pagerank": 0.006687556864519728,
       "title": "Author Self-Verification"
+    },
+    {
+      "concept_id": "automated-change-evidence-package",
+      "description": "Assembling machine-readable deployment artifacts, test output, and ticket traceability into a change record so an external approver can verify a release without reconstructing evidence by hand.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0006742170256927281,
+      "title": "Automated Change Evidence Package"
     },
     {
       "concept_id": "automated-checks-before-human-review",
       "description": "Running mechanical verifiers (tests, linters, static analysis) before a human reviewer sees a change so review effort focuses on substance, not formatting.",
-      "inbound_link_count": 0,
-      "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.0013953313278471937,
       "title": "Automated Checks Before Human Review"
+    },
+    {
+      "concept_id": "automation-before-human-code-review",
+      "description": "Fast deterministic analyzers and presubmit checks should expose machine-detectable failures before scarce human review attention is spent.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0009607592619279687,
+      "title": "Automation Before Human Code Review"
     },
     {
       "concept_id": "automation-bias-in-verification",
       "description": "The dangerous assumption that automated system outputs and software logs are inherently correct without independent audit trails.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.0019331582982175847,
+      "pagerank": 0.0019355059630978386,
       "title": "Automation Bias in Verification"
     },
     {
@@ -94,7 +134,7 @@
       "description": "Holding action on a high-stakes verdict until the designated confirmatory check completes, rather than treating a preliminary expert judgment as final.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Awaiting Confirmatory Evidence"
     },
     {
@@ -102,7 +142,7 @@
       "description": "Misjudging a positive test result's reliability by ignoring how rare the condition being tested for actually is in the population.",
       "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.014363987466381279,
+      "pagerank": 0.012210093537072642,
       "title": "Base Rate Fallacy"
     },
     {
@@ -110,7 +150,7 @@
       "description": "When the probability you actually need is hard to estimate directly, estimate the easier reverse conditional probability instead and use Bayes' theorem to invert it into the answer you need.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.001694608332477394,
+      "pagerank": 0.0013845455007835752,
       "title": "Bayesian Inversion Technique"
     },
     {
@@ -118,15 +158,23 @@
       "description": "Validating performance assertions by cross-checking measurement tool output against independent telemetry and guarding against harness artifacts.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.004379708342259345,
+      "pagerank": 0.0037782033177839423,
       "title": "Benchmark Claim Verification"
+    },
+    {
+      "concept_id": "benchmark-contamination-boundary",
+      "description": "Time-based exclusion reduces training-data leakage only relative to a stated model cutoff and must be renewed as models and source corpora change.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Benchmark Contamination Boundary"
     },
     {
       "concept_id": "berksons-paradox",
       "description": "Selecting a subgroup on a combination of two otherwise-unrelated traits can create an artificial negative correlation between those traits within the selected subgroup alone.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0031659577668559907,
+      "pagerank": 0.002652104204833646,
       "title": "Berkson's Paradox"
     },
     {
@@ -134,7 +182,7 @@
       "description": "Grouping continuous data into bins can manufacture or hide an apparent trend, through uneven bin widths or through averaging away the underlying spread.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Binning-Induced Distortion"
     },
     {
@@ -142,23 +190,31 @@
       "description": "Verifying a claim produced by an opaque method (statistical model, algorithm, or specialized apparatus) by checking its input data and output plausibility rather than its internal workings.",
       "inbound_link_count": 2,
       "outbound_link_count": 8,
-      "pagerank": 0.002477282858004965,
+      "pagerank": 0.0021926440476378074,
       "title": "Black-Box Claim Verification"
     },
     {
       "concept_id": "blinding-to-prevent-bias",
       "description": "Concealing which condition a subject or evaluator is in prevents both parties' expectations from contaminating a test's result, and this can be done cheaply without specialist resources.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.003050183430407493,
+      "pagerank": 0.003143313827321603,
       "title": "Blinding to Prevent Bias"
+    },
+    {
+      "concept_id": "bug-fix-requires-regression-oracle",
+      "description": "A bug-fix review should require a test that reproduces the original failure and distinguishes the corrected behaviour from the broken one.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Bug Fix Requires a Regression Oracle"
     },
     {
       "concept_id": "calibrated-probability-assessment",
       "description": "Whether a stated confidence level (a 90% range, a 70% chance) actually matches the real hit rate is a measurable, trainable skill, and most untrained people are systematically overconfident.",
       "inbound_link_count": 5,
       "outbound_link_count": 8,
-      "pagerank": 0.004420429411511357,
+      "pagerank": 0.0034918004839650523,
       "title": "Calibrated Probability Assessment"
     },
     {
@@ -166,7 +222,7 @@
       "description": "Estimating the size of a hidden or uncountable population by taking two independent samples and measuring how much they overlap \u2014 the smaller the overlap, the larger the true population.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0012219194383330768,
+      "pagerank": 0.0009607592619279687,
       "title": "Capture-Recapture Estimation"
     },
     {
@@ -174,23 +230,31 @@
       "description": "Practices that mimic the outward form of science \u2014 titles, case studies, confident authorities \u2014 without the doubt, testing, and falsification that make evidence reviewable.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0028560802365316484,
+      "pagerank": 0.0024752674431371864,
       "title": "Cargo Cult Science"
     },
     {
       "concept_id": "causal-language-calibration",
       "description": "Matching a claim's wording, mood, and framing to whether the underlying evidence is observational (associational) or interventional (causal).",
-      "inbound_link_count": 2,
+      "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.004002559983941029,
+      "pagerank": 0.004095025716965533,
       "title": "Causal Language Calibration"
+    },
+    {
+      "concept_id": "change-description-as-review-evidence",
+      "description": "A change description states what changed and why, giving current reviewers and future investigators the context needed to verify the diff.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 1,
+      "pagerank": 0.0023075077730510853,
+      "title": "Change Description as Review Evidence"
     },
     {
       "concept_id": "change-description-as-verification-record",
       "description": "The summary and body of a proposed change should document what changed and why, because they become the searchable audit trail future reviewers rely on.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0009607592619279687,
       "title": "Change Description as Verification Record"
     },
     {
@@ -198,15 +262,15 @@
       "description": "A baseline captured directly from a system's actual current output is valid evidence for detecting future drift, even though it is not evidence the behavior is correct.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.004227780303552874,
+      "pagerank": 0.003885342306488127,
       "title": "Characterization Baseline as a Verification Oracle"
     },
     {
       "concept_id": "charitable-interpretation-in-review",
       "description": "Before attributing an error to bad faith, checking whether the reviewer is mistaken or whether an honest mistake fully explains it.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 9,
       "outbound_link_count": 2,
-      "pagerank": 0.010204995336839683,
+      "pagerank": 0.01289853296032207,
       "title": "Charitable Interpretation in Review"
     },
     {
@@ -214,7 +278,7 @@
       "description": "Borrowing a visualization form's implied structure or rigor (a periodic table, subway map, or Venn diagram) for data that doesn't actually share that structure.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0013287636841680529,
+      "pagerank": 0.001052246108359612,
       "title": "Chart Form Mismatch"
     },
     {
@@ -222,15 +286,15 @@
       "description": "Checking whether a chart's scale, axis range, or aggregation choice (rather than the underlying data) is what produces its apparent trend.",
       "inbound_link_count": 4,
       "outbound_link_count": 7,
-      "pagerank": 0.00305145622189982,
+      "pagerank": 0.0026367415451343584,
       "title": "Chart Framing Verification"
     },
     {
       "concept_id": "cherry-picking",
       "description": "The selective presentation of data or sources that support a specific conclusion while ignoring conflicting evidence.",
-      "inbound_link_count": 25,
+      "inbound_link_count": 26,
       "outbound_link_count": 8,
-      "pagerank": 0.02264503752002488,
+      "pagerank": 0.021282321867856144,
       "title": "Cherry-Picking"
     },
     {
@@ -238,15 +302,23 @@
       "description": "What must be cited \u2014 not just facts, but any borrowed idea, wording, data point, or distinctive structure \u2014 so a reader can independently trace and check the material.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.0021189382242130473,
+      "pagerank": 0.0019733586486056004,
       "title": "Citation Completeness Check"
+    },
+    {
+      "concept_id": "citation-presence-is-not-grounding",
+      "description": "A citation makes a claim traceable but does not establish that the cited passage entails the wording, preserves its meaning, or supports the inference being made.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0009607592619279687,
+      "title": "Citation Presence Is Not Grounding"
     },
     {
       "concept_id": "claim-scope-calibration",
       "description": "Matching the scope and confidence of technical assertions directly to the empirical reach of the underlying methodology.",
-      "inbound_link_count": 21,
+      "inbound_link_count": 22,
       "outbound_link_count": 1,
-      "pagerank": 0.03390016992312836,
+      "pagerank": 0.030751580296680712,
       "title": "Claim Scope Calibration"
     },
     {
@@ -254,7 +326,7 @@
       "description": "Matching the kind of evidence required to a claim's type \u2014 factual, definitional, causal, evaluative, or practical \u2014 since each type needs a different kind of support.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.007168405314675003,
+      "pagerank": 0.007320371398799567,
       "title": "Claim Type Taxonomy"
     },
     {
@@ -262,23 +334,111 @@
       "description": "The practice of prioritizing checkable claims based on external dependencies, risk level, and ease of verification to optimize the review schedule.",
       "inbound_link_count": 13,
       "outbound_link_count": 9,
-      "pagerank": 0.013272334621259168,
+      "pagerank": 0.01422031368847661,
       "title": "Claim Verification Triage"
+    },
+    {
+      "concept_id": "code-comprehension-as-review-evidence",
+      "description": "An independent reviewer's inability to understand a change is evidence that the implementation or its explanation is not yet maintainable enough to approve.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Code Comprehension as Review Evidence"
+    },
+    {
+      "concept_id": "code-review-as-contextual-knowledge-transfer",
+      "description": "Code review transfers expertise at the moment it can be applied to a concrete proposed change, making learning timely and traceable.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Code Review as Contextual Knowledge Transfer"
+    },
+    {
+      "concept_id": "code-review-as-separation-of-duty-substitute",
+      "description": "Pair programming, continuous check-in inspection, and peer code review can provide equivalent independent examination to traditional separation-of-duty gates while preserving fast feedback loops.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.0009206776502385769,
+      "title": "Code Review as Separation-of-Duty Substitute"
+    },
+    {
+      "concept_id": "code-review-attention-set",
+      "description": "An attention set explicitly identifies whose action currently blocks a review, reducing latency and ambiguity in an iterative author-reviewer exchange.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.0012473014981632096,
+      "title": "Code Review Attention Set"
+    },
+    {
+      "concept_id": "code-review-comment-resolution",
+      "description": "A review finding is resolved only when its required action or reasoned disposition is explicit and visible before integration.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0012473014981632096,
+      "title": "Code Review Comment Resolution"
     },
     {
       "concept_id": "code-review-comprehension-priority",
       "description": "Independent review primarily verifies that a change is understandable and maintainable by others, not that it matches the reviewer's preferred approach.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0012219194383330768,
+      "pagerank": 0.0010695609026805098,
       "title": "Code Review Comprehension Priority"
+    },
+    {
+      "concept_id": "code-review-history-as-verification-record",
+      "description": "Preserving snapshots, findings, replies, and approvals makes a review independently auditable and explains why the code reached its committed form.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 1,
+      "pagerank": 0.003208683108738783,
+      "title": "Code Review History as Verification Record"
+    },
+    {
+      "concept_id": "code-review-latency-discipline",
+      "description": "Reviewers should respond promptly or acknowledge delay because waiting time is part of the verification workflow's cost and can drive bypass or oversized queues.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Code Review Latency Discipline"
+    },
+    {
+      "concept_id": "code-review-scope-follows-change-type",
+      "description": "Review questions should be selected from the proposed change's evidence needs rather than applying one undifferentiated checklist to every diff.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0012473014981632096,
+      "title": "Code Review Scope Follows Change Type"
+    },
+    {
+      "concept_id": "code-review-shifts-defect-detection-left",
+      "description": "Precommit peer review moves defect discovery to a cheaper point before integration, deployment, and downstream dependence amplify correction cost.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0006742170256927281,
+      "title": "Code Review Shifts Defect Detection Left"
+    },
+    {
+      "concept_id": "compliance-separation-of-duty-culture-cost",
+      "description": "Mandated separation-of-duty and scope-isolation controls can satisfy assessors while eroding shared ownership, visibility, and confidence across the stack \u2014 weakening the verification culture they were meant to strengthen.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0008698610266375965,
+      "title": "Compliance Separation-of-Duty Culture Cost"
+    },
+    {
+      "concept_id": "component-preserving-ablation",
+      "description": "A mechanism ablation should disrupt the target component while preserving other information and structural cues that could independently affect the outcome.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0006742170256927281,
+      "title": "Component-Preserving Ablation"
     },
     {
       "concept_id": "conditional-probability-inversion",
       "description": "The reasoning error of treating the probability of evidence given a hypothesis as if it were the probability of the hypothesis given the evidence.",
       "inbound_link_count": 7,
       "outbound_link_count": 2,
-      "pagerank": 0.012701881549743978,
+      "pagerank": 0.011138106091494921,
       "title": "Conditional Probability Inversion"
     },
     {
@@ -286,7 +446,7 @@
       "description": "People confidently fabricate plausible-sounding explanations for their own behavior and motives without realizing it, so direct questions about \"why\" are unreliable evidence \u2014 specific-recall questions about a recent concrete instance are more trustworthy.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.00548161164408527,
+      "pagerank": 0.00451154377459734,
       "title": "Confabulation in Testimony"
     },
     {
@@ -294,15 +454,15 @@
       "description": "A frequentist confidence interval is a statement about the interval-construction procedure, not the probability that a fixed parameter lies inside one observed interval.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0031871898189575736,
+      "pagerank": 0.00287020185393893,
       "title": "Confidence Interval Interpretation"
     },
     {
       "concept_id": "confirmation-bias-in-verification",
       "description": "The tendency to under-scrutinize claims that match a reviewer's existing beliefs and over-scrutinize claims that don't.",
-      "inbound_link_count": 13,
+      "inbound_link_count": 14,
       "outbound_link_count": 4,
-      "pagerank": 0.00940514367634102,
+      "pagerank": 0.008475531820730483,
       "title": "Confirmation Bias in Verification"
     },
     {
@@ -310,15 +470,15 @@
       "description": "A third, often unmeasured factor that independently causes both halves of an observed association, making the two look causally linked when they aren't.",
       "inbound_link_count": 15,
       "outbound_link_count": 6,
-      "pagerank": 0.014808643423725319,
+      "pagerank": 0.013750833102130903,
       "title": "Confounding Variables"
     },
     {
       "concept_id": "construct-validity-through-multi-item-measurement",
       "description": "Abstract properties that can't be measured directly (culture, quality, satisfaction) need multiple converging indicators, not one proxy metric, before a claim about them can be trusted.",
-      "inbound_link_count": 1,
-      "outbound_link_count": 9,
-      "pagerank": 0.0015476278072644042,
+      "inbound_link_count": 5,
+      "outbound_link_count": 11,
+      "pagerank": 0.0023315787215163874,
       "title": "Construct Validity Through Multi-Item Measurement"
     },
     {
@@ -326,7 +486,7 @@
       "description": "A safeguard designed to limit the blast radius of an undetected defect is a different thing from a check designed to detect the defect, and treating a clean pass of the former as evidence of correctness lets verification quietly erode.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.003432213652846981,
+      "pagerank": 0.0030196784079750028,
       "title": "Containment Mechanisms Are Not Verification"
     },
     {
@@ -334,15 +494,15 @@
       "description": "Shifting authenticity verification upstream by cryptographically signing an image, video, or article at the moment of capture or publication, rather than each downstream checker re-authenticating it after the fact.",
       "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.0027629257090669027,
+      "pagerank": 0.0022052339761060957,
       "title": "Content Provenance Authentication"
     },
     {
       "concept_id": "continuous-audit-evidence-generation",
       "description": "Designing a process so it emits verifiable evidence of its own operation as a byproduct of doing the work, rather than reconstructing evidence after the fact through manual sampling.",
-      "inbound_link_count": 2,
-      "outbound_link_count": 1,
-      "pagerank": 0.0014657290798989122,
+      "inbound_link_count": 5,
+      "outbound_link_count": 2,
+      "pagerank": 0.0070468687431236915,
       "title": "Continuous Audit Evidence Generation"
     },
     {
@@ -350,7 +510,7 @@
       "description": "Treating verification as an ongoing background process rather than a one-time check, since silent corruption can occur after a fact was first confirmed true.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0013892025828407127,
+      "pagerank": 0.001184590692187869,
       "title": "Continuous Integrity Auditing"
     },
     {
@@ -358,7 +518,7 @@
       "description": "Bots, fake accounts, and sockpuppets can manufacture the appearance of independent corroboration or popular consensus where none exists.",
       "inbound_link_count": 4,
       "outbound_link_count": 7,
-      "pagerank": 0.025492685108234617,
+      "pagerank": 0.020700861372178615,
       "title": "Coordinated Inauthentic Amplification"
     },
     {
@@ -366,23 +526,31 @@
       "description": "Refuting a false claim takes far more effort than producing it, and even a fully successful, widely-publicized correction rarely reaches everyone who saw the original \u2014 implications for prioritizing verification effort.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.005541090986227277,
+      "pagerank": 0.004876772627803577,
       "title": "Correction Effort Asymmetry"
+    },
+    {
+      "concept_id": "correlation-claim-scope",
+      "description": "A correlation coefficient describes linear co-variation, not the existence of every relationship or the practical magnitude of an effect.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Correlation Claim Scope"
     },
     {
       "concept_id": "correlation-coefficient-limitations",
       "description": "What a correlation coefficient does and does not establish \u2014 including sensitivity to outliers, blindness to nonlinear relationships, and silence on practical magnitude.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Correlation Coefficient Limitations"
     },
     {
       "concept_id": "correlation-vs-causation",
       "description": "Why an observed association between two variables does not by itself establish which one causes the other, or that either causes anything at all.",
-      "inbound_link_count": 15,
+      "inbound_link_count": 18,
       "outbound_link_count": 10,
-      "pagerank": 0.0185003818941892,
+      "pagerank": 0.018517095458776837,
       "title": "Correlation vs. Causation"
     },
     {
@@ -390,15 +558,23 @@
       "description": "A single case that satisfies a claim's premise but not its conclusion is often a cheaper and more decisive check than a full technical rebuttal.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0014912823049900309,
+      "pagerank": 0.0011725513507732392,
       "title": "Counterexample Refutation"
+    },
+    {
+      "concept_id": "cross-sectional-vs-longitudinal-studies",
+      "description": "Explains the difference between cross-sectional data collection (capturing a population at a single point in time) and longitudinal panel data collection (tracking the same individuals over time) and their respective trade-offs in validating claims.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0006742170256927281,
+      "title": "Cross-Sectional vs. Longitudinal Studies"
     },
     {
       "concept_id": "cross-statement-consistency-check",
       "description": "Verifying a claim by checking whether separate sections or documents describing the same underlying reality are internally consistent with each other, not just individually accurate.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.002396305043682499,
+      "pagerank": 0.0025416432741278347,
       "title": "Cross-Statement Consistency Check"
     },
     {
@@ -406,7 +582,7 @@
       "description": "Robert Merton's four norms for a trustworthy knowledge-producing community \u2014 shared data, source-blind evaluation, vigilance against conflicts of interest, and organized dissent \u2014 usable as a checklist for whether any group's truth-seeking process, not only a scientific one, deserves trust.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "CUDOS Scientific Norms"
     },
     {
@@ -414,7 +590,7 @@
       "description": "A model built from many candidate predictor variables can fit a training dataset by chance alone, which requires exponentially more data to rule out as the variable count grows.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0011964939421276952,
+      "pagerank": 0.000940767943361864,
       "title": "Curse of Dimensionality Overfitting Risk"
     },
     {
@@ -422,15 +598,23 @@
       "description": "When a study's observation window ends before an outcome has occurred for some subjects, dropping or misclassifying those still-ongoing cases and skewing the result.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.006168862077704634,
+      "pagerank": 0.00512209369690896,
       "title": "Data Censoring"
+    },
+    {
+      "concept_id": "decision-to-requirement-traceability",
+      "description": "Explicitly linking each design decision to the requirement or business goal that motivated it lets a reviewer verify coverage instead of trusting completeness claims.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0015041241264518847,
+      "title": "Decision to Requirement Traceability"
     },
     {
       "concept_id": "decontextualization-traps-in-investigation",
       "description": "Three specific ways an investigator can distort a timeline of events while assembling evidence \u2014 comparing fragments against hindsight standards, cherry-picking quotes to fit a preset label, and bundling weak sequential cues as if they arrived together.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0016755526245824785,
+      "pagerank": 0.0013410529202235247,
       "title": "Decontextualization Traps in Investigation"
     },
     {
@@ -438,7 +622,7 @@
       "description": "People believe a new statement automatically on first encountering it and only sometimes vet it afterward, rather than withholding belief until it's checked \u2014 which is the underlying reason unverified claims spread by default rather than by exception.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Default Belief Formation"
     },
     {
@@ -446,15 +630,15 @@
       "description": "A field initialized to a default value and updated only when a separate confirming feed arrives is indistinguishable from a genuine negative when that feed silently fails, so its completeness must be verified independently of the field's own stored value.",
       "inbound_link_count": 2,
       "outbound_link_count": 9,
-      "pagerank": 0.01589773452936369,
+      "pagerank": 0.013076409411470995,
       "title": "Default-Negative Values Masking Missing Signal"
     },
     {
       "concept_id": "defining-checkable-claims",
       "description": "The process of identifying and isolating testable assertions within a document to prepare them for verification.",
-      "inbound_link_count": 28,
+      "inbound_link_count": 30,
       "outbound_link_count": 12,
-      "pagerank": 0.03638335258145195,
+      "pagerank": 0.03446306631826735,
       "title": "Defining Checkable Claims"
     },
     {
@@ -462,7 +646,7 @@
       "description": "A shrinking or slower-growing share of a total can mask a rising absolute number, if the denominator itself is changing.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Denominator Manipulation"
     },
     {
@@ -470,15 +654,23 @@
       "description": "Using code review to verify implementation against settled design, not to reopen architecture or API decisions that belong in earlier review forums.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0012036978327088473,
+      "pagerank": 0.0009772592820162813,
       "title": "Design Decisions Outside Code Review"
+    },
+    {
+      "concept_id": "design-rationale-recording",
+      "description": "Capturing each design decision with its rationale, assumptions, discarded alternatives, and supporting evidence at decision time makes the design analyzable and maintainable by later reviewers.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0019527225651188368,
+      "title": "Design Rationale Recording"
     },
     {
       "concept_id": "diminishing-returns-of-extra-reviewers",
       "description": "The first independent reviewer adds the most verification value; each additional reviewer adds less while coordination cost grows quickly.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Diminishing Returns of Extra Reviewers"
     },
     {
@@ -486,7 +678,7 @@
       "description": "Independently rescaling two y-axes on the same chart can force two unrelated series to visually appear correlated, and a physically impossible axis range is a strong tell that this happened.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0012280212032411853,
+      "pagerank": 0.000994392670992526,
       "title": "Dual-Axis Manipulation Detection"
     },
     {
@@ -494,7 +686,7 @@
       "description": "Tracing every path by which a change's effects can become observable, so verification neither misses silently-affected areas nor wastes effort on unaffected ones.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.003768099127763232,
+      "pagerank": 0.003550311012723438,
       "title": "Effect Propagation Analysis for Verification Scope"
     },
     {
@@ -502,7 +694,7 @@
       "description": "Publishers rewarded by clicks rather than by long-term reader trust are structurally incentivized to sacrifice accuracy for emotional pull, producing detectable headline and framing patterns.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.002805365525104533,
+      "pagerank": 0.002390397100035614,
       "title": "Engagement Incentive Distortion"
     },
     {
@@ -510,7 +702,7 @@
       "description": "Capturing a durable copy of an online or otherwise perishable source at the moment it's consulted, since links die, pages change, and posts get deleted.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0017828099814501948,
+      "pagerank": 0.0015202247222508491,
       "title": "Ephemeral Source Preservation"
     },
     {
@@ -518,7 +710,7 @@
       "description": "Explicitly distinguishing raw empirical data, direct logical inferences, and broader speculative interpretations within technical claims.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.0022655850160335747,
+      "pagerank": 0.0018174353634981284,
       "title": "Epistemic Level Separation"
     },
     {
@@ -526,7 +718,7 @@
       "description": "A forced comparison against a fair random device \u2014 would you rather bet on your stated range being right, or spin a dial with your stated odds \u2014 reveals whether a confidence level is genuinely felt or just a verbal habit.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0031249243402406224,
+      "pagerank": 0.002463002294624254,
       "title": "Equivalent Bet Calibration Test"
     },
     {
@@ -534,7 +726,7 @@
       "description": "Classifying a discovered factual error by how much damage it does to a document, from a simple copy error up through fabrication, to prioritize the response.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Error Severity Taxonomy"
     },
     {
@@ -542,15 +734,23 @@
       "description": "Techniques for reading and vetting academic papers, preprints, and research studies for factual accuracy and consensus alignment.",
       "inbound_link_count": 7,
       "outbound_link_count": 11,
-      "pagerank": 0.022268869121886338,
+      "pagerank": 0.018661265883780018,
       "title": "Evaluating Scientific Literature"
+    },
+    {
+      "concept_id": "evaluation-construct-decomposition",
+      "description": "A system-quality claim should be decomposed into distinct measurable constructs because aggregate or proxy scores can improve while a critical property does not.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Evaluation Construct Decomposition"
     },
     {
       "concept_id": "evidence-quality-dimensions",
       "description": "Five properties \u2014 accuracy, precision, sufficiency, representativeness, and appropriateness \u2014 that evidence must satisfy to actually support the specific claim it's cited for.",
-      "inbound_link_count": 12,
+      "inbound_link_count": 13,
       "outbound_link_count": 8,
-      "pagerank": 0.00852725373926024,
+      "pagerank": 0.008585654320841676,
       "title": "Evidence Quality Dimensions"
     },
     {
@@ -558,15 +758,15 @@
       "description": "The distinction between how confidently evidence supports a causal link and how large that link's real-world effect actually is.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.006583632306378636,
+      "pagerank": 0.005536648192221304,
       "title": "Evidence Strength vs. Effect Magnitude"
     },
     {
       "concept_id": "evidence-triangulation",
       "description": "Verifying claims by cross-checking them across multiple independent sources to avoid circular sourcing and aggregation errors.",
-      "inbound_link_count": 27,
-      "outbound_link_count": 5,
-      "pagerank": 0.06423004804276035,
+      "inbound_link_count": 29,
+      "outbound_link_count": 6,
+      "pagerank": 0.06261832040941684,
       "title": "Evidence Triangulation"
     },
     {
@@ -574,31 +774,47 @@
       "description": "The practice of evaluating and presenting sources based on the weight of technical consensus rather than providing equal representation to fringe or unverified viewpoints.",
       "inbound_link_count": 9,
       "outbound_link_count": 2,
-      "pagerank": 0.013018255442526673,
+      "pagerank": 0.01107820307505649,
       "title": "Evidence Weighting vs. False Balance"
     },
     {
       "concept_id": "experimental-vs-observational-causal-evidence",
       "description": "Why randomized manipulation of a variable provides stronger causal evidence than an observed association, and how converging independent manipulations build further confidence.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 9,
       "outbound_link_count": 10,
-      "pagerank": 0.011315366754010452,
+      "pagerank": 0.010739596750597208,
       "title": "Experimental vs. Observational Causal Evidence"
+    },
+    {
+      "concept_id": "experiments-vs-demonstrations",
+      "description": "A test is an experiment attempting to falsify a hypothesis, while a demonstration merely confirms the expected happy path and cannot surface new flaws.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.000940767943361864,
+      "title": "Experiments Versus Demonstrations"
     },
     {
       "concept_id": "fabrication-detection",
       "description": "Heuristics for catching invented facts, sources, or quotes, including the risk that a reviewer under-scrutinizes celebrated authors.",
       "inbound_link_count": 6,
       "outbound_link_count": 11,
-      "pagerank": 0.004643087127060219,
+      "pagerank": 0.0039987353210520415,
       "title": "Fabrication Detection"
+    },
+    {
+      "concept_id": "facilitated-design-review-mechanics",
+      "description": "A neutral facilitator, a scribe, agreed scope, full-attendance timeboxing, and a big-picture-first agenda keep a technical review checkable instead of performative.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0006742170256927281,
+      "title": "Facilitated Design Review Mechanics"
     },
     {
       "concept_id": "fallacy-of-close-analogy",
       "description": "Dismissing relevant reference-class or comparable data as inapplicable by treating the current case as too unique for outside data to bear on it, when the situations actually share the structure that matters.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002288590838788702,
+      "pagerank": 0.001913457205575589,
       "title": "Fallacy of Close Analogy"
     },
     {
@@ -606,7 +822,7 @@
       "description": "Deriving an independent order-of-magnitude estimate from roughly-known factors to test whether a stated figure is even plausible.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.005707491998798186,
+      "pagerank": 0.004778566378000297,
       "title": "Fermi Estimation for Verification"
     },
     {
@@ -614,15 +830,23 @@
       "description": "A propaganda strategy that aims not to convince of one specific falsehood but to exhaust critical scrutiny through sheer volume and self-contradiction.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.007111099937323794,
+      "pagerank": 0.005858490824874881,
       "title": "Firehose of Falsehood"
+    },
+    {
+      "concept_id": "fix-or-explicit-risk-acceptance",
+      "description": "Every problem an evaluation surfaces must end in either a fix or a recorded risk-acceptance decision, since identifying a risk and paying to remove it are separate cost-benefit calls.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0019527225651188368,
+      "title": "Fix or Explicit Risk Acceptance"
     },
     {
       "concept_id": "garden-path-fallacy",
       "description": "Explaining away each new piece of disconfirming evidence individually, one reasonable-seeming step at a time, can walk a conclusion far off course without any single step ever feeling like a red flag.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Garden Path Fallacy"
     },
     {
@@ -630,15 +854,23 @@
       "description": "A metric that becomes a target stops being a trustworthy measure, because the people or systems it evaluates adapt to optimize the metric rather than the underlying goal it was meant to track.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.006067052663034272,
+      "pagerank": 0.005299838545804747,
       "title": "Goodhart's Law"
+    },
+    {
+      "concept_id": "greenfield-review-verifies-design-conformance",
+      "description": "Review of new code should verify that implementation conforms to the previously approved design rather than using the diff to redo architecture decisions.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Greenfield Review Verifies Design Conformance"
     },
     {
       "concept_id": "hawthorne-effect-check",
       "description": "Checking whether a measured improvement following an intervention could be an artifact of participants knowing they were being observed or studied, rather than the intervention itself.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0024674599973401145,
+      "pagerank": 0.002255040524412527,
       "title": "Hawthorne Effect Check"
     },
     {
@@ -646,7 +878,7 @@
       "description": "Using calibrated qualifying language to represent a claim's actual confidence level instead of asserting it as settled fact.",
       "inbound_link_count": 8,
       "outbound_link_count": 2,
-      "pagerank": 0.008665030457548644,
+      "pagerank": 0.007715161268927558,
       "title": "Hedge Words for Uncertain Claims"
     },
     {
@@ -654,15 +886,23 @@
       "description": "Anchoring an ungrounded, hard-to-quantify claim by asking calibrated judges to compare it in relative magnitude against a known, well-measured reference event, even when the reference is only loosely related.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Heterogeneous Benchmarking"
+    },
+    {
+      "concept_id": "hierarchical-cluster-analysis",
+      "description": "A statistical classification method that groups entities by similarity across multiple dimensions, avoiding arbitrary univariate thresholds.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0007560862360456539,
+      "title": "Hierarchical Cluster Analysis"
     },
     {
       "concept_id": "hindsight-bias-in-review",
       "description": "Knowing an outcome distorts a reviewer's judgment of how predictable and preventable it was, and of the quality of the decisions that led to it \u2014 a specific bias to guard against when evaluating past decisions or incidents.",
       "inbound_link_count": 12,
       "outbound_link_count": 6,
-      "pagerank": 0.0066545998727623665,
+      "pagerank": 0.005545653460196624,
       "title": "Hindsight Bias in Review"
     },
     {
@@ -670,7 +910,7 @@
       "description": "More experience, more data, or more analytical effort routinely increases a person's confidence in their own judgment without any corresponding increase, or even with a decrease, in actual accuracy.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Illusion of Learning"
     },
     {
@@ -678,7 +918,7 @@
       "description": "The tendency for repeated exposure to a claim to increase its perceived credibility, independent of whether the claim is actually accurate.",
       "inbound_link_count": 7,
       "outbound_link_count": 5,
-      "pagerank": 0.009341751866760669,
+      "pagerank": 0.007581449584871957,
       "title": "Illusory Truth Effect"
     },
     {
@@ -686,15 +926,23 @@
       "description": "Techniques for confirming a photo or video is genuine, correctly contextualized, and not AI-generated or miscontextualized.",
       "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.0027894250114940335,
+      "pagerank": 0.002257536994361207,
       "title": "Image Authenticity Verification"
+    },
+    {
+      "concept_id": "immutable-sources-separate-from-derived-claims",
+      "description": "Keeping raw evidence read-only and derived synthesis mutable preserves a stable reference against which generated claims can be rechecked.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008652451831828885,
+      "title": "Immutable Sources Separate from Derived Claims"
     },
     {
       "concept_id": "incentive-bias-in-verification",
       "description": "The prospect of a highly desirable outcome activates reward-anticipation psychology that suppresses critical scrutiny, distinct from confirmation bias or over-familiarity.",
       "inbound_link_count": 7,
       "outbound_link_count": 8,
-      "pagerank": 0.00597684097602524,
+      "pagerank": 0.005467784774681777,
       "title": "Incentive Bias in Verification"
     },
     {
@@ -702,7 +950,7 @@
       "description": "Structuring failure evidence and timeline data in postmortems to ensure independent auditability and root cause verification.",
       "inbound_link_count": 7,
       "outbound_link_count": 6,
-      "pagerank": 0.005774575941444064,
+      "pagerank": 0.004707077047648847,
       "title": "Incident Postmortem Verification"
     },
     {
@@ -710,31 +958,55 @@
       "description": "What makes a safety or failure investigation's conclusions evidence-based rather than merely negotiated is rigorous, independent, scientific fact-finding \u2014 not consensus among the stakeholders who have a stake in the outcome.",
       "inbound_link_count": 2,
       "outbound_link_count": 8,
-      "pagerank": 0.001970568820308026,
+      "pagerank": 0.0015792441418608265,
       "title": "Independent Forensic Investigation as the Basis for Evidence-Based Consensus"
+    },
+    {
+      "concept_id": "intention-implementation-consistency-check",
+      "description": "Verifying that code behavior semantically matches the developer's documented intent catches hidden logic errors and misleading comments that code-only inspection misses.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Intention-Implementation Consistency Check"
     },
     {
       "concept_id": "invariant-assertion-placement",
       "description": "Stating an assumed invariant explicitly as a checkable assertion at the point it is established, not merely wherever it is relied upon.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0034346410750424237,
+      "pagerank": 0.003115350282305132,
       "title": "Invariant Assertion Placement"
+    },
+    {
+      "concept_id": "knowledge-base-verification-lint",
+      "description": "A recurring lint pass searches a derived knowledge base for contradictions, stale claims, missing provenance, and evidence gaps that retrieval alone will not expose.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0006742170256927281,
+      "title": "Knowledge-Base Verification Lint"
     },
     {
       "concept_id": "knowledge-bias-in-verification",
       "description": "The cognitive tendency of reviewers to skip verifying assertions that align with their own expertise or prior knowledge.",
       "inbound_link_count": 13,
       "outbound_link_count": 5,
-      "pagerank": 0.015023963843860885,
+      "pagerank": 0.0137315730284864,
       "title": "Knowledge Bias in Verification"
+    },
+    {
+      "concept_id": "layered-review-for-generated-large-scale-changes",
+      "description": "Large generated changes scale review by separating prior verification of the transformation from local verification of its applicability.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Layered Review for Generated Large-Scale Changes"
     },
     {
       "concept_id": "llm-judge-cross-validation-against-independent-metric",
       "description": "Quantifying, rather than assuming, how much an LLM-based pairwise judge's verdicts can be trusted by comparing them against a separately computed, non-LLM metric and reporting the actual agreement rate.",
       "inbound_link_count": 0,
       "outbound_link_count": 7,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Cross-Validating LLM-as-Judge Evaluations Against an Independent Metric"
     },
     {
@@ -742,7 +1014,7 @@
       "description": "Identifying formulas that look mathematically rigorous while the specific arithmetic operations they use aren't actually justified by anything.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.0068644566724567375,
+      "pagerank": 0.005822156547373803,
       "title": "Mathiness Detection"
     },
     {
@@ -750,7 +1022,7 @@
       "description": "Checking whether a reported average was chosen because it best represents the data, or because it tells a more favorable story.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.00638210755298994,
+      "pagerank": 0.005337529717442863,
       "title": "Mean vs. Median Selection"
     },
     {
@@ -758,7 +1030,7 @@
       "description": "A precise-sounding number that is technically accurate but omits the comparison needed to actually interpret it.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.0023619132058544127,
+      "pagerank": 0.002121634914025492,
       "title": "Meaningless Numerosity"
     },
     {
@@ -766,15 +1038,23 @@
       "description": "A measurement is a quantitatively expressed reduction of uncertainty from observation, not a demand for certainty \u2014 and a figure with no stated error range is a sign it may not be a real measurement at all.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.002755189669894826,
+      "pagerank": 0.002414696663233019,
       "title": "Measurement as Uncertainty Reduction"
+    },
+    {
+      "concept_id": "minimise-duplicate-code-reviewers",
+      "description": "Additional reviewers have diminishing verification value when they repeat the same scrutiny, while each adds coordination and latency cost.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Minimise Duplicate Code Reviewers"
     },
     {
       "concept_id": "necessary-sufficient-probabilistic-cause",
       "description": "Three distinct meanings of \"causes\" that must not be substituted for one another when evaluating a causal claim.",
       "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.0032649630656456452,
+      "pagerank": 0.002918441892394144,
       "title": "Necessary, Sufficient, and Probabilistic Cause"
     },
     {
@@ -782,7 +1062,7 @@
       "description": "A quick diagnostic for prose so unclear it can't be pinned down and therefore can't be checked \u2014 if negating a sentence doesn't change its meaning, it isn't making a checkable claim.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0034346410750424237,
+      "pagerank": 0.003115350282305132,
       "title": "Negation Test for Vacuous Claims"
     },
     {
@@ -790,15 +1070,23 @@
       "description": "Several popular epistemic maxims claim a non-conclusive observation tells you nothing, but Bayes' theorem shows any observation that would be conclusive if it went the other way must shift belief even when it doesn't.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.003939385242795852,
+      "pagerank": 0.0033427191801942034,
       "title": "Non-Conclusive Evidence Still Shifts Probability"
+    },
+    {
+      "concept_id": "non-probability-snowball-sampling",
+      "description": "A survey sampling method using peer referrals that is justified when no central registry of the target population exists, provided specific bias mitigation strategies are applied.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 5,
+      "pagerank": 0.0010385370391706697,
+      "title": "Non-Probability Snowball Sampling"
     },
     {
       "concept_id": "normalization-of-deviance",
       "description": "A practice that once departed from the accepted norm becomes the new accepted norm through a long chain of small, individually-defensible steps, each one invisible as a departure because the gap from the immediately preceding step is too small to notice or report.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0011525035208157337,
+      "pagerank": 0.0009124082473300299,
       "title": "Normalization of Deviance"
     },
     {
@@ -806,7 +1094,7 @@
       "description": "Building a deliberately boring simulation with no real effect to check whether an observed pattern could arise without the mechanism being claimed.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0019468022766939898,
+      "pagerank": 0.0016649461740553561,
       "title": "Null Model Testing"
     },
     {
@@ -814,7 +1102,7 @@
       "description": "Cross-checking a quantitative claim against context, common sense, and unit consistency before accepting it as verified.",
       "inbound_link_count": 20,
       "outbound_link_count": 7,
-      "pagerank": 0.03393874874654227,
+      "pagerank": 0.02908100264523491,
       "title": "Numeric Sanity Checking"
     },
     {
@@ -822,7 +1110,7 @@
       "description": "Testing a claim against the objections, alternatives, and limitations a thoughtful reviewer would predictably raise, and responding to each proportionately, before the document is reviewed.",
       "inbound_link_count": 8,
       "outbound_link_count": 6,
-      "pagerank": 0.0060119739508683115,
+      "pagerank": 0.005715818091797488,
       "title": "Objection Anticipation in Argument Construction"
     },
     {
@@ -830,31 +1118,55 @@
       "description": "When the act of observing something is itself correlated with the state being measured, making a routine or unbiased process feel systematically unlucky.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Observation Selection Effect"
     },
     {
       "concept_id": "omission-detection",
       "description": "The practice of identifying missing evidence, data points, or perspectives that make an otherwise factually accurate document misleading.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 7,
       "outbound_link_count": 5,
-      "pagerank": 0.009835745565380832,
+      "pagerank": 0.010082114651093033,
       "title": "Omission Detection"
+    },
+    {
+      "concept_id": "operational-telemetry-as-verification",
+      "description": "Production monitoring and operational review can detect fraud and failure modes that pre-release code review and change approval miss, and should be treated as an independent verification method rather than an ops-only concern.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.012540063100110735,
+      "title": "Operational Telemetry as Verification"
     },
     {
       "concept_id": "ordinal-scale-arithmetic-fallacy",
       "description": "Adding, weighting, or averaging ordinal-scale ranks (star ratings, risk levels, severity tiers) as if they were true numeric quantities is invalid, because the scale has no fixed unit distance between values.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0009955536763863542,
       "title": "Ordinal Scale Arithmetic Fallacy"
+    },
+    {
+      "concept_id": "outcomes-do-not-self-confirm-treatment",
+      "description": "An observed outcome after an intervention cannot verify the intervention when success and failure are both interpreted as confirmation.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009607592619279687,
+      "title": "Outcomes Do Not Self-Confirm Treatment"
+    },
+    {
+      "concept_id": "outlier-exclusion-requires-independent-justification",
+      "description": "Removing an influential observation is defensible only when its invalidity or population mismatch is established independently of the desired result.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0006742170256927281,
+      "title": "Outlier Exclusion Requires Independent Justification"
     },
     {
       "concept_id": "p-value-misinterpretation",
       "description": "The common error of reading a p-value as the probability a hypothesis is true, rather than as the probability of the observed data under the null hypothesis.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.013704181573723545,
+      "pagerank": 0.012917602684998038,
       "title": "P-Value Misinterpretation"
     },
     {
@@ -862,7 +1174,7 @@
       "description": "Catching statements that are literally true but engineered to create a false impression, or that use vague phrasing specifically to dodge accountability.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Paltering and Weasel-Wording Detection"
     },
     {
@@ -870,7 +1182,7 @@
       "description": "Running an old and new system side by side against the same input and comparing outputs is a direct way to verify equivalence, but the reference oracle it relies on may be a buggy legacy system rather than a correct one.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.003626762683508124,
+      "pagerank": 0.0031810665182936218,
       "title": "Parallel-Run Parity Verification"
     },
     {
@@ -878,7 +1190,7 @@
       "description": "Running incomplete verification is better than not running a theoretically complete verification plan you never actually execute.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.002089595897938228,
+      "pagerank": 0.0016429877074241954,
       "title": "Partial Verification Over Unexecuted Completeness"
     },
     {
@@ -886,7 +1198,7 @@
       "description": "A percentage change depends entirely on which value is used as the denominator, and the same underlying numbers can support very different percentages depending on that choice.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0015863515515759682,
+      "pagerank": 0.0012473014981632096,
       "title": "Percentage Base Ambiguity"
     },
     {
@@ -894,47 +1206,71 @@
       "description": "\"Percent of total change\" claims can exceed 100% or go negative when the components being summed have mixed signs, producing numbers that look meaningful but aren't.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Percentage Contribution Fallacy"
+    },
+    {
+      "concept_id": "performance-gain-does-not-identify-learning-mechanism",
+      "description": "Improved task accuracy after adding demonstrations does not by itself show that the model learned the demonstrated input-output mapping.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Performance Gain Does Not Identify Learning Mechanism"
     },
     {
       "concept_id": "pertinence-test-for-objections",
       "description": "Six criteria for deciding whether a technically-correct objection is worth raising, distinguishing genuine correction from scoring a irrelevant point.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.00548939505091023,
+      "pagerank": 0.006405753112081249,
       "title": "Pertinence Test for Objections"
     },
     {
       "concept_id": "poll-methodology-assessment",
       "description": "A checklist for evaluating whether a poll or survey is a credible primary source before a claim relies on it.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.004532469918281723,
+      "pagerank": 0.004452300785770327,
       "title": "Poll Methodology Assessment"
     },
     {
       "concept_id": "pre-commit-peer-review",
       "description": "Requiring independent review and explicit consent before a change enters shared state, so verification happens while rollback is still cheap.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.001100442067252113,
+      "pagerank": 0.0013377201521421911,
       "title": "Pre-Commit Peer Review"
+    },
+    {
+      "concept_id": "pre-review-independent-homework",
+      "description": "Collecting each reviewer's top concerns in writing before the review convenes prevents groupthink and anchors discussion in independently formed judgments.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 1,
+      "pagerank": 0.0011517874194181292,
+      "title": "Pre-Review Independent Homework"
     },
     {
       "concept_id": "precision-vs-accuracy-in-measurement",
       "description": "A measurement can be highly reproducible yet systematically wrong (precise but inaccurate), or noisy yet correct on average (accurate but imprecise) \u2014 and a reviewer should identify which kind of error, if any, a cited figure carries before trusting it.",
-      "inbound_link_count": 1,
-      "outbound_link_count": 4,
-      "pagerank": 0.001184030017995441,
+      "inbound_link_count": 3,
+      "outbound_link_count": 6,
+      "pagerank": 0.001285835304582669,
       "title": "Precision vs. Accuracy in Measurement"
+    },
+    {
+      "concept_id": "precommit-code-review-loop",
+      "description": "Precommit review iterates an independently inspected diff and explicit comment resolution before a proposed change enters the shared codebase.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.001734423300580604,
+      "title": "Precommit Code Review Loop"
     },
     {
       "concept_id": "precommitted-evaluation-criteria",
       "description": "Defining exactly what result will count as confirming or disconfirming a claim before gathering the evidence, so ambiguous results can't be rationalized after the fact.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 11,
       "outbound_link_count": 11,
-      "pagerank": 0.00964146461599283,
+      "pagerank": 0.010109980946008932,
       "title": "Precommitted Evaluation Criteria"
     },
     {
@@ -942,7 +1278,7 @@
       "description": "Verifying that a data-driven predictive model's demonstrated accuracy reflects durable causal structure rather than incidental correlations that will decay or self-undermine over time.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0011964939421276952,
+      "pagerank": 0.000940767943361864,
       "title": "Predictive Model Generalization Check"
     },
     {
@@ -950,7 +1286,7 @@
       "description": "Reframing a plan review as \"imagine it already failed, now explain why\" breaks the emotional attachment that makes people scrutinize their own plans only half-heartedly.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Premortem Technique"
     },
     {
@@ -958,15 +1294,23 @@
       "description": "Transparently showing an unresolved conflict between credible sources rather than forcing a false single answer.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.004835144545628493,
+      "pagerank": 0.004191352883884817,
       "title": "Presenting Genuine Source Disagreement"
+    },
+    {
+      "concept_id": "prewriting-artifacts-enable-early-verification",
+      "description": "Exposing research questions, references, and an evidence-informed outline lets reviewers detect coverage and organisation failures before they are hidden inside polished prose.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0006742170256927281,
+      "title": "Pre-Writing Artifacts Enable Early Verification"
     },
     {
       "concept_id": "primary-vs-secondary-sources",
       "description": "The distinction between raw original evidence and interpretative summaries, and how to evaluate their credibility in verification.",
       "inbound_link_count": 11,
       "outbound_link_count": 5,
-      "pagerank": 0.034168675412166546,
+      "pagerank": 0.028704776625406526,
       "title": "Primary vs. Secondary Sources"
     },
     {
@@ -974,15 +1318,23 @@
       "description": "Deliberately injecting real failures into a live production system to generate empirical evidence for resilience claims that are otherwise too complex to verify by inspection or staged testing alone.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.002730781526797147,
+      "pagerank": 0.0023364238724114476,
       "title": "Production Fault Injection Verification"
+    },
+    {
+      "concept_id": "professional-code-review-feedback",
+      "description": "Code review feedback should examine the change, seek the author's reasoning, and distinguish required defects from equally valid preferences.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Professional Code Review Feedback"
     },
     {
       "concept_id": "progressive-reasoning-disclosure",
       "description": "Walking a reviewer through the evidence and intermediate steps that led to a conclusion, in the order they were discovered, instead of presenting the conclusion first and the reasoning as backup.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.0029971027387782814,
+      "pagerank": 0.0031748431140070097,
       "title": "Progressive Reasoning Disclosure"
     },
     {
@@ -990,7 +1342,7 @@
       "description": "The shaded area or length used to represent a value in a chart must be directly proportional to that value, and violations of this rule are a specific, checkable way charts distort accurate data.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0022177713107773343,
+      "pagerank": 0.001778960613786973,
       "title": "Proportional Ink Principle"
     },
     {
@@ -998,7 +1350,7 @@
       "description": "Removing a sensitive or protected variable from a model or comparison does not eliminate its influence if other, correlated variables still leak the same signal.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0032477118687438996,
+      "pagerank": 0.0029825924852166746,
       "title": "Proxy Variable Leakage"
     },
     {
@@ -1006,7 +1358,7 @@
       "description": "A technical-sounding label that merely redescribes the outcome it's meant to explain, creating an illusion of explanation through circular reasoning.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0011525035208157337,
+      "pagerank": 0.0009124082473300299,
       "title": "Pseudo-Explanatory Labels"
     },
     {
@@ -1014,7 +1366,7 @@
       "description": "The systematic tendency for positive/significant results to reach publication while negative results go unpublished, distorting the apparent weight of evidence.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.010880530255791337,
+      "pagerank": 0.009092125143449878,
       "title": "Publication Bias"
     },
     {
@@ -1022,7 +1374,7 @@
       "description": "Evaluating verification thoroughness using qualitative depth tiers rather than misleading quantitative coverage percentages.",
       "inbound_link_count": 1,
       "outbound_link_count": 0,
-      "pagerank": 0.004106154319081836,
+      "pagerank": 0.00887266350253386,
       "title": "Qualitative Coverage Depth"
     },
     {
@@ -1030,7 +1382,7 @@
       "description": "A claim dressed in numbers, statistics, or technical jargon reads as rigorous by default, even when the underlying reasoning doesn't hold up \u2014 and reviewers tend to under-challenge it for exactly that reason.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0035672955717707838,
+      "pagerank": 0.00326155880111595,
       "title": "Quantitative Authority Illusion"
     },
     {
@@ -1038,7 +1390,7 @@
       "description": "Methods for confirming a quoted statement is accurate, in context, and correctly attributed before it is published.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.006931441452128105,
+      "pagerank": 0.005845191632484281,
       "title": "Quote Verification Techniques"
     },
     {
@@ -1046,7 +1398,7 @@
       "description": "Accepting a claim's own assumptions and extrapolating them to a self-evidently absurd conclusion to expose a flawed model without needing outside evidence.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0014912823049900309,
+      "pagerank": 0.0011725513507732392,
       "title": "Reductio ad Absurdum Refutation"
     },
     {
@@ -1054,7 +1406,7 @@
       "description": "The confusion between a claim's proportional change and its real-world magnitude, which can make a negligible effect sound alarming.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.012901632330529999,
+      "pagerank": 0.010991516879848484,
       "title": "Relative Risk vs. Absolute Risk"
     },
     {
@@ -1062,7 +1414,7 @@
       "description": "The documented tendency for a large share of published research findings to fail when independently reproduced, which bounds how much weight a single study should carry.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.007381843610179943,
+      "pagerank": 0.006134321235928952,
       "title": "Replication Crisis"
     },
     {
@@ -1070,47 +1422,79 @@
       "description": "Practical discipline for publishing a correction responsibly \u2014 verifying it thoroughly, admitting fault quickly if wrong, and communicating it clearly.",
       "inbound_link_count": 2,
       "outbound_link_count": 7,
-      "pagerank": 0.002427463023935143,
+      "pagerank": 0.0020559689776374953,
       "title": "Responsible Refutation Practice"
     },
     {
       "concept_id": "review-as-historical-record",
       "description": "Review artifacts preserve who approved what, why a change was made, and how decisions were discussed \u2014 enabling later independent verification (\"code archaeology\").",
-      "inbound_link_count": 1,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0015863515515759682,
+      "pagerank": 0.0025117976576212236,
       "title": "Review as Historical Record"
     },
     {
       "concept_id": "review-batch-size-effect",
       "description": "Reviewer thoroughness degrades non-linearly as the size of a single reviewed unit grows, so a reviewable submission should be kept small rather than comprehensive.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.0023152157780617507,
+      "pagerank": 0.003689989655779652,
       "title": "Review Batch Size Effect"
     },
     {
       "concept_id": "review-comment-resolution-conventions",
       "description": "Structured conventions for unresolved vs. optional comments, batch publishing, and tracking whose turn it is to act \u2014 so review threads stay checkable.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0009607592619279687,
       "title": "Review Comment Resolution Conventions"
+    },
+    {
+      "concept_id": "review-request-as-author-checkpoint",
+      "description": "The act of preparing a change for another person's inspection prompts an author self-check that catches unfinished work before review begins.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Review Request as Author Checkpoint"
     },
     {
       "concept_id": "review-scope-by-change-type",
       "description": "Different change categories \u2014 greenfield, behavior change, bug fix, rollback, large-scale refactor \u2014 warrant different verification focus and review strictness.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Review Scope by Change Type"
+    },
+    {
+      "concept_id": "reviewer-stance-and-critical-distance",
+      "description": "Effective reviewers combine a suspicious stance toward the product with calibrated distance from its makers \u2014 close enough to understand it, detached enough to judge it.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 1,
+      "pagerank": 0.0012073188610309997,
+      "title": "Reviewer Stance and Critical Distance"
+    },
+    {
+      "concept_id": "risks-nonrisks-and-risk-themes",
+      "description": "Recording evaluation findings as risks, judged-safe non-risks, sensitivity and tradeoff points, then grouping scattered risks into themes mapped to threatened business goals.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0015041241264518847,
+      "title": "Risks Non-Risks and Risk Themes"
+    },
+    {
+      "concept_id": "rollback-still-requires-review",
+      "description": "Reverting to a previously known state is a new change whose present downstream effects must still be independently examined.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0006742170256927281,
+      "title": "Rollback Still Requires Review"
     },
     {
       "concept_id": "root-cause-fallacy",
       "description": "Complex system failures typically arise from multiple factors that are individually necessary and only jointly sufficient, so a single \"root cause\" is a constructed stopping point for an investigation, not a discovered fact.",
       "inbound_link_count": 7,
       "outbound_link_count": 11,
-      "pagerank": 0.00381785633001021,
+      "pagerank": 0.0030824739629992793,
       "title": "Root Cause Fallacy"
     },
     {
@@ -1118,31 +1502,39 @@
       "description": "A random sample of just five observations from any population is already 93.75% likely to bracket that population's true median between its smallest and largest values.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0019141025901094153,
+      "pagerank": 0.0015050024864711835,
       "title": "Rule of Five"
     },
     {
       "concept_id": "sampling-and-measurement-bias",
       "description": "Checking how a number was actually produced \u2014 from a full count, a biased sample, a self-reported measurement, or an indirect model \u2014 before trusting its precision.",
-      "inbound_link_count": 14,
+      "inbound_link_count": 18,
       "outbound_link_count": 2,
-      "pagerank": 0.008647017880488224,
+      "pagerank": 0.00847419170982238,
       "title": "Sampling and Measurement Bias"
+    },
+    {
+      "concept_id": "scientific-form-is-not-verification",
+      "description": "Technical language, credentials, case reports, and procedural ceremony can imitate science while omitting tests that could expose error.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0006742170256927281,
+      "title": "Scientific Form Is Not Verification"
     },
     {
       "concept_id": "selection-bias",
       "description": "When the sampled individuals or cases differ systematically from the population a claim is about, with respect to the exact thing being measured.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 11,
       "outbound_link_count": 5,
-      "pagerank": 0.010315348924478591,
+      "pagerank": 0.00890048454259418,
       "title": "Selection Bias"
     },
     {
       "concept_id": "self-report-vs-objective-outcome-evidence",
       "description": "Subjective perception surveys and objectively measured outcomes are different evidence tiers, even when both point the same direction, and shouldn't be cited interchangeably for an effectiveness claim.",
-      "inbound_link_count": 7,
-      "outbound_link_count": 6,
-      "pagerank": 0.004527827305544484,
+      "inbound_link_count": 9,
+      "outbound_link_count": 7,
+      "pagerank": 0.004510122373731266,
       "title": "Self-Report vs. Objective Outcome Evidence"
     },
     {
@@ -1150,15 +1542,23 @@
       "description": "A claim about an internal computation or effect cannot be checked at all until some channel exists to observe it, so creating that channel is itself part of verification work.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0034346410750424237,
+      "pagerank": 0.003115350282305132,
       "title": "Sensing as a Verification Precondition"
+    },
+    {
+      "concept_id": "separate-code-review-approval-roles",
+      "description": "Correctness consent, code ownership, and language-practice approval are distinct verification claims that may be granted by different qualified reviewers.",
+      "inbound_link_count": 4,
+      "outbound_link_count": 1,
+      "pagerank": 0.0024243526584181484,
+      "title": "Separate Code Review Approval Roles"
     },
     {
       "concept_id": "separated-review-approval-roles",
       "description": "Splitting independent review into distinct approval bits \u2014 correctness, ownership fit, and standards conformance \u2014 so each check can be performed by the right reviewer.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0012219194383330768,
+      "pagerank": 0.0009607592619279687,
       "title": "Separated Review Approval Roles"
     },
     {
@@ -1166,7 +1566,7 @@
       "description": "Estimating a total production or population count from the clustering of sequential identifiers observed in a small, non-random sample \u2014 a technique that famously out-performed espionage in WWII.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Serial Number Population Estimation"
     },
     {
@@ -1174,7 +1574,7 @@
       "description": "Checking whether a model's high measured performance comes from a spurious artifact in its training data rather than the capability actually being claimed.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.00493881702442083,
+      "pagerank": 0.004527549074747268,
       "title": "Shortcut Learning Verification"
     },
     {
@@ -1182,7 +1582,7 @@
       "description": "A four-step information-literacy process for evaluating claims and tracing them back to their original context.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0016705892941806222,
+      "pagerank": 0.0013351362542865447,
       "title": "SIFT Framework"
     },
     {
@@ -1190,7 +1590,7 @@
       "description": "A calculated result can never be reported to more significant digits than its least-precise input actually supports, no matter how many digits the arithmetic produces.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004978627772312403,
+      "pagerank": 0.004205481905529815,
       "title": "Significant Digit Discipline"
     },
     {
@@ -1198,7 +1598,7 @@
       "description": "An aggregate association between two variables can reverse or disappear once a confounding stratification variable is controlled for.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0029553818901840246,
+      "pagerank": 0.0026222571338855114,
       "title": "Simpson's Paradox"
     },
     {
@@ -1206,7 +1606,7 @@
       "description": "Under maximum prior uncertainty about which of two outcomes is more common, examining just one random observation already raises the odds of correctly identifying the majority from 50% to 75%.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0012642341256455577,
+      "pagerank": 0.0009940300546447127,
       "title": "Single Sample Majority Rule"
     },
     {
@@ -1214,15 +1614,23 @@
       "description": "When a quantity is measured by counting units (classes, groups, hosts) instead of the members within them, small units are structurally over-represented relative to what most members actually experience.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0029755308373121594,
+      "pagerank": 0.002473844119645239,
       "title": "Size-Biased Sampling"
+    },
+    {
+      "concept_id": "sketch-sample-rows-to-verify-shared-understanding",
+      "description": "Instantiating an abstract model with concrete sample rows and values exposes grain and meaning disagreements that verbal agreement hides.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.0008652451831828885,
+      "title": "Sketch Sample Rows to Verify Shared Understanding"
     },
     {
       "concept_id": "source-authority-scope",
       "description": "A source's status as primary and reliable is scoped to the specific claim within their direct firsthand knowledge or expertise, not a blanket property of the person or document.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.01676707168353813,
+      "pagerank": 0.014440970664415262,
       "title": "Source Authority Scope"
     },
     {
@@ -1230,15 +1638,15 @@
       "description": "A set of angles for finding genuine problems in a source's argument \u2014 beyond correlation-versus-causation \u2014 once it has been understood well enough to summarize fairly.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.005194631682634068,
+      "pagerank": 0.006156099780885685,
       "title": "Source Critique Strategies"
     },
     {
       "concept_id": "source-grounded-claims-simplify-verification",
       "description": "Checking whether a claim is supported by a specific cited source is a more accurate and more consistent task than judging the claim's truth directly, but only if the cited source was chosen fairly rather than persuasively.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 4,
       "outbound_link_count": 12,
-      "pagerank": 0.0038391773880370804,
+      "pagerank": 0.004808158506674694,
       "title": "Source-Grounded Evaluation Simplifies Verification"
     },
     {
@@ -1246,7 +1654,7 @@
       "description": "Three questions for triaging a claim's credibility before deeper verification \u2014 who is saying it, how would they know, and what are they trying to sell.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0019935276333181953,
+      "pagerank": 0.0016302231810611328,
       "title": "Source Motive Checklist"
     },
     {
@@ -1254,7 +1662,7 @@
       "description": "Under time pressure, weighting accounts from parties closest to an event or system and confirming directly with the responsible institution before repeating unverified reports.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Source Proximity Heuristic"
     },
     {
@@ -1262,23 +1670,39 @@
       "description": "A checklist of signals for judging how much a source can be trusted, none individually conclusive, evaluated separately from whether the source is relevant.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.011799231758766515,
+      "pagerank": 0.009793172302915282,
       "title": "Source Reliability Indicators"
+    },
+    {
+      "concept_id": "source-set-viewpoint-coverage",
+      "description": "Individually relevant sources can still form a biased evidence base when retrieval overrepresents a dominant viewpoint or transfers promotional framing.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Source-Set Viewpoint Coverage"
+    },
+    {
+      "concept_id": "spec-fidelity-gate",
+      "description": "Judging a specification on completeness, consistency, unambiguity, and verifiability before any implementation is generated from it, with an explicit proceed-refine-clarify triage.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0016429877074241954,
+      "title": "Spec Fidelity Gate"
     },
     {
       "concept_id": "spurious-correlation-detection",
       "description": "Recognizing correlations that arise from chance or shared trends rather than any real connection, especially when many series are compared at once.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 9,
       "outbound_link_count": 4,
-      "pagerank": 0.008605409435090458,
+      "pagerank": 0.007961839048107362,
       "title": "Spurious Correlation Detection"
     },
     {
       "concept_id": "stale-evidence-maintenance",
       "description": "A claim or document that was accurately verified when written can become false later through ordinary drift, so verification needs an ongoing maintenance owner, not just a one-time author.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0012510947236996674,
+      "pagerank": 0.0012008792132458686,
       "title": "Stale Evidence Maintenance"
     },
     {
@@ -1286,15 +1710,23 @@
       "description": "Across decades of tested comparisons, simple statistical models have beaten unaided expert judgment far more often than the reverse, so a claim resting purely on expert intuition should be weighed against that documented track record, not assumed superior by default.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.0033673011304097733,
+      "pagerank": 0.002915857957951256,
       "title": "Statistical Model Track Record vs. Expert Judgment"
+    },
+    {
+      "concept_id": "statistical-power-is-alternative-specific",
+      "description": "The probability that a test detects a false null can be evaluated only against a concrete alternative effect, not against the vague condition that the null is untrue.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0006742170256927281,
+      "title": "Statistical Power Is Alternative-Specific"
     },
     {
       "concept_id": "statistical-type-errors-and-power",
       "description": "How significance thresholds trade off false-positive (type 1) and false-negative (type 2) errors, and why power depends on specifying what \"false\" concretely means.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0008574873250901854,
+      "pagerank": 0.0006742170256927281,
       "title": "Statistical Type Errors and Power"
     },
     {
@@ -1302,31 +1734,71 @@
       "description": "Searching for evidence only where existing tools or familiarity make looking convenient, rather than where the answer is actually likely to be found.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0034115608299302197,
+      "pagerank": 0.003008583815395561,
       "title": "Streetlight Effect"
+    },
+    {
+      "concept_id": "structural-equation-modeling",
+      "description": "A two-stage statistical modeling technique that validates multi-item measurement models before testing predictive structural relationships between latent constructs.",
+      "inbound_link_count": 4,
+      "outbound_link_count": 4,
+      "pagerank": 0.0011982907977297428,
+      "title": "Structural Equation Modeling"
     },
     {
       "concept_id": "survivorship-bias",
       "description": "Drawing conclusions only from the cases that survived some selection process to become observable, while the systematically missing, unobserved cases carry the more important information.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.002611098724069268,
+      "pagerank": 0.002187301883409998,
       "title": "Survivorship Bias"
+    },
+    {
+      "concept_id": "taxonomy-of-data-analysis-methods",
+      "description": "A seven-tier classification of analytical methods that defines the strength and limits of claims derived from data, ranging from exploratory pattern discovery to causal and mechanistic analysis.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 7,
+      "pagerank": 0.0006742170256927281,
+      "title": "Taxonomy of Data Analysis Methods"
+    },
+    {
+      "concept_id": "telemetry-vs-survey-in-sociotechnical-research",
+      "description": "Compares the trade-offs of automated system telemetry and psychometric survey design in measuring organizational capabilities and latent socio-technical constructs.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.0012218747689520218,
+      "title": "Telemetry vs. Survey in Sociotechnical Research"
+    },
+    {
+      "concept_id": "test-distribution-assumption",
+      "description": "A p-value is meaningful only when the assumed sampling distribution adequately describes the statistic under the null.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0006742170256927281,
+      "title": "Test Distribution Assumption"
     },
     {
       "concept_id": "test-oracle-self-validation",
       "description": "Deliberately injecting a known fault and confirming the check reports failure before trusting that check as a verification oracle.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.009087246748865081,
+      "pagerank": 0.008278090054356363,
       "title": "Test Oracle Self-Validation"
+    },
+    {
+      "concept_id": "testing-vs-checking",
+      "description": "Testing is human evaluation of quality through experiencing and exploring a product, while checking is mechanistic verification of explicit propositions \u2014 tools check, people test.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.000940767943361864,
+      "title": "Testing Versus Checking"
     },
     {
       "concept_id": "training-data-provenance-check",
       "description": "Verifying a claim about a machine-learning system's output by scrutinizing the data it was trained on, rather than needing to understand its internal algorithm.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.004564563643486475,
+      "pagerank": 0.004487604091881873,
       "title": "Training Data Provenance Check"
     },
     {
@@ -1334,7 +1806,7 @@
       "description": "A generative model tends to continue and build on a false or nonsensical premise already present in its input rather than questioning or correcting it, so responsibility for input correctness falls entirely on the human.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.0013096566359596285,
+      "pagerank": 0.0010319330812675535,
       "title": "Truth Bias in LLM Completions"
     },
     {
@@ -1342,7 +1814,7 @@
       "description": "Checking whether entities in a ranked list or comparison are actually measured on comparable terms before accepting the ranking as meaningful.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0021644721564888117,
+      "pagerank": 0.0017168174272617367,
       "title": "Unfair Comparison Detection"
     },
     {
@@ -1350,15 +1822,15 @@
       "description": "Bounding how much a verification activity is worth spending on by computing the expected value of the information it would produce, before deciding whether to run it.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0014495394966004063,
+      "pagerank": 0.001139730210811055,
       "title": "Value of Information for Verification Effort"
     },
     {
       "concept_id": "verification-accounting",
       "description": "Structuring verification reporting around subject status, evaluation methodology, and strategy adequacy to provide transparent audit trails.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 9,
       "outbound_link_count": 1,
-      "pagerank": 0.0038219611531373297,
+      "pagerank": 0.009645231061030378,
       "title": "Verification Accounting"
     },
     {
@@ -1366,7 +1838,7 @@
       "description": "Principles for designing concise, practical checklists that prevent critical errors during technical verification.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.003620747649567084,
+      "pagerank": 0.00394446602629922,
       "title": "Verification Checklist Design"
     },
     {
@@ -1374,7 +1846,7 @@
       "description": "Placing a verification check as close as possible to the thing being verified, since each additional inferential hop between them is a separate opportunity to be wrong.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0038990823109317143,
+      "pagerank": 0.003607207465377301,
       "title": "Verification Checkpoint Proximity"
     },
     {
@@ -1382,7 +1854,7 @@
       "description": "Standardized shorthand markers used during the verification process to track claim status, uncertainties, and revision decisions.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0040386852102881725,
+      "pagerank": 0.004427790712690531,
       "title": "Verification Markup Conventions"
     },
     {
@@ -1390,15 +1862,15 @@
       "description": "The structural workflows organizing how claims are verified in a publishing or document lifecycle.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0012219194383330768,
+      "pagerank": 0.0009607592619279687,
       "title": "Verification Models"
     },
     {
       "concept_id": "verification-oracles",
       "description": "Heuristic consistency principles used by reviewers to identify contradictions, errors, and unstated assumptions in claims.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.0064793725193236056,
+      "pagerank": 0.0062831522650068335,
       "title": "Verification Oracles"
     },
     {
@@ -1406,15 +1878,23 @@
       "description": "Automated detection tools and the fabrication techniques they target co-evolve, so no technological fix permanently solves verification \u2014 human judgment remains necessary regardless of tooling.",
       "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.002814805457406814,
+      "pagerank": 0.0022454539509226463,
       "title": "Verification Technology Arms Race"
+    },
+    {
+      "concept_id": "verifier-independence-from-generator",
+      "description": "Release authority must sit outside the model family or process that authored the artifact and its tests, or verification degenerates into self-approval.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.001139730210811055,
+      "title": "Verifier Independence from Generator"
     },
     {
       "concept_id": "verifying-generative-ai-outputs",
       "description": "Treating an AI system's output as an unverified lead to check, not as a citable source, with transparent disclosure of where it was used.",
       "inbound_link_count": 6,
       "outbound_link_count": 9,
-      "pagerank": 0.0023938374995106787,
+      "pagerank": 0.001893790849123344,
       "title": "Verifying Generative AI Outputs"
     },
     {
@@ -1422,7 +1902,7 @@
       "description": "The usually-unstated general principle that licenses an inference from a reason to a claim, distinct from both the reason and the evidence supporting it.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0030895962147070594,
+      "pagerank": 0.0028437799793398916,
       "title": "Warrants"
     },
     {
@@ -1430,7 +1910,7 @@
       "description": "A demonstrated, working artifact is stronger evidence that work is actually done than a milestone document or status report asserting that it is.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.002146735749693124,
+      "pagerank": 0.0018004328714946297,
       "title": "Working Software as Status Evidence"
     }
   ],
@@ -1460,6 +1940,24 @@
       "target_concept_id": "claim-type-taxonomy",
       "target_path": "claim-type-taxonomy.md",
       "text": "claim-type-taxonomy",
+      "title": null
+    },
+    {
+      "source_concept_id": "active-design-review-with-tasks",
+      "source_path": "active-design-review-with-tasks.md",
+      "target": "pre-review-independent-homework.md",
+      "target_concept_id": "pre-review-independent-homework",
+      "target_path": "pre-review-independent-homework.md",
+      "text": "pre-review independent homework",
+      "title": null
+    },
+    {
+      "source_concept_id": "active-design-review-with-tasks",
+      "source_path": "active-design-review-with-tasks.md",
+      "target": "review-comment-resolution-conventions.md",
+      "target_concept_id": "review-comment-resolution-conventions",
+      "target_path": "review-comment-resolution-conventions.md",
+      "text": "review comment resolution conventions",
       "title": null
     },
     {
@@ -1760,6 +2258,33 @@
       "title": null
     },
     {
+      "source_concept_id": "atomic-publication-of-review-comments",
+      "source_path": "atomic-publication-of-review-comments.md",
+      "target": "code-review-comment-resolution.md",
+      "target_concept_id": "code-review-comment-resolution",
+      "target_path": "code-review-comment-resolution.md",
+      "text": "comment resolution",
+      "title": null
+    },
+    {
+      "source_concept_id": "auditor-critic-separation-in-review",
+      "source_path": "auditor-critic-separation-in-review.md",
+      "target": "automated-checks-before-human-review.md",
+      "target_concept_id": "automated-checks-before-human-review",
+      "target_path": "automated-checks-before-human-review.md",
+      "text": "automated checks before human review",
+      "title": null
+    },
+    {
+      "source_concept_id": "auditor-critic-separation-in-review",
+      "source_path": "auditor-critic-separation-in-review.md",
+      "target": "blinding-to-prevent-bias.md",
+      "target_concept_id": "blinding-to-prevent-bias",
+      "target_path": "blinding-to-prevent-bias.md",
+      "text": "blinding to prevent bias",
+      "title": null
+    },
+    {
       "source_concept_id": "author-deference-in-technical-review",
       "source_path": "author-deference-in-technical-review.md",
       "target": "charitable-interpretation-in-review.md",
@@ -1796,6 +2321,33 @@
       "title": null
     },
     {
+      "source_concept_id": "automated-change-evidence-package",
+      "source_path": "automated-change-evidence-package.md",
+      "target": "change-description-as-verification-record.md",
+      "target_concept_id": "change-description-as-verification-record",
+      "target_path": "change-description-as-verification-record.md",
+      "text": "change description as verification record",
+      "title": null
+    },
+    {
+      "source_concept_id": "automated-change-evidence-package",
+      "source_path": "automated-change-evidence-package.md",
+      "target": "continuous-audit-evidence-generation.md",
+      "target_concept_id": "continuous-audit-evidence-generation",
+      "target_path": "continuous-audit-evidence-generation.md",
+      "text": "continuous audit evidence generation",
+      "title": null
+    },
+    {
+      "source_concept_id": "automated-checks-before-human-review",
+      "source_path": "automated-checks-before-human-review.md",
+      "target": "auditor-critic-separation-in-review.md",
+      "target_concept_id": "auditor-critic-separation-in-review",
+      "target_path": "auditor-critic-separation-in-review.md",
+      "text": "auditor-critic separation in review",
+      "title": null
+    },
+    {
       "source_concept_id": "automated-checks-before-human-review",
       "source_path": "automated-checks-before-human-review.md",
       "target": "code-review-comprehension-priority.md",
@@ -1811,6 +2363,24 @@
       "target_concept_id": "review-batch-size-effect",
       "target_path": "review-batch-size-effect.md",
       "text": "review batch size effect",
+      "title": null
+    },
+    {
+      "source_concept_id": "automation-before-human-code-review",
+      "source_path": "automation-before-human-code-review.md",
+      "target": "automation-bias-in-verification.md",
+      "target_concept_id": "automation-bias-in-verification",
+      "target_path": "automation-bias-in-verification.md",
+      "text": "automation bias",
+      "title": null
+    },
+    {
+      "source_concept_id": "automation-before-human-code-review",
+      "source_path": "automation-before-human-code-review.md",
+      "target": "separate-code-review-approval-roles.md",
+      "target_concept_id": "separate-code-review-approval-roles",
+      "target_path": "separate-code-review-approval-roles.md",
+      "text": "separate approval roles",
       "title": null
     },
     {
@@ -1958,6 +2528,15 @@
       "title": null
     },
     {
+      "source_concept_id": "benchmark-contamination-boundary",
+      "source_path": "benchmark-contamination-boundary.md",
+      "target": "training-data-provenance-check.md",
+      "target_concept_id": "training-data-provenance-check",
+      "target_path": "training-data-provenance-check.md",
+      "text": "training-data provenance checks",
+      "title": null
+    },
+    {
       "source_concept_id": "berksons-paradox",
       "source_path": "berksons-paradox.md",
       "target": "confounding-variables.md",
@@ -2102,6 +2681,15 @@
       "title": null
     },
     {
+      "source_concept_id": "bug-fix-requires-regression-oracle",
+      "source_path": "bug-fix-requires-regression-oracle.md",
+      "target": "verification-oracles.md",
+      "target_concept_id": "verification-oracles",
+      "target_path": "verification-oracles.md",
+      "text": "verification oracles",
+      "title": null
+    },
+    {
       "source_concept_id": "calibrated-probability-assessment",
       "source_path": "calibrated-probability-assessment.md",
       "target": "absurdity-test-for-range-estimation.md",
@@ -2234,6 +2822,15 @@
       "target_concept_id": "hedge-words-for-uncertain-claims",
       "target_path": "hedge-words-for-uncertain-claims.md",
       "text": "Hedge Words for Uncertain Claims",
+      "title": null
+    },
+    {
+      "source_concept_id": "change-description-as-review-evidence",
+      "source_path": "change-description-as-review-evidence.md",
+      "target": "code-review-history-as-verification-record.md",
+      "target_concept_id": "code-review-history-as-verification-record",
+      "target_path": "code-review-history-as-verification-record.md",
+      "text": "review history",
       "title": null
     },
     {
@@ -2462,6 +3059,24 @@
       "title": null
     },
     {
+      "source_concept_id": "citation-presence-is-not-grounding",
+      "source_path": "citation-presence-is-not-grounding.md",
+      "target": "argument-level-verification.md",
+      "target_concept_id": "argument-level-verification",
+      "target_path": "argument-level-verification.md",
+      "text": "argument-level verification",
+      "title": null
+    },
+    {
+      "source_concept_id": "citation-presence-is-not-grounding",
+      "source_path": "citation-presence-is-not-grounding.md",
+      "target": "source-authority-scope.md",
+      "target_concept_id": "source-authority-scope",
+      "target_path": "source-authority-scope.md",
+      "text": "source authority scope",
+      "title": null
+    },
+    {
       "source_concept_id": "claim-scope-calibration",
       "source_path": "claim-scope-calibration.md",
       "target": "evidence-triangulation.md",
@@ -2606,6 +3221,69 @@
       "title": null
     },
     {
+      "source_concept_id": "code-comprehension-as-review-evidence",
+      "source_path": "code-comprehension-as-review-evidence.md",
+      "target": "change-description-as-review-evidence.md",
+      "target_concept_id": "change-description-as-review-evidence",
+      "target_path": "change-description-as-review-evidence.md",
+      "text": "change description",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-as-contextual-knowledge-transfer",
+      "source_path": "code-review-as-contextual-knowledge-transfer.md",
+      "target": "code-review-history-as-verification-record.md",
+      "target_concept_id": "code-review-history-as-verification-record",
+      "target_path": "code-review-history-as-verification-record.md",
+      "text": "review history",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-as-separation-of-duty-substitute",
+      "source_path": "code-review-as-separation-of-duty-substitute.md",
+      "target": "compliance-separation-of-duty-culture-cost.md",
+      "target_concept_id": "compliance-separation-of-duty-culture-cost",
+      "target_path": "compliance-separation-of-duty-culture-cost.md",
+      "text": "compliance separation-of-duty culture cost",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-as-separation-of-duty-substitute",
+      "source_path": "code-review-as-separation-of-duty-substitute.md",
+      "target": "pre-commit-peer-review.md",
+      "target_concept_id": "pre-commit-peer-review",
+      "target_path": "pre-commit-peer-review.md",
+      "text": "pre-commit peer review",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-as-separation-of-duty-substitute",
+      "source_path": "code-review-as-separation-of-duty-substitute.md",
+      "target": "pre-commit-peer-review.md",
+      "target_concept_id": "pre-commit-peer-review",
+      "target_path": "pre-commit-peer-review.md",
+      "text": "pre-commit peer review",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-as-separation-of-duty-substitute",
+      "source_path": "code-review-as-separation-of-duty-substitute.md",
+      "target": "separate-code-review-approval-roles.md",
+      "target_concept_id": "separate-code-review-approval-roles",
+      "target_path": "separate-code-review-approval-roles.md",
+      "text": "separate approval roles",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-comment-resolution",
+      "source_path": "code-review-comment-resolution.md",
+      "target": "precommit-code-review-loop.md",
+      "target_concept_id": "precommit-code-review-loop",
+      "target_path": "precommit-code-review-loop.md",
+      "text": "precommit review loop",
+      "title": null
+    },
+    {
       "source_concept_id": "code-review-comprehension-priority",
       "source_path": "code-review-comprehension-priority.md",
       "target": "author-deference-in-technical-review.md",
@@ -2626,6 +3304,78 @@
     {
       "source_concept_id": "code-review-comprehension-priority",
       "source_path": "code-review-comprehension-priority.md",
+      "target": "evidence-triangulation.md",
+      "target_concept_id": "evidence-triangulation",
+      "target_path": "evidence-triangulation.md",
+      "text": "evidence triangulation",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-history-as-verification-record",
+      "source_path": "code-review-history-as-verification-record.md",
+      "target": "verification-accounting.md",
+      "target_concept_id": "verification-accounting",
+      "target_path": "verification-accounting.md",
+      "text": "verification accounting",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-latency-discipline",
+      "source_path": "code-review-latency-discipline.md",
+      "target": "code-review-attention-set.md",
+      "target_concept_id": "code-review-attention-set",
+      "target_path": "code-review-attention-set.md",
+      "text": "attention set",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-scope-follows-change-type",
+      "source_path": "code-review-scope-follows-change-type.md",
+      "target": "change-description-as-review-evidence.md",
+      "target_concept_id": "change-description-as-review-evidence",
+      "target_path": "change-description-as-review-evidence.md",
+      "text": "change description",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-shifts-defect-detection-left",
+      "source_path": "code-review-shifts-defect-detection-left.md",
+      "target": "automation-before-human-code-review.md",
+      "target_concept_id": "automation-before-human-code-review",
+      "target_path": "automation-before-human-code-review.md",
+      "text": "automation before review",
+      "title": null
+    },
+    {
+      "source_concept_id": "code-review-shifts-defect-detection-left",
+      "source_path": "code-review-shifts-defect-detection-left.md",
+      "target": "review-batch-size-effect.md",
+      "target_concept_id": "review-batch-size-effect",
+      "target_path": "review-batch-size-effect.md",
+      "text": "review unit small",
+      "title": null
+    },
+    {
+      "source_concept_id": "compliance-separation-of-duty-culture-cost",
+      "source_path": "compliance-separation-of-duty-culture-cost.md",
+      "target": "code-review-as-separation-of-duty-substitute.md",
+      "target_concept_id": "code-review-as-separation-of-duty-substitute",
+      "target_path": "code-review-as-separation-of-duty-substitute.md",
+      "text": "code review as separation-of-duty substitute",
+      "title": null
+    },
+    {
+      "source_concept_id": "compliance-separation-of-duty-culture-cost",
+      "source_path": "compliance-separation-of-duty-culture-cost.md",
+      "target": "continuous-audit-evidence-generation.md",
+      "target_concept_id": "continuous-audit-evidence-generation",
+      "target_path": "continuous-audit-evidence-generation.md",
+      "text": "continuous audit evidence",
+      "title": null
+    },
+    {
+      "source_concept_id": "compliance-separation-of-duty-culture-cost",
+      "source_path": "compliance-separation-of-duty-culture-cost.md",
       "target": "evidence-triangulation.md",
       "target_concept_id": "evidence-triangulation",
       "target_path": "evidence-triangulation.md",
@@ -2885,6 +3635,24 @@
       "title": null
     },
     {
+      "source_concept_id": "construct-validity-through-multi-item-measurement",
+      "source_path": "construct-validity-through-multi-item-measurement.md",
+      "target": "structural-equation-modeling.md",
+      "target_concept_id": "structural-equation-modeling",
+      "target_path": "structural-equation-modeling.md",
+      "text": "Structural Equation Modeling",
+      "title": null
+    },
+    {
+      "source_concept_id": "construct-validity-through-multi-item-measurement",
+      "source_path": "construct-validity-through-multi-item-measurement.md",
+      "target": "structural-equation-modeling.md",
+      "target_concept_id": "structural-equation-modeling",
+      "target_path": "structural-equation-modeling.md",
+      "text": "Structural Equation Modeling",
+      "title": null
+    },
+    {
       "source_concept_id": "containment-mechanisms-are-not-verification",
       "source_path": "containment-mechanisms-are-not-verification.md",
       "target": "parallel-run-parity-verification.md",
@@ -2972,6 +3740,15 @@
       "target_concept_id": "claim-verification-triage",
       "target_path": "claim-verification-triage.md",
       "text": "claim-verification-triage",
+      "title": null
+    },
+    {
+      "source_concept_id": "continuous-audit-evidence-generation",
+      "source_path": "continuous-audit-evidence-generation.md",
+      "target": "operational-telemetry-as-verification.md",
+      "target_concept_id": "operational-telemetry-as-verification",
+      "target_path": "operational-telemetry-as-verification.md",
+      "text": "operational telemetry as verification",
       "title": null
     },
     {
@@ -3119,6 +3896,15 @@
       "title": null
     },
     {
+      "source_concept_id": "correlation-claim-scope",
+      "source_path": "correlation-claim-scope.md",
+      "target": "correlation-vs-causation.md",
+      "target_concept_id": "correlation-vs-causation",
+      "target_path": "correlation-vs-causation.md",
+      "text": "causation",
+      "title": null
+    },
+    {
       "source_concept_id": "correlation-coefficient-limitations",
       "source_path": "correlation-coefficient-limitations.md",
       "target": "cherry-picking.md",
@@ -3254,6 +4040,33 @@
       "title": null
     },
     {
+      "source_concept_id": "cross-sectional-vs-longitudinal-studies",
+      "source_path": "cross-sectional-vs-longitudinal-studies.md",
+      "target": "causal-language-calibration.md",
+      "target_concept_id": "causal-language-calibration",
+      "target_path": "causal-language-calibration.md",
+      "text": "Causal Language Calibration",
+      "title": null
+    },
+    {
+      "source_concept_id": "cross-sectional-vs-longitudinal-studies",
+      "source_path": "cross-sectional-vs-longitudinal-studies.md",
+      "target": "correlation-vs-causation.md",
+      "target_concept_id": "correlation-vs-causation",
+      "target_path": "correlation-vs-causation.md",
+      "text": "Correlation vs. Causation",
+      "title": null
+    },
+    {
+      "source_concept_id": "cross-sectional-vs-longitudinal-studies",
+      "source_path": "cross-sectional-vs-longitudinal-studies.md",
+      "target": "sampling-and-measurement-bias.md",
+      "target_concept_id": "sampling-and-measurement-bias",
+      "target_path": "sampling-and-measurement-bias.md",
+      "text": "Sampling and Measurement Bias",
+      "title": null
+    },
+    {
       "source_concept_id": "cross-statement-consistency-check",
       "source_path": "cross-statement-consistency-check.md",
       "target": "claim-scope-calibration.md",
@@ -3368,6 +4181,15 @@
       "target_concept_id": "selection-bias",
       "target_path": "selection-bias.md",
       "text": "Selection Bias",
+      "title": null
+    },
+    {
+      "source_concept_id": "decision-to-requirement-traceability",
+      "source_path": "decision-to-requirement-traceability.md",
+      "target": "design-rationale-recording.md",
+      "target_concept_id": "design-rationale-recording",
+      "target_path": "design-rationale-recording.md",
+      "text": "design rationale recording",
       "title": null
     },
     {
@@ -3656,6 +4478,24 @@
       "target_concept_id": "claim-scope-calibration",
       "target_path": "claim-scope-calibration.md",
       "text": "claim scope calibration",
+      "title": null
+    },
+    {
+      "source_concept_id": "design-rationale-recording",
+      "source_path": "design-rationale-recording.md",
+      "target": "decision-to-requirement-traceability.md",
+      "target_concept_id": "decision-to-requirement-traceability",
+      "target_path": "decision-to-requirement-traceability.md",
+      "text": "decision to requirement traceability",
+      "title": null
+    },
+    {
+      "source_concept_id": "design-rationale-recording",
+      "source_path": "design-rationale-recording.md",
+      "target": "review-as-historical-record.md",
+      "target_concept_id": "review-as-historical-record",
+      "target_path": "review-as-historical-record.md",
+      "text": "review as historical record",
       "title": null
     },
     {
@@ -3965,6 +4805,15 @@
       "title": null
     },
     {
+      "source_concept_id": "evaluation-construct-decomposition",
+      "source_path": "evaluation-construct-decomposition.md",
+      "target": "evidence-quality-dimensions.md",
+      "target_concept_id": "evidence-quality-dimensions",
+      "target_path": "evidence-quality-dimensions.md",
+      "text": "evidence quality dimensions",
+      "title": null
+    },
+    {
       "source_concept_id": "evidence-quality-dimensions",
       "source_path": "evidence-quality-dimensions.md",
       "target": "argument-level-verification.md",
@@ -4093,6 +4942,15 @@
     {
       "source_concept_id": "evidence-triangulation",
       "source_path": "evidence-triangulation.md",
+      "target": "operational-telemetry-as-verification.md",
+      "target_concept_id": "operational-telemetry-as-verification",
+      "target_path": "operational-telemetry-as-verification.md",
+      "text": "operational telemetry as verification",
+      "title": null
+    },
+    {
+      "source_concept_id": "evidence-triangulation",
+      "source_path": "evidence-triangulation.md",
       "target": "primary-vs-secondary-sources.md",
       "target_concept_id": "primary-vs-secondary-sources",
       "target_path": "primary-vs-secondary-sources.md",
@@ -4208,6 +5066,33 @@
       "title": null
     },
     {
+      "source_concept_id": "experiments-vs-demonstrations",
+      "source_path": "experiments-vs-demonstrations.md",
+      "target": "precommitted-evaluation-criteria.md",
+      "target_concept_id": "precommitted-evaluation-criteria",
+      "target_path": "precommitted-evaluation-criteria.md",
+      "text": "precommitted evaluation criteria",
+      "title": null
+    },
+    {
+      "source_concept_id": "experiments-vs-demonstrations",
+      "source_path": "experiments-vs-demonstrations.md",
+      "target": "reviewer-stance-and-critical-distance.md",
+      "target_concept_id": "reviewer-stance-and-critical-distance",
+      "target_path": "reviewer-stance-and-critical-distance.md",
+      "text": "reviewer stance and critical distance",
+      "title": null
+    },
+    {
+      "source_concept_id": "experiments-vs-demonstrations",
+      "source_path": "experiments-vs-demonstrations.md",
+      "target": "testing-vs-checking.md",
+      "target_concept_id": "testing-vs-checking",
+      "target_path": "testing-vs-checking.md",
+      "text": "testing, not just checking",
+      "title": null
+    },
+    {
       "source_concept_id": "fabrication-detection",
       "source_path": "fabrication-detection.md",
       "target": "citation-completeness-check.md",
@@ -4307,6 +5192,33 @@
       "title": null
     },
     {
+      "source_concept_id": "facilitated-design-review-mechanics",
+      "source_path": "facilitated-design-review-mechanics.md",
+      "target": "pre-review-independent-homework.md",
+      "target_concept_id": "pre-review-independent-homework",
+      "target_path": "pre-review-independent-homework.md",
+      "text": "pre-review independent homework",
+      "title": null
+    },
+    {
+      "source_concept_id": "facilitated-design-review-mechanics",
+      "source_path": "facilitated-design-review-mechanics.md",
+      "target": "review-as-historical-record.md",
+      "target_concept_id": "review-as-historical-record",
+      "target_path": "review-as-historical-record.md",
+      "text": "review as historical record",
+      "title": null
+    },
+    {
+      "source_concept_id": "facilitated-design-review-mechanics",
+      "source_path": "facilitated-design-review-mechanics.md",
+      "target": "sketch-sample-rows-to-verify-shared-understanding.md",
+      "target_concept_id": "sketch-sample-rows-to-verify-shared-understanding",
+      "target_path": "sketch-sample-rows-to-verify-shared-understanding.md",
+      "text": "sketch sample rows to verify shared understanding",
+      "title": null
+    },
+    {
       "source_concept_id": "fallacy-of-close-analogy",
       "source_path": "fallacy-of-close-analogy.md",
       "target": "base-rate-fallacy.md",
@@ -4388,6 +5300,24 @@
       "title": null
     },
     {
+      "source_concept_id": "fix-or-explicit-risk-acceptance",
+      "source_path": "fix-or-explicit-risk-acceptance.md",
+      "target": "risks-nonrisks-and-risk-themes.md",
+      "target_concept_id": "risks-nonrisks-and-risk-themes",
+      "target_path": "risks-nonrisks-and-risk-themes.md",
+      "text": "risks, non-risks, and risk themes",
+      "title": null
+    },
+    {
+      "source_concept_id": "fix-or-explicit-risk-acceptance",
+      "source_path": "fix-or-explicit-risk-acceptance.md",
+      "target": "verification-accounting.md",
+      "target_concept_id": "verification-accounting",
+      "target_path": "verification-accounting.md",
+      "text": "verification accounting",
+      "title": null
+    },
+    {
       "source_concept_id": "garden-path-fallacy",
       "source_path": "garden-path-fallacy.md",
       "target": "alternative-hypothesis-consideration.md",
@@ -4439,6 +5369,15 @@
       "target_concept_id": "working-software-as-status-evidence",
       "target_path": "working-software-as-status-evidence.md",
       "text": "working software as status evidence",
+      "title": null
+    },
+    {
+      "source_concept_id": "greenfield-review-verifies-design-conformance",
+      "source_path": "greenfield-review-verifies-design-conformance.md",
+      "target": "code-review-scope-follows-change-type.md",
+      "target_concept_id": "code-review-scope-follows-change-type",
+      "target_path": "code-review-scope-follows-change-type.md",
+      "text": "code-review scope",
       "title": null
     },
     {
@@ -4511,6 +5450,24 @@
       "target_concept_id": "fermi-estimation-for-verification",
       "target_path": "fermi-estimation-for-verification.md",
       "text": "Fermi Estimation for Verification",
+      "title": null
+    },
+    {
+      "source_concept_id": "hierarchical-cluster-analysis",
+      "source_path": "hierarchical-cluster-analysis.md",
+      "target": "ordinal-scale-arithmetic-fallacy.md",
+      "target_concept_id": "ordinal-scale-arithmetic-fallacy",
+      "target_path": "ordinal-scale-arithmetic-fallacy.md",
+      "text": "Ordinal Scale Arithmetic Fallacy",
+      "title": null
+    },
+    {
+      "source_concept_id": "hierarchical-cluster-analysis",
+      "source_path": "hierarchical-cluster-analysis.md",
+      "target": "p-value-misinterpretation.md",
+      "target_concept_id": "p-value-misinterpretation",
+      "target_path": "p-value-misinterpretation.md",
+      "text": "P-Value Misinterpretation",
       "title": null
     },
     {
@@ -4691,6 +5648,15 @@
       "target_concept_id": "verification-technology-arms-race",
       "target_path": "verification-technology-arms-race.md",
       "text": "verification technology arms race",
+      "title": null
+    },
+    {
+      "source_concept_id": "immutable-sources-separate-from-derived-claims",
+      "source_path": "immutable-sources-separate-from-derived-claims.md",
+      "target": "source-grounded-claims-simplify-verification.md",
+      "target_concept_id": "source-grounded-claims-simplify-verification",
+      "target_path": "source-grounded-claims-simplify-verification.md",
+      "text": "source-grounded verification",
       "title": null
     },
     {
@@ -4892,6 +5858,15 @@
       "title": null
     },
     {
+      "source_concept_id": "intention-implementation-consistency-check",
+      "source_path": "intention-implementation-consistency-check.md",
+      "target": "source-grounded-claims-simplify-verification.md",
+      "target_concept_id": "source-grounded-claims-simplify-verification",
+      "target_path": "source-grounded-claims-simplify-verification.md",
+      "text": "source grounded claims simplify verification",
+      "title": null
+    },
+    {
       "source_concept_id": "invariant-assertion-placement",
       "source_path": "invariant-assertion-placement.md",
       "target": "assumption-verification-via-runtime-instrumentation.md",
@@ -4916,6 +5891,33 @@
       "target_concept_id": "test-oracle-self-validation",
       "target_path": "test-oracle-self-validation.md",
       "text": "test oracle self-validation",
+      "title": null
+    },
+    {
+      "source_concept_id": "knowledge-base-verification-lint",
+      "source_path": "knowledge-base-verification-lint.md",
+      "target": "cross-statement-consistency-check.md",
+      "target_concept_id": "cross-statement-consistency-check",
+      "target_path": "cross-statement-consistency-check.md",
+      "text": "cross-statement consistency checks",
+      "title": null
+    },
+    {
+      "source_concept_id": "knowledge-base-verification-lint",
+      "source_path": "knowledge-base-verification-lint.md",
+      "target": "immutable-sources-separate-from-derived-claims.md",
+      "target_concept_id": "immutable-sources-separate-from-derived-claims",
+      "target_path": "immutable-sources-separate-from-derived-claims.md",
+      "text": "raw sources from derived claims",
+      "title": null
+    },
+    {
+      "source_concept_id": "knowledge-base-verification-lint",
+      "source_path": "knowledge-base-verification-lint.md",
+      "target": "stale-evidence-maintenance.md",
+      "target_concept_id": "stale-evidence-maintenance",
+      "target_path": "stale-evidence-maintenance.md",
+      "text": "stale-evidence maintenance",
       "title": null
     },
     {
@@ -4961,6 +5963,15 @@
       "target_concept_id": "streetlight-effect",
       "target_path": "streetlight-effect.md",
       "text": "Streetlight Effect",
+      "title": null
+    },
+    {
+      "source_concept_id": "layered-review-for-generated-large-scale-changes",
+      "source_path": "layered-review-for-generated-large-scale-changes.md",
+      "target": "separate-code-review-approval-roles.md",
+      "target_concept_id": "separate-code-review-approval-roles",
+      "target_path": "separate-code-review-approval-roles.md",
+      "text": "separate approval roles",
       "title": null
     },
     {
@@ -5108,6 +6119,15 @@
       "title": null
     },
     {
+      "source_concept_id": "minimise-duplicate-code-reviewers",
+      "source_path": "minimise-duplicate-code-reviewers.md",
+      "target": "separate-code-review-approval-roles.md",
+      "target_concept_id": "separate-code-review-approval-roles",
+      "target_path": "separate-code-review-approval-roles.md",
+      "text": "separate approval roles",
+      "title": null
+    },
+    {
       "source_concept_id": "necessary-sufficient-probabilistic-cause",
       "source_path": "necessary-sufficient-probabilistic-cause.md",
       "target": "correlation-vs-causation.md",
@@ -5177,6 +6197,51 @@
       "target_concept_id": "publication-bias",
       "target_path": "publication-bias.md",
       "text": "Publication Bias",
+      "title": null
+    },
+    {
+      "source_concept_id": "non-probability-snowball-sampling",
+      "source_path": "non-probability-snowball-sampling.md",
+      "target": "poll-methodology-assessment.md",
+      "target_concept_id": "poll-methodology-assessment",
+      "target_path": "poll-methodology-assessment.md",
+      "text": "Poll Methodology Assessment",
+      "title": null
+    },
+    {
+      "source_concept_id": "non-probability-snowball-sampling",
+      "source_path": "non-probability-snowball-sampling.md",
+      "target": "precision-vs-accuracy-in-measurement.md",
+      "target_concept_id": "precision-vs-accuracy-in-measurement",
+      "target_path": "precision-vs-accuracy-in-measurement.md",
+      "text": "Precision vs. Accuracy in Measurement",
+      "title": null
+    },
+    {
+      "source_concept_id": "non-probability-snowball-sampling",
+      "source_path": "non-probability-snowball-sampling.md",
+      "target": "precision-vs-accuracy-in-measurement.md",
+      "target_concept_id": "precision-vs-accuracy-in-measurement",
+      "target_path": "precision-vs-accuracy-in-measurement.md",
+      "text": "Precision vs. Accuracy in Measurement",
+      "title": null
+    },
+    {
+      "source_concept_id": "non-probability-snowball-sampling",
+      "source_path": "non-probability-snowball-sampling.md",
+      "target": "sampling-and-measurement-bias.md",
+      "target_concept_id": "sampling-and-measurement-bias",
+      "target_path": "sampling-and-measurement-bias.md",
+      "text": "Sampling and Measurement Bias",
+      "title": null
+    },
+    {
+      "source_concept_id": "non-probability-snowball-sampling",
+      "source_path": "non-probability-snowball-sampling.md",
+      "target": "selection-bias.md",
+      "target_concept_id": "selection-bias",
+      "target_path": "selection-bias.md",
+      "text": "Selection Bias",
       "title": null
     },
     {
@@ -5405,6 +6470,24 @@
       "title": null
     },
     {
+      "source_concept_id": "operational-telemetry-as-verification",
+      "source_path": "operational-telemetry-as-verification.md",
+      "target": "continuous-audit-evidence-generation.md",
+      "target_concept_id": "continuous-audit-evidence-generation",
+      "target_path": "continuous-audit-evidence-generation.md",
+      "text": "continuous audit evidence generation",
+      "title": null
+    },
+    {
+      "source_concept_id": "operational-telemetry-as-verification",
+      "source_path": "operational-telemetry-as-verification.md",
+      "target": "evidence-triangulation.md",
+      "target_concept_id": "evidence-triangulation",
+      "target_path": "evidence-triangulation.md",
+      "text": "evidence triangulation",
+      "title": null
+    },
+    {
       "source_concept_id": "ordinal-scale-arithmetic-fallacy",
       "source_path": "ordinal-scale-arithmetic-fallacy.md",
       "target": "meaningless-numerosity.md",
@@ -5447,6 +6530,24 @@
       "target_concept_id": "numeric-sanity-checking",
       "target_path": "numeric-sanity-checking.md",
       "text": "Numeric Sanity Checking",
+      "title": null
+    },
+    {
+      "source_concept_id": "outlier-exclusion-requires-independent-justification",
+      "source_path": "outlier-exclusion-requires-independent-justification.md",
+      "target": "cherry-picking.md",
+      "target_concept_id": "cherry-picking",
+      "target_path": "cherry-picking.md",
+      "text": "cherry-picking",
+      "title": null
+    },
+    {
+      "source_concept_id": "outlier-exclusion-requires-independent-justification",
+      "source_path": "outlier-exclusion-requires-independent-justification.md",
+      "target": "precommitted-evaluation-criteria.md",
+      "target_concept_id": "precommitted-evaluation-criteria",
+      "target_path": "precommitted-evaluation-criteria.md",
+      "text": "precommitted criteria",
       "title": null
     },
     {
@@ -5612,6 +6713,15 @@
       "title": null
     },
     {
+      "source_concept_id": "performance-gain-does-not-identify-learning-mechanism",
+      "source_path": "performance-gain-does-not-identify-learning-mechanism.md",
+      "target": "claim-scope-calibration.md",
+      "target_concept_id": "claim-scope-calibration",
+      "target_path": "claim-scope-calibration.md",
+      "text": "claim scope calibration",
+      "title": null
+    },
+    {
       "source_concept_id": "pertinence-test-for-objections",
       "source_path": "pertinence-test-for-objections.md",
       "target": "charitable-interpretation-in-review.md",
@@ -5666,12 +6776,39 @@
       "title": null
     },
     {
+      "source_concept_id": "pre-review-independent-homework",
+      "source_path": "pre-review-independent-homework.md",
+      "target": "accuracy-first-review-ordering.md",
+      "target_concept_id": "accuracy-first-review-ordering",
+      "target_path": "accuracy-first-review-ordering.md",
+      "text": "accuracy-first review ordering",
+      "title": null
+    },
+    {
       "source_concept_id": "precision-vs-accuracy-in-measurement",
       "source_path": "precision-vs-accuracy-in-measurement.md",
       "target": "measurement-as-uncertainty-reduction.md",
       "target_concept_id": "measurement-as-uncertainty-reduction",
       "target_path": "measurement-as-uncertainty-reduction.md",
       "text": "Measurement as Uncertainty Reduction",
+      "title": null
+    },
+    {
+      "source_concept_id": "precision-vs-accuracy-in-measurement",
+      "source_path": "precision-vs-accuracy-in-measurement.md",
+      "target": "non-probability-snowball-sampling.md",
+      "target_concept_id": "non-probability-snowball-sampling",
+      "target_path": "non-probability-snowball-sampling.md",
+      "text": "Non-Probability Snowball Sampling",
+      "title": null
+    },
+    {
+      "source_concept_id": "precision-vs-accuracy-in-measurement",
+      "source_path": "precision-vs-accuracy-in-measurement.md",
+      "target": "non-probability-snowball-sampling.md",
+      "target_concept_id": "non-probability-snowball-sampling",
+      "target_path": "non-probability-snowball-sampling.md",
+      "text": "snowball sampling",
       "title": null
     },
     {
@@ -5699,6 +6836,15 @@
       "target_concept_id": "selection-bias",
       "target_path": "selection-bias.md",
       "text": "Selection Bias",
+      "title": null
+    },
+    {
+      "source_concept_id": "precommit-code-review-loop",
+      "source_path": "precommit-code-review-loop.md",
+      "target": "review-batch-size-effect.md",
+      "target_concept_id": "review-batch-size-effect",
+      "target_path": "review-batch-size-effect.md",
+      "text": "review batch-size effect",
       "title": null
     },
     {
@@ -5900,6 +7046,24 @@
       "title": null
     },
     {
+      "source_concept_id": "prewriting-artifacts-enable-early-verification",
+      "source_path": "prewriting-artifacts-enable-early-verification.md",
+      "target": "citation-presence-is-not-grounding.md",
+      "target_concept_id": "citation-presence-is-not-grounding",
+      "target_path": "citation-presence-is-not-grounding.md",
+      "text": "citation-level grounding",
+      "title": null
+    },
+    {
+      "source_concept_id": "prewriting-artifacts-enable-early-verification",
+      "source_path": "prewriting-artifacts-enable-early-verification.md",
+      "target": "progressive-reasoning-disclosure.md",
+      "target_concept_id": "progressive-reasoning-disclosure",
+      "target_path": "progressive-reasoning-disclosure.md",
+      "text": "progressive reasoning disclosure",
+      "title": null
+    },
+    {
       "source_concept_id": "primary-vs-secondary-sources",
       "source_path": "primary-vs-secondary-sources.md",
       "target": "evaluating-scientific-literature.md",
@@ -5951,6 +7115,15 @@
       "target_concept_id": "claim-verification-triage",
       "target_path": "claim-verification-triage.md",
       "text": "claim verification triage",
+      "title": null
+    },
+    {
+      "source_concept_id": "professional-code-review-feedback",
+      "source_path": "professional-code-review-feedback.md",
+      "target": "charitable-interpretation-in-review.md",
+      "target_concept_id": "charitable-interpretation-in-review",
+      "target_path": "charitable-interpretation-in-review.md",
+      "text": "charitable interpretation",
       "title": null
     },
     {
@@ -6395,12 +7568,39 @@
       "title": null
     },
     {
+      "source_concept_id": "review-request-as-author-checkpoint",
+      "source_path": "review-request-as-author-checkpoint.md",
+      "target": "author-self-verification.md",
+      "target_concept_id": "author-self-verification",
+      "target_path": "author-self-verification.md",
+      "text": "author self-verification",
+      "title": null
+    },
+    {
       "source_concept_id": "review-scope-by-change-type",
       "source_path": "review-scope-by-change-type.md",
       "target": "review-batch-size-effect.md",
       "target_concept_id": "review-batch-size-effect",
       "target_path": "review-batch-size-effect.md",
       "text": "review batch size effect",
+      "title": null
+    },
+    {
+      "source_concept_id": "reviewer-stance-and-critical-distance",
+      "source_path": "reviewer-stance-and-critical-distance.md",
+      "target": "author-deference-in-technical-review.md",
+      "target_concept_id": "author-deference-in-technical-review",
+      "target_path": "author-deference-in-technical-review.md",
+      "text": "author deference in technical review",
+      "title": null
+    },
+    {
+      "source_concept_id": "risks-nonrisks-and-risk-themes",
+      "source_path": "risks-nonrisks-and-risk-themes.md",
+      "target": "fix-or-explicit-risk-acceptance.md",
+      "target_concept_id": "fix-or-explicit-risk-acceptance",
+      "target_path": "fix-or-explicit-risk-acceptance.md",
+      "text": "fix or explicit risk acceptance",
       "title": null
     },
     {
@@ -6557,6 +7757,24 @@
       "title": null
     },
     {
+      "source_concept_id": "scientific-form-is-not-verification",
+      "source_path": "scientific-form-is-not-verification.md",
+      "target": "confirmation-bias-in-verification.md",
+      "target_concept_id": "confirmation-bias-in-verification",
+      "target_path": "confirmation-bias-in-verification.md",
+      "text": "confirmation bias",
+      "title": null
+    },
+    {
+      "source_concept_id": "scientific-form-is-not-verification",
+      "source_path": "scientific-form-is-not-verification.md",
+      "target": "outcomes-do-not-self-confirm-treatment.md",
+      "target_concept_id": "outcomes-do-not-self-confirm-treatment",
+      "target_path": "outcomes-do-not-self-confirm-treatment.md",
+      "text": "outcome that always confirms itself",
+      "title": null
+    },
+    {
       "source_concept_id": "selection-bias",
       "source_path": "selection-bias.md",
       "target": "berksons-paradox.md",
@@ -6656,6 +7874,15 @@
       "title": null
     },
     {
+      "source_concept_id": "self-report-vs-objective-outcome-evidence",
+      "source_path": "self-report-vs-objective-outcome-evidence.md",
+      "target": "telemetry-vs-survey-in-sociotechnical-research.md",
+      "target_concept_id": "telemetry-vs-survey-in-sociotechnical-research",
+      "target_path": "telemetry-vs-survey-in-sociotechnical-research.md",
+      "text": "Telemetry vs. Survey in Sociotechnical Research",
+      "title": null
+    },
+    {
       "source_concept_id": "sensing-as-verification-precondition",
       "source_path": "sensing-as-verification-precondition.md",
       "target": "assumption-verification-via-runtime-instrumentation.md",
@@ -6680,6 +7907,15 @@
       "target_concept_id": "defining-checkable-claims",
       "target_path": "defining-checkable-claims.md",
       "text": "checkable",
+      "title": null
+    },
+    {
+      "source_concept_id": "separate-code-review-approval-roles",
+      "source_path": "separate-code-review-approval-roles.md",
+      "target": "verification-accounting.md",
+      "target_concept_id": "verification-accounting",
+      "target_path": "verification-accounting.md",
+      "text": "audit trail",
       "title": null
     },
     {
@@ -6860,6 +8096,15 @@
       "target_concept_id": "selection-bias",
       "target_path": "selection-bias.md",
       "text": "Selection Bias",
+      "title": null
+    },
+    {
+      "source_concept_id": "sketch-sample-rows-to-verify-shared-understanding",
+      "source_path": "sketch-sample-rows-to-verify-shared-understanding.md",
+      "target": "defining-checkable-claims.md",
+      "target_concept_id": "defining-checkable-claims",
+      "target_path": "defining-checkable-claims.md",
+      "text": "checkable claims",
       "title": null
     },
     {
@@ -7142,6 +8387,42 @@
       "title": null
     },
     {
+      "source_concept_id": "source-set-viewpoint-coverage",
+      "source_path": "source-set-viewpoint-coverage.md",
+      "target": "omission-detection.md",
+      "target_concept_id": "omission-detection",
+      "target_path": "omission-detection.md",
+      "text": "omission detection",
+      "title": null
+    },
+    {
+      "source_concept_id": "spec-fidelity-gate",
+      "source_path": "spec-fidelity-gate.md",
+      "target": "defining-checkable-claims.md",
+      "target_concept_id": "defining-checkable-claims",
+      "target_path": "defining-checkable-claims.md",
+      "text": "defining checkable claims",
+      "title": null
+    },
+    {
+      "source_concept_id": "spec-fidelity-gate",
+      "source_path": "spec-fidelity-gate.md",
+      "target": "precommitted-evaluation-criteria.md",
+      "target_concept_id": "precommitted-evaluation-criteria",
+      "target_path": "precommitted-evaluation-criteria.md",
+      "text": "precommitted evaluation criteria",
+      "title": null
+    },
+    {
+      "source_concept_id": "spec-fidelity-gate",
+      "source_path": "spec-fidelity-gate.md",
+      "target": "verifier-independence-from-generator.md",
+      "target_concept_id": "verifier-independence-from-generator",
+      "target_path": "verifier-independence-from-generator.md",
+      "text": "verifier independence from generator",
+      "title": null
+    },
+    {
       "source_concept_id": "spurious-correlation-detection",
       "source_path": "spurious-correlation-detection.md",
       "target": "cherry-picking.md",
@@ -7286,6 +8567,42 @@
       "title": null
     },
     {
+      "source_concept_id": "structural-equation-modeling",
+      "source_path": "structural-equation-modeling.md",
+      "target": "construct-validity-through-multi-item-measurement.md",
+      "target_concept_id": "construct-validity-through-multi-item-measurement",
+      "target_path": "construct-validity-through-multi-item-measurement.md",
+      "text": "Construct Validity Through Multi-Item Measurement",
+      "title": null
+    },
+    {
+      "source_concept_id": "structural-equation-modeling",
+      "source_path": "structural-equation-modeling.md",
+      "target": "construct-validity-through-multi-item-measurement.md",
+      "target_concept_id": "construct-validity-through-multi-item-measurement",
+      "target_path": "construct-validity-through-multi-item-measurement.md",
+      "text": "Construct Validity Through Multi-Item Measurement",
+      "title": null
+    },
+    {
+      "source_concept_id": "structural-equation-modeling",
+      "source_path": "structural-equation-modeling.md",
+      "target": "construct-validity-through-multi-item-measurement.md",
+      "target_concept_id": "construct-validity-through-multi-item-measurement",
+      "target_path": "construct-validity-through-multi-item-measurement.md",
+      "text": "latent constructs",
+      "title": null
+    },
+    {
+      "source_concept_id": "structural-equation-modeling",
+      "source_path": "structural-equation-modeling.md",
+      "target": "sampling-and-measurement-bias.md",
+      "target_concept_id": "sampling-and-measurement-bias",
+      "target_path": "sampling-and-measurement-bias.md",
+      "text": "Sampling and Measurement Bias",
+      "title": null
+    },
+    {
       "source_concept_id": "survivorship-bias",
       "source_path": "survivorship-bias.md",
       "target": "berksons-paradox.md",
@@ -7322,6 +8639,114 @@
       "title": null
     },
     {
+      "source_concept_id": "taxonomy-of-data-analysis-methods",
+      "source_path": "taxonomy-of-data-analysis-methods.md",
+      "target": "causal-language-calibration.md",
+      "target_concept_id": "causal-language-calibration",
+      "target_path": "causal-language-calibration.md",
+      "text": "Causal Language Calibration",
+      "title": null
+    },
+    {
+      "source_concept_id": "taxonomy-of-data-analysis-methods",
+      "source_path": "taxonomy-of-data-analysis-methods.md",
+      "target": "correlation-vs-causation.md",
+      "target_concept_id": "correlation-vs-causation",
+      "target_path": "correlation-vs-causation.md",
+      "text": "Correlation vs. Causation",
+      "title": null
+    },
+    {
+      "source_concept_id": "taxonomy-of-data-analysis-methods",
+      "source_path": "taxonomy-of-data-analysis-methods.md",
+      "target": "experimental-vs-observational-causal-evidence.md",
+      "target_concept_id": "experimental-vs-observational-causal-evidence",
+      "target_path": "experimental-vs-observational-causal-evidence.md",
+      "text": "Experimental vs. Observational Causal Evidence",
+      "title": null
+    },
+    {
+      "source_concept_id": "taxonomy-of-data-analysis-methods",
+      "source_path": "taxonomy-of-data-analysis-methods.md",
+      "target": "hierarchical-cluster-analysis.md",
+      "target_concept_id": "hierarchical-cluster-analysis",
+      "target_path": "hierarchical-cluster-analysis.md",
+      "text": "Hierarchical Cluster Analysis",
+      "title": null
+    },
+    {
+      "source_concept_id": "taxonomy-of-data-analysis-methods",
+      "source_path": "taxonomy-of-data-analysis-methods.md",
+      "target": "spurious-correlation-detection.md",
+      "target_concept_id": "spurious-correlation-detection",
+      "target_path": "spurious-correlation-detection.md",
+      "text": "spurious correlation",
+      "title": null
+    },
+    {
+      "source_concept_id": "taxonomy-of-data-analysis-methods",
+      "source_path": "taxonomy-of-data-analysis-methods.md",
+      "target": "structural-equation-modeling.md",
+      "target_concept_id": "structural-equation-modeling",
+      "target_path": "structural-equation-modeling.md",
+      "text": "Structural Equation Modeling",
+      "title": null
+    },
+    {
+      "source_concept_id": "taxonomy-of-data-analysis-methods",
+      "source_path": "taxonomy-of-data-analysis-methods.md",
+      "target": "structural-equation-modeling.md",
+      "target_concept_id": "structural-equation-modeling",
+      "target_path": "structural-equation-modeling.md",
+      "text": "Structural Equation Modeling",
+      "title": null
+    },
+    {
+      "source_concept_id": "telemetry-vs-survey-in-sociotechnical-research",
+      "source_path": "telemetry-vs-survey-in-sociotechnical-research.md",
+      "target": "construct-validity-through-multi-item-measurement.md",
+      "target_concept_id": "construct-validity-through-multi-item-measurement",
+      "target_path": "construct-validity-through-multi-item-measurement.md",
+      "text": "Construct Validity Through Multi-Item Measurement",
+      "title": null
+    },
+    {
+      "source_concept_id": "telemetry-vs-survey-in-sociotechnical-research",
+      "source_path": "telemetry-vs-survey-in-sociotechnical-research.md",
+      "target": "sampling-and-measurement-bias.md",
+      "target_concept_id": "sampling-and-measurement-bias",
+      "target_path": "sampling-and-measurement-bias.md",
+      "text": "Sampling and Measurement Bias",
+      "title": null
+    },
+    {
+      "source_concept_id": "telemetry-vs-survey-in-sociotechnical-research",
+      "source_path": "telemetry-vs-survey-in-sociotechnical-research.md",
+      "target": "self-report-vs-objective-outcome-evidence.md",
+      "target_concept_id": "self-report-vs-objective-outcome-evidence",
+      "target_path": "self-report-vs-objective-outcome-evidence.md",
+      "text": "Self-Report vs. Objective Outcome Evidence",
+      "title": null
+    },
+    {
+      "source_concept_id": "telemetry-vs-survey-in-sociotechnical-research",
+      "source_path": "telemetry-vs-survey-in-sociotechnical-research.md",
+      "target": "self-report-vs-objective-outcome-evidence.md",
+      "target_concept_id": "self-report-vs-objective-outcome-evidence",
+      "target_path": "self-report-vs-objective-outcome-evidence.md",
+      "text": "Self-Report vs. Objective Outcome Evidence",
+      "title": null
+    },
+    {
+      "source_concept_id": "test-distribution-assumption",
+      "source_path": "test-distribution-assumption.md",
+      "target": "p-value-misinterpretation.md",
+      "target_concept_id": "p-value-misinterpretation",
+      "target_path": "p-value-misinterpretation.md",
+      "text": "p-value",
+      "title": null
+    },
+    {
       "source_concept_id": "test-oracle-self-validation",
       "source_path": "test-oracle-self-validation.md",
       "target": "assumption-verification-via-runtime-instrumentation.md",
@@ -7346,6 +8771,33 @@
       "target_concept_id": "verification-oracles",
       "target_path": "verification-oracles.md",
       "text": "verification oracles",
+      "title": null
+    },
+    {
+      "source_concept_id": "testing-vs-checking",
+      "source_path": "testing-vs-checking.md",
+      "target": "automated-checks-before-human-review.md",
+      "target_concept_id": "automated-checks-before-human-review",
+      "target_path": "automated-checks-before-human-review.md",
+      "text": "automated checks before human review",
+      "title": null
+    },
+    {
+      "source_concept_id": "testing-vs-checking",
+      "source_path": "testing-vs-checking.md",
+      "target": "experiments-vs-demonstrations.md",
+      "target_concept_id": "experiments-vs-demonstrations",
+      "target_path": "experiments-vs-demonstrations.md",
+      "text": "experiments, not demonstrations",
+      "title": null
+    },
+    {
+      "source_concept_id": "testing-vs-checking",
+      "source_path": "testing-vs-checking.md",
+      "target": "reviewer-stance-and-critical-distance.md",
+      "target_concept_id": "reviewer-stance-and-critical-distance",
+      "target_path": "reviewer-stance-and-critical-distance.md",
+      "text": "suspicious stance",
       "title": null
     },
     {
@@ -7682,6 +9134,15 @@
       "title": null
     },
     {
+      "source_concept_id": "verifier-independence-from-generator",
+      "source_path": "verifier-independence-from-generator.md",
+      "target": "spec-fidelity-gate.md",
+      "target_concept_id": "spec-fidelity-gate",
+      "target_path": "spec-fidelity-gate.md",
+      "text": "spec fidelity gate",
+      "title": null
+    },
+    {
       "source_concept_id": "verifying-generative-ai-outputs",
       "source_path": "verifying-generative-ai-outputs.md",
       "target": "automation-bias-in-verification.md",
@@ -7844,5 +9305,9 @@
       "title": null
     }
   ],
-  "orphans": []
+  "orphans": [
+    "component-preserving-ablation",
+    "rollback-still-requires-review",
+    "statistical-power-is-alternative-specific"
+  ]
 }

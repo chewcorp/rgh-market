@@ -6,39 +6,55 @@
       "description": "Frameworks used to conceptualize safety, define risk, and establish strategies for safety management.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.006238837739802947,
+      "pagerank": 0.005017085372177927,
       "title": "Accident Models"
     },
     {
       "concept_id": "action-item-quality",
       "description": "The distinction between superficial, low-quality quick fixes and robust, high-quality systemic improvements in post-incident reviews.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 8,
       "outbound_link_count": 2,
-      "pagerank": 0.030471747427173457,
+      "pagerank": 0.02404170710047961,
       "title": "Action Item Quality"
+    },
+    {
+      "concept_id": "adversary-aware-recovery-communication",
+      "description": "Running incident coordination over channels and tooling the attacker cannot see when the adversary may still be present.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0021131982204646567,
+      "title": "Adversary-Aware Recovery Communication"
     },
     {
       "concept_id": "after-action-review",
       "description": "A post-incident review methodology that evaluates both what broke and how the people responded, run as a critique rather than a search for a culprit.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.023341804172606756,
+      "pagerank": 0.01993755750513696,
       "title": "After Action Review (AAR)"
+    },
+    {
+      "concept_id": "alerting-output-tiers",
+      "description": "The three SRE alerting outputs \u2014 page, ticket, and log/dashboard \u2014 and why only actionable user-impacting problems should wake a human on call.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.003969242874254784,
+      "title": "Alerting Output Tiers"
     },
     {
       "concept_id": "andon-cord-and-swarming",
       "description": "Stopping work the moment a problem is detected and mobilizing whoever is needed to fix it immediately, rather than letting it queue or propagate downstream.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.005226052244274416,
+      "pagerank": 0.004847570111793691,
       "title": "Andon Cord and Swarming"
     },
     {
       "concept_id": "blameless-postmortems",
       "description": "A post-incident analysis culture that assumes operators act with good intentions, aiming to identify systemic gaps rather than individual failure.",
-      "inbound_link_count": 17,
-      "outbound_link_count": 8,
-      "pagerank": 0.06401349832013713,
+      "inbound_link_count": 19,
+      "outbound_link_count": 11,
+      "pagerank": 0.05663141090714273,
       "title": "Blameless Postmortems"
     },
     {
@@ -46,7 +62,7 @@
       "description": "Christina Maslach's six organizational conditions that drive burnout, and why fixing the work environment beats trying to fix the person.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0032612830230975033,
+      "pagerank": 0.0026919299694691066,
       "title": "Burnout Risk Factors"
     },
     {
@@ -54,7 +70,7 @@
       "description": "A three-part briefing format \u2014 Conditions, Actions, Needs \u2014 used to give any incident participant a fast, structured status update.",
       "inbound_link_count": 9,
       "outbound_link_count": 4,
-      "pagerank": 0.013745577139507439,
+      "pagerank": 0.015556431537510433,
       "title": "CAN Report"
     },
     {
@@ -62,7 +78,7 @@
       "description": "The four-step method for designing a chaos experiment (steady state, hypothesis, injection, verification) and the blast-radius controls that keep it safe to run.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.012283064468254862,
+      "pagerank": 0.015988658128570855,
       "title": "Chaos Engineering Experiment Design"
     },
     {
@@ -70,7 +86,7 @@
       "description": "How to design a checklist that survives actual use under stress \u2014 the format constraints, the two execution modes, and how to choose which items make the list.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.006184923975090068,
+      "pagerank": 0.005467861499368529,
       "title": "Checklist Design Rules"
     },
     {
@@ -78,7 +94,7 @@
       "description": "The organizational state of maintaining constant vigilance, welcoming doubt, and actively looking for signs of systemic drift in operations.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.032289094515289406,
+      "pagerank": 0.031610141364543466,
       "title": "Chronic Unease"
     },
     {
@@ -86,7 +102,7 @@
       "description": "The ability of an incident commander to convey calm authority under pressure, which sets the emotional tone the rest of the response mirrors.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.008237020811400122,
+      "pagerank": 0.009513640798532938,
       "title": "Command Presence"
     },
     {
@@ -94,7 +110,7 @@
       "description": "Why telling a delegate the purpose behind a task, not just the steps, is what lets them improvise correctly when the situation stops matching the plan.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Communicating Intent"
     },
     {
@@ -102,7 +118,7 @@
       "description": "Why a multi-step contingency plan where each step individually looks safe can still be fragile as a whole, and why that argues for acting decisively rather than planning every branch.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Compounding Probability in Contingency Plans"
     },
     {
@@ -110,7 +126,7 @@
       "description": "A validation, canary, or golden-set check that shares the same broken upstream dependency as the system it's meant to catch can certify a broken change as an improvement, because both are corrupted by the same failure at the same time.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0026408622788544416,
+      "pagerank": 0.0024319952671803388,
       "title": "Corrupted Validation Can Mask Incidents"
     },
     {
@@ -118,7 +134,7 @@
       "description": "A commercial-aviation practice of deliberately flattening hierarchy during an active emergency so any team member can raise a safety concern regardless of rank.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.002498606588732968,
+      "pagerank": 0.002279467327205416,
       "title": "Crew Resource Management"
     },
     {
@@ -126,7 +142,7 @@
       "description": "A team can take an action whose consequences land entirely inside another team's system, so neither team can connect cause to effect without shared visibility that neither may know to seek.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0048496768033995125,
+      "pagerank": 0.004466113635557733,
       "title": "Cross-Team Blind Spots in Incident Diagnosis"
     },
     {
@@ -134,7 +150,7 @@
       "description": "A practiced countermeasure against explaining away individually-weak warning signs instead of recognizing them as a converging pattern, plus a related caution against over-automating error correction.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Crystal Ball Technique"
     },
     {
@@ -142,7 +158,7 @@
       "description": "The distinction between information physically present in a system (availability) and information perceivable by an operator under active cognitive workload (observability).",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Data Availability vs. Observability"
     },
     {
@@ -150,7 +166,7 @@
       "description": "The tendency of institutions to centralize decision-making under crisis, and why pushing authority to frontline responders (backed by central logistics) outperforms it when conditions are complex and fast-changing.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.01040390744525274,
+      "pagerank": 0.009694179001063162,
       "title": "Decentralized Crisis Response"
     },
     {
@@ -158,7 +174,7 @@
       "description": "Investigative errors that remove data from its chronological and operational context, leading to distorted assessments of operator performance.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.010587109837778198,
+      "pagerank": 0.008620598895844005,
       "title": "Decontextualization Traps"
     },
     {
@@ -166,15 +182,15 @@
       "description": "A prioritization tool that ranks disaster scenarios by probability times impact to decide which ones deserve a prepared response plan first.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.011940874452151801,
+      "pagerank": 0.015673532078150684,
       "title": "Disaster Risk Assessment Matrix"
     },
     {
       "concept_id": "dispatch-vs-notification",
       "description": "The distinction between summoning a responder to act (dispatch) and merely informing someone of a status (notification), and why blurring the two produces uncoordinated pile-on responses.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.00850616118209978,
+      "pagerank": 0.008799427686194938,
       "title": "Dispatch vs Notification"
     },
     {
@@ -182,7 +198,7 @@
       "description": "Maintaining two authoritative-seeming copies of the same data, synced by periodic merge, is a latent failure pattern where an upstream schema change can silently zero out the merge for weeks before anyone notices.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Dual Data Copy Divergence Risk"
     },
     {
@@ -190,15 +206,23 @@
       "description": "Formally declaring an incident as soon as it is suspected, rather than waiting for certainty, because undeclared incidents miss coordinated response.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.012761456777309691,
+      "pagerank": 0.01187514251716489,
       "title": "Early Incident Declaration"
+    },
+    {
+      "concept_id": "emergency-access-and-communication",
+      "description": "Low-dependency breakglass access and communication paths, exercised as habit, that keep responders connected when normal infrastructure is down or compromised.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0014829461196243206,
+      "title": "Emergency Access and Communication"
     },
     {
       "concept_id": "emergency-response-triage",
       "description": "The principle of prioritizing rapid user-service mitigation over long-term root-cause diagnosis during an active incident.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.004719669635791103,
+      "pagerank": 0.005221904083449555,
       "title": "Emergency Response Triage"
     },
     {
@@ -206,7 +230,7 @@
       "description": "Reframing \"escalation\" from a management-approval or non-responsive-on-call problem into a request for more or different resources as an incident's conditions change.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.004989887616458673,
+      "pagerank": 0.00459523511095523,
       "title": "Escalation as a Resource Request"
     },
     {
@@ -214,7 +238,7 @@
       "description": "A temporary, explicitly bounded organizational operating mode for extraordinary incidents that requires suspending normal process and later returning to it deliberately.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.01040390744525274,
+      "pagerank": 0.009694179001063162,
       "title": "Extended \"All Hands on Deck\" Response Mode"
     },
     {
@@ -222,15 +246,23 @@
       "description": "A structured workshop technique that walks each candidate failure scenario through cause, failure mode, detection, and correction to turn a prioritized risk into a concrete mitigation plan.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0054498072336845674,
+      "pagerank": 0.006343948482702521,
       "title": "Failure Scenario Mapping Workshop"
+    },
+    {
+      "concept_id": "failure-type-differentiated-response",
+      "description": "Matching the post-incident response to the failure type \u2014 retrain and redesign for preventable failures, multi-perspective analysis for complex ones, celebration and study for intelligent ones.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0014829461196243206,
+      "title": "Failure-Type-Differentiated Response"
     },
     {
       "concept_id": "hindsight-and-outcome-biases",
       "description": "Cognitive biases that distort failure analysis by overestimating predictability and judging decision quality by the severity of the outcome.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.018120453808357362,
+      "pagerank": 0.014822603198331253,
       "title": "Hindsight and Outcome Biases"
     },
     {
@@ -238,23 +270,23 @@
       "description": "In safety science, human error is viewed as a symptom of deeper systemic issues rather than the primary cause of a failure.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.01367003720306314,
+      "pagerank": 0.011339043592104744,
       "title": "Human Error as a Symptom"
     },
     {
       "concept_id": "incident-bridge-communication-patterns",
       "description": "The four deliberate speaking patterns an incident commander uses to control an open communication channel, and why polling for support beats seeking consensus.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.005049479098119428,
+      "pagerank": 0.006471213425740927,
       "title": "Incident Bridge Communication Patterns"
     },
     {
       "concept_id": "incident-command-system",
       "description": "A flexible incident management framework that uses explicit role separation to coordinate response under stress.",
-      "inbound_link_count": 37,
-      "outbound_link_count": 8,
-      "pagerank": 0.08276330376886565,
+      "inbound_link_count": 39,
+      "outbound_link_count": 9,
+      "pagerank": 0.08694245884171492,
       "title": "Incident Command System"
     },
     {
@@ -262,7 +294,7 @@
       "description": "The empirical finding that organizations reporting fewer minor incidents often suffer from higher fatality rates.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.013880982538437822,
+      "pagerank": 0.013748527693246564,
       "title": "Incident-Fatality Paradox"
     },
     {
@@ -270,7 +302,7 @@
       "description": "The ten-step sequence an incident moves through from detection to organizational learning, used to locate where a response is breaking down.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.004020385037221624,
+      "pagerank": 0.0039761174284322805,
       "title": "Incident Response Lifecycle"
     },
     {
@@ -278,7 +310,7 @@
       "description": "A seven-attribute checklist \u2014 Predictable, Repeatable, Optimized, Clear, Evaluated, Scalable, Sustainable \u2014 for auditing whether an organization's incident response is mature rather than ad hoc.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.006780619168945488,
+      "pagerank": 0.006294640915194627,
       "title": "Incident Response Process Framework (PROCESS)"
     },
     {
@@ -286,7 +318,7 @@
       "description": "Tiering alerts and incidents by urgency and impact so response effort, escalation, and paging are proportionate rather than uniform.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.0116217968908202,
+      "pagerank": 0.01088834894433815,
       "title": "Incident Severity Classification"
     },
     {
@@ -294,7 +326,7 @@
       "description": "A single live document maintained throughout an active incident that separates fixed facts from evolving hypotheses so responders share one picture of the incident.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.010974224138757838,
+      "pagerank": 0.010219389085096776,
       "title": "Incident State Document"
     },
     {
@@ -302,7 +334,7 @@
       "description": "Designating one on-call role to absorb tickets, requests, and non-paging interrupts so the rest of the team can protect uninterrupted engineering time.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0029419953530471525,
+      "pagerank": 0.0028397876829272407,
       "title": "Interrupt Shielding"
     },
     {
@@ -310,7 +342,7 @@
       "description": "The several genuinely different problems \"uncertainty\" can refer to, and why more monitoring data relocates uncertainty rather than reducing it.",
       "inbound_link_count": 0,
       "outbound_link_count": 0,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Kinds of Uncertainty"
     },
     {
@@ -318,7 +350,7 @@
       "description": "A post-incident investigation methodology designed to understand why actions made sense, focusing on systemic change factors over individual blame.",
       "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.0354510289004247,
+      "pagerank": 0.02918590111653079,
       "title": "Learning Reviews"
     },
     {
@@ -326,15 +358,15 @@
       "description": "The skill of spotting a small, high-impact opening a plan can be built around, and its inverse \u2014 proactively noticing a small vulnerability before it becomes an emergency.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Leverage Points and Choke Points"
     },
     {
       "concept_id": "liaison-officer-role",
       "description": "A dedicated communication relay between an incident commander and a separate group or bridge, keeping the primary technical channel free of cross-group traffic.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.018759855828143383,
+      "pagerank": 0.02704745811542532,
       "title": "Liaison Officer Role"
     },
     {
@@ -342,7 +374,7 @@
       "description": "The principle that what people do always makes sense to them at the time given their goals, attentional focus, knowledge, and operational constraints.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.03168283592064221,
+      "pagerank": 0.02519171454948858,
       "title": "Local Rationality Principle"
     },
     {
@@ -350,7 +382,7 @@
       "description": "The time to get the right responders engaged and ready to act, framed as the one part of incident response fully within an organization's control.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.01223506102943077,
+      "pagerank": 0.011336991397208441,
       "title": "Mean Time to Assemble (MTTA)"
     },
     {
@@ -358,7 +390,7 @@
       "description": "The technique of imagining a course of action playing out step by step to find its flaws before committing to it, including the premortem method for doing this deliberately.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.00315220264845291,
+      "pagerank": 0.002902893491877297,
       "title": "Mental Simulation as an Evaluation Tool"
     },
     {
@@ -366,7 +398,7 @@
       "description": "Five immediate mitigation choices for a continuous ML system in crisis \u2014 stop training, fall back, roll back, remove bad data, roll through \u2014 and how to pick among them under time pressure.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0066545636620697485,
+      "pagerank": 0.006128251162845119,
       "title": "ML Crisis Response Options"
     },
     {
@@ -374,7 +406,7 @@
       "description": "A fairness-affecting model failure can cause severe harm while looking identical to normal operation on every aggregate KPI, so recognizing it as an incident at all depends on evaluation the team deliberately built in, not on ordinary monitoring noticing.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.002944847020933978,
+      "pagerank": 0.002711937716262976,
       "title": "ML Fairness Incident Recognition"
     },
     {
@@ -382,7 +414,7 @@
       "description": "A set of questions specific to reviewing an ML-centric outage, distinguishing fixing the immediate problem from prospective quality-improvement work that looks similar but isn't follow-up.",
       "inbound_link_count": 0,
       "outbound_link_count": 6,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "ML Incident Anatomy Review Questions"
     },
     {
@@ -390,7 +422,7 @@
       "description": "Pulling raw customer query or log data for incident troubleshooting can expose PII and correlated-query re-identification risk that a responder focused on diagnosis is unlikely to weigh on their own.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Privacy Risk in Ad Hoc Incident Data Access"
     },
     {
@@ -398,7 +430,7 @@
       "description": "ML incident resolution routinely pulls in finance, vendor management, PR, legal, and business leadership rather than staying an engineering-only activity, because ML systems span more of the organization than non-ML services.",
       "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.00843792560194605,
+      "pagerank": 0.007770566187061397,
       "title": "ML Incident Organizational Breadth"
     },
     {
@@ -406,7 +438,7 @@
       "description": "An on-call engineer investigating an ML incident may discover something worthy of disclosure beyond the incident itself, and needs a commonly understood framework for that situation established in advance rather than improvised alone.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.002066559312936125,
+      "pagerank": 0.0019031141868512112,
       "title": "ML Incident Whistleblower Considerations"
     },
     {
@@ -414,7 +446,7 @@
       "description": "What a model developer or data scientist should prepare before an ML incident and how they participate once one is declared, distinct from their day-to-day modeling work.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.0169422744005046,
+      "pagerank": 0.015602302430119591,
       "title": "Model Developer Incident Responsibilities"
     },
     {
@@ -422,7 +454,7 @@
       "description": "ML outages are less sharply defined than conventional ones along both time (unclear start/end) and impact (unclear broken-vs-not-yet-good), which complicates declaring and closing them.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0051578497377282925,
+      "pagerank": 0.00474991303083922,
       "title": "ML Outage Boundary Ambiguity"
     },
     {
@@ -430,7 +462,7 @@
       "description": "ML quality outages are often detected by end users before monitoring, and can stay invisible in aggregate metrics when only a narrow slice of users is affected.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.006652834411117064,
+      "pagerank": 0.006126658679145348,
       "title": "ML Outage Visibility Gap"
     },
     {
@@ -438,7 +470,7 @@
       "description": "Agreeing in advance \u2014 not during a live incident \u2014 on numeric reliability thresholds, escalation triggers, and decision authority for a continuous ML system, so responders can act with minimum decision latency.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.006865179903365274,
+      "pagerank": 0.00632220966879361,
       "title": "ML Pre-Negotiated Outage Thresholds"
     },
     {
@@ -446,7 +478,7 @@
       "description": "A business or product leader's legitimate role during an ML incident is to be informed and to supply business-impact context, not to lead \u2014 their instinct to take charge is the main risk to manage.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Product Leader Incident Boundaries"
     },
     {
@@ -454,7 +486,7 @@
       "description": "Rolling back to an older model or software version doesn't fully mitigate ML outages the way it does for conventional services, because the model's job is tracking a world that keeps moving even while the outage is being fixed.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.008297220302148309,
+      "pagerank": 0.007640989334108831,
       "title": "ML Rollback Limits in a Changing World"
     },
     {
@@ -462,7 +494,7 @@
       "description": "How the engineer who builds the glue code around ML pieces should prepare to be a rarely-paged escalation point rather than a routine incident participant.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.016695227836031428,
+      "pagerank": 0.015374794290921784,
       "title": "Software Engineer Incident Responsibilities (ML Systems)"
     },
     {
@@ -470,7 +502,7 @@
       "description": "What an ML production engineer actually needs to know to be effective on call \u2014 the flow and relationships between the systems that build a model \u2014 rather than modeling expertise itself, which most ML SREs at scale never need.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "ML SRE Required Expertise Scope"
     },
     {
@@ -478,7 +510,7 @@
       "description": "The habit an ML production engineer needs during triage \u2014 assuming the fault lies outside the component where it manifests \u2014 because ML outages are seldom caused by the system or metric where they show up.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "ML SRE Whole-System Triage Habit"
     },
     {
@@ -486,7 +518,7 @@
       "description": "A model-training pipeline can fail in a way that produces no error at all, only a model that silently stops updating, so incident readiness needs a direct check on model age rather than trusting pipeline health signals.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Model Staleness as a Silent Outage"
     },
     {
@@ -494,15 +526,15 @@
       "description": "A resilience strategy shift, enabled by cheap and fast infrastructure change, from optimizing to prevent failure (MTBF) toward optimizing to detect and recover from it quickly (MTTR).",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "MTTR-over-MTBF Optimization"
     },
     {
       "concept_id": "operational-overload-recovery",
       "description": "Diagnosing and recovering from a team that can no longer make progress on its own priorities because interrupt work continually preempts it, including the distinct but equally real case of perceived overload.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.0062667734403666076,
+      "pagerank": 0.006385136518602169,
       "title": "Operational Overload Recovery"
     },
     {
@@ -510,23 +542,31 @@
       "description": "A standard set of timing and impact measures \u2014 detection, mitigation, resolution, and user-impact minutes \u2014 used to compare incidents and find systemic trends across many of them.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.009630764679705878,
+      "pagerank": 0.006981620968246883,
       "title": "Outage Tracking Metrics"
     },
     {
       "concept_id": "pager-load-management",
       "description": "Treating the volume of paging incidents per on-call shift as a measurable quantity to be actively reduced, not an inevitable cost of running a service.",
-      "inbound_link_count": 6,
-      "outbound_link_count": 3,
-      "pagerank": 0.01202159759288358,
+      "inbound_link_count": 7,
+      "outbound_link_count": 4,
+      "pagerank": 0.01170021937947851,
       "title": "Pager Load Management"
+    },
+    {
+      "concept_id": "parallel-investigation-recovery-teams",
+      "description": "Staffing incident investigation and system recovery as two separate teams that run in parallel under one incident commander.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0023810553633217997,
+      "title": "Parallel Investigation and Recovery Teams"
     },
     {
       "concept_id": "peacetime-wartime-mode-shift",
       "description": "Framing incident response as a deliberate switch from consensus-seeking steady-state operation to time-optimized command, and the mindset shift that switch requires of responders.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0024005811367681772,
+      "pagerank": 0.0021731930660601564,
       "title": "Peacetime/Wartime Mode Shift"
     },
     {
@@ -534,7 +574,7 @@
       "description": "The cognitive bias where operators continue with an original plan of action despite changing conditions that suggest the plan is no longer viable.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.003042930302680256,
+      "pagerank": 0.0028022635461657525,
       "title": "Plan Continuation Bias"
     },
     {
@@ -542,7 +582,7 @@
       "description": "What distinguishes a playbook from plain developer documentation \u2014 notification and verification steps that bracket the technical procedure, contributed jointly by operational and technical experts.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.003135178630451386,
+      "pagerank": 0.002811251246205723,
       "title": "Playbooks Layer Business Context on Top of Technical Steps"
     },
     {
@@ -550,15 +590,15 @@
       "description": "The slow, incremental departure of real-world operations from official procedures and design assumptions, driven by production pressures and lack of accidents.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.035951074574861894,
+      "pagerank": 0.038116836631784015,
       "title": "Practical Drift"
     },
     {
       "concept_id": "preparedness-drills",
       "description": "Scheduled simulations used to practice incident response, test emergency procedures, and build operational muscle memory.",
-      "inbound_link_count": 15,
+      "inbound_link_count": 19,
       "outbound_link_count": 3,
-      "pagerank": 0.03237347304319768,
+      "pagerank": 0.045326457685941596,
       "title": "Preparedness Drills"
     },
     {
@@ -566,7 +606,7 @@
       "description": "Redefining heroism in high-stakes response as disciplined adherence to procedure and reliance on a team, not solo improvisation.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.003135178630451386,
+      "pagerank": 0.002811251246205723,
       "title": "Procedural Heroism"
     },
     {
@@ -574,7 +614,7 @@
       "description": "Jens Rasmussen's model of a system operating within three invisible boundaries \u2014 acceptable performance, economic failure, and unacceptable workload \u2014 that organizational pressure constantly pushes it toward.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.011017578920954117,
+      "pagerank": 0.011004279868036197,
       "title": "Rasmussen's Safety Boundary Model"
     },
     {
@@ -582,7 +622,7 @@
       "description": "How experienced responders under time pressure evaluate options one at a time against the first workable fit, rather than comparing multiple options against each other.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.003187810074066489,
+      "pagerank": 0.002935684709829891,
       "title": "Recognition-Primed Decision Model"
     },
     {
@@ -590,7 +630,7 @@
       "description": "Recovery time objective (RTO) still applies to ML incidents, but recovery point objective (RPO) mostly doesn't, because a continuously adapting system's only meaningful restore target is \"now,\" which keeps moving.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.003961185043767829,
+      "pagerank": 0.0036478930976466878,
       "title": "Recovery Point Objective in Continuously Adapting Systems"
     },
     {
@@ -598,7 +638,7 @@
       "description": "Each well-intentioned mitigation attempt during a self-correcting anomaly can independently re-trigger the same failure mechanism, extending the incident further than restraint would have.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0026408622788544416,
+      "pagerank": 0.0024319952671803388,
       "title": "Repeated Intervention Can Extend Incidents"
     },
     {
@@ -606,15 +646,15 @@
       "description": "A field guide of recurring, non-clinical behavior patterns an incident commander encounters in responders, each paired with a tactic for keeping the response on track.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0038805341312039923,
+      "pagerank": 0.003771519909894434,
       "title": "Responder Behavior Patterns"
     },
     {
       "concept_id": "restorative-just-culture",
       "description": "A culture that balances safety, learning, and accountability by focusing on healing, repair, and forward-looking responsibility rather than retribution.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.008090794788526567,
+      "pagerank": 0.007179825668807366,
       "title": "Restorative Just Culture"
     },
     {
@@ -622,7 +662,7 @@
       "description": "The misconception that complex system failures can be traced back to a single, identifiable root cause.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.01354586904337058,
+      "pagerank": 0.01005874750821852,
       "title": "The Root Cause Fallacy"
     },
     {
@@ -630,7 +670,7 @@
       "description": "Operational tools designed to reduce cognitive load, enforce discipline, and guide incident response under stress.",
       "inbound_link_count": 7,
       "outbound_link_count": 9,
-      "pagerank": 0.01614571011766793,
+      "pagerank": 0.014064406612835976,
       "title": "Runbooks and Checklists"
     },
     {
@@ -638,7 +678,7 @@
       "description": "The structural pathologies resulting from compliance-driven safety programs that focus on liability management over operational safety.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.019161318577852696,
+      "pagerank": 0.023025038565139457,
       "title": "Safety Bureaucracy"
     },
     {
@@ -646,23 +686,39 @@
       "description": "The paradigm shift from defining safety as the absence of negative events (Safety-I) to defining it as the presence of capacities to succeed (Safety-II).",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0037201667134382915,
+      "pagerank": 0.0032195797286743047,
       "title": "Safety-I vs. Safety-II"
+    },
+    {
+      "concept_id": "security-incident-response-constraints",
+      "description": "How active-adversary security incidents differ from reliability outages in team size, information sharing, and logging \u2014 constraints the same ICS framework must adapt to.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0023810553633217997,
+      "title": "Security Incident Response Constraints"
     },
     {
       "concept_id": "sharp-end-vs-blunt-end",
       "description": "The distinction between practitioners who directly interact with a safety-critical process (sharp end) and the organizational layers that shape their constraints (blunt end).",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Sharp End vs. Blunt End"
+    },
+    {
+      "concept_id": "short-term-mitigation-debt",
+      "description": "Treating expedient incident mitigations as explicitly tagged, expirable technical debt with a named path back to the canonical fix.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0014829461196243206,
+      "title": "Short-Term Mitigation Debt"
     },
     {
       "concept_id": "sme-conduct-during-incidents",
       "description": "The expected behaviors a subject-matter expert follows when joining an incident response, so the incident commander can integrate them without wasted time.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.004159116333690317,
+      "pagerank": 0.004239889089678543,
       "title": "SME Conduct During Incidents"
     },
     {
@@ -670,7 +726,7 @@
       "description": "The practical limit \u2014 roughly 5 to 7 people \u2014 on how many responders one person can effectively manage during an incident, and how to preserve it as an incident grows.",
       "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.01806693140684761,
+      "pagerank": 0.01890269577210732,
       "title": "Span of Control"
     },
     {
@@ -678,7 +734,7 @@
       "description": "A four-milestone structure \u2014 Size up, Triage, Act, Review \u2014 for building and executing an incident action plan under time pressure.",
       "inbound_link_count": 7,
       "outbound_link_count": 6,
-      "pagerank": 0.011920984091593907,
+      "pagerank": 0.012043158659112166,
       "title": "STAR Incident Action Plan"
     },
     {
@@ -686,7 +742,7 @@
       "description": "What time pressure and emotional shocks actually do to decision quality, and why recognition-based expertise and advance precommitment are the effective countermeasures.",
       "inbound_link_count": 0,
       "outbound_link_count": 6,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Stress Effects on Decision Quality"
     },
     {
@@ -694,15 +750,15 @@
       "description": "The bias of studying only reported incidents (survivable failures) while remaining blind to the unrecorded adaptations of normal work where catastrophic risk incubates.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.028872186909610662,
+      "pagerank": 0.028860201139983534,
       "title": "Survivorship Bias in Safety"
     },
     {
       "concept_id": "sustainable-on-call-design",
       "description": "Principles for structuring on-call rotations to balance system reliability with engineer health, well-being, and operational sustainability.",
-      "inbound_link_count": 2,
-      "outbound_link_count": 2,
-      "pagerank": 0.0038846518819903677,
+      "inbound_link_count": 3,
+      "outbound_link_count": 3,
+      "pagerank": 0.004267001727502445,
       "title": "Sustainable On-Call Design"
     },
     {
@@ -710,7 +766,7 @@
       "description": "A six-dimension checklist \u2014 Training, Accountability, Leadership, Empowerment, Notification, Trust \u2014 for locating why a people-side failure happened during an incident response.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.005578412822410098,
+      "pagerank": 0.0048723311092755935,
       "title": "TALENT Diagnostic Framework"
     },
     {
@@ -718,7 +774,7 @@
       "description": "Treating a response team as a cognitive unit with its own working memory, attention, and blind spots, and the specific failure where one member's correct knowledge never reaches the group.",
       "inbound_link_count": 0,
       "outbound_link_count": 6,
-      "pagerank": 0.0016103059581320453,
+      "pagerank": 0.0014829461196243206,
       "title": "Team Mind and Shared Understanding"
     },
     {
@@ -726,15 +782,23 @@
       "description": "The protocol for handing the incident commander role (or any other function) to another qualified responder mid-incident without losing continuity.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.005137937849226794,
+      "pagerank": 0.005116572806187281,
       "title": "Transfer of Command"
+    },
+    {
+      "concept_id": "transparent-public-status",
+      "description": "Publishing a live public status dashboard during incidents so users self-serve impact information and trust the response instead of flooding support.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0014829461196243206,
+      "title": "Transparent Public Status"
     },
     {
       "concept_id": "unified-command",
       "description": "A meta layer above single-team incident command that lets multiple business units converge on one incident action plan when an incident's impact or decision needs cross organizational boundaries.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.013903731933948744,
+      "pagerank": 0.015428502072398856,
       "title": "Unified Command"
     },
     {
@@ -742,15 +806,15 @@
       "description": "Ron Westrum's three-way classification of organizations by how they handle information flow and failure, used to explain why some cultures sustain blameless learning and others don't.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.009202275647456052,
+      "pagerank": 0.006543170404886595,
       "title": "Westrum Organizational Culture Typology"
     },
     {
       "concept_id": "work-as-imagined-vs-work-as-done",
       "description": "The gap between how planners assume work is performed through procedures (work-as-imagined) and how work is actually executed under real-world constraints (work-as-done).",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.03172561345900013,
+      "pagerank": 0.038755312114575405,
       "title": "Work-as-Imagined vs. Work-as-Done"
     }
   ],
@@ -801,6 +865,24 @@
       "title": null
     },
     {
+      "source_concept_id": "adversary-aware-recovery-communication",
+      "source_path": "adversary-aware-recovery-communication.md",
+      "target": "parallel-investigation-recovery-teams.md",
+      "target_concept_id": "parallel-investigation-recovery-teams",
+      "target_path": "parallel-investigation-recovery-teams.md",
+      "text": "parallel investigation and recoveryteams",
+      "title": null
+    },
+    {
+      "source_concept_id": "adversary-aware-recovery-communication",
+      "source_path": "adversary-aware-recovery-communication.md",
+      "target": "security-incident-response-constraints.md",
+      "target_concept_id": "security-incident-response-constraints",
+      "target_path": "security-incident-response-constraints.md",
+      "text": "security incident responseconstraints",
+      "title": null
+    },
+    {
       "source_concept_id": "after-action-review",
       "source_path": "after-action-review.md",
       "target": "blameless-postmortems.md",
@@ -843,6 +925,42 @@
       "target_concept_id": "talent-diagnostic-framework",
       "target_path": "talent-diagnostic-framework.md",
       "text": "TALENT diagnostic framework",
+      "title": null
+    },
+    {
+      "source_concept_id": "alerting-output-tiers",
+      "source_path": "alerting-output-tiers.md",
+      "target": "dispatch-vs-notification.md",
+      "target_concept_id": "dispatch-vs-notification",
+      "target_path": "dispatch-vs-notification.md",
+      "text": "dispatch",
+      "title": null
+    },
+    {
+      "source_concept_id": "alerting-output-tiers",
+      "source_path": "alerting-output-tiers.md",
+      "target": "emergency-response-triage.md",
+      "target_concept_id": "emergency-response-triage",
+      "target_path": "emergency-response-triage.md",
+      "text": "emergency response triage",
+      "title": null
+    },
+    {
+      "source_concept_id": "alerting-output-tiers",
+      "source_path": "alerting-output-tiers.md",
+      "target": "pager-load-management.md",
+      "target_concept_id": "pager-load-management",
+      "target_path": "pager-load-management.md",
+      "text": "pager load management",
+      "title": null
+    },
+    {
+      "source_concept_id": "alerting-output-tiers",
+      "source_path": "alerting-output-tiers.md",
+      "target": "sustainable-on-call-design.md",
+      "target_concept_id": "sustainable-on-call-design",
+      "target_path": "sustainable-on-call-design.md",
+      "text": "sustainable on-call design",
       "title": null
     },
     {
@@ -929,6 +1047,24 @@
     {
       "source_concept_id": "blameless-postmortems",
       "source_path": "blameless-postmortems.md",
+      "target": "preparedness-drills.md",
+      "target_concept_id": "preparedness-drills",
+      "target_path": "preparedness-drills.md",
+      "text": "preparedness drill",
+      "title": null
+    },
+    {
+      "source_concept_id": "blameless-postmortems",
+      "source_path": "blameless-postmortems.md",
+      "target": "preparedness-drills.md",
+      "target_concept_id": "preparedness-drills",
+      "target_path": "preparedness-drills.md",
+      "text": "preparedness drills",
+      "title": null
+    },
+    {
+      "source_concept_id": "blameless-postmortems",
+      "source_path": "blameless-postmortems.md",
       "target": "root-cause-fallacy.md",
       "target_concept_id": "root-cause-fallacy",
       "target_path": "root-cause-fallacy.md",
@@ -942,6 +1078,15 @@
       "target_concept_id": "westrum-organizational-culture-typology",
       "target_path": "westrum-organizational-culture-typology.md",
       "text": "Westrum organizational culture typology",
+      "title": null
+    },
+    {
+      "source_concept_id": "blameless-postmortems",
+      "source_path": "blameless-postmortems.md",
+      "target": "work-as-imagined-vs-work-as-done.md",
+      "target_concept_id": "work-as-imagined-vs-work-as-done",
+      "target_path": "work-as-imagined-vs-work-as-done.md",
+      "text": "work-as-imagined vs work-as-done",
       "title": null
     },
     {
@@ -1359,6 +1504,24 @@
       "title": null
     },
     {
+      "source_concept_id": "emergency-access-and-communication",
+      "source_path": "emergency-access-and-communication.md",
+      "target": "adversary-aware-recovery-communication.md",
+      "target_concept_id": "adversary-aware-recovery-communication",
+      "target_path": "adversary-aware-recovery-communication.md",
+      "text": "adversary-aware recoverycommunication",
+      "title": null
+    },
+    {
+      "source_concept_id": "emergency-access-and-communication",
+      "source_path": "emergency-access-and-communication.md",
+      "target": "preparedness-drills.md",
+      "target_concept_id": "preparedness-drills",
+      "target_path": "preparedness-drills.md",
+      "text": "preparedness drills",
+      "title": null
+    },
+    {
       "source_concept_id": "emergency-response-triage",
       "source_path": "emergency-response-triage.md",
       "target": "blameless-postmortems.md",
@@ -1473,6 +1636,24 @@
       "target_concept_id": "preparedness-drills",
       "target_path": "preparedness-drills.md",
       "text": "preparedness drills",
+      "title": null
+    },
+    {
+      "source_concept_id": "failure-type-differentiated-response",
+      "source_path": "failure-type-differentiated-response.md",
+      "target": "blameless-postmortems.md",
+      "target_concept_id": "blameless-postmortems",
+      "target_path": "blameless-postmortems.md",
+      "text": "blamelesspostmortems",
+      "title": null
+    },
+    {
+      "source_concept_id": "failure-type-differentiated-response",
+      "source_path": "failure-type-differentiated-response.md",
+      "target": "restorative-just-culture.md",
+      "target_concept_id": "restorative-just-culture",
+      "target_path": "restorative-just-culture.md",
+      "text": "restorative justculture",
       "title": null
     },
     {
@@ -1608,6 +1789,15 @@
       "target_concept_id": "incident-state-document",
       "target_path": "incident-state-document.md",
       "text": "incident state document",
+      "title": null
+    },
+    {
+      "source_concept_id": "incident-command-system",
+      "source_path": "incident-command-system.md",
+      "target": "liaison-officer-role.md",
+      "target_concept_id": "liaison-officer-role",
+      "target_path": "liaison-officer-role.md",
+      "text": "liaison officer",
       "title": null
     },
     {
@@ -2513,6 +2703,15 @@
     {
       "source_concept_id": "pager-load-management",
       "source_path": "pager-load-management.md",
+      "target": "alerting-output-tiers.md",
+      "target_concept_id": "alerting-output-tiers",
+      "target_path": "alerting-output-tiers.md",
+      "text": "alerting output tiers",
+      "title": null
+    },
+    {
+      "source_concept_id": "pager-load-management",
+      "source_path": "pager-load-management.md",
       "target": "operational-overload-recovery.md",
       "target_concept_id": "operational-overload-recovery",
       "target_path": "operational-overload-recovery.md",
@@ -2535,6 +2734,24 @@
       "target_concept_id": "runbooks-and-checklists",
       "target_path": "runbooks-and-checklists.md",
       "text": "runbook",
+      "title": null
+    },
+    {
+      "source_concept_id": "parallel-investigation-recovery-teams",
+      "source_path": "parallel-investigation-recovery-teams.md",
+      "target": "blameless-postmortems.md",
+      "target_concept_id": "blameless-postmortems",
+      "target_path": "blameless-postmortems.md",
+      "text": "blameless postmortem",
+      "title": null
+    },
+    {
+      "source_concept_id": "parallel-investigation-recovery-teams",
+      "source_path": "parallel-investigation-recovery-teams.md",
+      "target": "incident-command-system.md",
+      "target_concept_id": "incident-command-system",
+      "target_path": "incident-command-system.md",
+      "text": "incident command system",
       "title": null
     },
     {
@@ -3006,6 +3223,24 @@
       "title": null
     },
     {
+      "source_concept_id": "security-incident-response-constraints",
+      "source_path": "security-incident-response-constraints.md",
+      "target": "incident-command-system.md",
+      "target_concept_id": "incident-command-system",
+      "target_path": "incident-command-system.md",
+      "text": "incident commandsystem",
+      "title": null
+    },
+    {
+      "source_concept_id": "security-incident-response-constraints",
+      "source_path": "security-incident-response-constraints.md",
+      "target": "preparedness-drills.md",
+      "target_concept_id": "preparedness-drills",
+      "target_path": "preparedness-drills.md",
+      "text": "preparedness drills",
+      "title": null
+    },
+    {
       "source_concept_id": "sharp-end-vs-blunt-end",
       "source_path": "sharp-end-vs-blunt-end.md",
       "target": "practical-drift.md",
@@ -3021,6 +3256,15 @@
       "target_concept_id": "safety-bureaucracy",
       "target_path": "safety-bureaucracy.md",
       "text": "safety bureaucracy",
+      "title": null
+    },
+    {
+      "source_concept_id": "short-term-mitigation-debt",
+      "source_path": "short-term-mitigation-debt.md",
+      "target": "action-item-quality.md",
+      "target_concept_id": "action-item-quality",
+      "target_path": "action-item-quality.md",
+      "text": "action-itemquality",
       "title": null
     },
     {
@@ -3233,6 +3477,15 @@
     {
       "source_concept_id": "sustainable-on-call-design",
       "source_path": "sustainable-on-call-design.md",
+      "target": "operational-overload-recovery.md",
+      "target_concept_id": "operational-overload-recovery",
+      "target_path": "operational-overload-recovery.md",
+      "text": "operational overload recovery",
+      "title": null
+    },
+    {
+      "source_concept_id": "sustainable-on-call-design",
+      "source_path": "sustainable-on-call-design.md",
       "target": "pager-load-management.md",
       "target_concept_id": "pager-load-management",
       "target_path": "pager-load-management.md",
@@ -3381,6 +3634,15 @@
       "target_concept_id": "span-of-control",
       "target_path": "span-of-control.md",
       "text": "span of control",
+      "title": null
+    },
+    {
+      "source_concept_id": "transparent-public-status",
+      "source_path": "transparent-public-status.md",
+      "target": "incident-bridge-communication-patterns.md",
+      "target_concept_id": "incident-bridge-communication-patterns",
+      "target_path": "incident-bridge-communication-patterns.md",
+      "text": "incident bridge communicationpatterns",
       "title": null
     },
     {

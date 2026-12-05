@@ -14,6 +14,8 @@ sources:
     resource: "Patterns of Distributed Systems (Joshi), ch. 1, Why Distribute?"
   - title: Database Reliability Engineering
     resource: "Database Reliability Engineering (Campbell, Majors), ch. 7"
+  - title: Software Engineering at Google
+    resource: "Software Engineering at Google (Winters, Manshreck, Wright), ch. 27"
 ---
 
 # Partial Failure
@@ -52,7 +54,10 @@ Two engineering traditions respond differently:
 - **Cloud/internet systems** accept partial failure as the normal operating
   condition and build fault tolerance into software, so the service keeps
   running through node deaths and rolling upgrades. It is reasonable to assume
-  in a large cluster *something* is always broken.
+  in a large cluster *something* is always broken. A [central compute
+  scheduler](central-compute-scheduler.md) makes machine death an expected
+  control-plane event — detect, reallocate work, replace — rather than a
+  human migration incident.
 
 The constructive principle: **build reliable abstractions from unreliable
 parts** — error-correcting codes give reliable data over noisy channels, TCP

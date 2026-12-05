@@ -6,23 +6,23 @@
       "description": "An anti-pattern that merges dissimilar entity types (e.g., employees, customers, vendors) into one generic dimension, harming performance and legibility.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001613525179178765,
+      "pagerank": 0.0015486099809877878,
       "title": "Abstract Generic Dimension"
     },
     {
       "concept_id": "accumulating-snapshot-fact-table",
       "description": "A fact table whose grain is a pipeline instance with a defined start and end, whose rows are revisited and updated as the instance progresses through milestones.",
-      "inbound_link_count": 21,
-      "outbound_link_count": 19,
-      "pagerank": 0.029712639067462944,
+      "inbound_link_count": 23,
+      "outbound_link_count": 21,
+      "pagerank": 0.029461194022411197,
       "title": "Accumulating Snapshot Fact Table"
     },
     {
       "concept_id": "additive-fact",
       "description": "A numeric fact that can be correctly summed across every dimension attached to its fact table.",
-      "inbound_link_count": 12,
+      "inbound_link_count": 13,
       "outbound_link_count": 5,
-      "pagerank": 0.01802473706376303,
+      "pagerank": 0.015253037002095746,
       "title": "Additive Fact"
     },
     {
@@ -30,23 +30,31 @@
       "description": "The three ways to build an aggregate fact table from a base fact table, in increasing order of complexity and acceleration.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0023681289228988486,
+      "pagerank": 0.002117397669964139,
       "title": "Aggregate Design Patterns"
     },
     {
       "concept_id": "aggregate-fact-table",
       "description": "A performance-oriented rollup of an atomic fact table, built on shrunken conformed dimensions and meant to be invisible to users.",
-      "inbound_link_count": 17,
-      "outbound_link_count": 13,
-      "pagerank": 0.018969439318350823,
+      "inbound_link_count": 25,
+      "outbound_link_count": 14,
+      "pagerank": 0.0188476263617246,
       "title": "Aggregate Fact Table"
+    },
+    {
+      "concept_id": "aggregate-generation",
+      "description": "Tooling that builds and maintains aggregate fact tables or cubes from developer-specified summarization levels, supplying the maintenance half of aggregate invisibility.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 9,
+      "pagerank": 0.0027920393394056317,
+      "title": "Aggregate Generation"
     },
     {
       "concept_id": "aggregate-navigator",
       "description": "Tooling that transparently redirects a query written against the base star to the smallest aggregate fact table that can still answer it.",
-      "inbound_link_count": 1,
-      "outbound_link_count": 2,
-      "pagerank": 0.0023681289228988486,
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.0023810900652770795,
       "title": "Aggregate Navigator"
     },
     {
@@ -54,7 +62,7 @@
       "description": "Placing a precomputed summary metric, often banded, directly on a dimension row as a constraint target and report label.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.0011278195488721805,
+      "pagerank": 0.0009730781706130394,
       "title": "Aggregated Facts as Dimension Attributes"
     },
     {
@@ -62,23 +70,31 @@
       "description": "Test-first validation of a business-requirements dimensional model against candidate source data, done early and by the team that will build the ETL.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.005071227594119089,
+      "pagerank": 0.004681596838665927,
       "title": "Agile Data Profiling"
     },
     {
       "concept_id": "allocated-facts",
       "description": "Header-level facts spread down to line-item grain using business-provided rules, so they can be sliced and rolled up by every line-level dimension.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0030730890823658843,
+      "pagerank": 0.0030959025595326305,
       "title": "Allocated Facts"
+    },
+    {
+      "concept_id": "attribute-bridge-table",
+      "description": "A bridge between a dimension row and an outrigger holding its multivalued attribute, with a primary-member flag for novice-safe access and dimension-level slow-change handling.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 6,
+      "pagerank": 0.0012567211368341496,
+      "title": "Attribute Bridge Table"
     },
     {
       "concept_id": "audit-dimension",
       "description": "A dimension attached to a fact row at ETL time to capture data-quality and processing metadata for compliance and troubleshooting.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0036056534765856367,
+      "pagerank": 0.003313025329839771,
       "title": "Audit Dimension"
     },
     {
@@ -86,7 +102,7 @@
       "description": "A physical table of customer durable keys captured from a complex analysis, used to constrain any schema sharing that customer dimension without rerunning the analysis.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001968099396247297,
+      "pagerank": 0.001975829936306322,
       "title": "Behavior Study Group"
     },
     {
@@ -94,15 +110,23 @@
       "description": "Storing a sequence of periodic customer-cluster tags as positional attributes on the customer dimension, for simultaneous multi-period queries.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0011278195488721805,
+      "pagerank": 0.0009730781706130394,
       "title": "Behavior Tag Time Series"
+    },
+    {
+      "concept_id": "bridge-semantic-layer-configurations",
+      "description": "Paired novice-safe and expert semantic layers over bridge tables so casual users cannot double-count while analysts keep full impact-reporting power.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 6,
+      "pagerank": 0.0020021860020099837,
+      "title": "Bridge Semantic Layer Configurations"
     },
     {
       "concept_id": "bridge-table",
       "description": "A table with one row per value that lets a fact table attach to a dimension taking multiple simultaneous values, without distorting the fact table's grain.",
-      "inbound_link_count": 16,
+      "inbound_link_count": 21,
       "outbound_link_count": 17,
-      "pagerank": 0.01250078021770583,
+      "pagerank": 0.011668726886682473,
       "title": "Bridge Table"
     },
     {
@@ -110,15 +134,15 @@
       "description": "How to estimate a ragged hierarchy bridge table's row count before building it, and how to sort and indent its output into natural tree order.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002382661315735152,
+      "pagerank": 0.002065351047142135,
       "title": "Bridge Table Sizing and Display"
     },
     {
       "concept_id": "bridge-table-tooling-workarounds",
       "description": "How to work around modeling tools and BI SQL generators that assume every join is a strict primary-key/foreign-key relationship and can't represent a bridge table's genuine many-to-many join.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0017528587259392808,
+      "pagerank": 0.0020181931466417597,
       "title": "Bridge Table Tooling Workarounds"
     },
     {
@@ -126,23 +150,23 @@
       "description": "Why a type 2 change to one node forces new type 2 rows for every other member of its hierarchy, and how to bound that cascade in a ragged hierarchy bridge table.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.002760490357593592,
+      "pagerank": 0.002401951078464831,
       "title": "Bridge Table Type 2 Ripple Effect"
     },
     {
       "concept_id": "browse-query",
       "description": "A query that explores the distinct values within a single dimension table without touching the fact table.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.006206710579148871,
+      "pagerank": 0.005963188524256913,
       "title": "Browse Query"
     },
     {
       "concept_id": "business-process",
       "description": "A low-level operational activity, expressed as an action verb, that generates measurement events and forms the unit of dimensional design and bus matrix rows.",
-      "inbound_link_count": 22,
+      "inbound_link_count": 24,
       "outbound_link_count": 4,
-      "pagerank": 0.01744723756560465,
+      "pagerank": 0.016224875559284348,
       "title": "Business Process"
     },
     {
@@ -150,63 +174,103 @@
       "description": "A dimension describing factors believed to cause a change in a measured outcome, such as a promotion, evaluated by lift, time shifting, and cannibalization.",
       "inbound_link_count": 3,
       "outbound_link_count": 7,
-      "pagerank": 0.002887164894874919,
+      "pagerank": 0.002613122475057815,
       "title": "Causal Dimension"
     },
     {
       "concept_id": "centipede-fact-table",
       "description": "An anti-pattern where a fact table carries a separate foreign key for each level of a many-to-one hierarchy instead of one key to a denormalized dimension.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.006858521021134496,
+      "pagerank": 0.006595807747118522,
       "title": "Centipede Fact Table"
+    },
+    {
+      "concept_id": "city-pair-route-dimension",
+      "description": "A separate route dimension carrying directional and nondirectional city-pair attributes, used when origin and destination roles are too large to combine.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0011109309114498867,
+      "title": "City-Pair Route Dimension"
+    },
+    {
+      "concept_id": "clickstream-session-page-event-grains",
+      "description": "The paired session-grain and page-event-grain fact tables for clickstream analysis, with entry-page, degenerate session ID, and distinctly named seconds facts.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0009730781706130394,
+      "title": "Clickstream Session and Page-Event Grains"
     },
     {
       "concept_id": "clock-dimension",
       "description": "A dimension table modeling time-of-day at minute grain, kept separate from the date dimension to avoid a row-count explosion.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0019141444069141174,
+      "pagerank": 0.0017022386403928655,
       "title": "Clock Dimension"
+    },
+    {
+      "concept_id": "conformed-dimension-ownership",
+      "description": "The dimension-manager and fact-provider responsibilities that keep one conformed dimension consistent everywhere it is used, including versioned simultaneous release.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0009730781706130394,
+      "title": "Conformed Dimension Ownership"
     },
     {
       "concept_id": "conformed-dimensions",
       "description": "Dimension tables that share identical column names, definitions, and domain values across fact tables, enabling integration across business processes.",
-      "inbound_link_count": 22,
+      "inbound_link_count": 32,
       "outbound_link_count": 15,
-      "pagerank": 0.019139256842925598,
+      "pagerank": 0.022667737226914876,
       "title": "Conformed Dimensions"
     },
     {
       "concept_id": "conformed-facts",
       "description": "The requirement that the same named measurement have an identical technical definition wherever it appears across fact tables.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.0028236852806350363,
+      "pagerank": 0.003274366977903829,
       "title": "Conformed Facts"
     },
     {
       "concept_id": "consolidated-fact-table",
       "description": "A fact table combining measurements from multiple business processes at a shared grain, trading extra ETL effort for simpler cross-process analysis.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 7,
       "outbound_link_count": 9,
-      "pagerank": 0.007234988161524046,
+      "pagerank": 0.00825467438508173,
       "title": "Consolidated Fact Table"
+    },
+    {
+      "concept_id": "cross-browse-join-path-ambiguity",
+      "description": "Why a fact-free query across two shared dimensions cannot pick its own join path, and the semantic-layer fixes that disambiguate it.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0009730781706130394,
+      "title": "Cross-Browse Join Path Ambiguity"
     },
     {
       "concept_id": "current-value-view-over-type-2-dimension",
       "description": "Deriving a current-value (or as-at) swappable dimension from an always-tracked type 2 dimension via a self-join, instead of choosing type 1 or type 2 upfront per attribute.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0019854287716182615,
+      "pagerank": 0.0018879352790558935,
       "title": "Current-Value View Over a Type 2 Dimension"
+    },
+    {
+      "concept_id": "customer-data-integration",
+      "description": "Consolidating customer reference data from many touch-point systems into one dimension or into partially conformed multiple dimensions, with matching and deduplication as the hard part.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 8,
+      "pagerank": 0.0009730781706130394,
+      "title": "Customer Data Integration"
     },
     {
       "concept_id": "data-governance-for-conformed-dimensions",
       "description": "The business-led process of reaching enterprise consensus on dimension attribute names, definitions, and domain values.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.004154543965187576,
+      "pagerank": 0.0044569438628708,
       "title": "Data Governance for Conformed Dimensions"
     },
     {
@@ -214,39 +278,47 @@
       "description": "How Data Vault's hub/link/satellite storage layer relates to and differs from dimensional modeling, and why the two are typically combined rather than competing.",
       "inbound_link_count": 3,
       "outbound_link_count": 8,
-      "pagerank": 0.0030510225484965043,
+      "pagerank": 0.0026935844622829335,
       "title": "Data Vault versus Dimensional Modeling"
     },
     {
       "concept_id": "date-dimension",
       "description": "A near-universal dimension carrying one row per calendar day, used for filtering and grouping on calendar and fiscal attributes that SQL date functions can't express.",
-      "inbound_link_count": 20,
+      "inbound_link_count": 21,
       "outbound_link_count": 19,
-      "pagerank": 0.0175766656709561,
+      "pagerank": 0.016298871429081187,
       "title": "Date Dimension"
     },
     {
       "concept_id": "degenerate-dimension",
       "description": "A dimension with no attribute content beyond its key, placed directly in the fact table with no associated dimension table.",
-      "inbound_link_count": 19,
+      "inbound_link_count": 23,
       "outbound_link_count": 9,
-      "pagerank": 0.022547576661655726,
+      "pagerank": 0.022821704836075308,
       "title": "Degenerate Dimension"
     },
     {
       "concept_id": "derived-schema",
       "description": "A star or cube built by restructuring data already loaded into other dimensional structures, rather than sourced from operational systems, to move cost from query time to load time.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 9,
       "outbound_link_count": 8,
-      "pagerank": 0.0072202547705875015,
+      "pagerank": 0.00720758312508088,
       "title": "Derived Schema"
+    },
+    {
+      "concept_id": "design-worksheet-and-issue-log",
+      "description": "The per-table design worksheets plus the running issue log that carry a dimensional model from bubble chart to ETL-ready source-to-target mapping.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 1,
+      "pagerank": 0.001130376071246932,
+      "title": "Design Worksheet and Issue Log"
     },
     {
       "concept_id": "designing-from-reports-antipattern",
       "description": "The mistake of designing a fact table around one intended report instead of around the underlying measurement process, leading to schema proliferation.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.004242435320036791,
+      "pagerank": 0.003907570346567786,
       "title": "Designing From Reports Antipattern"
     },
     {
@@ -254,15 +326,23 @@
       "description": "A discovery-time test for whether a candidate attribute belongs to a dimension \u2014 asking whether the dimension's subject can have more than one value of it at a single moment in time.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.006833036469056099,
+      "pagerank": 0.006205453121616381,
       "title": "Dimension Attribute Belonging Test (Moment-in-Time Test)"
+    },
+    {
+      "concept_id": "dimension-housekeeping-columns",
+      "description": "Non-user-facing columns and a load-info dimension that support ETL, QA, and forensics without burdening business queries.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 7,
+      "pagerank": 0.0009730781706130394,
+      "title": "Housekeeping Columns"
     },
     {
       "concept_id": "dimension-table",
       "description": "A table in a star schema that contains descriptive attributes representing the context of a business event.",
-      "inbound_link_count": 38,
+      "inbound_link_count": 44,
       "outbound_link_count": 11,
-      "pagerank": 0.043729482417961964,
+      "pagerank": 0.04069284551332302,
       "title": "Dimension Table"
     },
     {
@@ -270,39 +350,79 @@
       "description": "A checklist of commonly overlooked dimension types to review when a fact table's dimension count looks suspiciously thin.",
       "inbound_link_count": 1,
       "outbound_link_count": 9,
-      "pagerank": 0.00229376817600365,
+      "pagerank": 0.0020943646461787685,
       "title": "Dimension Triage Checklist"
+    },
+    {
+      "concept_id": "dimensional-design-bubble-chart",
+      "description": "The entity-level high-level graphical model drafted from one bus matrix row to lock scope and grain before detailed table-by-table design begins.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 6,
+      "pagerank": 0.0011103381221215954,
+      "title": "Dimensional Design Bubble Chart"
+    },
+    {
+      "concept_id": "dimensional-design-review",
+      "description": "How to run a midstream review of a drafted dimensional model, from attendee homework through the bus-matrix-first walkthrough to the three review audiences.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 7,
+      "pagerank": 0.001130376071246932,
+      "title": "Dimensional Design Review"
+    },
+    {
+      "concept_id": "dimensional-model-documentation-levels",
+      "description": "The three progressively detailed documentation layers for a dimensional design \u2014 requirements, top-level stars and conformance matrix, and column-level specs.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.0009730781706130394,
+      "title": "Dimensional Model Documentation Levels"
     },
     {
       "concept_id": "dimensional-model-extensibility",
       "description": "The symmetry property that lets dimensional models absorb new facts, dimensions, and attributes without altering existing queries or applications.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.006077512203681633,
+      "pagerank": 0.005454443814287136,
       "title": "Dimensional Model Extensibility"
+    },
+    {
+      "concept_id": "dimensional-modeling-mistakes",
+      "description": "Kimball's ten explicit anti-patterns for dimensional design, ordered from most to least severe, as a checklist against which to review a schema.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 28,
+      "pagerank": 0.0011451000891125108,
+      "title": "Common Dimensional Modeling Mistakes"
     },
     {
       "concept_id": "dimensional-modeling-myths",
       "description": "Five recurring misconceptions about dimensional modeling's limits \u2014 on summarization, scope, scale, predictability, and integration.",
       "inbound_link_count": 0,
       "outbound_link_count": 7,
-      "pagerank": 0.0011278195488721805,
+      "pagerank": 0.0009730781706130394,
       "title": "Dimensional Modeling Myths"
+    },
+    {
+      "concept_id": "dimensionalizing-unstructured-events",
+      "description": "Dividing even freeform high-velocity data into dimensions and facts at the earliest extraction step so it can join conformed analysis.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0009730781706130394,
+      "title": "Dimensionalizing Unstructured Events"
     },
     {
       "concept_id": "drill-across-implementation-approaches",
       "description": "The three ways a BI tool or query can physically realize drilling across's two-phase procedure, and the fallback when a tool cannot drill across at all.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.004413245604186645,
+      "pagerank": 0.00499872563183435,
       "title": "Drill-Across Implementation Approaches"
     },
     {
       "concept_id": "drilling-across",
       "description": "Combining results from two or more fact tables by running separate queries and aligning their answer sets on shared conformed dimension attributes.",
-      "inbound_link_count": 20,
+      "inbound_link_count": 30,
       "outbound_link_count": 5,
-      "pagerank": 0.019326034848922938,
+      "pagerank": 0.023680291909142046,
       "title": "Drilling Across"
     },
     {
@@ -310,15 +430,15 @@
       "description": "Adding a dimension attribute as a row header to an existing query's GROUP BY to see data at a finer level of detail.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.005014256974448475,
+      "pagerank": 0.005552297884640868,
       "title": "Drilling Down"
     },
     {
       "concept_id": "durable-key",
       "description": "A permanent, DW/BI-assigned identifier for a real-world entity that never changes, used to tie together its multiple historical dimension rows.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 9,
       "outbound_link_count": 8,
-      "pagerank": 0.007908498901488642,
+      "pagerank": 0.00943764489540081,
       "title": "Durable Key"
     },
     {
@@ -326,7 +446,7 @@
       "description": "Three traditional ways of discovering DW/BI requirements before design begins \u2014 data-driven, reporting-driven, and proactive \u2014 and the failure mode each is prone to.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0029442920364421464,
+      "pagerank": 0.002563205460973318,
       "title": "Data Warehouse Requirements Analysis Approaches"
     },
     {
@@ -334,7 +454,7 @@
       "description": "Defining varying-sized numeric ranges for a fact at query time, via a small banding dimension table rather than an inline CASE statement.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0013195488721804512,
+      "pagerank": 0.001138501459617256,
       "title": "Dynamic Value Bands"
     },
     {
@@ -342,15 +462,15 @@
       "description": "An incremental approach to enterprise DW/BI design where independently built dimensional models for each business process share a standardized set of conformed dimensions.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.0035249423479293378,
+      "pagerank": 0.0034250370590094537,
       "title": "Enterprise Data Warehouse Bus Architecture"
     },
     {
       "concept_id": "enterprise-data-warehouse-bus-matrix",
       "description": "The design and communication tool for the bus architecture, with business processes as rows and conformed dimensions as columns.",
-      "inbound_link_count": 13,
-      "outbound_link_count": 15,
-      "pagerank": 0.014122046946548032,
+      "inbound_link_count": 14,
+      "outbound_link_count": 16,
+      "pagerank": 0.013830505349122292,
       "title": "Enterprise Data Warehouse Bus Matrix"
     },
     {
@@ -358,7 +478,7 @@
       "description": "A dedicated back-room dimensional schema recording data-quality screen failures as data flows from source systems into the presentation area.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0026602401623451403,
+      "pagerank": 0.002381105775920432,
       "title": "Error Event Schema"
     },
     {
@@ -366,7 +486,7 @@
       "description": "Five themed example stories requested for every event detail during BEAM\u2732 discovery, each surfacing a different kind of design-relevant information.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.005099442364192921,
+      "pagerank": 0.004712163731610217,
       "title": "Event Story Themes (Typical, Different, Repeat, Missing, Group)"
     },
     {
@@ -374,7 +494,7 @@
       "description": "A three-way classification of business events by how their story plays out over time, used during requirements gathering to identify which fact table type a process needs.",
       "inbound_link_count": 9,
       "outbound_link_count": 5,
-      "pagerank": 0.010973523532513445,
+      "pagerank": 0.009226633855319018,
       "title": "Event Story Types (Discrete, Evolving, Recurring)"
     },
     {
@@ -382,7 +502,7 @@
       "description": "A discovery diagram plotting an evolving event's milestone dates in chronological order, used to elicit and name the business-meaningful durations between them.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0020568701598217094,
+      "pagerank": 0.0017874266334066077,
       "title": "Event Timeline"
     },
     {
@@ -390,47 +510,47 @@
       "description": "A per-fact-table view merging a fact state table's single recency row with every row of the standard date dimension, letting YTD-style logic use ordinary join columns instead of an unjoined filter table.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.002885956784218235,
+      "pagerank": 0.002625983439493196,
       "title": "Fact-Specific Calendar"
     },
     {
       "concept_id": "fact-state-table",
       "description": "A small table recording each fact table's load recency and completeness, so queries can compute correct as-of-date logic without relying on the system clock.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0019037879164421488,
+      "pagerank": 0.0018056167981595254,
       "title": "Fact State Table"
     },
     {
       "concept_id": "fact-table",
       "description": "The central table in a star schema storing quantitative measurements and foreign keys to dimensions.",
-      "inbound_link_count": 61,
+      "inbound_link_count": 72,
       "outbound_link_count": 17,
-      "pagerank": 0.07223801464627098,
+      "pagerank": 0.0684497250385406,
       "title": "Fact Table"
     },
     {
       "concept_id": "factless-fact-table",
       "description": "A fact table with no numeric measures that records only which dimensional entities came together at a moment in time, including which combinations did not occur.",
-      "inbound_link_count": 8,
-      "outbound_link_count": 11,
-      "pagerank": 0.008116491253735394,
+      "inbound_link_count": 12,
+      "outbound_link_count": 15,
+      "pagerank": 0.008334238073541037,
       "title": "Factless Fact Table"
     },
     {
       "concept_id": "fixed-depth-hierarchy",
       "description": "A many-to-one hierarchy with a consistent number of agreed-upon levels, modeled as separate flattened attributes on a single dimension row.",
-      "inbound_link_count": 11,
+      "inbound_link_count": 12,
       "outbound_link_count": 13,
-      "pagerank": 0.01221540315623503,
+      "pagerank": 0.011171970138575531,
       "title": "Fixed Depth Positional Hierarchy"
     },
     {
       "concept_id": "four-step-dimensional-design-process",
       "description": "The four ordered decisions \u2014 business process, grain, dimensions, facts \u2014 that every dimensional design must make.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 8,
       "outbound_link_count": 8,
-      "pagerank": 0.010614629037698477,
+      "pagerank": 0.009592840730978562,
       "title": "Four-Step Dimensional Design Process"
     },
     {
@@ -438,15 +558,15 @@
       "description": "An attribute whose value is fixed permanently at a specific point in time, such as age at signing \u2014 modeled as a computed type 1 attribute, not a new slow-change type.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0019854287716182615,
+      "pagerank": 0.0018879352790558935,
       "title": "Frozen Attribute"
     },
     {
       "concept_id": "gathering-business-requirements",
       "description": "Understanding business needs and data realities through collaborative sessions before starting a dimensional design.",
       "inbound_link_count": 6,
-      "outbound_link_count": 10,
-      "pagerank": 0.005847499159993549,
+      "outbound_link_count": 12,
+      "pagerank": 0.005270535368024096,
       "title": "Gathering Business Requirements"
     },
     {
@@ -454,15 +574,15 @@
       "description": "A small set of type-agnostic columns whose meaning is resolved per row via a lookup table, trading query accessibility for open-ended storage flexibility.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002982392578675848,
+      "pagerank": 0.0026442805650298074,
       "title": "Generic Multipurpose Attributes"
     },
     {
       "concept_id": "grain",
       "description": "The precise business-level definition of what a single fact table row represents, declared before choosing dimensions or facts.",
-      "inbound_link_count": 41,
+      "inbound_link_count": 46,
       "outbound_link_count": 14,
-      "pagerank": 0.04305554789788028,
+      "pagerank": 0.04115586782414619,
       "title": "Grain"
     },
     {
@@ -470,7 +590,7 @@
       "description": "A business rule identifying which combinations of attributes must change together before a type 2 dimension treats the change as history-worthy rather than a correction.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0019854287716182615,
+      "pagerank": 0.0018879352790558935,
       "title": "Group Change Rule"
     },
     {
@@ -478,7 +598,7 @@
       "description": "A diagramming technique for discovering and documenting a dimension's hierarchy levels, using paired cardinality questions to place each candidate level correctly.",
       "inbound_link_count": 4,
       "outbound_link_count": 8,
-      "pagerank": 0.004163504601220065,
+      "pagerank": 0.003798939151583212,
       "title": "Hierarchy Chart"
     },
     {
@@ -486,7 +606,7 @@
       "description": "A technique for pairing the same fact table with different copies of a dimension per consumer, each carrying its own proprietary attributes.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0023363754197309712,
+      "pagerank": 0.0020761371568485563,
       "title": "Hot Swappable Dimension"
     },
     {
@@ -494,7 +614,7 @@
       "description": "The trade-off between storing a filename reference to an image versus embedding the image as a database blob when a dimensional model needs to carry pictures.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0020314185833523804,
+      "pagerank": 0.0018382089181074766,
       "title": "Image Attribute Storage"
     },
     {
@@ -502,7 +622,7 @@
       "description": "Whether to build an accumulating snapshot directly or from a sequence of individually-delivered transaction fact tables, depending on milestone cardinality and source-system risk.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0031200845361549177,
+      "pagerank": 0.002749908006578708,
       "title": "Incremental Accumulating Snapshot Build"
     },
     {
@@ -510,31 +630,39 @@
       "description": "A variant of the accumulating snapshot that preserves full history by inserting a new row per status change instead of updating in place, at the cost of more complex load logic.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0024570675127101585,
+      "pagerank": 0.0021655534509786747,
       "title": "Insert-Only Accumulating Snapshot"
+    },
+    {
+      "concept_id": "invoice-line-profit-and-loss",
+      "description": "A line-item invoice fact table laid out as a top-to-bottom P&L from gross value down to contribution, with every dollar value stored extended.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 5,
+      "pagerank": 0.0009730781706130394,
+      "title": "Invoice Line Profit and Loss"
     },
     {
       "concept_id": "junk-dimension",
       "description": "A single dimension combining miscellaneous, low-cardinality transactional flags and indicators that would otherwise each need a separate dimension.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.005476183873413372,
+      "pagerank": 0.005340387558478624,
       "title": "Junk Dimension"
     },
     {
       "concept_id": "kimball-dw-bi-architecture",
       "description": "The four-component architecture \u2014 operational sources, ETL, dimensional presentation area, BI applications \u2014 underlying the bus architecture.",
       "inbound_link_count": 1,
-      "outbound_link_count": 7,
-      "pagerank": 0.0013404208459792712,
+      "outbound_link_count": 8,
+      "pagerank": 0.0011639576413716296,
       "title": "Kimball DW/BI Architecture"
     },
     {
       "concept_id": "kimball-vs-inmon-architecture",
       "description": "The trade-off between the Kimball bus architecture, built on conformed dimensions, and the Inmon/CIF hub-and-spoke architecture, built on a normalized enterprise warehouse.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 9,
-      "pagerank": 0.0022510725083669213,
+      "pagerank": 0.00202107689839626,
       "title": "Kimball versus Inmon Architecture"
     },
     {
@@ -542,7 +670,7 @@
       "description": "Placeholder dimension rows created when a fact arrives before its full descriptive context is known, later corrected by overwrite once the context arrives.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0021412941709153654,
+      "pagerank": 0.0019010332327935669,
       "title": "Late Arriving Dimensions"
     },
     {
@@ -550,7 +678,7 @@
       "description": "Fact rows whose dimensional context at load time doesn't match the context that was actually in effect when the measurement event occurred.",
       "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.004551837891573808,
+      "pagerank": 0.004112971188279434,
       "title": "Late Arriving Facts"
     },
     {
@@ -558,7 +686,7 @@
       "description": "An anti-pattern that collapses a sparse, wide fact row to one generic fact identified by a measure-type dimension, generally not recommended.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0011278195488721805,
+      "pagerank": 0.0009730781706130394,
       "title": "Measure Type Dimension"
     },
     {
@@ -566,15 +694,23 @@
       "description": "How to check the cardinality relationship between each pair of milestones before merging them into one accumulating snapshot row, and how to handle each case.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0031200845361549177,
+      "pagerank": 0.002749908006578708,
       "title": "Milestone Cardinality Discovery"
+    },
+    {
+      "concept_id": "mini-dimension-browsing-aliases",
+      "description": "Exposing current-value and as-was views of a mini-dimension separately so BI browse queries cannot mix the two join paths.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0009730781706130394,
+      "title": "Mini-Dimension Browsing Aliases"
     },
     {
       "concept_id": "model-review-severity-checklist",
       "description": "A severity-ordered checklist for triaging data-profiling findings against a dimensional model, from issues that stop a release to ones that only need reporting.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.002974047120842615,
+      "pagerank": 0.0026903050173872605,
       "title": "Model Review Severity Checklist"
     },
     {
@@ -582,7 +718,7 @@
       "description": "Recognizing events built from paired when/where details as movements, and deriving journey-level origin/destination context by looking ahead across a chain of related movement events.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0015649040852710864,
+      "pagerank": 0.0013529059592531421,
       "title": "Movement Event Pattern and Journey Overloading"
     },
     {
@@ -590,7 +726,7 @@
       "description": "A dimension extended with extra rows representing higher hierarchy levels, for a business process whose events can each describe a different level of detail.",
       "inbound_link_count": 2,
       "outbound_link_count": 7,
-      "pagerank": 0.00226739236299605,
+      "pagerank": 0.002038019740148423,
       "title": "Multi-Level Dimension"
     },
     {
@@ -598,7 +734,7 @@
       "description": "Giving each geopolitically distinct version of a calendar date its own surrogate key, so holiday and season attributes that vary by country don't require per-query country constraints or cause overcounting.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0017016695372751968,
+      "pagerank": 0.0014897507369987873,
       "title": "Multinational Calendar Pattern (Date Version Keys)"
     },
     {
@@ -606,7 +742,7 @@
       "description": "Storing each financial fact in both its transaction currency and a standard currency, using a currency dimension to identify the true transaction currency.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0011278195488721805,
+      "pagerank": 0.0009730781706130394,
       "title": "Multiple Currency Facts"
     },
     {
@@ -614,7 +750,7 @@
       "description": "Techniques for handling more than one fiscal calendar, or a genuinely different calendar system, on top of a single date dimension.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.002700469264956054,
+      "pagerank": 0.0024313991101726916,
       "title": "Multiple Fiscal Calendars"
     },
     {
@@ -622,15 +758,15 @@
       "description": "Storing a fact once at a standard unit plus conversion factors in the same row, so views can present it in whatever unit each audience needs.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0016078460283022798,
+      "pagerank": 0.0015297200455809115,
       "title": "Multiple Units of Measure Facts"
     },
     {
       "concept_id": "multivalued-attribute-query-patterns",
       "description": "How to express AND and OR queries against a multivalued dimension attribute modeled through a bridge table, and a delimited-string alternative that sidesteps the bridge entirely.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0017528587259392808,
+      "pagerank": 0.0016943674344954867,
       "title": "Multivalued Attribute Query Patterns"
     },
     {
@@ -638,23 +774,23 @@
       "description": "A dimension whose distinct values represent overlapping or redundant copies of the same underlying facts, so every query must filter it to a single value or risk double-counting.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0011278195488721805,
+      "pagerank": 0.0009730781706130394,
       "title": "Must-Constrain Dimension"
     },
     {
       "concept_id": "natural-key",
       "description": "The operational source system's business identifier for an entity, retained as a dimension attribute rather than used as the dimension's primary key.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.004803909534661685,
+      "pagerank": 0.004983040789943042,
       "title": "Natural Key"
     },
     {
       "concept_id": "non-additive-fact",
       "description": "A numeric fact, such as a ratio or unit price, that cannot be validly summed across any dimension and must be recomputed from its additive components.",
-      "inbound_link_count": 4,
-      "outbound_link_count": 5,
-      "pagerank": 0.010173476963320063,
+      "inbound_link_count": 5,
+      "outbound_link_count": 6,
+      "pagerank": 0.00933779530446502,
       "title": "Non-Additive Fact"
     },
     {
@@ -662,7 +798,7 @@
       "description": "Rules for when nulls are acceptable in a star schema \u2014 never in fact table foreign keys, avoided in dimension attributes, but fine in fact measures.",
       "inbound_link_count": 10,
       "outbound_link_count": 4,
-      "pagerank": 0.01272902147960939,
+      "pagerank": 0.01170261137833599,
       "title": "Null Handling in Dimensional Models"
     },
     {
@@ -670,7 +806,7 @@
       "description": "The rule for deciding whether an ambiguous numeric value (e.g., a standard price) belongs in the fact table, a dimension, or both.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.00473971873210395,
+      "pagerank": 0.004395567017889692,
       "title": "Numeric Value as Fact or Dimension Attribute"
     },
     {
@@ -678,31 +814,31 @@
       "description": "A companion calendar dimension counting periods relative to each record's own origin date, used alongside the standard date dimension for business events better understood on their own timeline.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0019141444069141174,
+      "pagerank": 0.0017022386403928655,
       "title": "Offset Calendar"
     },
     {
       "concept_id": "olap-cube",
       "description": "A multi-dimensional grid of pre-computed aggregations used for rapid query execution.",
-      "inbound_link_count": 21,
-      "outbound_link_count": 9,
-      "pagerank": 0.021498153359781974,
+      "inbound_link_count": 23,
+      "outbound_link_count": 20,
+      "pagerank": 0.020025234510411025,
       "title": "OLAP Cube"
     },
     {
       "concept_id": "oltp-vs-olap",
       "description": "The core distinction between transactional and analytical database systems.",
       "inbound_link_count": 4,
-      "outbound_link_count": 3,
-      "pagerank": 0.006419798551598306,
+      "outbound_link_count": 4,
+      "pagerank": 0.004519783633321855,
       "title": "OLTP vs. OLAP"
     },
     {
       "concept_id": "outrigger-dimension",
       "description": "A dimension attached to another dimension table, rather than directly to the fact table \u2014 a limited, permitted form of snowflaking.",
-      "inbound_link_count": 12,
-      "outbound_link_count": 7,
-      "pagerank": 0.009102737679052699,
+      "inbound_link_count": 13,
+      "outbound_link_count": 10,
+      "pagerank": 0.009076869378208983,
       "title": "Outrigger Dimension"
     },
     {
@@ -710,7 +846,7 @@
       "description": "A self-referencing surrogate key on a periodic snapshot fact table that lets users drill down through a multilevel organizational hierarchy of pre-aggregated rows.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.003962067779983081,
+      "pagerank": 0.0029975945382379235,
       "title": "Parent-Child Snapshot Rollup"
     },
     {
@@ -718,7 +854,7 @@
       "description": "A ragged hierarchy bridge table joined through its parent key to roll a finished product's demand down into its components, rather than rolling components up.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0016720431517793176,
+      "pagerank": 0.0014493691398969697,
       "title": "Parts Explosion Bridge Table"
     },
     {
@@ -726,15 +862,15 @@
       "description": "An alternative to a hierarchy bridge table that encodes each node's full ancestry path as a wildcard-searchable string attribute on the dimension row.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.002830907723726976,
+      "pagerank": 0.002483840881894814,
       "title": "Pathstring Hierarchy Attribute"
     },
     {
       "concept_id": "periodic-snapshot-fact-table",
       "description": "A fact table whose grain is a regular time period, with one row summarizing many measurement events (or a point-in-time level) per period.",
-      "inbound_link_count": 21,
-      "outbound_link_count": 10,
-      "pagerank": 0.03334413971986224,
+      "inbound_link_count": 23,
+      "outbound_link_count": 13,
+      "pagerank": 0.030963236239414934,
       "title": "Periodic Snapshot Fact Table"
     },
     {
@@ -742,7 +878,7 @@
       "description": "A wide dimension with one flag column per value, generated from a bridge table, to make AND-combination filtering across a multivalued attribute a plain column predicate.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001872784602584583,
+      "pagerank": 0.001693184496245211,
       "title": "Pivoted Dimension"
     },
     {
@@ -750,7 +886,7 @@
       "description": "A derived fact table that transposes another star's data between row-wise and column-wise orientation to simplify report development.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0018949715297682992,
+      "pagerank": 0.0017388829856566387,
       "title": "Pivoted Fact Table"
     },
     {
@@ -758,7 +894,7 @@
       "description": "A discovery-time sentence test for whether a newly surfaced detail belongs to the event itself or is really an attribute of an existing subject/object detail.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0029285492780584113,
+      "pagerank": 0.0026051182753264366,
       "title": "Position-Sensitivity Test (Detail About Detail)"
     },
     {
@@ -766,7 +902,7 @@
       "description": "A warning against modeling every attribute change as its own factless fact table row when a slowly changing dimension already captures the same history more directly.",
       "inbound_link_count": 2,
       "outbound_link_count": 7,
-      "pagerank": 0.0035590809574867297,
+      "pagerank": 0.0032994026078213283,
       "title": "Profile Changes as SCD Attributes vs. Fact Events"
     },
     {
@@ -774,31 +910,39 @@
       "description": "A hierarchy whose depth varies across branches, requiring a technique other than fixed positional attributes to represent.",
       "inbound_link_count": 10,
       "outbound_link_count": 10,
-      "pagerank": 0.00723106801656222,
+      "pagerank": 0.006566829788584143,
       "title": "Ragged (Variable Depth) Hierarchy"
     },
     {
       "concept_id": "ragged-hierarchy-bridge-table",
       "description": "A table holding one row per path from every node to every descendant in a ragged hierarchy, enabling full-tree traversal via standard SQL joins.",
-      "inbound_link_count": 11,
+      "inbound_link_count": 12,
       "outbound_link_count": 15,
-      "pagerank": 0.00960394920586682,
+      "pagerank": 0.008405136163806275,
       "title": "Ragged Hierarchy Bridge Table"
     },
     {
       "concept_id": "real-time-fact-table",
       "description": "A fact table updated far more frequently than a nightly batch, typically via a dedicated hot partition or deferred-update mechanism.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0011278195488721805,
+      "pagerank": 0.0010764677262406748,
       "title": "Real-Time Fact Table"
+    },
+    {
+      "concept_id": "remodeling-deployed-dimensional-model",
+      "description": "The cost ladder for fixing a model already in production, from painless type 1 attribute adds to full reconforming, and when to leave it alone.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 0,
+      "pagerank": 0.0009730781706130394,
+      "title": "Remodeling a Deployed Dimensional Model"
     },
     {
       "concept_id": "reverse-balance-fact-table",
       "description": "A fact table pattern that records a correction as a negating row plus a new row, so plain SUM aggregation stays correct without window functions.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0041920202410118835,
+      "pagerank": 0.003566091711521462,
       "title": "Reverse Balance (Mirror Image) Fact Table"
     },
     {
@@ -806,23 +950,31 @@
       "description": "Heuristics for recovering a candidate conceptual dimensional model from an undocumented physical schema, to anchor a validation conversation with the business.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0022556233571188744,
+      "pagerank": 0.0019923173409188036,
       "title": "Reverse-Engineering Dimensions and Facts from an Existing Schema"
     },
     {
       "concept_id": "role-playing-dimension",
       "description": "A single physical dimension referenced multiple times by one fact table, each reference given a distinct name and treated as a logically independent role.",
-      "inbound_link_count": 13,
-      "outbound_link_count": 16,
-      "pagerank": 0.009142694954238492,
+      "inbound_link_count": 21,
+      "outbound_link_count": 17,
+      "pagerank": 0.011510637727670128,
       "title": "Role-Playing Dimension"
+    },
+    {
+      "concept_id": "semantic-layer-minimal-design",
+      "description": "Keeping the BI semantic layer thin on new designs so business names and combinations live in the schema, not in tool metadata.",
+      "inbound_link_count": 4,
+      "outbound_link_count": 8,
+      "pagerank": 0.0038878286620080372,
+      "title": "Semantic Layer Minimal Design"
     },
     {
       "concept_id": "semi-additive-fact",
       "description": "A numeric fact that can be summed across some dimensions but not across time, such as a balance or inventory level.",
-      "inbound_link_count": 6,
-      "outbound_link_count": 9,
-      "pagerank": 0.01565743325538059,
+      "inbound_link_count": 7,
+      "outbound_link_count": 11,
+      "pagerank": 0.01524912427323184,
       "title": "Semi-Additive Fact"
     },
     {
@@ -830,7 +982,7 @@
       "description": "A derived fact table precomputing the union, intersection, or difference between two stars sharing common dimensions, avoiding an expensive set operation at query time.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.002522154693960508,
+      "pagerank": 0.0022111562808116857,
       "title": "Set Operation Fact Table"
     },
     {
@@ -838,15 +990,23 @@
       "description": "Classifying every event detail as one of seven interrogatives (who, what, when, where, why, how, how many) to discover a business event's dimensions and facts by asking a repeatable sequence of questions.",
       "inbound_link_count": 7,
       "outbound_link_count": 11,
-      "pagerank": 0.008270867068741273,
+      "pagerank": 0.007468509487472532,
       "title": "The 7Ws Framework"
+    },
+    {
+      "concept_id": "shared-star-view-with-join-elimination",
+      "description": "Wrapping a star in one multidimensional view with declared constraints so the optimizer skips unreferenced dimension joins per query.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0009730781706130394,
+      "title": "Shared Star View with Join Elimination"
     },
     {
       "concept_id": "shrunken-dimension",
       "description": "A conformed dimension containing a strict row and/or column subset of a base dimension, used when a fact table's grain is coarser than the atomic dimension.",
-      "inbound_link_count": 13,
+      "inbound_link_count": 14,
       "outbound_link_count": 8,
-      "pagerank": 0.011155384811052448,
+      "pagerank": 0.010892960551977934,
       "title": "Shrunken Dimension"
     },
     {
@@ -854,7 +1014,7 @@
       "description": "Decision framework for whether two closely related entities (e.g. customer and sales rep) should be combined into one dimension or kept as separate dimensions.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0014444390852958457,
+      "pagerank": 0.0012753388587408649,
       "title": "Single vs. Multiple Dimension Tables"
     },
     {
@@ -862,23 +1022,23 @@
       "description": "Decision framework for whether a set of related transactions along a value chain should be blended into one fact table or split into several.",
       "inbound_link_count": 4,
       "outbound_link_count": 11,
-      "pagerank": 0.004388528668577478,
+      "pagerank": 0.004567960130289723,
       "title": "Single vs. Multiple Fact Tables"
     },
     {
       "concept_id": "sliced-fact-table",
       "description": "A derived fact table holding the same columns as its source star but only a row-subset selected by a dimension attribute value, for scoped deployment or security.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0031352809037949675,
+      "pagerank": 0.004061542165703243,
       "title": "Sliced Fact Table"
     },
     {
       "concept_id": "slowly-changing-dimension",
       "description": "The family of techniques (types 0-7) for handling a dimension attribute's value changing over time.",
-      "inbound_link_count": 16,
+      "inbound_link_count": 20,
       "outbound_link_count": 18,
-      "pagerank": 0.01816111038676575,
+      "pagerank": 0.01937342112490413,
       "title": "Slowly Changing Dimension"
     },
     {
@@ -886,39 +1046,39 @@
       "description": "An attribute whose value never changes, so facts are always grouped by the original value.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.003296415656559612,
+      "pagerank": 0.0033402592155076633,
       "title": "Slowly Changing Dimension Type 0: Retain Original"
     },
     {
       "concept_id": "slowly-changing-dimension-type-1",
       "description": "Overwriting a dimension attribute in place with its new value, losing all history of the change.",
-      "inbound_link_count": 19,
-      "outbound_link_count": 5,
-      "pagerank": 0.015640069051403097,
+      "inbound_link_count": 23,
+      "outbound_link_count": 6,
+      "pagerank": 0.01776445052502399,
       "title": "Slowly Changing Dimension Type 1: Overwrite"
     },
     {
       "concept_id": "slowly-changing-dimension-type-2",
       "description": "Inserting a new dimension row with a new surrogate key to capture a changed attribute value, leaving prior fact rows pointing at the old row.",
-      "inbound_link_count": 38,
-      "outbound_link_count": 15,
-      "pagerank": 0.027770315342137915,
+      "inbound_link_count": 43,
+      "outbound_link_count": 18,
+      "pagerank": 0.029889869344872526,
       "title": "Slowly Changing Dimension Type 2: Add New Row"
     },
     {
       "concept_id": "slowly-changing-dimension-type-3",
       "description": "Adding a new column to hold the prior attribute value while the original column is overwritten, so both values can be queried simultaneously.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.004300716414656917,
+      "pagerank": 0.005110056868510205,
       "title": "Slowly Changing Dimension Type 3: Add New Attribute"
     },
     {
       "concept_id": "slowly-changing-dimension-type-4",
       "description": "Splitting frequently changing, frequently analyzed attributes into a separate mini-dimension keyed by the combination of values, rather than by parent entity.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 12,
       "outbound_link_count": 11,
-      "pagerank": 0.005867234190701033,
+      "pagerank": 0.006955446616199721,
       "title": "Slowly Changing Dimension Type 4: Add Mini-Dimension"
     },
     {
@@ -926,7 +1086,7 @@
       "description": "Extending type 4 by embedding a current, overwritten mini-dimension key on the base dimension so it can be queried as one combined table.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.005097622092419435,
+      "pagerank": 0.00494203555352332,
       "title": "Slowly Changing Dimension Type 5: Mini-Dimension and Type 1 Outrigger"
     },
     {
@@ -934,23 +1094,23 @@
       "description": "Carrying both a historic (type 2) column and a current (type 1, overwritten across all versions) column for the same attribute on every dimension row.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.007607675018203828,
+      "pagerank": 0.00775916225724983,
       "title": "Slowly Changing Dimension Type 6: Add Type 1 Attributes to a Type 2 Dimension"
     },
     {
       "concept_id": "slowly-changing-dimension-type-7",
       "description": "Carrying both a durable key and a type 2 surrogate key on the fact table so it can support current-value and as-was reporting from the same dimension.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.003903465222467593,
+      "pagerank": 0.0044621776084000295,
       "title": "Slowly Changing Dimension Type 7: Dual Type 1 and Type 2 Dimensions"
     },
     {
       "concept_id": "snowflake-schema",
       "description": "A variation of the star schema where dimension tables are normalized into multiple related tables.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 8,
       "outbound_link_count": 11,
-      "pagerank": 0.011243914754970087,
+      "pagerank": 0.009283190502887697,
       "title": "Snowflake Schema"
     },
     {
@@ -958,7 +1118,7 @@
       "description": "A dedicated dimension row with a real surrogate key and non-null attribute values, used in place of a null foreign key whenever a fact can't be related to a real dimension member.",
       "inbound_link_count": 3,
       "outbound_link_count": 10,
-      "pagerank": 0.006053333405477384,
+      "pagerank": 0.005664758183664913,
       "title": "Special-Case Dimension Row"
     },
     {
@@ -966,23 +1126,23 @@
       "description": "Why arbitrarily halving an overly wide dimension table is a bad fix, and the real alternatives for controlling its width and change-processing load.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0018624665670244067,
+      "pagerank": 0.0017780027876490884,
       "title": "Splitting Wide Dimension Tables"
     },
     {
       "concept_id": "star-schema",
       "description": "A multi-dimensional schema structure featuring a central fact table surrounded by dimension tables.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 13,
       "outbound_link_count": 9,
-      "pagerank": 0.016135419115593644,
+      "pagerank": 0.013351312621684317,
       "title": "Star Schema"
     },
     {
       "concept_id": "step-dimension",
       "description": "A dimension recording where a transaction row sits within a sequential process, used to analyze session-like or multi-step behavior.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0011278195488721805,
+      "pagerank": 0.0012487836522867338,
       "title": "Step Dimension"
     },
     {
@@ -990,23 +1150,31 @@
       "description": "Modeling heterogeneous product lines with a core fact/dimension pair of shared attributes plus separate custom fact/dimension pairs per product type.",
       "inbound_link_count": 7,
       "outbound_link_count": 6,
-      "pagerank": 0.0065455358380577195,
+      "pagerank": 0.005898360965368,
       "title": "Supertype and Subtype Schema"
     },
     {
       "concept_id": "surrogate-key",
       "description": "A meaningless, sequentially assigned integer used as a dimension table's primary key instead of the operational system's natural key.",
-      "inbound_link_count": 18,
+      "inbound_link_count": 25,
       "outbound_link_count": 11,
-      "pagerank": 0.025174050709447435,
+      "pagerank": 0.02533104446736855,
       "title": "Surrogate Key"
+    },
+    {
+      "concept_id": "survey-response-fact-table",
+      "description": "A one-row-per-question-per-respondent fact table with dual role-playing employee dimensions plus survey, question, and response dimensions for slicing ratings.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 6,
+      "pagerank": 0.0009730781706130394,
+      "title": "Survey Response Fact Table"
     },
     {
       "concept_id": "text-comments-dimension",
       "description": "Storing freeform comment text outside the fact table, in a dedicated dimension referenced by a foreign key, rather than as a textual fact.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.005315287091011207,
+      "pagerank": 0.00508900798675516,
       "title": "Text Comments Dimension"
     },
     {
@@ -1014,15 +1182,15 @@
       "description": "Adding row-effective and row-expiration date/time stamps to a fact table so one row can represent an unbroken span during which a status was constant.",
       "inbound_link_count": 0,
       "outbound_link_count": 6,
-      "pagerank": 0.0011278195488721805,
+      "pagerank": 0.0009730781706130394,
       "title": "Timespan Tracking in Fact Tables"
     },
     {
       "concept_id": "transaction-fact-table",
       "description": "A fact table whose grain is a single measurement event at a point in time, the most dimensional and most common of the three fact table types.",
-      "inbound_link_count": 18,
-      "outbound_link_count": 10,
-      "pagerank": 0.028223270802907142,
+      "inbound_link_count": 22,
+      "outbound_link_count": 12,
+      "pagerank": 0.030082841996920157,
       "title": "Transaction Fact Table"
     },
     {
@@ -1030,7 +1198,7 @@
       "description": "Why an aggregate fact table whose rollup dimension carries a type 1 attribute can't simply be refreshed by appending new activity, and the two common resolutions.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0016310469249154933,
+      "pagerank": 0.0014230248563398174,
       "title": "Type 1 Aggregate-Maintenance Trap"
     },
     {
@@ -1038,15 +1206,23 @@
       "description": "The natural sequence of an organization's primary business processes, where each process's output typically feeds the next process's input.",
       "inbound_link_count": 4,
       "outbound_link_count": 9,
-      "pagerank": 0.006110053109787305,
+      "pagerank": 0.005763902668076978,
       "title": "Value Chain"
+    },
+    {
+      "concept_id": "voyage-grain-ladder",
+      "description": "The nested leg, segment, trip, and itinerary grains for modeling journeys, and why a voyage schema starts at the lowest grain carrying meaningful metrics.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 6,
+      "pagerank": 0.0009730781706130394,
+      "title": "Voyage Grain Ladder"
     },
     {
       "concept_id": "weighted-vs-impact-reports",
       "description": "The two ways to query a bridge table whose members jointly share responsibility for the same facts \u2014 a weighted report that avoids double-counting and an impact report that doesn't.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0017528587259392808,
+      "pagerank": 0.0020181931466417597,
       "title": "Weighted vs. Impact Reports"
     },
     {
@@ -1054,15 +1230,15 @@
       "description": "A single very-wide table blending fact and dimension attributes together, trading star-schema structure and conformance for join-free query simplicity.",
       "inbound_link_count": 1,
       "outbound_link_count": 8,
-      "pagerank": 0.002651720821486925,
+      "pagerank": 0.0022340352833394696,
       "title": "Wide Denormalized Table"
     },
     {
       "concept_id": "year-to-date-facts",
       "description": "A caution against storing year-to-date totals as fact table columns, since YTD variants proliferate and are better computed at query time.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 10,
-      "pagerank": 0.0019141444069141174,
+      "pagerank": 0.0018394985919014217,
       "title": "Year-to-Date Facts"
     }
   ],
@@ -1266,6 +1442,24 @@
       "title": null
     },
     {
+      "source_concept_id": "accumulating-snapshot-fact-table",
+      "source_path": "accumulating-snapshot-fact-table.md",
+      "target": "transaction-fact-table.md",
+      "target_concept_id": "transaction-fact-table",
+      "target_path": "transaction-fact-table.md",
+      "text": "transaction fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "accumulating-snapshot-fact-table",
+      "source_path": "accumulating-snapshot-fact-table.md",
+      "target": "transaction-fact-table.md",
+      "target_concept_id": "transaction-fact-table",
+      "target_path": "transaction-fact-table.md",
+      "text": "transaction fact table",
+      "title": null
+    },
+    {
       "source_concept_id": "additive-fact",
       "source_path": "additive-fact.md",
       "target": "fact-table.md",
@@ -1353,6 +1547,15 @@
       "target_concept_id": "aggregate-design-patterns",
       "target_path": "aggregate-design-patterns.md",
       "text": "aggregate design patterns",
+      "title": null
+    },
+    {
+      "source_concept_id": "aggregate-fact-table",
+      "source_path": "aggregate-fact-table.md",
+      "target": "aggregate-generation.md",
+      "target_concept_id": "aggregate-generation",
+      "target_path": "aggregate-generation.md",
+      "text": "aggregate generation",
       "title": null
     },
     {
@@ -1464,12 +1667,102 @@
       "title": null
     },
     {
+      "source_concept_id": "aggregate-generation",
+      "source_path": "aggregate-generation.md",
+      "target": "aggregate-fact-table.md",
+      "target_concept_id": "aggregate-fact-table",
+      "target_path": "aggregate-fact-table.md",
+      "text": "aggregate fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "aggregate-generation",
+      "source_path": "aggregate-generation.md",
+      "target": "aggregate-fact-table.md",
+      "target_concept_id": "aggregate-fact-table",
+      "target_path": "aggregate-fact-table.md",
+      "text": "aggregate fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "aggregate-generation",
+      "source_path": "aggregate-generation.md",
+      "target": "aggregate-navigator.md",
+      "target_concept_id": "aggregate-navigator",
+      "target_path": "aggregate-navigator.md",
+      "text": "aggregate navigation",
+      "title": null
+    },
+    {
+      "source_concept_id": "aggregate-generation",
+      "source_path": "aggregate-generation.md",
+      "target": "derived-schema.md",
+      "target_concept_id": "derived-schema",
+      "target_path": "derived-schema.md",
+      "text": "derived schema",
+      "title": null
+    },
+    {
+      "source_concept_id": "aggregate-generation",
+      "source_path": "aggregate-generation.md",
+      "target": "natural-key.md",
+      "target_concept_id": "natural-key",
+      "target_path": "natural-key.md",
+      "text": "natural key",
+      "title": null
+    },
+    {
+      "source_concept_id": "aggregate-generation",
+      "source_path": "aggregate-generation.md",
+      "target": "olap-cube.md",
+      "target_concept_id": "olap-cube",
+      "target_path": "olap-cube.md",
+      "text": "olap-cube",
+      "title": null
+    },
+    {
+      "source_concept_id": "aggregate-generation",
+      "source_path": "aggregate-generation.md",
+      "target": "slowly-changing-dimension-type-1.md",
+      "target_concept_id": "slowly-changing-dimension-type-1",
+      "target_path": "slowly-changing-dimension-type-1.md",
+      "text": "slowly changing dimension type 1",
+      "title": null
+    },
+    {
+      "source_concept_id": "aggregate-generation",
+      "source_path": "aggregate-generation.md",
+      "target": "slowly-changing-dimension.md",
+      "target_concept_id": "slowly-changing-dimension",
+      "target_path": "slowly-changing-dimension.md",
+      "text": "slowly changing dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "aggregate-generation",
+      "source_path": "aggregate-generation.md",
+      "target": "surrogate-key.md",
+      "target_concept_id": "surrogate-key",
+      "target_path": "surrogate-key.md",
+      "text": "surrogate key",
+      "title": null
+    },
+    {
       "source_concept_id": "aggregate-navigator",
       "source_path": "aggregate-navigator.md",
       "target": "aggregate-fact-table.md",
       "target_concept_id": "aggregate-fact-table",
       "target_path": "aggregate-fact-table.md",
       "text": "aggregate fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "aggregate-navigator",
+      "source_path": "aggregate-navigator.md",
+      "target": "aggregate-generation.md",
+      "target_concept_id": "aggregate-generation",
+      "target_path": "aggregate-generation.md",
+      "text": "aggregate generation",
       "title": null
     },
     {
@@ -1626,6 +1919,60 @@
       "title": null
     },
     {
+      "source_concept_id": "attribute-bridge-table",
+      "source_path": "attribute-bridge-table.md",
+      "target": "bridge-semantic-layer-configurations.md",
+      "target_concept_id": "bridge-semantic-layer-configurations",
+      "target_path": "bridge-semantic-layer-configurations.md",
+      "text": "bridge semantic layer configurations",
+      "title": null
+    },
+    {
+      "source_concept_id": "attribute-bridge-table",
+      "source_path": "attribute-bridge-table.md",
+      "target": "bridge-table-tooling-workarounds.md",
+      "target_concept_id": "bridge-table-tooling-workarounds",
+      "target_path": "bridge-table-tooling-workarounds.md",
+      "text": "bridge table tooling workarounds",
+      "title": null
+    },
+    {
+      "source_concept_id": "attribute-bridge-table",
+      "source_path": "attribute-bridge-table.md",
+      "target": "bridge-table.md",
+      "target_concept_id": "bridge-table",
+      "target_path": "bridge-table.md",
+      "text": "bridge table",
+      "title": null
+    },
+    {
+      "source_concept_id": "attribute-bridge-table",
+      "source_path": "attribute-bridge-table.md",
+      "target": "bridge-table.md",
+      "target_concept_id": "bridge-table",
+      "target_path": "bridge-table.md",
+      "text": "bridge table",
+      "title": null
+    },
+    {
+      "source_concept_id": "attribute-bridge-table",
+      "source_path": "attribute-bridge-table.md",
+      "target": "factless-fact-table.md",
+      "target_concept_id": "factless-fact-table",
+      "target_path": "factless-fact-table.md",
+      "text": "factless fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "attribute-bridge-table",
+      "source_path": "attribute-bridge-table.md",
+      "target": "weighted-vs-impact-reports.md",
+      "target_concept_id": "weighted-vs-impact-reports",
+      "target_path": "weighted-vs-impact-reports.md",
+      "text": "weighted vs. impact reports",
+      "title": null
+    },
+    {
       "source_concept_id": "audit-dimension",
       "source_path": "audit-dimension.md",
       "target": "error-event-schema.md",
@@ -1686,6 +2033,60 @@
       "target_concept_id": "slowly-changing-dimension-type-4",
       "target_path": "slowly-changing-dimension-type-4.md",
       "text": "slowly changing dimension type 4",
+      "title": null
+    },
+    {
+      "source_concept_id": "bridge-semantic-layer-configurations",
+      "source_path": "bridge-semantic-layer-configurations.md",
+      "target": "attribute-bridge-table.md",
+      "target_concept_id": "attribute-bridge-table",
+      "target_path": "attribute-bridge-table.md",
+      "text": "Attribute bridge table",
+      "title": null
+    },
+    {
+      "source_concept_id": "bridge-semantic-layer-configurations",
+      "source_path": "bridge-semantic-layer-configurations.md",
+      "target": "bridge-table-tooling-workarounds.md",
+      "target_concept_id": "bridge-table-tooling-workarounds",
+      "target_path": "bridge-table-tooling-workarounds.md",
+      "text": "bridge table tooling workarounds",
+      "title": null
+    },
+    {
+      "source_concept_id": "bridge-semantic-layer-configurations",
+      "source_path": "bridge-semantic-layer-configurations.md",
+      "target": "bridge-table.md",
+      "target_concept_id": "bridge-table",
+      "target_path": "bridge-table.md",
+      "text": "Bridge table",
+      "title": null
+    },
+    {
+      "source_concept_id": "bridge-semantic-layer-configurations",
+      "source_path": "bridge-semantic-layer-configurations.md",
+      "target": "drilling-across.md",
+      "target_concept_id": "drilling-across",
+      "target_path": "drilling-across.md",
+      "text": "drilling-across",
+      "title": null
+    },
+    {
+      "source_concept_id": "bridge-semantic-layer-configurations",
+      "source_path": "bridge-semantic-layer-configurations.md",
+      "target": "factless-fact-table.md",
+      "target_concept_id": "factless-fact-table",
+      "target_path": "factless-fact-table.md",
+      "text": "factless fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "bridge-semantic-layer-configurations",
+      "source_path": "bridge-semantic-layer-configurations.md",
+      "target": "weighted-vs-impact-reports.md",
+      "target_concept_id": "weighted-vs-impact-reports",
+      "target_path": "weighted-vs-impact-reports.md",
+      "text": "weighted vs. impact reports",
       "title": null
     },
     {
@@ -2085,6 +2486,60 @@
       "title": null
     },
     {
+      "source_concept_id": "city-pair-route-dimension",
+      "source_path": "city-pair-route-dimension.md",
+      "target": "bridge-table.md",
+      "target_concept_id": "bridge-table",
+      "target_path": "bridge-table.md",
+      "text": "bridge table",
+      "title": null
+    },
+    {
+      "source_concept_id": "city-pair-route-dimension",
+      "source_path": "city-pair-route-dimension.md",
+      "target": "role-playing-dimension.md",
+      "target_concept_id": "role-playing-dimension",
+      "target_path": "role-playing-dimension.md",
+      "text": "role-playing dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "city-pair-route-dimension",
+      "source_path": "city-pair-route-dimension.md",
+      "target": "role-playing-dimension.md",
+      "target_concept_id": "role-playing-dimension",
+      "target_path": "role-playing-dimension.md",
+      "text": "role-playing dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "clickstream-session-page-event-grains",
+      "source_path": "clickstream-session-page-event-grains.md",
+      "target": "aggregate-fact-table.md",
+      "target_concept_id": "aggregate-fact-table",
+      "target_path": "aggregate-fact-table.md",
+      "text": "aggregate fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "clickstream-session-page-event-grains",
+      "source_path": "clickstream-session-page-event-grains.md",
+      "target": "conformed-facts.md",
+      "target_concept_id": "conformed-facts",
+      "target_path": "conformed-facts.md",
+      "text": "conformed-facts",
+      "title": null
+    },
+    {
+      "source_concept_id": "clickstream-session-page-event-grains",
+      "source_path": "clickstream-session-page-event-grains.md",
+      "target": "step-dimension.md",
+      "target_concept_id": "step-dimension",
+      "target_path": "step-dimension.md",
+      "text": "step dimension",
+      "title": null
+    },
+    {
       "source_concept_id": "clock-dimension",
       "source_path": "clock-dimension.md",
       "target": "date-dimension.md",
@@ -2109,6 +2564,42 @@
       "target_concept_id": "slowly-changing-dimension-type-2",
       "target_path": "slowly-changing-dimension-type-2.md",
       "text": "historic value",
+      "title": null
+    },
+    {
+      "source_concept_id": "conformed-dimension-ownership",
+      "source_path": "conformed-dimension-ownership.md",
+      "target": "aggregate-fact-table.md",
+      "target_concept_id": "aggregate-fact-table",
+      "target_path": "aggregate-fact-table.md",
+      "text": "aggregates",
+      "title": null
+    },
+    {
+      "source_concept_id": "conformed-dimension-ownership",
+      "source_path": "conformed-dimension-ownership.md",
+      "target": "conformed-dimensions.md",
+      "target_concept_id": "conformed-dimensions",
+      "target_path": "conformed-dimensions.md",
+      "text": "conformed dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "conformed-dimension-ownership",
+      "source_path": "conformed-dimension-ownership.md",
+      "target": "drilling-across.md",
+      "target_concept_id": "drilling-across",
+      "target_path": "drilling-across.md",
+      "text": "drilling-across",
+      "title": null
+    },
+    {
+      "source_concept_id": "conformed-dimension-ownership",
+      "source_path": "conformed-dimension-ownership.md",
+      "target": "slowly-changing-dimension-type-2.md",
+      "target_concept_id": "slowly-changing-dimension-type-2",
+      "target_path": "slowly-changing-dimension-type-2.md",
+      "text": "type 2",
       "title": null
     },
     {
@@ -2342,7 +2833,7 @@
       "target": "drilling-across.md",
       "target_concept_id": "drilling-across",
       "target_path": "drilling-across.md",
-      "text": "fact-to-fact join",
+      "text": "drilling across",
       "title": null
     },
     {
@@ -2370,6 +2861,42 @@
       "target_concept_id": "grain",
       "target_path": "grain.md",
       "text": "grain",
+      "title": null
+    },
+    {
+      "source_concept_id": "cross-browse-join-path-ambiguity",
+      "source_path": "cross-browse-join-path-ambiguity.md",
+      "target": "browse-query.md",
+      "target_concept_id": "browse-query",
+      "target_path": "browse-query.md",
+      "text": "browse query",
+      "title": null
+    },
+    {
+      "source_concept_id": "cross-browse-join-path-ambiguity",
+      "source_path": "cross-browse-join-path-ambiguity.md",
+      "target": "consolidated-fact-table.md",
+      "target_concept_id": "consolidated-fact-table",
+      "target_path": "consolidated-fact-table.md",
+      "text": "consolidated fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "cross-browse-join-path-ambiguity",
+      "source_path": "cross-browse-join-path-ambiguity.md",
+      "target": "factless-fact-table.md",
+      "target_concept_id": "factless-fact-table",
+      "target_path": "factless-fact-table.md",
+      "text": "Factless fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "cross-browse-join-path-ambiguity",
+      "source_path": "cross-browse-join-path-ambiguity.md",
+      "target": "semantic-layer-minimal-design.md",
+      "target_concept_id": "semantic-layer-minimal-design",
+      "target_path": "semantic-layer-minimal-design.md",
+      "text": "semantic layers",
       "title": null
     },
     {
@@ -2424,6 +2951,78 @@
       "target_concept_id": "surrogate-key",
       "target_path": "surrogate-key.md",
       "text": "surrogate key",
+      "title": null
+    },
+    {
+      "source_concept_id": "customer-data-integration",
+      "source_path": "customer-data-integration.md",
+      "target": "conformed-dimensions.md",
+      "target_concept_id": "conformed-dimensions",
+      "target_path": "conformed-dimensions.md",
+      "text": "conformed dimensions",
+      "title": null
+    },
+    {
+      "source_concept_id": "customer-data-integration",
+      "source_path": "customer-data-integration.md",
+      "target": "conformed-dimensions.md",
+      "target_concept_id": "conformed-dimensions",
+      "target_path": "conformed-dimensions.md",
+      "text": "conformed dimensions",
+      "title": null
+    },
+    {
+      "source_concept_id": "customer-data-integration",
+      "source_path": "customer-data-integration.md",
+      "target": "conformed-dimensions.md",
+      "target_concept_id": "conformed-dimensions",
+      "target_path": "conformed-dimensions.md",
+      "text": "partial conformity across many similar dimensions",
+      "title": null
+    },
+    {
+      "source_concept_id": "customer-data-integration",
+      "source_path": "customer-data-integration.md",
+      "target": "consolidated-fact-table.md",
+      "target_concept_id": "consolidated-fact-table",
+      "target_path": "consolidated-fact-table.md",
+      "text": "consolidated fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "customer-data-integration",
+      "source_path": "customer-data-integration.md",
+      "target": "drilling-across.md",
+      "target_concept_id": "drilling-across",
+      "target_path": "drilling-across.md",
+      "text": "drilling across",
+      "title": null
+    },
+    {
+      "source_concept_id": "customer-data-integration",
+      "source_path": "customer-data-integration.md",
+      "target": "drilling-across.md",
+      "target_concept_id": "drilling-across",
+      "target_path": "drilling-across.md",
+      "text": "drilling across",
+      "title": null
+    },
+    {
+      "source_concept_id": "customer-data-integration",
+      "source_path": "customer-data-integration.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "customer-data-integration",
+      "source_path": "customer-data-integration.md",
+      "target": "real-time-fact-table.md",
+      "target_concept_id": "real-time-fact-table",
+      "target_path": "real-time-fact-table.md",
+      "text": "real-time fact table",
       "title": null
     },
     {
@@ -2859,6 +3458,15 @@
       "title": null
     },
     {
+      "source_concept_id": "design-worksheet-and-issue-log",
+      "source_path": "design-worksheet-and-issue-log.md",
+      "target": "degenerate-dimension.md",
+      "target_concept_id": "degenerate-dimension",
+      "target_path": "degenerate-dimension.md",
+      "text": "degenerate dimension",
+      "title": null
+    },
+    {
       "source_concept_id": "designing-from-reports-antipattern",
       "source_path": "designing-from-reports-antipattern.md",
       "target": "aggregate-fact-table.md",
@@ -2955,6 +3563,69 @@
       "target_concept_id": "position-sensitivity-test",
       "target_path": "position-sensitivity-test.md",
       "text": "position-sensitivity test",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "audit-dimension.md",
+      "target_concept_id": "audit-dimension",
+      "target_path": "audit-dimension.md",
+      "text": "audit dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "dimension-table.md",
+      "target_concept_id": "dimension-table",
+      "target_path": "dimension-table.md",
+      "text": "dimension-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "fact-state-table.md",
+      "target_concept_id": "fact-state-table",
+      "target_path": "fact-state-table.md",
+      "text": "fact state table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "natural-key.md",
+      "target_concept_id": "natural-key",
+      "target_path": "natural-key.md",
+      "text": "natural key",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "slowly-changing-dimension-type-2.md",
+      "target_concept_id": "slowly-changing-dimension-type-2",
+      "target_path": "slowly-changing-dimension-type-2.md",
+      "text": "slowly changing dimension type 2",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "surrogate-key.md",
+      "target_concept_id": "surrogate-key",
+      "target_path": "surrogate-key.md",
+      "text": "surrogate key",
       "title": null
     },
     {
@@ -3138,6 +3809,132 @@
       "title": null
     },
     {
+      "source_concept_id": "dimensional-design-bubble-chart",
+      "source_path": "dimensional-design-bubble-chart.md",
+      "target": "bridge-table.md",
+      "target_concept_id": "bridge-table",
+      "target_path": "bridge-table.md",
+      "text": "bridge table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-bubble-chart",
+      "source_path": "dimensional-design-bubble-chart.md",
+      "target": "design-worksheet-and-issue-log.md",
+      "target_concept_id": "design-worksheet-and-issue-log",
+      "target_path": "design-worksheet-and-issue-log.md",
+      "text": "design worksheet and issue log",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-bubble-chart",
+      "source_path": "dimensional-design-bubble-chart.md",
+      "target": "dimensional-design-review.md",
+      "target_concept_id": "dimensional-design-review",
+      "target_path": "dimensional-design-review.md",
+      "text": "dimensional design review",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-bubble-chart",
+      "source_path": "dimensional-design-bubble-chart.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-bubble-chart",
+      "source_path": "dimensional-design-bubble-chart.md",
+      "target": "grain.md",
+      "target_concept_id": "grain",
+      "target_path": "grain.md",
+      "text": "grain",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-bubble-chart",
+      "source_path": "dimensional-design-bubble-chart.md",
+      "target": "slowly-changing-dimension.md",
+      "target_concept_id": "slowly-changing-dimension",
+      "target_path": "slowly-changing-dimension.md",
+      "text": "slowly changing dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-review",
+      "source_path": "dimensional-design-review.md",
+      "target": "centipede-fact-table.md",
+      "target_concept_id": "centipede-fact-table",
+      "target_path": "centipede-fact-table.md",
+      "text": "centipede fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-review",
+      "source_path": "dimensional-design-review.md",
+      "target": "degenerate-dimension.md",
+      "target_concept_id": "degenerate-dimension",
+      "target_path": "degenerate-dimension.md",
+      "text": "degenerate dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-review",
+      "source_path": "dimensional-design-review.md",
+      "target": "dimensional-design-bubble-chart.md",
+      "target_concept_id": "dimensional-design-bubble-chart",
+      "target_path": "dimensional-design-bubble-chart.md",
+      "text": "dimensional design bubble chart",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-review",
+      "source_path": "dimensional-design-review.md",
+      "target": "dimensional-modeling-mistakes.md",
+      "target_concept_id": "dimensional-modeling-mistakes",
+      "target_path": "dimensional-modeling-mistakes.md",
+      "text": "common dimensional modeling mistakes",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-review",
+      "source_path": "dimensional-design-review.md",
+      "target": "grain.md",
+      "target_concept_id": "grain",
+      "target_path": "grain.md",
+      "text": "grain",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-review",
+      "source_path": "dimensional-design-review.md",
+      "target": "surrogate-key.md",
+      "target_concept_id": "surrogate-key",
+      "target_path": "surrogate-key.md",
+      "text": "surrogate keys",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-design-review",
+      "source_path": "dimensional-design-review.md",
+      "target": "year-to-date-facts.md",
+      "target_concept_id": "year-to-date-facts",
+      "target_path": "year-to-date-facts.md",
+      "text": "year-to-date facts",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-model-documentation-levels",
+      "source_path": "dimensional-model-documentation-levels.md",
+      "target": "drilling-across.md",
+      "target_concept_id": "drilling-across",
+      "target_path": "drilling-across.md",
+      "text": "drilling-across",
+      "title": null
+    },
+    {
       "source_concept_id": "dimensional-model-extensibility",
       "source_path": "dimensional-model-extensibility.md",
       "target": "dimension-table.md",
@@ -3189,6 +3986,258 @@
       "target_concept_id": "slowly-changing-dimension",
       "target_path": "slowly-changing-dimension.md",
       "text": "slowly changing dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "aggregate-fact-table.md",
+      "target_concept_id": "aggregate-fact-table",
+      "target_path": "aggregate-fact-table.md",
+      "text": "Aggregate fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "aggregate-fact-table.md",
+      "target_concept_id": "aggregate-fact-table",
+      "target_path": "aggregate-fact-table.md",
+      "text": "aggregate fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "business-process.md",
+      "target_concept_id": "business-process",
+      "target_path": "business-process.md",
+      "text": "business process",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "centipede-fact-table.md",
+      "target_concept_id": "centipede-fact-table",
+      "target_path": "centipede-fact-table.md",
+      "text": "centipede fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "conformed-dimensions.md",
+      "target_concept_id": "conformed-dimensions",
+      "target_path": "conformed-dimensions.md",
+      "text": "Conformed dimensions",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "conformed-facts.md",
+      "target_concept_id": "conformed-facts",
+      "target_path": "conformed-facts.md",
+      "text": "conformed facts",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "date-dimension.md",
+      "target_concept_id": "date-dimension",
+      "target_path": "date-dimension.md",
+      "text": "date dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "dimension-table.md",
+      "target_concept_id": "dimension-table",
+      "target_path": "dimension-table.md",
+      "text": "Dimension-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "dimension-table.md",
+      "target_concept_id": "dimension-table",
+      "target_path": "dimension-table.md",
+      "text": "dimension-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "dimension-table.md",
+      "target_concept_id": "dimension-table",
+      "target_path": "dimension-table.md",
+      "text": "dimension-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "dimensional-modeling-mistakes.md",
+      "target_concept_id": "dimensional-modeling-mistakes",
+      "target_path": "dimensional-modeling-mistakes.md",
+      "text": "common dimensional modeling mistakes",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "drilling-across.md",
+      "target_concept_id": "drilling-across",
+      "target_path": "drilling-across.md",
+      "text": "drilling across",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "fixed-depth-hierarchy.md",
+      "target_concept_id": "fixed-depth-hierarchy",
+      "target_path": "fixed-depth-hierarchy.md",
+      "text": "fixed-depth hierarchy",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "four-step-dimensional-design-process.md",
+      "target_concept_id": "four-step-dimensional-design-process",
+      "target_path": "four-step-dimensional-design-process.md",
+      "text": "four-step dimensional design process",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "grain.md",
+      "target_concept_id": "grain",
+      "target_path": "grain.md",
+      "text": "grain",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "kimball-vs-inmon-architecture.md",
+      "target_concept_id": "kimball-vs-inmon-architecture",
+      "target_path": "kimball-vs-inmon-architecture.md",
+      "text": "Kimball versus Inmon architecture",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "model-review-severity-checklist.md",
+      "target_concept_id": "model-review-severity-checklist",
+      "target_path": "model-review-severity-checklist.md",
+      "text": "model review severity checklist",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "shrunken-dimension.md",
+      "target_concept_id": "shrunken-dimension",
+      "target_path": "shrunken-dimension.md",
+      "text": "shrunken dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "slowly-changing-dimension-type-1.md",
+      "target_concept_id": "slowly-changing-dimension-type-1",
+      "target_path": "slowly-changing-dimension-type-1.md",
+      "text": "type 1",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "slowly-changing-dimension-type-2.md",
+      "target_concept_id": "slowly-changing-dimension-type-2",
+      "target_path": "slowly-changing-dimension-type-2.md",
+      "text": "type 2",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "slowly-changing-dimension-type-3.md",
+      "target_concept_id": "slowly-changing-dimension-type-3",
+      "target_path": "slowly-changing-dimension-type-3.md",
+      "text": "type 3",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "slowly-changing-dimension-type-4.md",
+      "target_concept_id": "slowly-changing-dimension-type-4",
+      "target_path": "slowly-changing-dimension-type-4.md",
+      "text": "type 4 mini-dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "slowly-changing-dimension.md",
+      "target_concept_id": "slowly-changing-dimension",
+      "target_path": "slowly-changing-dimension.md",
+      "text": "slowly changing dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "snowflake-schema.md",
+      "target_concept_id": "snowflake-schema",
+      "target_path": "snowflake-schema.md",
+      "text": "snowflaking",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "star-schema.md",
+      "target_concept_id": "star-schema",
+      "target_path": "star-schema.md",
+      "text": "star-schema",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "surrogate-key.md",
+      "target_concept_id": "surrogate-key",
+      "target_path": "surrogate-key.md",
+      "text": "surrogate key",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensional-modeling-mistakes",
+      "source_path": "dimensional-modeling-mistakes.md",
+      "target": "text-comments-dimension.md",
+      "target_concept_id": "text-comments-dimension",
+      "target_path": "text-comments-dimension.md",
+      "text": "text comments dimension",
       "title": null
     },
     {
@@ -3252,6 +4301,42 @@
       "target_concept_id": "kimball-vs-inmon-architecture",
       "target_path": "kimball-vs-inmon-architecture.md",
       "text": "Kimball versus Inmon architecture",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensionalizing-unstructured-events",
+      "source_path": "dimensionalizing-unstructured-events.md",
+      "target": "conformed-dimensions.md",
+      "target_concept_id": "conformed-dimensions",
+      "target_path": "conformed-dimensions.md",
+      "text": "conformed dimensions",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensionalizing-unstructured-events",
+      "source_path": "dimensionalizing-unstructured-events.md",
+      "target": "dimension-table.md",
+      "target_concept_id": "dimension-table",
+      "target_path": "dimension-table.md",
+      "text": "dimension table",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensionalizing-unstructured-events",
+      "source_path": "dimensionalizing-unstructured-events.md",
+      "target": "durable-key.md",
+      "target_concept_id": "durable-key",
+      "target_path": "durable-key.md",
+      "text": "durable key",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimensionalizing-unstructured-events",
+      "source_path": "dimensionalizing-unstructured-events.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact table",
       "title": null
     },
     {
@@ -3585,6 +4670,15 @@
       "target_concept_id": "business-process",
       "target_path": "business-process.md",
       "text": "business process",
+      "title": null
+    },
+    {
+      "source_concept_id": "enterprise-data-warehouse-bus-matrix",
+      "source_path": "enterprise-data-warehouse-bus-matrix.md",
+      "target": "conformed-dimensions.md",
+      "target_concept_id": "conformed-dimensions",
+      "target_path": "conformed-dimensions.md",
+      "text": "conformed dimensions",
       "title": null
     },
     {
@@ -4049,6 +5143,15 @@
     {
       "source_concept_id": "factless-fact-table",
       "source_path": "factless-fact-table.md",
+      "target": "conformed-dimensions.md",
+      "target_concept_id": "conformed-dimensions",
+      "target_path": "conformed-dimensions.md",
+      "text": "conform",
+      "title": null
+    },
+    {
+      "source_concept_id": "factless-fact-table",
+      "source_path": "factless-fact-table.md",
       "target": "derived-schema.md",
       "target_concept_id": "derived-schema",
       "target_path": "derived-schema.md",
@@ -4112,6 +5215,15 @@
     {
       "source_concept_id": "factless-fact-table",
       "source_path": "factless-fact-table.md",
+      "target": "periodic-snapshot-fact-table.md",
+      "target_concept_id": "periodic-snapshot-fact-table",
+      "target_path": "periodic-snapshot-fact-table.md",
+      "text": "periodic snapshot fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "factless-fact-table",
+      "source_path": "factless-fact-table.md",
       "target": "set-operation-fact-table.md",
       "target_concept_id": "set-operation-fact-table",
       "target_path": "set-operation-fact-table.md",
@@ -4125,6 +5237,24 @@
       "target_concept_id": "slowly-changing-dimension-type-2",
       "target_path": "slowly-changing-dimension-type-2.md",
       "text": "slowly changing dimension type 2",
+      "title": null
+    },
+    {
+      "source_concept_id": "factless-fact-table",
+      "source_path": "factless-fact-table.md",
+      "target": "slowly-changing-dimension-type-4.md",
+      "target_concept_id": "slowly-changing-dimension-type-4",
+      "target_path": "slowly-changing-dimension-type-4.md",
+      "text": "type 4 mini-dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "factless-fact-table",
+      "source_path": "factless-fact-table.md",
+      "target": "slowly-changing-dimension-type-7.md",
+      "target_concept_id": "slowly-changing-dimension-type-7",
+      "target_path": "slowly-changing-dimension-type-7.md",
+      "text": "type 7",
       "title": null
     },
     {
@@ -4355,6 +5485,15 @@
     {
       "source_concept_id": "gathering-business-requirements",
       "source_path": "gathering-business-requirements.md",
+      "target": "business-process.md",
+      "target_concept_id": "business-process",
+      "target_path": "business-process.md",
+      "text": "business process",
+      "title": null
+    },
+    {
+      "source_concept_id": "gathering-business-requirements",
+      "source_path": "gathering-business-requirements.md",
       "target": "conformed-dimensions.md",
       "target_concept_id": "conformed-dimensions",
       "target_path": "conformed-dimensions.md",
@@ -4377,6 +5516,15 @@
       "target_concept_id": "enterprise-data-warehouse-bus-matrix",
       "target_path": "enterprise-data-warehouse-bus-matrix.md",
       "text": "bus matrix",
+      "title": null
+    },
+    {
+      "source_concept_id": "gathering-business-requirements",
+      "source_path": "gathering-business-requirements.md",
+      "target": "enterprise-data-warehouse-bus-matrix.md",
+      "target_concept_id": "enterprise-data-warehouse-bus-matrix",
+      "target_path": "enterprise-data-warehouse-bus-matrix.md",
+      "text": "enterprise data warehouse bus matrix",
       "title": null
     },
     {
@@ -4785,6 +5933,51 @@
       "title": null
     },
     {
+      "source_concept_id": "invoice-line-profit-and-loss",
+      "source_path": "invoice-line-profit-and-loss.md",
+      "target": "additive-fact.md",
+      "target_concept_id": "additive-fact",
+      "target_path": "additive-fact.md",
+      "text": "additive",
+      "title": null
+    },
+    {
+      "source_concept_id": "invoice-line-profit-and-loss",
+      "source_path": "invoice-line-profit-and-loss.md",
+      "target": "allocated-facts.md",
+      "target_concept_id": "allocated-facts",
+      "target_path": "allocated-facts.md",
+      "text": "allocated",
+      "title": null
+    },
+    {
+      "source_concept_id": "invoice-line-profit-and-loss",
+      "source_path": "invoice-line-profit-and-loss.md",
+      "target": "degenerate-dimension.md",
+      "target_concept_id": "degenerate-dimension",
+      "target_path": "degenerate-dimension.md",
+      "text": "degenerate dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "invoice-line-profit-and-loss",
+      "source_path": "invoice-line-profit-and-loss.md",
+      "target": "drilling-across.md",
+      "target_concept_id": "drilling-across",
+      "target_path": "drilling-across.md",
+      "text": "drill across",
+      "title": null
+    },
+    {
+      "source_concept_id": "invoice-line-profit-and-loss",
+      "source_path": "invoice-line-profit-and-loss.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact-table",
+      "title": null
+    },
+    {
       "source_concept_id": "junk-dimension",
       "source_path": "junk-dimension.md",
       "target": "centipede-fact-table.md",
@@ -4872,6 +6065,15 @@
       "target_concept_id": "star-schema",
       "target_path": "star-schema.md",
       "text": "star-schema",
+      "title": null
+    },
+    {
+      "source_concept_id": "kimball-dw-bi-architecture",
+      "source_path": "kimball-dw-bi-architecture.md",
+      "target": "surrogate-key.md",
+      "target_concept_id": "surrogate-key",
+      "target_path": "surrogate-key.md",
+      "text": "surrogate key",
       "title": null
     },
     {
@@ -5097,6 +6299,42 @@
       "target_concept_id": "transaction-fact-table",
       "target_path": "transaction-fact-table.md",
       "text": "transaction fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "mini-dimension-browsing-aliases",
+      "source_path": "mini-dimension-browsing-aliases.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "mini-dimension-browsing-aliases",
+      "source_path": "mini-dimension-browsing-aliases.md",
+      "target": "factless-fact-table.md",
+      "target_concept_id": "factless-fact-table",
+      "target_path": "factless-fact-table.md",
+      "text": "factless fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "mini-dimension-browsing-aliases",
+      "source_path": "mini-dimension-browsing-aliases.md",
+      "target": "semantic-layer-minimal-design.md",
+      "target_concept_id": "semantic-layer-minimal-design",
+      "target_path": "semantic-layer-minimal-design.md",
+      "text": "semantic layer",
+      "title": null
+    },
+    {
+      "source_concept_id": "mini-dimension-browsing-aliases",
+      "source_path": "mini-dimension-browsing-aliases.md",
+      "target": "slowly-changing-dimension-type-4.md",
+      "target_concept_id": "slowly-changing-dimension-type-4",
+      "target_path": "slowly-changing-dimension-type-4.md",
+      "text": "slowly changing dimension type 4",
       "title": null
     },
     {
@@ -5462,6 +6700,15 @@
     {
       "source_concept_id": "non-additive-fact",
       "source_path": "non-additive-fact.md",
+      "target": "semantic-layer-minimal-design.md",
+      "target_concept_id": "semantic-layer-minimal-design",
+      "target_path": "semantic-layer-minimal-design.md",
+      "text": "semantic layer",
+      "title": null
+    },
+    {
+      "source_concept_id": "non-additive-fact",
+      "source_path": "non-additive-fact.md",
       "target": "semi-additive-fact.md",
       "target_concept_id": "semi-additive-fact",
       "target_path": "semi-additive-fact.md",
@@ -5534,6 +6781,15 @@
     {
       "source_concept_id": "olap-cube",
       "source_path": "olap-cube.md",
+      "target": "accumulating-snapshot-fact-table.md",
+      "target_concept_id": "accumulating-snapshot-fact-table",
+      "target_path": "accumulating-snapshot-fact-table.md",
+      "text": "accumulating snapshot fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
       "target": "aggregate-fact-table.md",
       "target_concept_id": "aggregate-fact-table",
       "target_path": "aggregate-fact-table.md",
@@ -5547,6 +6803,15 @@
       "target_concept_id": "aggregate-fact-table",
       "target_path": "aggregate-fact-table.md",
       "text": "aggregate fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
+      "target": "bridge-semantic-layer-configurations.md",
+      "target_concept_id": "bridge-semantic-layer-configurations",
+      "target_path": "bridge-semantic-layer-configurations.md",
+      "text": "bridge semantic layer configurations",
       "title": null
     },
     {
@@ -5570,6 +6835,15 @@
     {
       "source_concept_id": "olap-cube",
       "source_path": "olap-cube.md",
+      "target": "drilling-across.md",
+      "target_concept_id": "drilling-across",
+      "target_path": "drilling-across.md",
+      "text": "drilling-across",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
       "target": "fact-table.md",
       "target_concept_id": "fact-table",
       "target_path": "fact-table.md",
@@ -5588,6 +6862,15 @@
     {
       "source_concept_id": "olap-cube",
       "source_path": "olap-cube.md",
+      "target": "olap-cube.md",
+      "target_concept_id": "olap-cube",
+      "target_path": "olap-cube.md",
+      "text": "olap-cube",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
       "target": "oltp-vs-olap.md",
       "target_concept_id": "oltp-vs-olap",
       "target_path": "oltp-vs-olap.md",
@@ -5597,6 +6880,51 @@
     {
       "source_concept_id": "olap-cube",
       "source_path": "olap-cube.md",
+      "target": "periodic-snapshot-fact-table.md",
+      "target_concept_id": "periodic-snapshot-fact-table",
+      "target_path": "periodic-snapshot-fact-table.md",
+      "text": "periodic snapshot fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
+      "target": "role-playing-dimension.md",
+      "target_concept_id": "role-playing-dimension",
+      "target_path": "role-playing-dimension.md",
+      "text": "role-playing dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
+      "target": "slowly-changing-dimension-type-1.md",
+      "target_concept_id": "slowly-changing-dimension-type-1",
+      "target_path": "slowly-changing-dimension-type-1.md",
+      "text": "type 1",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
+      "target": "slowly-changing-dimension-type-2.md",
+      "target_concept_id": "slowly-changing-dimension-type-2",
+      "target_path": "slowly-changing-dimension-type-2.md",
+      "text": "slowly changing dimension type 2",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
+      "target": "slowly-changing-dimension-type-3.md",
+      "target_concept_id": "slowly-changing-dimension-type-3",
+      "target_path": "slowly-changing-dimension-type-3.md",
+      "text": "type 3",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
       "target": "star-schema.md",
       "target_concept_id": "star-schema",
       "target_path": "star-schema.md",
@@ -5610,6 +6938,33 @@
       "target_concept_id": "star-schema",
       "target_path": "star-schema.md",
       "text": "star-schema",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
+      "target": "star-schema.md",
+      "target_concept_id": "star-schema",
+      "target_path": "star-schema.md",
+      "text": "star-schema",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube",
+      "source_path": "olap-cube.md",
+      "target": "transaction-fact-table.md",
+      "target_concept_id": "transaction-fact-table",
+      "target_path": "transaction-fact-table.md",
+      "text": "transaction fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "oltp-vs-olap",
+      "source_path": "oltp-vs-olap.md",
+      "target": "conformed-dimensions.md",
+      "target_concept_id": "conformed-dimensions",
+      "target_path": "conformed-dimensions.md",
+      "text": "conforming",
       "title": null
     },
     {
@@ -5669,10 +7024,28 @@
     {
       "source_concept_id": "outrigger-dimension",
       "source_path": "outrigger-dimension.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "outrigger-dimension",
+      "source_path": "outrigger-dimension.md",
       "target": "periodic-snapshot-fact-table.md",
       "target_concept_id": "periodic-snapshot-fact-table",
       "target_path": "periodic-snapshot-fact-table.md",
       "text": "periodic snapshot fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "outrigger-dimension",
+      "source_path": "outrigger-dimension.md",
+      "target": "role-playing-dimension.md",
+      "target_concept_id": "role-playing-dimension",
+      "target_path": "role-playing-dimension.md",
+      "text": "role-playing dimension",
       "title": null
     },
     {
@@ -5691,6 +7064,15 @@
       "target_concept_id": "slowly-changing-dimension-type-2",
       "target_path": "slowly-changing-dimension-type-2.md",
       "text": "slowly changing dimension type 2",
+      "title": null
+    },
+    {
+      "source_concept_id": "outrigger-dimension",
+      "source_path": "outrigger-dimension.md",
+      "target": "slowly-changing-dimension-type-4.md",
+      "target_concept_id": "slowly-changing-dimension-type-4",
+      "target_path": "slowly-changing-dimension-type-4.md",
+      "text": "slowly changing dimension type 4",
       "title": null
     },
     {
@@ -5813,6 +7195,15 @@
     {
       "source_concept_id": "periodic-snapshot-fact-table",
       "source_path": "periodic-snapshot-fact-table.md",
+      "target": "aggregate-fact-table.md",
+      "target_concept_id": "aggregate-fact-table",
+      "target_path": "aggregate-fact-table.md",
+      "text": "aggregate fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "periodic-snapshot-fact-table",
+      "source_path": "periodic-snapshot-fact-table.md",
       "target": "event-story-types.md",
       "target_concept_id": "event-story-types",
       "target_path": "event-story-types.md",
@@ -5831,10 +7222,28 @@
     {
       "source_concept_id": "periodic-snapshot-fact-table",
       "source_path": "periodic-snapshot-fact-table.md",
+      "target": "grain.md",
+      "target_concept_id": "grain",
+      "target_path": "grain.md",
+      "text": "grain",
+      "title": null
+    },
+    {
+      "source_concept_id": "periodic-snapshot-fact-table",
+      "source_path": "periodic-snapshot-fact-table.md",
       "target": "parent-child-snapshot-rollup.md",
       "target_concept_id": "parent-child-snapshot-rollup",
       "target_path": "parent-child-snapshot-rollup.md",
       "text": "parent-child snapshot rollup",
+      "title": null
+    },
+    {
+      "source_concept_id": "periodic-snapshot-fact-table",
+      "source_path": "periodic-snapshot-fact-table.md",
+      "target": "semi-additive-fact.md",
+      "target_concept_id": "semi-additive-fact",
+      "target_path": "semi-additive-fact.md",
+      "text": "semi-additive fact",
       "title": null
     },
     {
@@ -6416,6 +7825,15 @@
     {
       "source_concept_id": "role-playing-dimension",
       "source_path": "role-playing-dimension.md",
+      "target": "drilling-across.md",
+      "target_concept_id": "drilling-across",
+      "target_path": "drilling-across.md",
+      "text": "drilling across",
+      "title": null
+    },
+    {
+      "source_concept_id": "role-playing-dimension",
+      "source_path": "role-playing-dimension.md",
       "target": "enterprise-data-warehouse-bus-matrix.md",
       "target_concept_id": "enterprise-data-warehouse-bus-matrix",
       "target_path": "enterprise-data-warehouse-bus-matrix.md",
@@ -6495,6 +7913,78 @@
       "title": null
     },
     {
+      "source_concept_id": "semantic-layer-minimal-design",
+      "source_path": "semantic-layer-minimal-design.md",
+      "target": "conformed-dimensions.md",
+      "target_concept_id": "conformed-dimensions",
+      "target_path": "conformed-dimensions.md",
+      "text": "conformed dimensions",
+      "title": null
+    },
+    {
+      "source_concept_id": "semantic-layer-minimal-design",
+      "source_path": "semantic-layer-minimal-design.md",
+      "target": "conformed-facts.md",
+      "target_concept_id": "conformed-facts",
+      "target_path": "conformed-facts.md",
+      "text": "conformed facts",
+      "title": null
+    },
+    {
+      "source_concept_id": "semantic-layer-minimal-design",
+      "source_path": "semantic-layer-minimal-design.md",
+      "target": "degenerate-dimension.md",
+      "target_concept_id": "degenerate-dimension",
+      "target_path": "degenerate-dimension.md",
+      "text": "degenerate dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "semantic-layer-minimal-design",
+      "source_path": "semantic-layer-minimal-design.md",
+      "target": "drilling-across.md",
+      "target_concept_id": "drilling-across",
+      "target_path": "drilling-across.md",
+      "text": "drill across",
+      "title": null
+    },
+    {
+      "source_concept_id": "semantic-layer-minimal-design",
+      "source_path": "semantic-layer-minimal-design.md",
+      "target": "non-additive-fact.md",
+      "target_concept_id": "non-additive-fact",
+      "target_path": "non-additive-fact.md",
+      "text": "non-additive fact",
+      "title": null
+    },
+    {
+      "source_concept_id": "semantic-layer-minimal-design",
+      "source_path": "semantic-layer-minimal-design.md",
+      "target": "role-playing-dimension.md",
+      "target_concept_id": "role-playing-dimension",
+      "target_path": "role-playing-dimension.md",
+      "text": "role-playing dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "semantic-layer-minimal-design",
+      "source_path": "semantic-layer-minimal-design.md",
+      "target": "star-schema.md",
+      "target_concept_id": "star-schema",
+      "target_path": "star-schema.md",
+      "text": "star schema",
+      "title": null
+    },
+    {
+      "source_concept_id": "semantic-layer-minimal-design",
+      "source_path": "semantic-layer-minimal-design.md",
+      "target": "surrogate-key.md",
+      "target_concept_id": "surrogate-key",
+      "target_path": "surrogate-key.md",
+      "text": "surrogate key",
+      "title": null
+    },
+    {
       "source_concept_id": "semi-additive-fact",
       "source_path": "semi-additive-fact.md",
       "target": "additive-fact.md",
@@ -6564,6 +8054,24 @@
       "target_concept_id": "periodic-snapshot-fact-table",
       "target_path": "periodic-snapshot-fact-table.md",
       "text": "periodic snapshot fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "semi-additive-fact",
+      "source_path": "semi-additive-fact.md",
+      "target": "semantic-layer-minimal-design.md",
+      "target_concept_id": "semantic-layer-minimal-design",
+      "target_path": "semantic-layer-minimal-design.md",
+      "text": "semantic layer",
+      "title": null
+    },
+    {
+      "source_concept_id": "semi-additive-fact",
+      "source_path": "semi-additive-fact.md",
+      "target": "sliced-fact-table.md",
+      "target_concept_id": "sliced-fact-table",
+      "target_path": "sliced-fact-table.md",
+      "text": "sliced fact table",
       "title": null
     },
     {
@@ -6699,6 +8207,33 @@
       "target_concept_id": "position-sensitivity-test",
       "target_path": "position-sensitivity-test.md",
       "text": "position-sensitivity test",
+      "title": null
+    },
+    {
+      "source_concept_id": "shared-star-view-with-join-elimination",
+      "source_path": "shared-star-view-with-join-elimination.md",
+      "target": "dimension-table.md",
+      "target_concept_id": "dimension-table",
+      "target_path": "dimension-table.md",
+      "text": "dimension table",
+      "title": null
+    },
+    {
+      "source_concept_id": "shared-star-view-with-join-elimination",
+      "source_path": "shared-star-view-with-join-elimination.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "shared-star-view-with-join-elimination",
+      "source_path": "shared-star-view-with-join-elimination.md",
+      "target": "surrogate-key.md",
+      "target_concept_id": "surrogate-key",
+      "target_path": "surrogate-key.md",
+      "text": "surrogate key",
       "title": null
     },
     {
@@ -7181,6 +8716,15 @@
     {
       "source_concept_id": "slowly-changing-dimension-type-1",
       "source_path": "slowly-changing-dimension-type-1.md",
+      "target": "slowly-changing-dimension-type-2.md",
+      "target_concept_id": "slowly-changing-dimension-type-2",
+      "target_path": "slowly-changing-dimension-type-2.md",
+      "text": "type 2",
+      "title": null
+    },
+    {
+      "source_concept_id": "slowly-changing-dimension-type-1",
+      "source_path": "slowly-changing-dimension-type-1.md",
       "target": "slowly-changing-dimension-type-5.md",
       "target_concept_id": "slowly-changing-dimension-type-5",
       "target_path": "slowly-changing-dimension-type-5.md",
@@ -7239,6 +8783,15 @@
       "target_concept_id": "dimension-table",
       "target_path": "dimension-table.md",
       "text": "dimension-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "slowly-changing-dimension-type-2",
+      "source_path": "slowly-changing-dimension-type-2.md",
+      "target": "durable-key.md",
+      "target_concept_id": "durable-key",
+      "target_path": "durable-key.md",
+      "text": "durable key",
       "title": null
     },
     {
@@ -7320,6 +8873,24 @@
       "target_concept_id": "slowly-changing-dimension-type-1",
       "target_path": "slowly-changing-dimension-type-1.md",
       "text": "type 1",
+      "title": null
+    },
+    {
+      "source_concept_id": "slowly-changing-dimension-type-2",
+      "source_path": "slowly-changing-dimension-type-2.md",
+      "target": "slowly-changing-dimension-type-1.md",
+      "target_concept_id": "slowly-changing-dimension-type-1",
+      "target_path": "slowly-changing-dimension-type-1.md",
+      "text": "type 1",
+      "title": null
+    },
+    {
+      "source_concept_id": "slowly-changing-dimension-type-2",
+      "source_path": "slowly-changing-dimension-type-2.md",
+      "target": "slowly-changing-dimension.md",
+      "target_concept_id": "slowly-changing-dimension",
+      "target_path": "slowly-changing-dimension.md",
+      "text": "slowly changing dimension",
       "title": null
     },
     {
@@ -8106,6 +9677,60 @@
       "title": null
     },
     {
+      "source_concept_id": "survey-response-fact-table",
+      "source_path": "survey-response-fact-table.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact-table",
+      "title": null
+    },
+    {
+      "source_concept_id": "survey-response-fact-table",
+      "source_path": "survey-response-fact-table.md",
+      "target": "multivalued-attribute-query-patterns.md",
+      "target_concept_id": "multivalued-attribute-query-patterns",
+      "target_path": "multivalued-attribute-query-patterns.md",
+      "text": "multivalued attribute query patterns",
+      "title": null
+    },
+    {
+      "source_concept_id": "survey-response-fact-table",
+      "source_path": "survey-response-fact-table.md",
+      "target": "outrigger-dimension.md",
+      "target_concept_id": "outrigger-dimension",
+      "target_path": "outrigger-dimension.md",
+      "text": "outrigger dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "survey-response-fact-table",
+      "source_path": "survey-response-fact-table.md",
+      "target": "ragged-hierarchy-bridge-table.md",
+      "target_concept_id": "ragged-hierarchy-bridge-table",
+      "target_path": "ragged-hierarchy-bridge-table.md",
+      "text": "ragged hierarchy bridge table",
+      "title": null
+    },
+    {
+      "source_concept_id": "survey-response-fact-table",
+      "source_path": "survey-response-fact-table.md",
+      "target": "role-playing-dimension.md",
+      "target_concept_id": "role-playing-dimension",
+      "target_path": "role-playing-dimension.md",
+      "text": "role-playing dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "survey-response-fact-table",
+      "source_path": "survey-response-fact-table.md",
+      "target": "text-comments-dimension.md",
+      "target_concept_id": "text-comments-dimension",
+      "target_path": "text-comments-dimension.md",
+      "text": "text comments dimension",
+      "title": null
+    },
+    {
       "source_concept_id": "text-comments-dimension",
       "source_path": "text-comments-dimension.md",
       "target": "causal-dimension.md",
@@ -8216,6 +9841,15 @@
     {
       "source_concept_id": "transaction-fact-table",
       "source_path": "transaction-fact-table.md",
+      "target": "accumulating-snapshot-fact-table.md",
+      "target_concept_id": "accumulating-snapshot-fact-table",
+      "target_path": "accumulating-snapshot-fact-table.md",
+      "text": "accumulating snapshot fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "transaction-fact-table",
+      "source_path": "transaction-fact-table.md",
       "target": "degenerate-dimension.md",
       "target_concept_id": "degenerate-dimension",
       "target_path": "degenerate-dimension.md",
@@ -8292,6 +9926,15 @@
       "target_concept_id": "semi-additive-fact",
       "target_path": "semi-additive-fact.md",
       "text": "semi-additive fact",
+      "title": null
+    },
+    {
+      "source_concept_id": "transaction-fact-table",
+      "source_path": "transaction-fact-table.md",
+      "target": "transaction-fact-table.md",
+      "target_concept_id": "transaction-fact-table",
+      "target_path": "transaction-fact-table.md",
+      "text": "transaction fact table",
       "title": null
     },
     {
@@ -8400,6 +10043,60 @@
       "target_concept_id": "single-vs-multiple-fact-tables",
       "target_path": "single-vs-multiple-fact-tables.md",
       "text": "single vs. multiple fact tables",
+      "title": null
+    },
+    {
+      "source_concept_id": "voyage-grain-ladder",
+      "source_path": "voyage-grain-ladder.md",
+      "target": "aggregate-fact-table.md",
+      "target_concept_id": "aggregate-fact-table",
+      "target_path": "aggregate-fact-table.md",
+      "text": "aggregate fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "voyage-grain-ladder",
+      "source_path": "voyage-grain-ladder.md",
+      "target": "city-pair-route-dimension.md",
+      "target_concept_id": "city-pair-route-dimension",
+      "target_path": "city-pair-route-dimension.md",
+      "text": "city-pair route dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "voyage-grain-ladder",
+      "source_path": "voyage-grain-ladder.md",
+      "target": "fact-table.md",
+      "target_concept_id": "fact-table",
+      "target_path": "fact-table.md",
+      "text": "fact table",
+      "title": null
+    },
+    {
+      "source_concept_id": "voyage-grain-ladder",
+      "source_path": "voyage-grain-ladder.md",
+      "target": "grain.md",
+      "target_concept_id": "grain",
+      "target_path": "grain.md",
+      "text": "grains",
+      "title": null
+    },
+    {
+      "source_concept_id": "voyage-grain-ladder",
+      "source_path": "voyage-grain-ladder.md",
+      "target": "role-playing-dimension.md",
+      "target_concept_id": "role-playing-dimension",
+      "target_path": "role-playing-dimension.md",
+      "text": "role-playing dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "voyage-grain-ladder",
+      "source_path": "voyage-grain-ladder.md",
+      "target": "role-playing-dimension.md",
+      "target_concept_id": "role-playing-dimension",
+      "target_path": "role-playing-dimension.md",
+      "text": "role-playing dimension",
       "title": null
     },
     {
@@ -8583,5 +10280,7 @@
       "title": null
     }
   ],
-  "orphans": []
+  "orphans": [
+    "remodeling-deployed-dimensional-model"
+  ]
 }

@@ -30,6 +30,11 @@ Limitations: human **approval** of diffs, **noise** remediation, **coverage**
 of corner cases, and roughly doubled setup complexity (worse with
 interdependencies).
 
+In code review workflows, unresolved UI diffs can block approval; some
+tests auto-file release-blocking bugs when code lands with unblessed diffs —
+connecting diff review to [CI as alerting](ci-as-alerting.md) and [build
+cop rollback discipline](build-cop-rollback-discipline.md).
+
 A/B diff is a common large-test form in release verification pipelines —
 complementary to assertion-based [release candidate regression
 testing](release-candidate-regression-testing.md) and [canary

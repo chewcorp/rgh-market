@@ -8,6 +8,8 @@ sources:
       "The Site Reliability Workbook: Practical Ways to Implement SRE (Betsy
       Beyer, Niall Richard Murphy, David K. Rensin, Kent Kawahara, Stephen
       Thorne), ch. 9"
+  - title: "The DevOps Handbook"
+    resource: "The DevOps Handbook (Gene Kim, Jez Humble, Patrick Debois, John Willis, Nicole Forsgren), ch. 19"
 ---
 
 Incidents should be declared early and often. An undeclared incident — one
@@ -32,6 +34,13 @@ from past outages and known high-risk areas, not improvised in the moment —
 removes the hesitation that causes under-declaration. See
 [incident severity classification](incident-severity-classification.md) for
 how those criteria map to response structure.
+
+Under-declaration has a recognizable pattern: during the 2011 AWS US-East
+availability-zone outage, Netflix took over six hours before declaring a Sev 1,
+initially assuming AWS would recover on its own ("AWS will come back... it
+usually does, right?") — business-continuity procedures activated only after
+that delay. Netflix's architecture survived the outage, but the response
+coordination lagged because severity was underestimated.
 
 Formal declaration is the escalation path for problems too large for an
 informal first response. Before that point, [swarming](andon-cord-and-swarming.md)

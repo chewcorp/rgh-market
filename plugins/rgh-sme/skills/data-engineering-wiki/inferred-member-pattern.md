@@ -8,6 +8,8 @@ description: >
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
     resource: "The Data Warehouse Toolkit (Kimball, Ross), ch. 19"
+  - title: "Star Schema: The Complete Reference"
+    resource: "Star Schema: The Complete Reference (Adamson), ch. 17"
 ---
 
 The ideal load order is a fact's full dimensional context arriving before or
@@ -32,9 +34,16 @@ time:
   `row_type = "Invalid"` rather than a generic "unknown" row, and carry the
   fact's own transaction identifier on the fact row itself so the specific
   offending row can be found again once someone investigates. An optional
-  exception table recording the failed value alongside that transaction
-  identifier isn't strictly required, but it's what lets the eventual
-  correction be automated instead of hand-searched for.
+   exception table recording the failed value alongside that transaction
+   identifier isn't strictly required, but it's what lets the eventual
+   correction be automated instead of hand-searched for. Pointing every
+   invalid-reference fact at one shared Invalid row (e.g. `product_key = 0`
+   with attributes flagged "invalid") keeps aggregates like total orders
+   complete even while the reference is unresolved. A variant stores each
+   failed value directly in the dimension as its own row flagged
+   `row_type = "Invalid"`, avoiding the separate exception table — at the
+   cost of invalid rows accumulating in the dimension over time, a trade-off
+   for the design team to weigh.
 - **The inferred member pattern**, for a reference that's merely not-yet-seen
   rather than invalid: assign a brand-new surrogate key
   immediately, with dummy/placeholder attribute values, and insert it as a

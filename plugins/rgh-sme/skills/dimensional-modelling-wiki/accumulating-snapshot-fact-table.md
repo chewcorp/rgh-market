@@ -4,7 +4,7 @@ title: Accumulating Snapshot Fact Table
 description: A fact table whose grain is a pipeline instance with a defined start and end, whose rows are revisited and updated as the instance progresses through milestones.
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
-    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2, 4, 16"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2, 4, 6, 16"
   - title: "Star Schema: The Complete Reference"
     resource: "Star Schema: The Complete Reference (Christopher Adamson), ch. 11"
   - title: "Agile Data Warehouse Design"
@@ -37,7 +37,15 @@ Outlier or unusually complex scenarios are better analyzed via a companion [tran
 
 ## Interaction with type 2 dimensions
 
-Because an accumulating snapshot presents only the latest workflow state, if an associated dimension carries [slowly changing dimension type 2](slowly-changing-dimension-type-2.md) attributes, the fact row's foreign key to that dimension should be updated to the current surrogate key each time the row is revisited while the pipeline is still active. Once a pipeline instance is complete, its row is typically no longer revisited, so it stops tracking any further type 2 changes in its dimensions from that point on.
+Because an accumulating snapshot presents only the latest workflow state, if an associated dimension carries [slowly changing dimension type 2](slowly-changing-dimension-type-2.md) attributes, the fact row's foreign key to that dimension should be updated to the current surrogate key each time the row is revisited while the pipeline is still active — straightforward since ETL revisits every accumulating-snapshot row regularly anyway. Once a pipeline instance is complete, its row is typically no longer revisited, so it stops tracking any further type 2 changes in its dimensions from that point on.
+
+Do **not** use the natural key as the fact table's foreign key to the defining dimension: it would join to multiple type 2 dimension rows and double-count in most queries. The accumulating snapshot only ever references the *current* version of the entity, not a historically accurate version per milestone — if milestone-specific historical dimension context is needed, consult the paired [transaction fact table](transaction-fact-table.md) instead.
+
+A side effect worth planning for: the dimension table can end up with **more rows than the fact table** — not an error, but a tuning challenge, since star-join optimization may not suit this query pattern well.
+
+## Multi-source process integration
+
+When separate operational systems track different phases of the same process (an early-stage customer/officer system versus a later underwriting system, joined by application ID), the schema and ETL design must define which system's status wins at each stage and what to do when the two disagree. In a Corporate Information Factory, consolidation may already happen at the EDW layer before the data mart — but if the EDW tracks subprocesses separately with differing detail per subprocess, the dimensional design team must do the integration: either one unified [transaction fact table](transaction-fact-table.md) of all status changes, or separate per-subprocess transaction stars integrated only at the accumulating-snapshot layer.
 
 ## Loses history at past cut-off dates
 

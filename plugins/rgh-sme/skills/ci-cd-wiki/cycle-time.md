@@ -21,6 +21,22 @@ practices serve; every pipeline design decision (fast commit-stage feedback,
 automated gates, build once/deploy everywhere) exists to cut cycle time without
 cutting the confidence the pipeline provides.
 
+## Two phases of the technology value stream
+
+The path from hypothesis to production value splits into two phases with
+different variability profiles:
+
+1. **Design and development** — highly variable, creative work (Lean Product
+   Development); high process-time variance is expected.
+2. **Testing, deployment, and operations** — should strive for near-zero
+   defects and short, predictable lead times (Lean Manufacturing).
+
+Waterfall and long-lived feature branches run phase 2 only after phase 1
+finishes, maximizing batch size and integration risk. Continuous delivery
+runs phase 2 activities *in parallel* with phase 1 via small batches and
+quality built into every stage — so "nothing works" is discovered in minutes,
+not after a multi-month merge.
+
 Cycle time decomposes into **process time** (actual work: build, test, deploy)
 and **queue time** (waiting between stages, for environments, or for manual
 gates). Diagnosing which of the two dominates is the first step in

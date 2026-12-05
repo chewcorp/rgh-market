@@ -15,7 +15,11 @@ Parallel batch processing over [ephemeral compute
 instances](ephemeral-compute-instances.md) fails badly under **static
 assignment**: if each of 200 workers owns a fixed slice of 5,000 documents
 and one worker dies halfway through, ~50 minutes of that worker's progress
-is lost (in a 1M-document / 1 sec-per-doc job sharded 200 ways).
+is lost (in a 1M-document / 1 sec-per-doc job sharded 200 ways). At fleet
+scale the same static pattern shows up as hand-maintained machine sign-up
+files and manual migration when a host dies — problems a [central compute
+scheduler](central-compute-scheduler.md) with a shared work queue was built
+to eliminate.
 
 **Dynamic assignment** divides work into many small **chunks** (e.g. 1,000
 chunks of 1,000 documents) in a shared queue or coordinator. Workers

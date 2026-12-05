@@ -10,6 +10,8 @@ sources:
     resource: "Implementing Service Level Objectives (Hidalgo), ch. 5"
   - title: The Site Reliability Workbook
     resource: "The Site Reliability Workbook (Beyer, Murphy, Rensin, Kawahara, Thorne), ch. 2"
+  - title: The DevOps Handbook
+    resource: "The DevOps Handbook, 2nd Edition (Kim, Humble, Debois, Willis, Forsgren), ch. 19"
 ---
 
 A surplus in the [error budget](error-budget.md) isn't just headroom to ship
@@ -47,3 +49,12 @@ missing the SLO:
 
 See [error-budget-driven prioritization](error-budget-driven-prioritization.md)
 for the complementary set of uses on the *deficit* side of the budget.
+
+High-performing delivery organizations often have **more** production
+failures in absolute terms while keeping a lower change-failure rate — Roy
+Rapoport (Netflix) noted that if elite teams deploy thirty times more
+frequently with half the failure rate, they are obviously experiencing more
+total failures, and that is desirable when each failure is small, detected
+early, and converted into learning rather than punished. [Error
+budget](error-budget.md) culture is what makes that tradeoff rational
+instead of reckless.

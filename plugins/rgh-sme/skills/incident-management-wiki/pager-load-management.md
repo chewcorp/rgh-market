@@ -46,6 +46,8 @@ Two delays compound pager load's cost, each with distinct countermeasures:
 
 ### Alerting discipline
 
+See [alerting output tiers](alerting-output-tiers.md) for the page versus
+ticket versus log/dashboard contract that keeps paging volume manageable.
 Alerts must be immediately actionable with a high signal-to-noise ratio.
 Prefer SLO-based, symptom-based paging (e.g., API responsiveness) over
 low-level infrastructure noise (e.g., database lock waits) — the latter

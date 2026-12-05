@@ -5,6 +5,8 @@ import sys
 import zipfile
 from pathlib import Path
 
+import pytest
+
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import sync_marketplace  # noqa: E402
@@ -18,25 +20,24 @@ def make_zip_bytes(files: dict) -> bytes:
     return buf.getvalue()
 
 
-def make_stamp(tmp_path: Path, name: str, version: str, sha256: str) -> Path:
+def make_stamp(tmp_path: Path, name: str, sha256: str) -> Path:
     plugin_dir = tmp_path / "plugins" / name
     plugin_dir.mkdir(parents=True)
-    stamp = {
-        "owner": "chewcorp-kl2f",
-        "repo": "xchewtoyx",
-        "name": name,
-        "version": version,
-        "sha256": sha256,
-    }
+    stamp = {"repo": f"chewcorp/{name}", "tag": "v0.1.0", "sha256": sha256}
     (plugin_dir / sync_marketplace.STAMP_FILENAME).write_text(json.dumps(stamp), encoding="utf-8")
     return plugin_dir
 
 
-def fake_fetch(new_version: str, new_sha256: str, new_url: str = "https://dl.cloudsmith.io/x.zip"):
-    def fetch(owner: str, repo: str, name: str):
-        assert owner == "chewcorp-kl2f"
-        assert repo == "xchewtoyx"
-        return {"name": name, "version": new_version, "checksum_sha256": new_sha256, "cdn_url": new_url}
+def fake_fetch(new_version: str, new_sha256: str, new_url: str = "https://api.github.com/x"):
+    def fetch(repo: str, name: str):
+        assert repo == f"chewcorp/{name}"
+        return {
+            "tag": f"v{new_version}",
+            "version": new_version,
+            "asset": f"{name}-{new_version}.zip",
+            "sha256": new_sha256,
+            "url": new_url,
+        }
 
     return fetch
 
@@ -44,7 +45,7 @@ def fake_fetch(new_version: str, new_sha256: str, new_url: str = "https://dl.clo
 def test_sync_plugin_dir_extracts_new_version(tmp_path):
     zip_bytes = make_zip_bytes({"plugin.json": "{}", "skills/foo-wiki/SKILL.md": "hi"})
     sha256 = hashlib.sha256(zip_bytes).hexdigest()
-    plugin_dir = make_stamp(tmp_path, "rgh-sme", "0.1.0", "0" * 64)
+    plugin_dir = make_stamp(tmp_path, "rgh-sme", "0" * 64)
 
     new_version = sync_marketplace.sync_plugin_dir(
         plugin_dir, fake_fetch("0.1.1", sha256), lambda url: zip_bytes
@@ -54,14 +55,15 @@ def test_sync_plugin_dir_extracts_new_version(tmp_path):
     assert (plugin_dir / "plugin.json").read_text() == "{}"
     assert (plugin_dir / "skills" / "foo-wiki" / "SKILL.md").read_text() == "hi"
     stamp = json.loads((plugin_dir / sync_marketplace.STAMP_FILENAME).read_text())
-    assert stamp["version"] == "0.1.1"
+    assert stamp["tag"] == "v0.1.1"
+    assert stamp["asset"] == "rgh-sme-0.1.1.zip"
     assert stamp["sha256"] == sha256
     assert "synced_at" in stamp
 
 
 def test_sync_plugin_dir_no_change_when_sha_matches(tmp_path):
     sha256 = "a" * 64
-    plugin_dir = make_stamp(tmp_path, "rgh-sme", "0.1.1", sha256)
+    plugin_dir = make_stamp(tmp_path, "rgh-sme", sha256)
 
     calls = []
     new_version = sync_marketplace.sync_plugin_dir(
@@ -73,7 +75,7 @@ def test_sync_plugin_dir_no_change_when_sha_matches(tmp_path):
 
 
 def test_sync_plugin_dir_rejects_checksum_mismatch(tmp_path):
-    plugin_dir = make_stamp(tmp_path, "rgh-sme", "0.1.0", "0" * 64)
+    plugin_dir = make_stamp(tmp_path, "rgh-sme", "0" * 64)
     (plugin_dir / "keepme.txt").write_text("still here")
 
     new_version = sync_marketplace.sync_plugin_dir(
@@ -83,11 +85,11 @@ def test_sync_plugin_dir_rejects_checksum_mismatch(tmp_path):
     assert new_version is None
     assert (plugin_dir / "keepme.txt").read_text() == "still here"  # untouched
     stamp = json.loads((plugin_dir / sync_marketplace.STAMP_FILENAME).read_text())
-    assert stamp["version"] == "0.1.0"  # stamp untouched too
+    assert stamp["tag"] == "v0.1.0"  # stamp untouched too
 
 
 def test_sync_plugin_dir_clears_stale_files(tmp_path):
-    plugin_dir = make_stamp(tmp_path, "rgh-sme", "0.1.0", "0" * 64)
+    plugin_dir = make_stamp(tmp_path, "rgh-sme", "0" * 64)
     (plugin_dir / "removed-in-new-version.md").write_text("stale")
     sidecar = plugin_dir / ".cursor-plugin" / "plugin.json"
     sidecar.parent.mkdir()
@@ -120,7 +122,7 @@ def test_update_marketplace_version(tmp_path):
         "name": "rgh-plugins",
         "plugins": [
             {"name": "rgh-sme", "version": "0.1.0", "source": "./plugins/rgh-sme"},
-            {"name": "rgh-pre", "version": "0.1.0", "source": "./plugins/rgh-pre"},
+            {"name": "bundle-curator", "version": "0.1.0", "source": "./plugins/bundle-curator"},
         ],
     }
     path.write_text(json.dumps(data), encoding="utf-8")
@@ -146,7 +148,7 @@ def test_sync_marketplace_end_to_end(tmp_path):
     )
     zip_bytes = make_zip_bytes({"plugin.json": "{}"})
     sha256 = hashlib.sha256(zip_bytes).hexdigest()
-    make_stamp(tmp_path, "rgh-sme", "0.1.0", "0" * 64)
+    make_stamp(tmp_path, "rgh-sme", "0" * 64)
 
     changed, cursor_changed = sync_marketplace.sync_marketplace(
         tmp_path, fetch=fake_fetch("0.1.1", sha256), download=lambda url: zip_bytes
@@ -159,3 +161,42 @@ def test_sync_marketplace_end_to_end(tmp_path):
     cursor_market = json.loads((tmp_path / ".cursor-plugin" / "marketplace.json").read_text())
     assert cursor_market["plugins"][0]["version"] == "0.1.1"
     assert (tmp_path / "plugins" / "rgh-sme" / ".cursor-plugin" / "plugin.json").is_file()
+
+
+def test_fetch_latest_release_picks_named_asset(monkeypatch):
+    release = {
+        "tag_name": "v0.2.0",
+        "assets": [
+            {"name": "notes.txt", "digest": "sha256:" + "0" * 64, "url": "https://api.github.com/a/1"},
+            {"name": "rgh-sme-0.2.0.zip", "digest": "sha256:" + "a" * 64, "url": "https://api.github.com/a/2"},
+        ],
+    }
+    calls = []
+
+    def fake_get(url, token, accept):
+        calls.append((url, token))
+        return json.dumps(release).encode()
+
+    monkeypatch.setattr(sync_marketplace, "github_get", fake_get)
+    got = sync_marketplace.fetch_latest_release("chewcorp/rgh-sme", "rgh-sme", "tok")
+    assert calls == [("https://api.github.com/repos/chewcorp/rgh-sme/releases/latest", "tok")]
+    assert got == {
+        "tag": "v0.2.0",
+        "version": "0.2.0",
+        "asset": "rgh-sme-0.2.0.zip",
+        "sha256": "a" * 64,
+        "url": "https://api.github.com/a/2",
+    }
+
+
+@pytest.mark.parametrize("value", [None, "", "  "])
+def test_main_fails_without_token(monkeypatch, tmp_path, value):
+    if value is None:
+        monkeypatch.delenv(sync_marketplace.TOKEN_ENV, raising=False)
+    else:
+        monkeypatch.setenv(sync_marketplace.TOKEN_ENV, value)
+    monkeypatch.setattr(sys, "argv", ["sync_marketplace.py", "--root", str(tmp_path)])
+    with pytest.raises(SystemExit) as exc:
+        sync_marketplace.main()
+    assert exc.value.code != 0
+    assert "PLUGIN_RELEASES_TOKEN" in str(exc.value.code)

@@ -14,6 +14,8 @@ sources:
     resource:
       "Continuous Delivery: Reliable Software Releases through Build,
       Test, and Deployment Automation (Humble, Farley), ch. 15"
+  - title: "SDAD: Spec-Driven Agentic Development for the AI-Native SDLC"
+    resource: "SDAD: Spec-Driven Agentic Development for the AI-Native SDLC (Nguyen, Nguyen), ch. 13"
 ---
 
 # Delivery-Pipeline Separation of Duties
@@ -54,3 +56,14 @@ service-account identities so that compromising one job's credentials
 doesn't grant another job's access. A system can have one without the
 other: strong peer review with a shared, overprivileged service account
 still lets a compromised account bypass the human control entirely.
+
+A second axis appears with agent-synthesized changes: separation of
+*synthesis from verification*. Adversarial review and verification must
+be conducted by agents strictly separated from the synthesis agents, and
+release authority must never be granted to the same model family that
+authored or self-healed the code and tests without cross-model
+redundancy. The reasoning mirrors mandatory peer review — the author
+cannot be the sole verifier of their own work — extended to correlated
+model error: a model family re-checking its own output shares the blind
+spots that produced the flaw, so independence has to span model
+families, not just agent instances.

@@ -13,9 +13,12 @@ sources:
 # Ephemeral Compute Instances
 
 In a managed-compute fleet (Borg, Kubernetes, cloud autoscaling groups),
-the scheduler may **unilaterally kill and relocate** any worker — kernel
-updates, bad disks, rebalancing — and the application author should neither
-know nor care why. The operational model contrasts **pets** (named servers
+the [central compute scheduler](central-compute-scheduler.md) may
+**unilaterally kill and relocate** any worker — kernel updates, bad disks,
+rebalancing — and the application author should neither know nor care why.
+Local self-healing agents (restart a stalled process on heartbeat loss) handle
+node-level blips; fleet-level reallocation when a machine is known broken is
+the scheduler's job. The operational model contrasts **pets** (named servers
 that need human nursing when broken and are hard to replace) with
 **cattle** (numbered replicas a failed member is removed and a fresh one
 stamped out automatically, with zero manual SSH or package installation).

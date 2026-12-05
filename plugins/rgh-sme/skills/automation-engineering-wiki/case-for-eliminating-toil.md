@@ -7,6 +7,8 @@ description: >
   risk that comes from doing operational tasks by hand.
 sources:
   - title: Site Reliability Engineering
+    resource: "Site Reliability Engineering (Beyer, Jones, Petoff, Murphy), ch. 1"
+  - title: Site Reliability Engineering
     resource: "Site Reliability Engineering (Beyer, Jones, Petoff, Murphy), ch. 5"
 ---
 

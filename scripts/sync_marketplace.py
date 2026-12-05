@@ -1,45 +1,47 @@
 #!/usr/bin/env python3
-"""Vendor Cloudsmith-published plugin packages into plugins/<name>/ and keep
+"""Vendor GitHub Release plugin zips into plugins/<name>/ and keep
 .claude-plugin/marketplace.json's version field current.
 
 Claude Code's stable CLI installer (verified against 2.1.223) only supports
 `github`, `url` (git), and `git-subdir` plugin sources -- not the `archive`
-(HTTPS zip + sha256) source type these packages were originally published
-under. Rather than wait for that to land everywhere, each marketplace.json
-plugin entry points at a `./plugins/<name>` path *inside this repo*, and
-this script is what keeps that vendored copy in sync with the newest
-package Cloudsmith has: it downloads the zip, verifies its sha256 against
-what the Cloudsmith API reports, and extracts it over the vendored
-directory. Cloudsmith stays the authoritative artifact store; this repo
-just mirrors the latest release so every Claude Code version -- not only
-ones with archive support -- can install straight from git.
+(HTTPS zip + sha256) source type. So each marketplace.json plugin entry
+points at a `./plugins/<name>` path *inside this repo*, and this script
+keeps that vendored copy in sync with the newest GitHub Release of the
+plugin's source repo: it downloads the `<name>-<version>.zip` asset,
+verifies it against the sha256 digest GitHub reports for the asset, and
+extracts it over the vendored directory.
 
-Each plugins/<name>/ directory carries a `.cloudsmith-source.json` stamp
-recording where it's vendored from (Cloudsmith owner/repo/package name) and
-what was last synced (version, sha256, source URL, timestamp). To vendor a
-new plugin, create plugins/<name>/.cloudsmith-source.json with those three
-coordinates, add a matching entry to marketplace.json's plugins[], and the
-next sync run populates the directory and its version.
+Each plugins/<name>/ directory carries a `.release-source.json` stamp
+recording the source repo (`owner/repo`) and what was last synced (tag,
+asset, sha256, timestamp). To vendor a new plugin, create
+plugins/<name>/.release-source.json with `{"repo": "owner/repo"}`, add a
+matching entry to marketplace.json's plugins[], and the next sync run
+populates the directory and its version.
+
+The source repos are private, so the GitHub API calls authenticate with the
+`PLUGIN_RELEASES_TOKEN` environment variable (a read-only fine-grained
+token); the script exits non-zero if it is unset or empty.
 
 After vendoring, the script regenerates the Cursor-facing catalogs
 (`.cursor-plugin/marketplace.json`, `.cursor-plugin/catalog.json`, and
 per-plugin `.cursor-plugin/plugin.json` sidecars) so Claude and Cursor stay
-in lockstep. Cursor sidecars are preserved across extract so a Cloudsmith
-zip cannot wipe them.
+in lockstep. Cursor sidecars are preserved across extract so a release zip
+cannot wipe them.
 
 Usage (from repo root, or any cwd -- script locates the root):
-  scripts/sync_marketplace.py
-  scripts/sync_marketplace.py --check   # exit 1 if anything would change
+  PLUGIN_RELEASES_TOKEN=... scripts/sync_marketplace.py
+  PLUGIN_RELEASES_TOKEN=... scripts/sync_marketplace.py --check   # exit 1 if anything would change
 """
 from __future__ import annotations
 
 import argparse
+import functools
 import hashlib
 import json
+import os
 import shutil
 import sys
 import tempfile
-import urllib.error
 import urllib.request
 import zipfile
 from datetime import datetime, timezone
@@ -48,16 +50,14 @@ from typing import Callable
 
 import cursor_catalog
 
-API_TEMPLATE = (
-    "https://api.cloudsmith.io/v1/packages/{owner}/{repo}/"
-    "?query=name:{name}&sort=-date&page_size=1"
-)
+TOKEN_ENV = "PLUGIN_RELEASES_TOKEN"
+LATEST_RELEASE_API = "https://api.github.com/repos/{repo}/releases/latest"
 
-STAMP_FILENAME = ".cloudsmith-source.json"
-# Marketplace metadata that lives beside a vendored Cloudsmith tree.
+STAMP_FILENAME = ".release-source.json"
+# Marketplace metadata that lives beside a vendored release tree.
 PRESERVE_IN_VENDOR = frozenset({STAMP_FILENAME, cursor_catalog.CURSOR_SIDECAR_DIR})
 
-Fetcher = Callable[[str, str, str], "dict | None"]
+Fetcher = Callable[[str, str], dict]
 Downloader = Callable[[str], bytes]
 
 
@@ -69,29 +69,36 @@ def find_root(start: Path) -> Path:
     raise SystemExit(f"error: could not find .claude-plugin/marketplace.json above {start}")
 
 
-def fetch_latest_package(owner: str, repo: str, name: str) -> dict | None:
-    """Return the newest Cloudsmith package dict matching `name`, or None."""
-    url = API_TEMPLATE.format(owner=owner, repo=repo, name=name)
-    try:
-        with urllib.request.urlopen(url, timeout=30) as resp:
-            payload = json.load(resp)
-    except (urllib.error.URLError, TimeoutError) as exc:
-        print(f"warning: Cloudsmith API request failed for {name}: {exc}", file=sys.stderr)
-        return None
-    if isinstance(payload, dict):
-        # Cloudsmith returns a JSON array of error strings for bad requests.
-        print(f"warning: unexpected Cloudsmith API response for {name}: {payload}", file=sys.stderr)
-        return None
-    matches = [p for p in payload if p.get("name") == name]
-    if not matches:
-        print(f"warning: no Cloudsmith package named {name!r} in {owner}/{repo}", file=sys.stderr)
-        return None
-    return matches[0]
-
-
-def download_bytes(url: str) -> bytes:
-    with urllib.request.urlopen(url, timeout=60) as resp:
+def github_get(url: str, token: str, accept: str) -> bytes:
+    req = urllib.request.Request(url, headers={"Accept": accept})
+    # Unredirected so the token is not forwarded to the asset's storage redirect.
+    req.add_unredirected_header("Authorization", f"Bearer {token}")
+    with urllib.request.urlopen(req, timeout=60) as resp:
         return resp.read()
+
+
+def fetch_latest_release(repo: str, name: str, token: str) -> dict:
+    """Return {tag, version, asset, sha256, url} for `repo`'s latest release."""
+    release = json.loads(
+        github_get(LATEST_RELEASE_API.format(repo=repo), token, "application/vnd.github+json")
+    )
+    tag = release["tag_name"]
+    version = tag.removeprefix("v")
+    asset_name = f"{name}-{version}.zip"
+    asset = next((a for a in release.get("assets", []) if a["name"] == asset_name), None)
+    if asset is None or not (asset.get("digest") or "").startswith("sha256:"):
+        raise SystemExit(f"error: {repo} release {tag} has no {asset_name} asset with a sha256 digest")
+    return {
+        "tag": tag,
+        "version": version,
+        "asset": asset_name,
+        "sha256": asset["digest"].removeprefix("sha256:"),
+        "url": asset["url"],
+    }
+
+
+def download_asset(url: str, token: str) -> bytes:
+    return github_get(url, token, "application/octet-stream")
 
 
 def _clear_dir(path: Path) -> None:
@@ -106,7 +113,7 @@ def _clear_dir(path: Path) -> None:
 
 
 def sync_plugin_dir(plugin_dir: Path, fetch: Fetcher, download: Downloader) -> str | None:
-    """Vendor the newest Cloudsmith package into `plugin_dir` if it changed.
+    """Vendor the newest GitHub Release asset into `plugin_dir` if it changed.
 
     Returns the new version string on a successful update, else None.
     """
@@ -115,35 +122,21 @@ def sync_plugin_dir(plugin_dir: Path, fetch: Fetcher, download: Downloader) -> s
         print(f"warning: no {STAMP_FILENAME} in {plugin_dir}; skipping", file=sys.stderr)
         return None
     stamp = json.loads(stamp_path.read_text(encoding="utf-8"))
-    owner, repo, name = stamp.get("owner"), stamp.get("repo"), stamp.get("name")
-    if not owner or not repo or not name:
-        print(f"warning: {stamp_path} missing owner/repo/name; skipping", file=sys.stderr)
+    repo = stamp.get("repo")
+    if not repo:
+        print(f"warning: {stamp_path} missing repo; skipping", file=sys.stderr)
         return None
 
-    package = fetch(owner, repo, name)
-    if package is None:
-        return None
+    release = fetch(repo, plugin_dir.name)
+    if stamp.get("sha256") == release["sha256"]:
+        return None  # already vendoring the newest release
 
-    new_version = package.get("version")
-    new_sha256 = package.get("checksum_sha256")
-    new_url = package.get("cdn_url")
-    if not new_version or not new_sha256 or not new_url:
-        print(
-            f"warning: Cloudsmith package for {name!r} is missing "
-            f"version/checksum_sha256/cdn_url; skipping",
-            file=sys.stderr,
-        )
-        return None
-
-    if stamp.get("sha256") == new_sha256:
-        return None  # already vendoring the newest package
-
-    data = download(new_url)
+    data = download(release["url"])
     actual_sha256 = hashlib.sha256(data).hexdigest()
-    if actual_sha256 != new_sha256:
+    if actual_sha256 != release["sha256"]:
         print(
-            f"warning: downloaded {name} archive sha256 {actual_sha256} does not match "
-            f"Cloudsmith-reported {new_sha256}; leaving vendored copy unchanged",
+            f"warning: downloaded {release['asset']} sha256 {actual_sha256} does not match "
+            f"GitHub-reported {release['sha256']}; leaving vendored copy unchanged",
             file=sys.stderr,
         )
         return None
@@ -156,13 +149,13 @@ def sync_plugin_dir(plugin_dir: Path, fetch: Fetcher, download: Downloader) -> s
             zf.extractall(plugin_dir)
 
     stamp.update(
-        version=new_version,
-        sha256=new_sha256,
-        source_url=new_url,
+        tag=release["tag"],
+        asset=release["asset"],
+        sha256=release["sha256"],
         synced_at=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     )
     stamp_path.write_text(json.dumps(stamp, indent=2) + "\n", encoding="utf-8")
-    return new_version
+    return release["version"]
 
 
 def update_marketplace_version(marketplace_path: Path, name: str, version: str) -> None:
@@ -176,8 +169,8 @@ def update_marketplace_version(marketplace_path: Path, name: str, version: str) 
 
 def sync_marketplace(
     root: Path,
-    fetch: Fetcher = fetch_latest_package,
-    download: Downloader = download_bytes,
+    fetch: Fetcher,
+    download: Downloader,
 ) -> tuple[list[str], dict[str, bool]]:
     """Sync vendored plugins and regenerate Cursor catalogs.
 
@@ -213,8 +206,15 @@ def main() -> None:
     )
     args = parser.parse_args()
 
+    token = os.environ.get(TOKEN_ENV, "").strip()
+    if not token:
+        raise SystemExit(f"error: {TOKEN_ENV} is not set; it must hold a token that can read the plugin repos' releases")
     root = args.root or find_root(Path.cwd())
-    changed, cursor_changed = sync_marketplace(root)
+    changed, cursor_changed = sync_marketplace(
+        root,
+        fetch=functools.partial(fetch_latest_release, token=token),
+        download=functools.partial(download_asset, token=token),
+    )
 
     if not changed:
         print("plugins are already up to date")

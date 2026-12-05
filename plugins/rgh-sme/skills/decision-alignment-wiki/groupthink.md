@@ -45,7 +45,12 @@ missile crisis:
   committee had seriously considered ten alternatives.
 
 Groups can be wise or mad — what matters is not only who is in the
-room but how the group is run. Deliberation destroys the
+room but how the group is run. Superforecasting superteams
+illustrate the positive case: they beat prediction markets by
+15–30% while avoiding both groupthink and internet-flame-war
+extremes — see
+[team-active-open-mindedness-as-emergent-property](team-active-open-mindedness-as-emergent-property.md).
+Deliberation destroys the
 independence that makes aggregation work: once people talk together,
 loud voices, bullies, superficially impressive talkers, or
 credentialed figures can pull everyone toward a shared error, so

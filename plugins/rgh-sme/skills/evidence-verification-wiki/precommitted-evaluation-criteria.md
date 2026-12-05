@@ -11,6 +11,8 @@ sources:
     resource: "How to Measure Anything, 3rd ed. (Douglas W. Hubbard), ch. 12"
   - title: "Sources of Power: How People Make Decisions"
     resource: "Sources of Power (Gary Klein), ch. 2"
+  - title: Data Science from Scratch, 2nd Edition
+    resource: "Data Science from Scratch, 2nd Edition (Joel Grus), ch. 7"
 ---
 # Precommitted Evaluation Criteria
 
@@ -36,6 +38,11 @@ A documented multi-criteria comparison ("we evaluated options A and B against th
 - When reviewing a completed test or study, check whether success/failure criteria were defined before or after the result was known; a threshold introduced only in retrospect should be treated with the same suspicion as a p-hacked analysis.
 - When a document presents a multi-criteria comparison that conveniently favors the option ultimately chosen, check whether the comparison was actually conducted before the choice was made (or could have been), and be alert to individual dimension scores that look adjusted to reach the predetermined winner.
 - Where the underlying evidence is thin (a small sample, an early-stage signal), don't over-claim certainty — treat the result as one data point toward [evidence triangulation](evidence-triangulation.md) rather than as a final determination, and note explicitly what larger or independent check would be needed to raise confidence further.
+
+For statistical testing, precommit the hypothesis, direction of the test,
+significance threshold, exclusions, and cleaning rules before inspecting the
+data. Choosing among enough hypotheses, tails, or outlier rules after observing
+results makes nominal significance unsurprising even when every null is true.
 
 ## See Also
 - [Confirmation Bias in Verification](confirmation-bias-in-verification.md)

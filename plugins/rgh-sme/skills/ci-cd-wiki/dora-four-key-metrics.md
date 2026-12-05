@@ -8,6 +8,10 @@ description: >
 sources:
   - title: Accelerate
     resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), ch. 1, 2"
+  - title: Accelerate
+    resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), appendix B"
+  - title: The DevOps Handbook (2nd ed.)
+    resource: "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations (Kim, Humble, Debois, Willis, Forsgren), ch. 1"
 ---
 
 # DORA Four Key Metrics
@@ -43,6 +47,14 @@ and outcome-based (not gameable the way
   MTTR under a day, change failure rate 31–45%.
 - **Low performers**: deploys every 1–6 months, lead time 1–6 months, MTTR
   1 day–1 week, change failure rate 46–60%.
+
+### High- vs. Low-Performer Multipliers (2017 Benchmark)
+
+Comparing high performers to low performers in the 2017 research dataset reveals the magnitude of the performance gap:
+- **Deployment frequency**: High performers deploy **46$\times$** more frequently.
+- **Lead time for changes**: High performers go from commit to deploy **440$\times$** faster.
+- **Mean time to restore (MTTR)**: High performers recover from downtime **170$\times$** faster.
+- **Change failure rate**: High performers are **5$\times$** less likely to experience a change failure (1/5th the rate).
 
 Medium performers sometimes show a *higher* failure rate than low performers —
 this shows up during active transformation, when a team pushes tempo up before

@@ -5,10 +5,10 @@ description: >
   Managing system complexity through understandable designs ensures that engineers can accurately reason about operational behaviors and invariants, facilitating safer changes and faster incident response.
 sources:
   - title: Building Secure and Reliable Systems
-    resource: "Building Secure and Reliable Systems (Adkins, Beyer, Blankinship, Lewandowski, Oprea, Stubblefield), ch. 6, ch. 12"
+    resource: "Building Secure and Reliable Systems (Adkins, Beyer, Blankinship, Lewandowski, Oprea, Stubblefield), ch. 1, ch. 6, ch. 12"
 ---
 
-**System understandability** is the degree to which an engineer can accurately and confidently reason about a system's operational behavior and its invariants under both typical and extreme operating conditions. Because unmanaged complexity is a leading cause of operational outages and security breaches, designing for understandability is a fundamental reliability principle.
+**System understandability** is the degree to which an engineer can accurately and confidently reason about a system's operational behavior and its invariants under both typical and extreme operating conditions. Because unmanaged complexity is a leading cause of operational outages and security breaches, designing for understandability is a fundamental reliability principle — and one of the cheapest ways to improve both reliability assessment and incident response, since a simpler design shrinks unanticipated interaction surfaces and is easier to reason about under stress (BSRS ch. 1 cites simplicity as improving the ability to assess reliability *and* security together).
 
 ### Why Understandability Matters for Reliability
 

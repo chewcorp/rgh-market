@@ -7,6 +7,8 @@ description: >
 sources:
   - title: Superforecasting
     resource: "Superforecasting (Tetlock, Gardner), ch. 3"
+  - title: "Reliable Machine Learning: Applying SRE Principles to ML in Production"
+    resource: "Reliable Machine Learning (Chen, Murphy, Parisa, Sculley, Underwood), ch. 5"
 ---
 
 **Calibration**: if a forecaster says "70% chance" across many events, do those
@@ -26,3 +28,9 @@ but useless. Good forecasting needs both, scored together via the
 Contrast with the [wrong-side-of-maybe fallacy](wrong-side-of-maybe-fallacy.md):
 public judgment often treats any >50% forecast that fails as wrong, ignoring
 calibration entirely.
+
+Operational check: bucket judgments by score decile and compare mean predicted
+versus observed rates within each bucket. Miscalibration concentrates near the
+extremes — systematic over-prediction on truly-low cases, under-prediction on
+truly-high ones — so aggregate calibration can hide edge failure; check slices
+too (Reliable ML, ch. 5).

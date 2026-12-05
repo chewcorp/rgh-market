@@ -7,8 +7,6 @@ description: >
 sources:
   - title: Patterns for API Design
     resource: "Patterns for API Design (Zimmermann et al.), ch. 3, ch. 7"
-  - title: API Design Patterns
-    resource: "API Design Patterns (Geewax), conditional retrieval"
 ---
 
 A **conditional request** carries [metadata elements](metadata-element.md) — in

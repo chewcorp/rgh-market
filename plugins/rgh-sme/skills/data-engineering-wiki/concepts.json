@@ -4,17 +4,17 @@
     {
       "concept_id": "accumulating-snapshot-load-mechanics",
       "description": "Why loading an accumulating-snapshot fact table means repeatedly destructively updating the same row as a process progresses, and the physical-storage cost that comes with it.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0011630223525967158,
+      "pagerank": 0.0022046585568229055,
       "title": "Accumulating Snapshot Load Mechanics"
     },
     {
       "concept_id": "aggregate-table-load-consistency",
       "description": "Keeping a pre-computed aggregate table's load in lockstep with the atomic base table it summarizes, including when a rebuild is unavoidable versus when an incremental update suffices.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 10,
       "outbound_link_count": 3,
-      "pagerank": 0.010786886949573114,
+      "pagerank": 0.017875459994186133,
       "title": "Aggregate Table Load Consistency"
     },
     {
@@ -22,7 +22,7 @@
       "description": "Embedding a precomputed aggregate (lifetime spend, last year's total) as a dimension attribute so users can constrain on it directly, and the ongoing load burden that convenience creates.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.004796938956757545,
+      "pagerank": 0.0069571534997127805,
       "title": "Aggregated Fact as a Dimension Attribute"
     },
     {
@@ -30,15 +30,15 @@
       "description": "How long a streaming pipeline retains window state and still processes late records after the watermark passes a window's end, bounding state cost under heuristic watermarks.",
       "inbound_link_count": 5,
       "outbound_link_count": 1,
-      "pagerank": 0.005643636334113868,
+      "pagerank": 0.005095112797745726,
       "title": "Allowed Lateness Horizon"
     },
     {
       "concept_id": "audit-dimension",
       "description": "Attaching the metadata context present at load time \u2014 as a real dimension row on the fact itself \u2014 so a fact's provenance and quality confidence travel with it rather than living only in separate operational logs.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.0031348359272804754,
+      "pagerank": 0.004869396848963307,
       "title": "Audit Dimension"
     },
     {
@@ -46,7 +46,7 @@
       "description": "Accumulating aggregate counts and sums during extraction and comparing them against the source and against load results, to give a pipeline's output a defensible claim of matching the source system.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0012853079958305175,
+      "pagerank": 0.0011695876784072418,
       "title": "Audit Statistics Tie-Back"
     },
     {
@@ -54,7 +54,7 @@
       "description": "Pushing enterprise surrogate keys and other derived enrichment back toward earlier, lower-latency stages of a multi-hop pipeline, instead of treating data flow as strictly one-directional toward the warehouse.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Backflow of Durable Keys to Earlier Pipeline Stages"
     },
     {
@@ -62,7 +62,7 @@
       "description": "Three successive architectural attempts to serve both batch and real-time views from one pipeline, and why treating batch as bounded streaming won out over running two separate systems.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.00244212586465584,
+      "pagerank": 0.0021624422037546725,
       "title": "Batch/Streaming Unification Architectures (Lambda, Kappa, Dataflow Model)"
     },
     {
@@ -70,7 +70,7 @@
       "description": "Why streaming is the underlying nature of data and batch is just a convenient chunking of it, and how to decide which fits a given pipeline.",
       "inbound_link_count": 9,
       "outbound_link_count": 1,
-      "pagerank": 0.015649914830018874,
+      "pagerank": 0.014275477581166906,
       "title": "Batch vs. Streaming Ingestion"
     },
     {
@@ -78,7 +78,7 @@
       "description": "Persisting the durable keys of a customer (or product) cohort identified by a complex query, so later analysis can reuse the cohort as a plain join constraint instead of recomputing it.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Behavior Study Group Table"
     },
     {
@@ -86,7 +86,7 @@
       "description": "Pushing past-behavior computation into the load so end users can filter on it directly, and the two load-design rules that keep the resulting dimension attribute from breaking under its own maintenance.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0029449505017730684,
+      "pagerank": 0.003778620551128718,
       "title": "Behavioral Dimension Load Mechanics"
     },
     {
@@ -94,23 +94,31 @@
       "description": "Why all data is fundamentally an ongoing stream, and batch is only ever a convenient artificial boundary imposed on it.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.002400292432136705,
+      "pagerank": 0.0021568956534525553,
       "title": "Bounded vs. Unbounded Data"
     },
     {
       "concept_id": "bridge-table-incremental-maintenance",
       "description": "Loading a ragged-hierarchy bridge table so a structural change touches only the affected paths, instead of forcing a full rebuild or a relabeling cascade across the whole tree.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.0016913489998228478,
+      "pagerank": 0.002573997367149828,
       "title": "Hierarchy Bridge Table Incremental Maintenance"
+    },
+    {
+      "concept_id": "centipede-fact-table-anti-pattern",
+      "description": "Why exploding every hierarchy level or low-cardinality flag into its own dimension foreign key on a fact table creates an unmaintainable load and query surface \u2014 and what to do instead.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.000821829904072365,
+      "title": "Centipede Fact Table Anti-Pattern"
     },
     {
       "concept_id": "centralized-cleansing-logic",
       "description": "Why data-cleaning code belongs in one reviewable place in a pipeline rather than scattered across every stage that happens to touch the data.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0012853079958305175,
+      "pagerank": 0.0012860135815037916,
       "title": "Centralized Cleansing Logic"
     },
     {
@@ -118,15 +126,15 @@
       "description": "Whether one shared orchestrator coordinates every team's pipelines or each team runs its own, and the gatekeeping-vs-coordination-cost trade-off between them.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Centralized vs. Decentralized Orchestration Ownership"
     },
     {
       "concept_id": "change-data-capture",
       "description": "Three mechanisms for propagating source-row changes into a pipeline, and the push/pull and load-on-source trade-offs between them.",
-      "inbound_link_count": 12,
+      "inbound_link_count": 14,
       "outbound_link_count": 8,
-      "pagerank": 0.018207976561409465,
+      "pagerank": 0.016685353053701852,
       "title": "Change Data Capture (CDC)"
     },
     {
@@ -134,7 +142,7 @@
       "description": "A queryable change-capture object that accumulates deltas since the last read and drains only when a downstream load actually consumes it, plus gating a job to run only when there's real work waiting.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.006955315264157812,
+      "pagerank": 0.007181898829982884,
       "title": "Change Stream Consumption Pattern"
     },
     {
@@ -142,7 +150,7 @@
       "description": "A concrete test for deciding whether a proposed ETL cleansing step belongs in the pipeline at all \u2014 does it still leave the result consistent with what the operational source system itself would report.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Cleansing Scope Consistency Test"
     },
     {
@@ -150,7 +158,7 @@
       "description": "Standardizing on one canonical schema that every source system's data gets mapped into, instead of picking one source's own format as the target or building bespoke per-pair mappings.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Common Data Model for Multi-Source Integration"
     },
     {
@@ -158,7 +166,7 @@
       "description": "Why a strict chain-of-custody compliance requirement rules out overwriting fact rows at all, and the five extra columns that turn any overwrite into a fully reconstructable version history instead.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Compliance-Driven Bitemporal Fact Versioning"
     },
     {
@@ -166,23 +174,39 @@
       "description": "Decoupling how much data a platform can hold from how much processing power is applied to it, and why this is what let cloud warehouses absorb big-data-scale workloads.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.022539715196822612,
+      "pagerank": 0.020356567878084996,
       "title": "Compute/Storage Separation"
     },
     {
       "concept_id": "conformed-dimension-publish-subscribe",
       "description": "Delivering a conformed dimension from one central publisher to every fact table that consumes it, in lockstep, so drill-across queries never compare two fact tables against different dimension versions.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.004148389098539915,
+      "pagerank": 0.005549716423139339,
       "title": "Conformed Dimension Publish/Subscribe Delivery"
+    },
+    {
+      "concept_id": "conforming-incremental-attribute-growth",
+      "description": "Growing cross-process dimension consistency one shared attribute at a time rather than waiting for a fully unified master dimension before any mart ships.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.000821829904072365,
+      "title": "Conforming Incremental Attribute Growth"
+    },
+    {
+      "concept_id": "consolidated-fact-table-load",
+      "description": "Combining same-grain facts from multiple business processes into one fact table to simplify cross-process analysis at the cost of heavier ETL.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.000821829904072365,
+      "title": "Consolidated Fact Table Load"
     },
     {
       "concept_id": "copy-on-write-load-cost",
       "description": "Why an upsert or merge is expensive in file-based columnar storage, and how to keep near-real-time update pipelines from overwhelming a warehouse.",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.008678276760255312,
+      "pagerank": 0.008505159834098096,
       "title": "Copy-on-Write Load Cost"
     },
     {
@@ -190,7 +214,7 @@
       "description": "Window assignment and optional merging as the two building blocks for windowing strategies beyond fixed, sliding, and stock session windows.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0014309690591205817,
+      "pagerank": 0.0012963638936704476,
       "title": "Custom Streaming Windowing"
     },
     {
@@ -198,7 +222,7 @@
       "description": "Enforcing who can access what data at the access point itself \u2014 an API, a virtualization layer \u2014 rather than trusting every consumer to comply with a written policy.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.004575651737521486,
+      "pagerank": 0.004200814745115483,
       "title": "Data Access Policy Enforcement"
     },
     {
@@ -206,7 +230,7 @@
       "description": "A centralized metadata store spanning operational and analytical sources that makes datasets findable and their relationships and lineage visible.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0020539351768300356,
+      "pagerank": 0.0018726663157708845,
       "title": "Data Catalog"
     },
     {
@@ -214,7 +238,7 @@
       "description": "A written agreement between a source system's owner and the team ingesting from it, stating what data is extracted, how, how often, and who to contact.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.003818111061136423,
+      "pagerank": 0.003465895006750126,
       "title": "Data Contract"
     },
     {
@@ -222,7 +246,7 @@
       "description": "The five stages a pipeline's data passes through \u2014 generation, storage, ingestion, transformation, serving \u2014 plus the cross-cutting undercurrents that make every stage work in practice.",
       "inbound_link_count": 1,
       "outbound_link_count": 8,
-      "pagerank": 0.0011991208876681084,
+      "pagerank": 0.0010874175081807705,
       "title": "The Data Engineering Lifecycle"
     },
     {
@@ -230,7 +254,7 @@
       "description": "Layering unified access, governance, and real-time capability onto a modern data warehouse so any consumer inside or outside the organization can reach any data without knowing where it physically lives.",
       "inbound_link_count": 1,
       "outbound_link_count": 7,
-      "pagerank": 0.0011664194767793993,
+      "pagerank": 0.001071056180074579,
       "title": "Data Fabric Architecture"
     },
     {
@@ -238,7 +262,7 @@
       "description": "Querying multiple heterogeneous sources as if they were one, without first centralizing the data into a warehouse or lake \u2014 and why it's a poor substitute for a real ingestion pipeline against a live production source.",
       "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.010841325344244772,
+      "pagerank": 0.009303360236016352,
       "title": "Data Federation and Virtualization"
     },
     {
@@ -246,7 +270,7 @@
       "description": "Establishing an organization-wide framework and center of excellence for data policy before building pipelines, rather than bolting governance on after the fact.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0028509033694792416,
+      "pagerank": 0.002607176352900489,
       "title": "Data Governance Program"
     },
     {
@@ -254,7 +278,7 @@
       "description": "A centralized exchange point that replaces point-to-point interfaces between operational systems, distinct from a lake or warehouse because its job is distribution, not analytics.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Data Hub Integration Pattern"
     },
     {
@@ -262,7 +286,7 @@
       "description": "The dump-everything-in-raw-form pattern for centralizing data without imposing structure up front, and the operational failure modes that made \"data lake 1.0\" a cautionary tale for many teams.",
       "inbound_link_count": 12,
       "outbound_link_count": 7,
-      "pagerank": 0.014914160061658365,
+      "pagerank": 0.013408561406090784,
       "title": "Data Lake Architecture"
     },
     {
@@ -270,7 +294,7 @@
       "description": "Dividing a data lake into raw, conformed, cleansed, and presentation zones of increasing quality, instead of dumping every file into one flat folder.",
       "inbound_link_count": 3,
       "outbound_link_count": 8,
-      "pagerank": 0.0035675931912267003,
+      "pagerank": 0.003273014049397645,
       "title": "Data Lake Zone Layering"
     },
     {
@@ -278,7 +302,7 @@
       "description": "Adding warehouse-style structure, data management, and ACID transactions on top of object storage, closing the gap that made data-lake-1.0 fail.",
       "inbound_link_count": 7,
       "outbound_link_count": 6,
-      "pagerank": 0.0057188578451723635,
+      "pagerank": 0.005117117215393087,
       "title": "Data Lakehouse"
     },
     {
@@ -286,7 +310,7 @@
       "description": "Recording an audit trail of a dataset's processing history and upstream dependencies, and what it's used for operationally.",
       "inbound_link_count": 12,
       "outbound_link_count": 1,
-      "pagerank": 0.06141973095971711,
+      "pagerank": 0.05750224852157447,
       "title": "Data Lineage"
     },
     {
@@ -294,7 +318,7 @@
       "description": "Decentralizing analytical data ownership to the domain teams that produce it, as an alternative to one team centralizing everything into a single warehouse or lake.",
       "inbound_link_count": 5,
       "outbound_link_count": 12,
-      "pagerank": 0.0036729639153468075,
+      "pagerank": 0.0035184883698768754,
       "title": "Data Mesh"
     },
     {
@@ -302,7 +326,7 @@
       "description": "The three roles a domain's analytical data product can play in a data mesh \u2014 origin, cross-domain combination, or consumer-specific fit \u2014 and why telling them apart matters for pipeline ownership.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0011664194767793993,
+      "pagerank": 0.001071056180074579,
       "title": "Data Mesh Domain Data Types (Source-Aligned, Aggregate, Consumer-Aligned)"
     },
     {
@@ -310,7 +334,7 @@
       "description": "Three levels of technology decentralization a self-serve data mesh platform can adopt, trading operational simplicity against domain autonomy.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0011664194767793993,
+      "pagerank": 0.001071056180074579,
       "title": "Data Mesh Infrastructure Topologies (Type 1\u20133)"
     },
     {
@@ -318,7 +342,7 @@
       "description": "Dropping or tokenizing sensitive fields before they enter the pipeline, since data that was never collected can't leak later.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Data Minimization at Ingestion"
     },
     {
@@ -326,7 +350,7 @@
       "description": "Analyzing a candidate source's content, consistency, and structure before building a pipeline against it, so problems surface as an early go/no-go rather than as a late, career-risking discovery.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0030297477098056476,
+      "pagerank": 0.002734061177750816,
       "title": "Data Profiling Before Ingestion"
     },
     {
@@ -334,7 +358,7 @@
       "description": "The three characteristics used to judge whether data matches what the business expects of it, as a basis for building validation gates.",
       "inbound_link_count": 8,
       "outbound_link_count": 2,
-      "pagerank": 0.01386694129067755,
+      "pagerank": 0.012834596677280754,
       "title": "Data Quality Dimensions (Accuracy, Completeness, Timeliness)"
     },
     {
@@ -342,7 +366,7 @@
       "description": "The two styles of validation gate a pipeline can run \u2014 simple binary rule checks and distributional/statistical checks \u2014 and why the second is needed to catch subtler regressions the first can't see.",
       "inbound_link_count": 7,
       "outbound_link_count": 2,
-      "pagerank": 0.009563907731593534,
+      "pagerank": 0.008765787244150482,
       "title": "Data Quality Validation Tests (Binary vs. Statistical)"
     },
     {
@@ -350,7 +374,7 @@
       "description": "The engineering side of deciding when data gets archived or destroyed, and why regulation makes active destruction a pipeline requirement rather than an optional cleanup task.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.009732176423234262,
+      "pagerank": 0.009001313695724341,
       "title": "Data Retention and Lifecycle Management"
     },
     {
@@ -358,7 +382,7 @@
       "description": "Classifying data as hot, lukewarm, or cold by access frequency to choose the right storage tier and control cost.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.015208505038955258,
+      "pagerank": 0.013801783023604986,
       "title": "Data Temperature Tiering"
     },
     {
@@ -366,7 +390,7 @@
       "description": "How Data Vault's insert-only Hub/Link/Satellite structure gets loaded so that raw facts stay permanently auditable and separate from any business interpretation applied downstream.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.001098829560398644,
+      "pagerank": 0.00099646875871719,
       "title": "Data Vault Load Mechanics (Hubs, Links, Satellites)"
     },
     {
@@ -374,7 +398,7 @@
       "description": "The organizational pattern (OLAP/OLTP separation, centralization via ETL/ELT, department-level data marts) that defines a data warehouse, independent of its underlying technical implementation.",
       "inbound_link_count": 13,
       "outbound_link_count": 8,
-      "pagerank": 0.013449322489943747,
+      "pagerank": 0.011544468007703547,
       "title": "Data Warehouse Architecture"
     },
     {
@@ -382,7 +406,7 @@
       "description": "What, Where, When, and How as the four independent dimensions that configure any unbounded-data pipeline's output shape, latency, and correctness.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0017851857629499546,
+      "pagerank": 0.001611490016564382,
       "title": "The Dataflow Model Four Questions"
     },
     {
@@ -390,7 +414,7 @@
       "description": "Automation, observability/monitoring, and incident response as the three technical pillars that make a pipeline's correctness and delivery guarantees actually hold in production.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0010336577781441788,
+      "pagerank": 0.0009373680143371489,
       "title": "DataOps' Three Technical Pillars"
     },
     {
@@ -398,7 +422,7 @@
       "description": "Keeping prior versions of a dataset addressable for recovery and history tracking, and the low-cost virtual-copy technique object storage makes possible.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.001716422795135712,
+      "pagerank": 0.0015467549167538556,
       "title": "Dataset Versioning and Zero-Copy Cloning"
     },
     {
@@ -406,7 +430,7 @@
       "description": "Rerouting events that fail ingestion to a separate quarantine queue instead of blocking or discarding the rest of the flow, so they can be diagnosed and reprocessed later.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0055694240197859,
+      "pagerank": 0.005084167604416004,
       "title": "Dead-Letter Queue"
     },
     {
@@ -414,15 +438,15 @@
       "description": "Why a primary key or foreign key in a cloud warehouse is often only documentation, not a guarantee \u2014 and why that pushes uniqueness and referential-integrity validation into the pipeline itself.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0028780647584881885,
+      "pagerank": 0.0026418680460988733,
       "title": "Declared vs. Enforced Constraints"
     },
     {
       "concept_id": "deduplication-and-survivorship",
       "description": "Matching the same real-world entity across source systems and merging the matched records into one row using a priority rule per column, when identical keys alone can't be trusted to find every duplicate.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.003248203364008588,
+      "pagerank": 0.0033867272460495214,
       "title": "Deduplication and Survivorship"
     },
     {
@@ -430,7 +454,7 @@
       "description": "Why defaulting a field to a valid-looking value while awaiting a confirming update conflates \"not yet known\" with \"confirmed negative,\" and silently corrupts downstream output if the confirmation never arrives.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0049709123781810395,
+      "pagerank": 0.0045472898876392585,
       "title": "Default Value Masks Missing Data"
     },
     {
@@ -438,7 +462,7 @@
       "description": "The two realistic message-delivery guarantees a pipeline can build against, and why idempotency \u2014 not the guarantee itself \u2014 is what actually protects correctness.",
       "inbound_link_count": 10,
       "outbound_link_count": 8,
-      "pagerank": 0.008533686880915716,
+      "pagerank": 0.007747977477038402,
       "title": "Delivery Guarantees (Exactly-Once vs. At-Least-Once)"
     },
     {
@@ -446,15 +470,23 @@
       "description": "Why CDC- and event-driven pipelines keeping secondary stores in sync won out over distributed transactions as the way to update multiple systems from one change.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Derived Data vs. Distributed Transactions"
+    },
+    {
+      "concept_id": "dimension-housekeeping-columns",
+      "description": "Non-analytic columns carried on a dimension table to support the load process itself \u2014 currency flags, effective dates, change hashes, and creation/update audit fields.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.000821829904072365,
+      "title": "Dimension Housekeeping Columns"
     },
     {
       "concept_id": "distributed-scheduler-reliability",
       "description": "Why a single cron host is a scheduling single point of failure, and the leader-election and lease mechanisms a distributed scheduler uses to avoid duplicate or dropped runs across a failover.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.016075038664550997,
+      "pagerank": 0.015847479450972802,
       "title": "Distributed Scheduler Reliability"
     },
     {
@@ -462,23 +494,31 @@
       "description": "A pipeline-assigned, permanently stable identifier for a real-world entity, used when the source system's own natural key isn't guaranteed to stay constant over the entity's lifetime.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.003760832166966926,
+      "pagerank": 0.0034101245493665263,
       "title": "Durable (Supernatural) Key"
     },
     {
       "concept_id": "error-event-schema",
       "description": "A centralized dimensional schema recording every error a pipeline's quality screens throw, at two grains, so error volume can be measured and traced over time.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0016491781430139105,
+      "pagerank": 0.004025204888500258,
       "title": "Error Event Schema"
+    },
+    {
+      "concept_id": "etl-job-control-metadata",
+      "description": "What a metadata-driven job scheduler must capture beyond firing tasks on a clock \u2014 dependencies, readiness events, duration history, and escalation hooks.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.000821829904072365,
+      "title": "ETL Job Control Metadata"
     },
     {
       "concept_id": "etl-vs-elt",
       "description": "Whether transformation happens in a dedicated tool before loading (ETL) or inside the target platform after loading (ELT), and why the latter has become the default with cloud warehouses.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.015108940229357798,
+      "pagerank": 0.013485431931000384,
       "title": "ETL vs. ELT"
     },
     {
@@ -486,7 +526,7 @@
       "description": "The three distinct timestamps a streaming pipeline must track separately, and why conflating them breaks late-data and windowing logic.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.001285603173431368,
+      "pagerank": 0.0011642715465462416,
       "title": "Event Time, Ingestion Time, and Process Time"
     },
     {
@@ -494,7 +534,7 @@
       "description": "Keeping raw extracted data on disk after each major pipeline stage by default, because re-extracting it from the source later may no longer be possible.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.009919856886341673,
+      "pagerank": 0.00926388847358813,
       "title": "Archiving Staged Extracts for Reprocessing"
     },
     {
@@ -502,23 +542,39 @@
       "description": "Whether an extract step writes to an intermediate file before loading or pipes data directly into the target, and the restartability trade-off between them.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.003968365487801165,
+      "pagerank": 0.0036742482403428634,
       "title": "Extraction Transfer Method (File-Based vs. Streaming)"
+    },
+    {
+      "concept_id": "fact-table-surrogate-key-uses",
+      "description": "Why assigning a sequential integer primary key to each loaded fact row pays off for load recovery, corrections, and parent/child fact designs beyond mere tradition.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0009216235352979792,
+      "title": "Fact Table Surrogate Key Uses"
     },
     {
       "concept_id": "fact-to-fact-join-cardinality-trap",
       "description": "Why joining two fact tables directly through a shared dimension produces silently wrong totals whenever their cardinalities relative to that dimension differ, and the two load-time fixes.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0016114773678199835,
+      "pagerank": 0.0021145594381949714,
       "title": "Fact-to-Fact Join Cardinality Trap"
+    },
+    {
+      "concept_id": "factless-fact-table-load",
+      "description": "Loading a fact table that records dimensional intersections or coverage events with no numeric measures \u2014 and using coverage-minus-activity for \"did not happen\" analysis.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.000821829904072365,
+      "title": "Factless Fact Table Load"
     },
     {
       "concept_id": "file-format-selection-for-pipelines",
       "description": "Why the choice between row-based and columnar serialization formats is a real performance lever in pipeline design, not an interchangeable detail.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "File Format Selection for Pipelines"
     },
     {
@@ -526,15 +582,15 @@
       "description": "The low-level escape hatch beyond raw grouping and incremental combining \u2014 typed state fields, fine-grained read/write, and event- or processing-time timers for scheduling when complex logic runs.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.002972490962022122,
+      "pagerank": 0.00265918791853175,
       "title": "Generalized Streaming State API"
     },
     {
       "concept_id": "hash-based-change-detection",
       "description": "Concatenating and hashing a row's tracked columns into one value so a load can detect whether anything changed with a single equality check instead of comparing every column individually.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.009390943615036155,
+      "pagerank": 0.009127933720631705,
       "title": "Hash-Based Change Detection"
     },
     {
@@ -542,7 +598,7 @@
       "description": "Distributing a measurement recorded only at a coarser grain (a header-level freight charge, an overhead cost) down to the finer grain of the fact rows it needs to be sliced by, using business-supplied rules.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Header-to-Line Fact Allocation"
     },
     {
@@ -550,7 +606,7 @@
       "description": "How a pipeline builds an event-time watermark from a messaging source that exposes only processing-time backlog signals, using a dual-subscription tracking pattern.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0014309690591205817,
+      "pagerank": 0.0012963638936704476,
       "title": "Heuristic Source Watermarks for Pub/Sub"
     },
     {
@@ -558,7 +614,7 @@
       "description": "Why a Type 2 change to one member of a bridged hierarchy forces every other member of that same tree to be versioned too, not just the changed node's own ancestors and descendants.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0013854667338579537,
+      "pagerank": 0.0015511291582477823,
       "title": "Hierarchy Bridge Type 2 Ripple Effect"
     },
     {
@@ -566,7 +622,7 @@
       "description": "Why a one-time historic backfill and the ongoing incremental load usually need separate implementations even though they apply the same transformation rules, and what each can afford that the other can't.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Historic vs. Incremental Load as Separate Processes"
     },
     {
@@ -574,15 +630,15 @@
       "description": "The load-time work needed to expose a \"what's true today\" attribute on top of Type-2 history, without losing the point-in-event accuracy Type 2 exists to preserve.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.005815549689169695,
+      "pagerank": 0.004916319757070709,
       "title": "Hybrid SCD Current-Value Backfill (Type 6 / Type 7)"
     },
     {
       "concept_id": "idempotent-and-replayable-jobs",
       "description": "Designing a pipeline job so running it twice on the same input produces the same result, which is what makes safe retry and backfill possible.",
-      "inbound_link_count": 15,
+      "inbound_link_count": 16,
       "outbound_link_count": 4,
-      "pagerank": 0.027950625752425448,
+      "pagerank": 0.027136641987553934,
       "title": "Idempotent and Replayable Jobs"
     },
     {
@@ -590,23 +646,31 @@
       "description": "Two ends of the streaming state spectrum \u2014 buffering all raw inputs versus maintaining compact associative accumulators \u2014 and when each suffices.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0022967925416467255,
+      "pagerank": 0.0020280728290809355,
       "title": "Incremental Combining vs. Raw Grouping"
+    },
+    {
+      "concept_id": "incremental-dimension-change-detection",
+      "description": "Finding new and changed dimension rows on each load cycle without scanning every column of every existing row when the dimension is large.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 5,
+      "pagerank": 0.00099646875871719,
+      "title": "Incremental Dimension Change Detection"
     },
     {
       "concept_id": "incremental-vs-full-extraction",
       "description": "The two ways to get data out of a CRUD-based source \u2014 pull the current state, or pull the history of changes \u2014 and what each buys and costs.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.008698512843133754,
+      "pagerank": 0.0077420786419769875,
       "title": "Incremental vs. Full (Snapshot) Extraction"
     },
     {
       "concept_id": "inferred-member-pattern",
       "description": "Assigning a placeholder dimension row with dummy attributes when a fact arrives before its dimensional context is known, instead of pointing the fact at a shared default row or making the fact wait.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.028420964738627975,
+      "pagerank": 0.030279693021241474,
       "title": "Inferred Member Pattern for Early-Arriving Facts"
     },
     {
@@ -614,31 +678,47 @@
       "description": "Dropping or sampling a fraction of incoming data at ingestion to control downstream processing cost, and why the sampling has to be rate-aware to avoid quietly losing burst detail.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.00337083002909915,
+      "pagerank": 0.0030154190337201184,
       "title": "Ingestion-Time Sampling Tradeoff"
     },
     {
       "concept_id": "insert-only-history-pattern",
       "description": "Retaining history by always inserting a new timestamped row instead of updating in place, and the two costs (table growth, expensive current-state lookups) that come with it.",
-      "inbound_link_count": 21,
-      "outbound_link_count": 6,
-      "pagerank": 0.023371372611085014,
+      "inbound_link_count": 23,
+      "outbound_link_count": 8,
+      "pagerank": 0.024895874253546793,
       "title": "Insert-Only History Pattern"
+    },
+    {
+      "concept_id": "junk-dimension-load-mechanics",
+      "description": "Building and maintaining a small dimension table from leftover fact-row flag and text attributes, either pre-materialized or assembled on-the-fly during fact processing.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.001171107613362015,
+      "title": "Junk Dimension Load Mechanics"
     },
     {
       "concept_id": "kimball-bus-vs-inmon-cif-architecture",
       "description": "The two classic disciplined answers to data marts multiplying without coordination \u2014 a centralized normalized warehouse marts are dependently derived from, versus independent marts held consistent by a conformed dimension bus \u2014 and why they've converged in practice.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0027787787776290575,
+      "pagerank": 0.0025989530548740686,
       "title": "Kimball Bus vs. Inmon CIF \u2014 Two Ways to Build a Multi-Mart Warehouse"
+    },
+    {
+      "concept_id": "kimball-dwbi-layered-architecture",
+      "description": "The four-layer Kimball pattern \u2014 sources, ETL back room, dimensional presentation area, BI front room \u2014 and why cleansing work belongs in ETL rather than repeated in every consumer.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 6,
+      "pagerank": 0.000821829904072365,
+      "title": "Kimball DW/BI Layered Architecture"
     },
     {
       "concept_id": "lake-bypass-for-clean-relational-sources",
       "description": "Loading already-structured source data straight into the warehouse instead of staging it through the lake first, and what that trade-off gives up.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.001210331841945901,
+      "pagerank": 0.0010982755431816682,
       "title": "Bypassing the Lake for Clean Relational Sources"
     },
     {
@@ -646,23 +726,23 @@
       "description": "Weighing a lakehouse's one-repository simplicity against the query speed, security, and metadata reliability an RDW copy still buys.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.002028904079045919,
+      "pagerank": 0.0018330990586265879,
       "title": "Single-Repository Lakehouse vs. Dual-Repository Warehouse Copy"
     },
     {
       "concept_id": "late-arriving-data",
       "description": "Data that reaches the pipeline well after the event it describes occurred, and why handling it is a policy decision engineers must set and enforce, not just a technical filter.",
-      "inbound_link_count": 16,
+      "inbound_link_count": 17,
       "outbound_link_count": 1,
-      "pagerank": 0.031043091148316302,
+      "pagerank": 0.03113553193060037,
       "title": "Late-Arriving Data"
     },
     {
       "concept_id": "latency-tier-triage",
       "description": "Forcing a vague \"we want real-time\" business request into one of three concrete latency tiers, each with a different architecture and a different data-quality cost.",
       "inbound_link_count": 3,
-      "outbound_link_count": 4,
-      "pagerank": 0.009472401073610298,
+      "outbound_link_count": 7,
+      "pagerank": 0.010376831064998154,
       "title": "Latency Tier Triage"
     },
     {
@@ -670,7 +750,7 @@
       "description": "Why append-only, partitioned, offset-addressed logs (Kafka, Kinesis) became the default streaming-ingestion broker over transient queue brokers.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.016001220638040967,
+      "pagerank": 0.015055373957910852,
       "title": "Log-Based Message Broker"
     },
     {
@@ -678,7 +758,7 @@
       "description": "Retaining only the latest message per key in a streaming log so the topic itself can serve as a rebuildable snapshot, not just a transient feed.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.005561057005414826,
+      "pagerank": 0.0051540629779488175,
       "title": "Log Compaction"
     },
     {
@@ -686,15 +766,15 @@
       "description": "Why log-based change data capture has a real consumption deadline, not just a performance target, because the source's write-ahead log is never retained forever.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0028408489137559567,
+      "pagerank": 0.0025946488639761213,
       "title": "Log Retention Sets a Hard Deadline for CDC Consumers"
     },
     {
       "concept_id": "master-data-management",
       "description": "Building consistent \"golden records\" for core business entities across a growing or merging organization, and why a pipeline engineer needs to know it exists even without owning it.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.00467214511833666,
+      "pagerank": 0.00455105188036641,
       "title": "Master Data Management (MDM)"
     },
     {
@@ -702,7 +782,7 @@
       "description": "Storing a checksum with every message in a log-based broker so storage and transit corruption can be detected and quarantined at the message level.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.003626459275463299,
+      "pagerank": 0.003381244018045061,
       "title": "Message Checksum Corruption Detection"
     },
     {
@@ -710,15 +790,15 @@
       "description": "Choosing between a batch-oriented framework run at high frequency and a genuine per-event streaming engine, based on actual latency needs rather than technology preference.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0040913619923482565,
+      "pagerank": 0.003094609515751428,
       "title": "Micro-Batch vs. True Streaming"
     },
     {
       "concept_id": "mini-dimension-load-mechanics",
       "description": "Loading a frequently-changing attribute cluster into its own small dimension keyed by attribute combination, joined into the fact table alongside the parent dimension's own key, instead of Type-2-versioning the parent dimension itself.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.0042171959429931904,
+      "pagerank": 0.004488654063464628,
       "title": "Mini-Dimension Load Mechanics"
     },
     {
@@ -726,7 +806,7 @@
       "description": "Blending a data lake with a relational data warehouse via mandatory replication between them, and the five-stage journey data takes through it.",
       "inbound_link_count": 5,
       "outbound_link_count": 7,
-      "pagerank": 0.002504193611706568,
+      "pagerank": 0.002276611104787885,
       "title": "Modern Data Warehouse Architecture (Lake + RDW)"
     },
     {
@@ -734,7 +814,7 @@
       "description": "Why running pipelines and storage across more than one cloud provider is usually driven by data sovereignty rather than cost or resilience, and the concrete pipeline costs that decision carries.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Multi-Cloud Data Platform Trade-Offs"
     },
     {
@@ -742,7 +822,7 @@
       "description": "Loading a monetary fact so it's usable in both its original transaction currency and a standardized corporate currency, without one column per possible currency.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.003438314422984064,
+      "pagerank": 0.003151149052933898,
       "title": "Multi-Currency Fact Storage"
     },
     {
@@ -750,7 +830,7 @@
       "description": "Fanning one source read out into several target tables in a single pass, each with its own insert condition, instead of scanning the source once per target.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Multi-Table Conditional Insert"
     },
     {
@@ -758,7 +838,7 @@
       "description": "Storing a quantity fact once plus its conversion factors, instead of one column per unit of measure different consumer groups want to view it in.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0023675348340169242,
+      "pagerank": 0.002161068275071342,
       "title": "Multi-Unit-of-Measure Fact Storage"
     },
     {
@@ -766,15 +846,23 @@
       "description": "Why organizations split analytical storage into several physically separate data lakes rather than one, and the cross-lake query cost that trade-off buys.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.002717256614825649,
+      "pagerank": 0.002450012619668059,
       "title": "Multiple Data Lakes Rationale"
+    },
+    {
+      "concept_id": "multivalued-bridge-weighting-factor",
+      "description": "Choosing and loading a weighting column on a multivalued-dimension bridge table so facts split correctly across simultaneous dimension members at query time.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 1,
+      "pagerank": 0.000821829904072365,
+      "title": "Multivalued Bridge Weighting Factor"
     },
     {
       "concept_id": "name-address-parsing-and-standardization",
       "description": "Why loading names and addresses into elemental parsed fields instead of generic catch-all columns is a prerequisite for both segmentation analytics and basic data quality.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Name and Address Parsing, Standardization, and Verification"
     },
     {
@@ -782,7 +870,7 @@
       "description": "Why a transformation's output should be named for what it contains rather than whether it's currently a table, view, or materialized view, so its implementation can change without breaking every downstream reference.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Name Objects by Content, Not Implementation Type"
     },
     {
@@ -790,7 +878,7 @@
       "description": "Writing a lossy or derived transformation as a new field alongside the original value instead of overwriting it, so the transformation logic can still be changed later.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Non-Destructive Derived-Field Transformation"
     },
     {
@@ -798,15 +886,23 @@
       "description": "Why a load should replace sentinel values with true NULL in fact measures but replace NULLs with crafted defaults in dimension attributes \u2014 the opposite convention in each direction.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "NULL Handling Differs for Facts vs. Dimensions"
+    },
+    {
+      "concept_id": "olap-cube-load-mechanics",
+      "description": "Loading an OLAP cube from a relational dimensional schema after conventional ETL completes, and why Type 1 dimension overwrites are especially costly at this layer.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.000821829904072365,
+      "title": "OLAP Cube Load Mechanics"
     },
     {
       "concept_id": "oltp-vs-olap",
       "description": "Why transactional application databases and analytical query engines are built for opposite workloads, and why that mismatch is the reason pipelines exist at all.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002720398644437233,
+      "pagerank": 0.0023977075093381834,
       "title": "OLTP vs. OLAP"
     },
     {
@@ -814,15 +910,15 @@
       "description": "An integrated, near-real-time operational repository that sits between source systems and the warehouse, serving tactical queries the warehouse's load cadence is too slow for.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Operational Data Store (ODS)"
     },
     {
       "concept_id": "orchestration-vs-scheduling",
       "description": "Why a dependency-aware DAG orchestrator is a different thing from a time-based scheduler like cron, and what capability that difference buys.",
-      "inbound_link_count": 10,
+      "inbound_link_count": 11,
       "outbound_link_count": 2,
-      "pagerank": 0.03569124739357772,
+      "pagerank": 0.035354451000003916,
       "title": "Orchestration vs. Plain Scheduling"
     },
     {
@@ -830,7 +926,7 @@
       "description": "What to weigh when picking an orchestration engine, illustrated through Airflow's specific strengths and structural weaknesses.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.002342428907813166,
+      "pagerank": 0.0021242213626499907,
       "title": "Orchestrator Selection Trade-offs"
     },
     {
@@ -838,23 +934,39 @@
       "description": "The recurring trade-off between self-hosted open-source pipeline tooling and a cloud provider's managed equivalent, and why most real platforms blend both rather than picking one exclusively.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0016896208514122985,
+      "pagerank": 0.0015322252450874043,
       "title": "Open Source vs. Managed Cloud Platform Choice"
+    },
+    {
+      "concept_id": "partitioned-fact-table-load-sequence",
+      "description": "The ordered steps for bulk-loading a large partitioned fact table with minimal downtime \u2014 disable constraints and indexes, load, rebuild, re-enable.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.000821829904072365,
+      "title": "Partitioned Fact Table Load Sequence"
     },
     {
       "concept_id": "partitioning-and-clustering-for-query-pruning",
       "description": "Splitting and sorting stored data so a query engine can skip the segments it doesn't need, cutting scan volume beyond what columnar storage alone achieves.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.004594519181945334,
+      "pagerank": 0.004436523190399185,
       "title": "Partitioning and Clustering for Query Pruning"
+    },
+    {
+      "concept_id": "periodic-snapshot-load-mechanics",
+      "description": "Loading a fact table whose grain is a repeating time period rather than an individual event, including the hot-rolling current-period pattern that keeps the open period continuously updated.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.0012709012445876293,
+      "title": "Periodic Snapshot Load Mechanics"
     },
     {
       "concept_id": "pipeline-granularity-and-blast-radius",
       "description": "Why decomposing a pipeline into smaller recoverable steps beats one large monolithic job that must fully restart on any failure.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.014040042440016784,
+      "pagerank": 0.013492790897759732,
       "title": "Pipeline Granularity and Blast Radius"
     },
     {
@@ -862,7 +974,7 @@
       "description": "The four kinds of metadata (business, technical, operational, reference) a pipeline generates or depends on, and why operational metadata is usually the most scattered.",
       "inbound_link_count": 5,
       "outbound_link_count": 1,
-      "pagerank": 0.057177672114341396,
+      "pagerank": 0.05350575407360506,
       "title": "Pipeline Metadata Categories"
     },
     {
@@ -870,7 +982,7 @@
       "description": "Declaring pipeline tasks and their dependencies in code so an orchestration engine can interpret and run them, instead of configuring jobs by hand.",
       "inbound_link_count": 6,
       "outbound_link_count": 1,
-      "pagerank": 0.017668217497789802,
+      "pagerank": 0.01730554047829156,
       "title": "Pipelines as Code"
     },
     {
@@ -878,7 +990,7 @@
       "description": "Storing different data types in whichever storage technology best fits their access pattern, instead of forcing everything into one database.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Polyglot Persistence"
     },
     {
@@ -886,7 +998,7 @@
       "description": "Two ways to emulate processing-time windows in an event-time-first streaming model, and why both are order-sensitive unlike event-time windowing.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0012894866486240812,
+      "pagerank": 0.0011690312424905685,
       "title": "Processing-Time Windowing Methods"
     },
     {
@@ -894,15 +1006,15 @@
       "description": "Having consumers pull messages from a broker at their own pace, rather than the broker pushing to consumers, and why that shifts flow control to the consumer.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.003626459275463299,
+      "pagerank": 0.003381244018045061,
       "title": "Pull-Based Consumer Model"
     },
     {
       "concept_id": "quality-screens",
       "description": "Diagnostic filter tests embedded directly in a pipeline's data flow, and the three ways a pipeline can respond when one fails.",
-      "inbound_link_count": 7,
-      "outbound_link_count": 4,
-      "pagerank": 0.009279121949238658,
+      "inbound_link_count": 8,
+      "outbound_link_count": 6,
+      "pagerank": 0.01284732677905529,
       "title": "Quality Screens"
     },
     {
@@ -910,7 +1022,7 @@
       "description": "Load-time rules for handling computed metrics: materialize additive derived facts once in the pipeline, but store non-additive ratios as their separately additive components instead of the ratio itself.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.007180521859405507,
+      "pagerank": 0.006639365114553218,
       "title": "Ratio Decomposition and Derived-Fact Materialization"
     },
     {
@@ -918,7 +1030,7 @@
       "description": "Deciding whether a result gets computed once when data arrives or freshly on every query, and why every index, cache, and materialized view is that same decision applied to a specific piece of work.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Read Path vs. Write Path Precomputation"
     },
     {
@@ -926,15 +1038,15 @@
       "description": "Using a synchronously replicated copy of a production database to absorb batch scans and CDC queries so they don't compete with live application traffic.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.003667652207818969,
+      "pagerank": 0.0033469559290381515,
       "title": "Read Replicas for Analytics Offload"
     },
     {
       "concept_id": "real-time-partition-pattern",
       "description": "Extending a static, heavily-indexed warehouse fact table's history to the current instant with a separate, lightly-indexed hot partition that gets merged in and reset on the next full load.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.002622006847131376,
       "title": "Real-Time Partition Pattern"
     },
     {
@@ -942,7 +1054,7 @@
       "description": "Using EXCEPT/MINUS and INTERSECT to check two datasets against each other as a lightweight data-quality reconciliation technique.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002185564045627239,
+      "pagerank": 0.0019853791566724188,
       "title": "Reconciliation with Set Operators"
     },
     {
@@ -950,7 +1062,7 @@
       "description": "Detecting a physically deleted source row in a delta-loaded fact table by inserting a zeroed logical-deletion record on the next load, instead of scanning backward to find what's missing.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Recovering Deleted Records via Forward-Leading Insertion"
     },
     {
@@ -958,7 +1070,7 @@
       "description": "Why building a \"corrected\" reference dataset by editing a system's own prior output, instead of deriving it independently, silently biases the reference toward that system's existing errors.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Reference Data Anchored to Prior System Output"
     },
     {
@@ -966,7 +1078,7 @@
       "description": "Building a SQL/BI-facing view layer over schema-on-read file storage so consumers get relational usability without the underlying data actually living in a relational database.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0013373933250204824,
+      "pagerank": 0.0012113634764224152,
       "title": "Relational Serving Layer"
     },
     {
@@ -974,7 +1086,7 @@
       "description": "Three ways a \"data warehouse\" build ends up delivering none of a real warehouse's benefits \u2014 copying tables verbatim, unioning sources instead of modeling them, and letting scope creep from an ad hoc request.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.002335241891248803,
+      "pagerank": 0.0020484298000485335,
       "title": "Relational Warehouse Anti-Patterns"
     },
     {
@@ -982,23 +1094,23 @@
       "description": "Recording a fact change as two new rows \u2014 a negating reverse of the old value and the new value \u2014 instead of updating in place, so plain SUM aggregation stays correct at every point in time without window functions.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0011630223525967158,
+      "pagerank": 0.001054681710265465,
       "title": "Reverse-Balance (Mirror-Image) Fact Loading"
     },
     {
       "concept_id": "reverse-etl",
       "description": "Feeding processed pipeline output back into source systems or SaaS platforms, and why it's now treated as a legitimate serving pattern rather than an antipattern.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.002189827294334195,
+      "pagerank": 0.0020728196886007928,
       "title": "Reverse ETL"
     },
     {
       "concept_id": "scd-overwrite-load-mechanics",
       "description": "Two load-time consequences of overwriting a dimension attribute in place \u2014 a performance trap in generic upsert tooling, and mandatory downstream aggregate invalidation \u2014 that Type 2's append-only load avoids.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 11,
       "outbound_link_count": 2,
-      "pagerank": 0.024963304044879564,
+      "pagerank": 0.029224650689828727,
       "title": "SCD Type 1/3 Overwrite Load Mechanics"
     },
     {
@@ -1006,15 +1118,23 @@
       "description": "Getting Type-2-style full history at close to Type-1 load cost, by capturing a change stream's pre-update row images instead of computing history with window functions or extra lookups.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.016822177299606885,
+      "pagerank": 0.01782718109185652,
       "title": "SCD Type 2 Load via Change Stream Before-Images"
+    },
+    {
+      "concept_id": "scd-type5-mini-dimension-outrigger-load",
+      "description": "Embedding a Type 1 foreign key to the current mini-dimension row inside the base dimension so current volatile attributes are reachable without joining through the fact table.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.000821829904072365,
+      "title": "SCD Type 5 Mini-Dimension Outrigger Load"
     },
     {
       "concept_id": "schema-change-governance-tradeoffs",
       "description": "The spectrum between slow command-and-control schema review and fully automatic schema propagation, and why both extremes fail a pipeline in different ways.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Schema Change Governance Trade-offs"
     },
     {
@@ -1022,7 +1142,7 @@
       "description": "The precise, non-symmetric definitions behind \"backward compatible\" and \"forward compatible,\" and the reader/writer schema mechanism a schema registry uses to resolve them.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0034050320685079256,
+      "pagerank": 0.003089490607744671,
       "title": "Backward vs. Forward Schema Compatibility"
     },
     {
@@ -1030,7 +1150,7 @@
       "description": "Why source-system schema is expected to change over time, and the two models (schemaless vs. fixed) a pipeline has to accommodate.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.009358910467971316,
+      "pagerank": 0.008452371401106294,
       "title": "Schema Evolution in Source Systems"
     },
     {
@@ -1038,7 +1158,7 @@
       "description": "Whether a target enforces structure at load time or defers it to whoever reads the data later, and the flexibility/consumability trade-off between the two.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0020953782535017345,
+      "pagerank": 0.0019023409092633762,
       "title": "Schema on Write vs. Schema on Read"
     },
     {
@@ -1046,7 +1166,7 @@
       "description": "A metadata service that tracks schema versions for streaming messages so producers and consumers can evolve independently without breaking deserialization.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.008819225729172146,
+      "pagerank": 0.008003507470268694,
       "title": "Schema Registry"
     },
     {
@@ -1054,7 +1174,7 @@
       "description": "Letting a periodic-snapshot fact table represent a rollup hierarchy by having each row point to its own parent row in the same table, instead of requiring a separate hierarchy structure.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.001341058197420354,
+      "pagerank": 0.0012161327338638336,
       "title": "Self-Referencing Snapshot Drill-Down"
     },
     {
@@ -1062,7 +1182,7 @@
       "description": "Centralizing a business metric's definition in one governed place instead of re-embedding its logic in every ETL script and analyst query that needs it.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.003988902547473478,
+      "pagerank": 0.0038304659507219126,
       "title": "Semantic / Metrics Layer"
     },
     {
@@ -1070,15 +1190,23 @@
       "description": "Why a level-or-balance measure (inventory on hand, account balance) sums correctly across every dimension except time, and the query pitfall that silently breaks its time aggregation if not handled deliberately.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.002761635108066896,
+      "pagerank": 0.002531521508846323,
       "title": "Semi-Additive Fact Aggregation"
+    },
+    {
+      "concept_id": "shrunken-subset-dimension-load",
+      "description": "Building a conformed rollup dimension as a subset of rows and columns from a base dimension, without borrowing surrogate keys from example base rows.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.000821829904072365,
+      "title": "Shrunken Subset Dimension Load"
     },
     {
       "concept_id": "source-system-evaluation",
       "description": "The questions a pipeline designer must answer about a source system before building ingestion against it.",
       "inbound_link_count": 7,
       "outbound_link_count": 5,
-      "pagerank": 0.007959899430025305,
+      "pagerank": 0.007139269132525926,
       "title": "Source System Evaluation"
     },
     {
@@ -1086,15 +1214,15 @@
       "description": "Three interim architectures \u2014 EDW augmentation, a lake used only as staging, and lake-only \u2014 that let an organization keep deriving value from data while migrating toward a full modern data warehouse.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.001470500134920871,
+      "pagerank": 0.0013475018191838825,
       "title": "Stepping-Stone Architectures Toward a Modern Data Warehouse"
     },
     {
       "concept_id": "stovepipe-mart-etl-redundancy",
       "description": "Why letting independent data marts proliferate without a shared repository multiplies ETL load on source systems and produces contradictory numbers across marts.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.002087232270312463,
+      "pagerank": 0.002042810946995312,
       "title": "Stovepipe Data Mart ETL Redundancy"
     },
     {
@@ -1102,7 +1230,7 @@
       "description": "Adding reference-data context to events in flight versus joining two independent streams together, and why differing per-stream latency makes the second much harder than the first.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.001098829560398644,
+      "pagerank": 0.00099646875871719,
       "title": "Stream Enrichment and Stream-to-Stream Joins"
     },
     {
@@ -1110,7 +1238,7 @@
       "description": "Choosing a partition key that both groups related events together and spreads load evenly, and the hotspotting failure mode that happens when it doesn't.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.007531800960222677,
+      "pagerank": 0.007152289089160093,
       "title": "Stream Partition Keys and Hotspotting"
     },
     {
@@ -1118,7 +1246,7 @@
       "description": "Why a stream job can't restart from scratch after a failure the way a batch job can, and the two mechanisms (microbatching, checkpointing) used instead.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0034776745345605426,
+      "pagerank": 0.003149737722883822,
       "title": "Stream Processing Fault Tolerance"
     },
     {
@@ -1126,7 +1254,7 @@
       "description": "Using a streaming platform's retained history to re-derive a batch view or reprocess a range of past events, rather than treating streamed data as disposable once consumed.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.006993213580669936,
+      "pagerank": 0.0065039948129655125,
       "title": "Stream Replay for Reprocessing"
     },
     {
@@ -1134,7 +1262,7 @@
       "description": "How successive panes for the same window relate \u2014 discarding, accumulating, or accumulating with explicit retractions \u2014 and which downstream consumers each mode suits.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.003326914220876093,
+      "pagerank": 0.003007407136347804,
       "title": "Streaming Accumulation Modes"
     },
     {
@@ -1142,7 +1270,7 @@
       "description": "Why exactly-once delivery guarantees correctness of what was processed but not whether all expected data arrived, and how pipelines configure the completeness knob separately.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0060493101645121726,
+      "pagerank": 0.00545902200500392,
       "title": "Streaming Accuracy vs. Completeness"
     },
     {
@@ -1150,7 +1278,7 @@
       "description": "Running a separate, consumer-fed copy of a streaming cluster dedicated to batch loading and ad hoc analysis, so offline consumption never competes with the live production stream.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0019454194067808563,
+      "pagerank": 0.001770134173510593,
       "title": "Streaming Analytics Replica Cluster"
     },
     {
@@ -1158,7 +1286,7 @@
       "description": "Why unbounded-data pipelines need durable state beyond the input log, and how checkpointing partial progress enables correctness and efficiency after failure.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0023122080538963185,
+      "pagerank": 0.002073915931694792,
       "title": "Streaming Persistent State"
     },
     {
@@ -1166,7 +1294,7 @@
       "description": "How MapReduce, Hadoop, Flume, Storm, and Spark each shaped large-scale data processing \u2014 from scalable batch primitives through composable pipelines, weak-consistency streaming, and batch-grade correctness without Lambda duplication.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0028949556562500867,
+      "pagerank": 0.0023624424663792228,
       "title": "Streaming Platform Lineage (MapReduce to Spark)"
     },
     {
@@ -1174,7 +1302,7 @@
       "description": "How MillWheel, Kafka, Cloud Dataflow, Flink, and Beam each advanced out-of-order correctness, durable replay, unified batch/stream semantics, checkpointing, and portable APIs \u2014 the post-Storm lineage of large-scale stream processing.",
       "inbound_link_count": 4,
       "outbound_link_count": 13,
-      "pagerank": 0.0038216244926092277,
+      "pagerank": 0.0034473458538477014,
       "title": "Streaming Platform Lineage (MillWheel to Beam)"
     },
     {
@@ -1182,7 +1310,7 @@
       "description": "The minimal language additions beyond time-varying relations \u2014 stream/table selection, first-class windowing, trigger vocabulary, and system columns \u2014 needed for robust streaming SQL with sensible defaults.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.003475896060823898,
+      "pagerank": 0.003138592892477847,
       "title": "Streaming SQL Extensions"
     },
     {
@@ -1190,7 +1318,7 @@
       "description": "When in processing time a streaming window materializes output, via repeated update triggers, watermark-driven completeness triggers, or both combined.",
       "inbound_link_count": 12,
       "outbound_link_count": 4,
-      "pagerank": 0.005733226473623703,
+      "pagerank": 0.0051703976587729765,
       "title": "Streaming Triggers and Panes"
     },
     {
@@ -1198,7 +1326,7 @@
       "description": "Session, tumbling, and sliding windows as the mechanisms that trigger computation directly off streaming data, and watermarks as the boundary that decides what counts as late.",
       "inbound_link_count": 11,
       "outbound_link_count": 11,
-      "pagerank": 0.006790466474255434,
+      "pagerank": 0.006141027966425609,
       "title": "Streaming Window Types"
     },
     {
@@ -1206,7 +1334,7 @@
       "description": "Tables as data at rest and streams as data in motion, and the three pipeline operation types \u2014 nongrouping, grouping, and ungrouping \u2014 that unify batch and streaming execution.",
       "inbound_link_count": 7,
       "outbound_link_count": 9,
-      "pagerank": 0.005495445382470538,
+      "pagerank": 0.004917843994302,
       "title": "Streams and Tables Duality"
     },
     {
@@ -1214,15 +1342,15 @@
       "description": "Whether a streaming computation checkpoints a downstream record before or after emitting it, and the correctness-versus-latency tradeoff that choice controls.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0024041602195727864,
+      "pagerank": 0.0021805080513723468,
       "title": "Strong vs. Weak Productions"
     },
     {
       "concept_id": "surrogate-key-pipeline",
       "description": "Replacing a fact row's natural keys with the dimension's surrogate keys at load time, and the ordering and integrity rules that make the substitution safe.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 12,
       "outbound_link_count": 6,
-      "pagerank": 0.005244189887907058,
+      "pagerank": 0.009764729997059731,
       "title": "Surrogate Key Pipeline (Fact Load Key Substitution)"
     },
     {
@@ -1230,7 +1358,7 @@
       "description": "Using a fact table's single sequential surrogate key to cleanly back out or resume a load that failed partway through, by constraining on a key range.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.002046150651853364,
+      "pagerank": 0.0018555427280551972,
       "title": "Surrogate-Key-Range Recovery for Fact Loads"
     },
     {
@@ -1238,7 +1366,7 @@
       "description": "Why a warehouse pipeline generates its own meaningless identity column instead of relying directly on the natural key a source system uses.",
       "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.003081375911933944,
+      "pagerank": 0.0035066953946439813,
       "title": "Surrogate Keys vs. Business Keys"
     },
     {
@@ -1246,15 +1374,15 @@
       "description": "Whether pipeline stages must finish in strict sequence before the next can start, versus each event flowing through independently with a buffer absorbing rate spikes.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Synchronous vs. Asynchronous Ingestion Coupling"
     },
     {
       "concept_id": "table-load-patterns",
       "description": "The concrete write patterns available for getting a transformation's output into a target table, and what each one costs in a file-based columnar system.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 8,
       "outbound_link_count": 3,
-      "pagerank": 0.009713777145843521,
+      "pagerank": 0.00993131559829903,
       "title": "Table Load Patterns (Truncate-Reload, Insert-Only, Delete, Upsert/Merge)"
     },
     {
@@ -1262,7 +1390,7 @@
       "description": "Windowing rows by the time intervals during which their values are valid, requiring incremental construction and window shrinking as later rows arrive.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0015866365802069578,
+      "pagerank": 0.0014375303011799874,
       "title": "Temporal Validity Windows"
     },
     {
@@ -1270,15 +1398,23 @@
       "description": "Extending SQL relations to evolve over time while preserving relational closure, with stream and table renderings as two physical views of the same underlying data.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0026070701815188698,
+      "pagerank": 0.002353414576863937,
       "title": "Time-Varying Relations"
+    },
+    {
+      "concept_id": "transaction-fact-load-mechanics",
+      "description": "Loading the largest, most detailed fact table type \u2014 one row per measurement event \u2014 with CDC input, time partitioning, and restart-friendly audit keys.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 7,
+      "pagerank": 0.000821829904072365,
+      "title": "Transaction Fact Load Mechanics"
     },
     {
       "concept_id": "transactional-outbox-pattern",
       "description": "Writing a state change and its change-event in the same database transaction so log-based CDC has something reliable to tail, avoiding the dual-write problem.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.003097620082548243,
+      "pagerank": 0.0028275006701692215,
       "title": "Transactional Outbox Pattern"
     },
     {
@@ -1286,7 +1422,7 @@
       "description": "Why persisting a result for reuse \u2014 not just retrieving it \u2014 is what turns a query into a transformation, and why that distinction is what makes orchestrated pipelines necessary at all.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.001098829560398644,
+      "pagerank": 0.00099646875871719,
       "title": "Transformation vs. Query"
     },
     {
@@ -1294,7 +1430,7 @@
       "description": "Writing a pipeline's proposed changes to a temporary store and validating them before a separate phase commits anything to the real destination, so a canary run can be checked without polluting production output.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Two-Phase Mutation Pattern"
     },
     {
@@ -1302,7 +1438,7 @@
       "description": "Why a Type 1 overwrite on a dimension attribute used by a rollup aggregate silently misattributes historical summary rows once the load reaches the aggregate step, and why Type 2 attributes don't share the problem.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.014571941830056178,
+      "pagerank": 0.01830702240292851,
       "title": "Type 1 Change Corrupts Aggregate Attribution Retroactively"
     },
     {
@@ -1310,7 +1446,7 @@
       "description": "Four categories of pipeline logic for infinite datasets \u2014 time-agnostic, approximate, windowed, and batch-sliced \u2014 and when each fits data-engineering workloads.",
       "inbound_link_count": 0,
       "outbound_link_count": 7,
-      "pagerank": 0.0009062511838044293,
+      "pagerank": 0.000821829904072365,
       "title": "Unbounded Data Processing Approaches"
     },
     {
@@ -1318,7 +1454,7 @@
       "description": "Splitting a warehouse into a raw source layer, a working staging layer, and governed presentation layers, each with a different owner and a different trust level.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.008024776276417721,
+      "pagerank": 0.00837136447819881,
       "title": "Warehouse Layering (Source, Staging, Presentation)"
     },
     {
@@ -1326,7 +1462,7 @@
       "description": "How distributed streaming engines aggregate per-shard watermarks \u2014 via a central service or in-band with data \u2014 and the trade-offs each approach imposes on latency, availability, and debuggability.",
       "inbound_link_count": 2,
       "outbound_link_count": 0,
-      "pagerank": 0.0026472927711453757,
+      "pagerank": 0.002398273213996679,
       "title": "Watermark Aggregation (Centralized vs. In-Band)"
     },
     {
@@ -1334,7 +1470,7 @@
       "description": "Per-key hooks a stream computation can schedule against either wall-clock time or watermark progress, and why the choice between the two changes what the timer actually means.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.002186168020072844,
+      "pagerank": 0.001973829268421659,
       "title": "Watermark and Wall-Time Timers"
     },
     {
@@ -1342,7 +1478,7 @@
       "description": "How a low watermark is computed as a minimum over pending work and propagated through a computation graph, and the policy choices a pipeline still has to make when data arrives behind it.",
       "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.004059582251284087,
+      "pagerank": 0.003669798997298646,
       "title": "Watermark Computation and Propagation"
     }
   ],
@@ -1627,6 +1763,24 @@
       "title": null
     },
     {
+      "source_concept_id": "centipede-fact-table-anti-pattern",
+      "source_path": "centipede-fact-table-anti-pattern.md",
+      "target": "junk-dimension-load-mechanics.md",
+      "target_concept_id": "junk-dimension-load-mechanics",
+      "target_path": "junk-dimension-load-mechanics.md",
+      "text": "junkdimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "centipede-fact-table-anti-pattern",
+      "source_path": "centipede-fact-table-anti-pattern.md",
+      "target": "surrogate-key-pipeline.md",
+      "target_concept_id": "surrogate-key-pipeline",
+      "target_path": "surrogate-key-pipeline.md",
+      "text": "surrogate key pipeline",
+      "title": null
+    },
+    {
       "source_concept_id": "centralized-cleansing-logic",
       "source_path": "centralized-cleansing-logic.md",
       "target": "data-lake-zone-layering.md",
@@ -1876,6 +2030,42 @@
       "target_concept_id": "surrogate-key-pipeline",
       "target_path": "surrogate-key-pipeline.md",
       "text": "surrogate key pipeline",
+      "title": null
+    },
+    {
+      "source_concept_id": "conforming-incremental-attribute-growth",
+      "source_path": "conforming-incremental-attribute-growth.md",
+      "target": "conformed-dimension-publish-subscribe.md",
+      "target_concept_id": "conformed-dimension-publish-subscribe",
+      "target_path": "conformed-dimension-publish-subscribe.md",
+      "text": "dimension managers",
+      "title": null
+    },
+    {
+      "source_concept_id": "conforming-incremental-attribute-growth",
+      "source_path": "conforming-incremental-attribute-growth.md",
+      "target": "deduplication-and-survivorship.md",
+      "target_concept_id": "deduplication-and-survivorship",
+      "target_path": "deduplication-and-survivorship.md",
+      "text": "deduplication and survivorship",
+      "title": null
+    },
+    {
+      "source_concept_id": "consolidated-fact-table-load",
+      "source_path": "consolidated-fact-table-load.md",
+      "target": "conformed-dimension-publish-subscribe.md",
+      "target_concept_id": "conformed-dimension-publish-subscribe",
+      "target_path": "conformed-dimension-publish-subscribe.md",
+      "text": "conformedfacts",
+      "title": null
+    },
+    {
+      "source_concept_id": "consolidated-fact-table-load",
+      "source_path": "consolidated-fact-table-load.md",
+      "target": "fact-to-fact-join-cardinality-trap.md",
+      "target_concept_id": "fact-to-fact-join-cardinality-trap",
+      "target_path": "fact-to-fact-join-cardinality-trap.md",
+      "text": "drill-across",
       "title": null
     },
     {
@@ -3085,6 +3275,42 @@
       "title": null
     },
     {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "audit-dimension.md",
+      "target_concept_id": "audit-dimension",
+      "target_path": "audit-dimension.md",
+      "text": "auditdimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "hash-based-change-detection.md",
+      "target_concept_id": "hash-based-change-detection",
+      "target_path": "hash-based-change-detection.md",
+      "text": "hash-based change detection",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "incremental-dimension-change-detection.md",
+      "target_concept_id": "incremental-dimension-change-detection",
+      "target_path": "incremental-dimension-change-detection.md",
+      "text": "incremental dimension changedetection",
+      "title": null
+    },
+    {
+      "source_concept_id": "dimension-housekeeping-columns",
+      "source_path": "dimension-housekeeping-columns.md",
+      "target": "surrogate-key-pipeline.md",
+      "target_concept_id": "surrogate-key-pipeline",
+      "target_path": "surrogate-key-pipeline.md",
+      "text": "surrogate keypipeline",
+      "title": null
+    },
+    {
       "source_concept_id": "distributed-scheduler-reliability",
       "source_path": "distributed-scheduler-reliability.md",
       "target": "idempotent-and-replayable-jobs.md",
@@ -3145,6 +3371,24 @@
       "target_concept_id": "quality-screens",
       "target_path": "quality-screens.md",
       "text": "quality screen",
+      "title": null
+    },
+    {
+      "source_concept_id": "etl-job-control-metadata",
+      "source_path": "etl-job-control-metadata.md",
+      "target": "aggregate-table-load-consistency.md",
+      "target_concept_id": "aggregate-table-load-consistency",
+      "target_path": "aggregate-table-load-consistency.md",
+      "text": "aggregates",
+      "title": null
+    },
+    {
+      "source_concept_id": "etl-job-control-metadata",
+      "source_path": "etl-job-control-metadata.md",
+      "target": "orchestration-vs-scheduling.md",
+      "target_concept_id": "orchestration-vs-scheduling",
+      "target_path": "orchestration-vs-scheduling.md",
+      "text": "orchestration vs. plain scheduling",
       "title": null
     },
     {
@@ -3256,12 +3500,48 @@
       "title": null
     },
     {
+      "source_concept_id": "fact-table-surrogate-key-uses",
+      "source_path": "fact-table-surrogate-key-uses.md",
+      "target": "idempotent-and-replayable-jobs.md",
+      "target_concept_id": "idempotent-and-replayable-jobs",
+      "target_path": "idempotent-and-replayable-jobs.md",
+      "text": "recovery/restartdesign",
+      "title": null
+    },
+    {
+      "source_concept_id": "fact-table-surrogate-key-uses",
+      "source_path": "fact-table-surrogate-key-uses.md",
+      "target": "table-load-patterns.md",
+      "target_concept_id": "table-load-patterns",
+      "target_path": "table-load-patterns.md",
+      "text": "insert thendelete",
+      "title": null
+    },
+    {
       "source_concept_id": "fact-to-fact-join-cardinality-trap",
       "source_path": "fact-to-fact-join-cardinality-trap.md",
       "target": "conformed-dimension-publish-subscribe.md",
       "target_concept_id": "conformed-dimension-publish-subscribe",
       "target_path": "conformed-dimension-publish-subscribe.md",
       "text": "drill-across",
+      "title": null
+    },
+    {
+      "source_concept_id": "factless-fact-table-load",
+      "source_path": "factless-fact-table-load.md",
+      "target": "insert-only-history-pattern.md",
+      "target_concept_id": "insert-only-history-pattern",
+      "target_path": "insert-only-history-pattern.md",
+      "text": "insert-only history pattern",
+      "title": null
+    },
+    {
+      "source_concept_id": "factless-fact-table-load",
+      "source_path": "factless-fact-table-load.md",
+      "target": "surrogate-key-pipeline.md",
+      "target_concept_id": "surrogate-key-pipeline",
+      "target_path": "surrogate-key-pipeline.md",
+      "text": "surrogate keypipeline",
       "title": null
     },
     {
@@ -3508,6 +3788,51 @@
       "title": null
     },
     {
+      "source_concept_id": "incremental-dimension-change-detection",
+      "source_path": "incremental-dimension-change-detection.md",
+      "target": "change-data-capture.md",
+      "target_concept_id": "change-data-capture",
+      "target_path": "change-data-capture.md",
+      "text": "change datacapture",
+      "title": null
+    },
+    {
+      "source_concept_id": "incremental-dimension-change-detection",
+      "source_path": "incremental-dimension-change-detection.md",
+      "target": "hash-based-change-detection.md",
+      "target_concept_id": "hash-based-change-detection",
+      "target_path": "hash-based-change-detection.md",
+      "text": "hash-based change detection",
+      "title": null
+    },
+    {
+      "source_concept_id": "incremental-dimension-change-detection",
+      "source_path": "incremental-dimension-change-detection.md",
+      "target": "hash-based-change-detection.md",
+      "target_concept_id": "hash-based-change-detection",
+      "target_path": "hash-based-change-detection.md",
+      "text": "hash-based changedetection",
+      "title": null
+    },
+    {
+      "source_concept_id": "incremental-dimension-change-detection",
+      "source_path": "incremental-dimension-change-detection.md",
+      "target": "insert-only-history-pattern.md",
+      "target_concept_id": "insert-only-history-pattern",
+      "target_path": "insert-only-history-pattern.md",
+      "text": "Type 2append",
+      "title": null
+    },
+    {
+      "source_concept_id": "incremental-dimension-change-detection",
+      "source_path": "incremental-dimension-change-detection.md",
+      "target": "scd-overwrite-load-mechanics.md",
+      "target_concept_id": "scd-overwrite-load-mechanics",
+      "target_path": "scd-overwrite-load-mechanics.md",
+      "text": "Type 1 overwrite",
+      "title": null
+    },
+    {
       "source_concept_id": "incremental-vs-full-extraction",
       "source_path": "incremental-vs-full-extraction.md",
       "target": "change-data-capture.md",
@@ -3573,6 +3898,15 @@
     {
       "source_concept_id": "insert-only-history-pattern",
       "source_path": "insert-only-history-pattern.md",
+      "target": "aggregate-table-load-consistency.md",
+      "target_concept_id": "aggregate-table-load-consistency",
+      "target_path": "aggregate-table-load-consistency.md",
+      "text": "aggregaterebuilds",
+      "title": null
+    },
+    {
+      "source_concept_id": "insert-only-history-pattern",
+      "source_path": "insert-only-history-pattern.md",
       "target": "change-data-capture.md",
       "target_concept_id": "change-data-capture",
       "target_path": "change-data-capture.md",
@@ -3625,6 +3959,33 @@
       "title": null
     },
     {
+      "source_concept_id": "insert-only-history-pattern",
+      "source_path": "insert-only-history-pattern.md",
+      "target": "surrogate-key-pipeline.md",
+      "target_concept_id": "surrogate-key-pipeline",
+      "target_path": "surrogate-key-pipeline.md",
+      "text": "surrogate key map",
+      "title": null
+    },
+    {
+      "source_concept_id": "junk-dimension-load-mechanics",
+      "source_path": "junk-dimension-load-mechanics.md",
+      "target": "mini-dimension-load-mechanics.md",
+      "target_concept_id": "mini-dimension-load-mechanics",
+      "target_path": "mini-dimension-load-mechanics.md",
+      "text": "mini-dimension loadmechanics",
+      "title": null
+    },
+    {
+      "source_concept_id": "junk-dimension-load-mechanics",
+      "source_path": "junk-dimension-load-mechanics.md",
+      "target": "surrogate-key-pipeline.md",
+      "target_concept_id": "surrogate-key-pipeline",
+      "target_path": "surrogate-key-pipeline.md",
+      "text": "surrogate key pipeline",
+      "title": null
+    },
+    {
       "source_concept_id": "kimball-bus-vs-inmon-cif-architecture",
       "source_path": "kimball-bus-vs-inmon-cif-architecture.md",
       "target": "conformed-dimension-publish-subscribe.md",
@@ -3640,6 +4001,60 @@
       "target_concept_id": "stovepipe-mart-etl-redundancy",
       "target_path": "stovepipe-mart-etl-redundancy.md",
       "text": "Stand-alone data marts that accumulate without coordination",
+      "title": null
+    },
+    {
+      "source_concept_id": "kimball-dwbi-layered-architecture",
+      "source_path": "kimball-dwbi-layered-architecture.md",
+      "target": "centralized-cleansing-logic.md",
+      "target_concept_id": "centralized-cleansing-logic",
+      "target_path": "centralized-cleansing-logic.md",
+      "text": "cleansing and conforming",
+      "title": null
+    },
+    {
+      "source_concept_id": "kimball-dwbi-layered-architecture",
+      "source_path": "kimball-dwbi-layered-architecture.md",
+      "target": "conformed-dimension-publish-subscribe.md",
+      "target_concept_id": "conformed-dimension-publish-subscribe",
+      "target_path": "conformed-dimension-publish-subscribe.md",
+      "text": "conformeddimensions",
+      "title": null
+    },
+    {
+      "source_concept_id": "kimball-dwbi-layered-architecture",
+      "source_path": "kimball-dwbi-layered-architecture.md",
+      "target": "kimball-bus-vs-inmon-cif-architecture.md",
+      "target_concept_id": "kimball-bus-vs-inmon-cif-architecture",
+      "target_path": "kimball-bus-vs-inmon-cif-architecture.md",
+      "text": "InmonCIF",
+      "title": null
+    },
+    {
+      "source_concept_id": "kimball-dwbi-layered-architecture",
+      "source_path": "kimball-dwbi-layered-architecture.md",
+      "target": "master-data-management.md",
+      "target_concept_id": "master-data-management",
+      "target_path": "master-data-management.md",
+      "text": "master data management",
+      "title": null
+    },
+    {
+      "source_concept_id": "kimball-dwbi-layered-architecture",
+      "source_path": "kimball-dwbi-layered-architecture.md",
+      "target": "reverse-etl.md",
+      "target_concept_id": "reverse-etl",
+      "target_path": "reverse-etl.md",
+      "text": "reverse ETL",
+      "title": null
+    },
+    {
+      "source_concept_id": "kimball-dwbi-layered-architecture",
+      "source_path": "kimball-dwbi-layered-architecture.md",
+      "target": "stovepipe-mart-etl-redundancy.md",
+      "target_concept_id": "stovepipe-mart-etl-redundancy",
+      "target_path": "stovepipe-mart-etl-redundancy.md",
+      "text": "independent datamarts",
       "title": null
     },
     {
@@ -3726,6 +4141,15 @@
     {
       "source_concept_id": "latency-tier-triage",
       "source_path": "latency-tier-triage.md",
+      "target": "inferred-member-pattern.md",
+      "target_concept_id": "inferred-member-pattern",
+      "target_path": "inferred-member-pattern.md",
+      "text": "inferredmember",
+      "title": null
+    },
+    {
+      "source_concept_id": "latency-tier-triage",
+      "source_path": "latency-tier-triage.md",
       "target": "micro-batch-vs-true-streaming.md",
       "target_concept_id": "micro-batch-vs-true-streaming",
       "target_path": "micro-batch-vs-true-streaming.md",
@@ -3739,6 +4163,24 @@
       "target_concept_id": "quality-screens",
       "target_path": "quality-screens.md",
       "text": "quality screens",
+      "title": null
+    },
+    {
+      "source_concept_id": "latency-tier-triage",
+      "source_path": "latency-tier-triage.md",
+      "target": "quality-screens.md",
+      "target_concept_id": "quality-screens",
+      "target_path": "quality-screens.md",
+      "text": "structure and business-rulescreens",
+      "title": null
+    },
+    {
+      "source_concept_id": "latency-tier-triage",
+      "source_path": "latency-tier-triage.md",
+      "target": "real-time-partition-pattern.md",
+      "target_concept_id": "real-time-partition-pattern",
+      "target_path": "real-time-partition-pattern.md",
+      "text": "real-time partitionpattern",
       "title": null
     },
     {
@@ -4102,6 +4544,15 @@
       "title": null
     },
     {
+      "source_concept_id": "multivalued-bridge-weighting-factor",
+      "source_path": "multivalued-bridge-weighting-factor.md",
+      "target": "bridge-table-incremental-maintenance.md",
+      "target_concept_id": "bridge-table-incremental-maintenance",
+      "target_path": "bridge-table-incremental-maintenance.md",
+      "text": "hierarchy bridge incrementalmaintenance",
+      "title": null
+    },
+    {
       "source_concept_id": "name-address-parsing-and-standardization",
       "source_path": "name-address-parsing-and-standardization.md",
       "target": "deduplication-and-survivorship.md",
@@ -4162,6 +4613,42 @@
       "target_concept_id": "surrogate-key-pipeline",
       "target_path": "surrogate-key-pipeline.md",
       "text": "referential-integrityfailure",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube-load-mechanics",
+      "source_path": "olap-cube-load-mechanics.md",
+      "target": "aggregate-table-load-consistency.md",
+      "target_concept_id": "aggregate-table-load-consistency",
+      "target_path": "aggregate-table-load-consistency.md",
+      "text": "aggregate tables",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube-load-mechanics",
+      "source_path": "olap-cube-load-mechanics.md",
+      "target": "bridge-table-incremental-maintenance.md",
+      "target_concept_id": "bridge-table-incremental-maintenance",
+      "target_path": "bridge-table-incremental-maintenance.md",
+      "text": "hierarchy bridge incrementalmaintenance",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube-load-mechanics",
+      "source_path": "olap-cube-load-mechanics.md",
+      "target": "mini-dimension-load-mechanics.md",
+      "target_concept_id": "mini-dimension-load-mechanics",
+      "target_path": "mini-dimension-load-mechanics.md",
+      "text": "mini-dimensions",
+      "title": null
+    },
+    {
+      "source_concept_id": "olap-cube-load-mechanics",
+      "source_path": "olap-cube-load-mechanics.md",
+      "target": "scd-overwrite-load-mechanics.md",
+      "target_concept_id": "scd-overwrite-load-mechanics",
+      "target_path": "scd-overwrite-load-mechanics.md",
+      "text": "SCD Type 1/3 overwrite loadmechanics",
       "title": null
     },
     {
@@ -4282,12 +4769,48 @@
       "title": null
     },
     {
+      "source_concept_id": "partitioned-fact-table-load-sequence",
+      "source_path": "partitioned-fact-table-load-sequence.md",
+      "target": "periodic-snapshot-load-mechanics.md",
+      "target_concept_id": "periodic-snapshot-load-mechanics",
+      "target_path": "periodic-snapshot-load-mechanics.md",
+      "text": "periodic snapshotload mechanics",
+      "title": null
+    },
+    {
+      "source_concept_id": "partitioned-fact-table-load-sequence",
+      "source_path": "partitioned-fact-table-load-sequence.md",
+      "target": "surrogate-key-pipeline.md",
+      "target_concept_id": "surrogate-key-pipeline",
+      "target_path": "surrogate-key-pipeline.md",
+      "text": "surrogate key pipeline",
+      "title": null
+    },
+    {
       "source_concept_id": "partitioning-and-clustering-for-query-pruning",
       "source_path": "partitioning-and-clustering-for-query-pruning.md",
       "target": "stream-partition-keys-and-hotspotting.md",
       "target_concept_id": "stream-partition-keys-and-hotspotting",
       "target_path": "stream-partition-keys-and-hotspotting.md",
       "text": "hotspotting",
+      "title": null
+    },
+    {
+      "source_concept_id": "periodic-snapshot-load-mechanics",
+      "source_path": "periodic-snapshot-load-mechanics.md",
+      "target": "accumulating-snapshot-load-mechanics.md",
+      "target_concept_id": "accumulating-snapshot-load-mechanics",
+      "target_path": "accumulating-snapshot-load-mechanics.md",
+      "text": "accumulating snapshot load mechanics",
+      "title": null
+    },
+    {
+      "source_concept_id": "periodic-snapshot-load-mechanics",
+      "source_path": "periodic-snapshot-load-mechanics.md",
+      "target": "real-time-partition-pattern.md",
+      "target_concept_id": "real-time-partition-pattern",
+      "target_path": "real-time-partition-pattern.md",
+      "text": "real-time partitionpattern",
       "title": null
     },
     {
@@ -4383,6 +4906,15 @@
     {
       "source_concept_id": "quality-screens",
       "source_path": "quality-screens.md",
+      "target": "audit-dimension.md",
+      "target_concept_id": "audit-dimension",
+      "target_path": "audit-dimension.md",
+      "text": "audit dimension",
+      "title": null
+    },
+    {
+      "source_concept_id": "quality-screens",
+      "source_path": "quality-screens.md",
       "target": "data-quality-validation-tests.md",
       "target_concept_id": "data-quality-validation-tests",
       "target_path": "data-quality-validation-tests.md",
@@ -4405,6 +4937,15 @@
       "target_concept_id": "declared-vs-enforced-constraints",
       "target_path": "declared-vs-enforced-constraints.md",
       "text": "declared vs. enforcedconstraints",
+      "title": null
+    },
+    {
+      "source_concept_id": "quality-screens",
+      "source_path": "quality-screens.md",
+      "target": "error-event-schema.md",
+      "target_concept_id": "error-event-schema",
+      "target_path": "error-event-schema.md",
+      "text": "error event schema",
       "title": null
     },
     {
@@ -4741,6 +5282,24 @@
       "title": null
     },
     {
+      "source_concept_id": "scd-type5-mini-dimension-outrigger-load",
+      "source_path": "scd-type5-mini-dimension-outrigger-load.md",
+      "target": "mini-dimension-load-mechanics.md",
+      "target_concept_id": "mini-dimension-load-mechanics",
+      "target_path": "mini-dimension-load-mechanics.md",
+      "text": "Type 4",
+      "title": null
+    },
+    {
+      "source_concept_id": "scd-type5-mini-dimension-outrigger-load",
+      "source_path": "scd-type5-mini-dimension-outrigger-load.md",
+      "target": "scd-overwrite-load-mechanics.md",
+      "target_concept_id": "scd-overwrite-load-mechanics",
+      "target_path": "scd-overwrite-load-mechanics.md",
+      "text": "Type 1overwrite",
+      "title": null
+    },
+    {
       "source_concept_id": "schema-change-governance-tradeoffs",
       "source_path": "schema-change-governance-tradeoffs.md",
       "target": "schema-evolution-in-source-systems.md",
@@ -4864,6 +5423,24 @@
       "target_concept_id": "ratio-decomposition-and-derived-fact-materialization",
       "target_path": "ratio-decomposition-and-derived-fact-materialization.md",
       "text": "non-additive ratio",
+      "title": null
+    },
+    {
+      "source_concept_id": "shrunken-subset-dimension-load",
+      "source_path": "shrunken-subset-dimension-load.md",
+      "target": "aggregate-table-load-consistency.md",
+      "target_concept_id": "aggregate-table-load-consistency",
+      "target_path": "aggregate-table-load-consistency.md",
+      "text": "aggregate table loadconsistency",
+      "title": null
+    },
+    {
+      "source_concept_id": "shrunken-subset-dimension-load",
+      "source_path": "shrunken-subset-dimension-load.md",
+      "target": "conformed-dimension-publish-subscribe.md",
+      "target_concept_id": "conformed-dimension-publish-subscribe",
+      "target_path": "conformed-dimension-publish-subscribe.md",
+      "text": "conformeddimension",
       "title": null
     },
     {
@@ -5917,6 +6494,69 @@
       "target_concept_id": "streams-and-tables-duality",
       "target_path": "streams-and-tables-duality.md",
       "text": "streams-and-tables duality",
+      "title": null
+    },
+    {
+      "source_concept_id": "transaction-fact-load-mechanics",
+      "source_path": "transaction-fact-load-mechanics.md",
+      "target": "accumulating-snapshot-load-mechanics.md",
+      "target_concept_id": "accumulating-snapshot-load-mechanics",
+      "target_path": "accumulating-snapshot-load-mechanics.md",
+      "text": "accumulating snapshotload mechanics",
+      "title": null
+    },
+    {
+      "source_concept_id": "transaction-fact-load-mechanics",
+      "source_path": "transaction-fact-load-mechanics.md",
+      "target": "change-data-capture.md",
+      "target_concept_id": "change-data-capture",
+      "target_path": "change-data-capture.md",
+      "text": "change data capture",
+      "title": null
+    },
+    {
+      "source_concept_id": "transaction-fact-load-mechanics",
+      "source_path": "transaction-fact-load-mechanics.md",
+      "target": "fact-table-surrogate-key-uses.md",
+      "target_concept_id": "fact-table-surrogate-key-uses",
+      "target_path": "fact-table-surrogate-key-uses.md",
+      "text": "fact table surrogate key",
+      "title": null
+    },
+    {
+      "source_concept_id": "transaction-fact-load-mechanics",
+      "source_path": "transaction-fact-load-mechanics.md",
+      "target": "late-arriving-data.md",
+      "target_concept_id": "late-arriving-data",
+      "target_path": "late-arriving-data.md",
+      "text": "Late-arriving facts",
+      "title": null
+    },
+    {
+      "source_concept_id": "transaction-fact-load-mechanics",
+      "source_path": "transaction-fact-load-mechanics.md",
+      "target": "periodic-snapshot-load-mechanics.md",
+      "target_concept_id": "periodic-snapshot-load-mechanics",
+      "target_path": "periodic-snapshot-load-mechanics.md",
+      "text": "periodic snapshot loadmechanics",
+      "title": null
+    },
+    {
+      "source_concept_id": "transaction-fact-load-mechanics",
+      "source_path": "transaction-fact-load-mechanics.md",
+      "target": "surrogate-key-pipeline.md",
+      "target_concept_id": "surrogate-key-pipeline",
+      "target_path": "surrogate-key-pipeline.md",
+      "text": "surrogate key pipeline",
+      "title": null
+    },
+    {
+      "source_concept_id": "transaction-fact-load-mechanics",
+      "source_path": "transaction-fact-load-mechanics.md",
+      "target": "table-load-patterns.md",
+      "target_concept_id": "table-load-patterns",
+      "target_path": "table-load-patterns.md",
+      "text": "two-phase correctionpattern",
       "title": null
     },
     {

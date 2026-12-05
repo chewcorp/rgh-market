@@ -14,6 +14,8 @@ sources:
     resource: "A Philosophy of Software Design (Ousterhout), ch. 10 (Define Errors Out of Existence)"
   - title: Software Engineering at Google
     resource: "Software Engineering at Google (Winters, Manshreck, Wright), ch. 27"
+  - title: "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation"
+    resource: "Continuous Delivery (Humble, Farley), ch. 11"
 ---
 
 # Idempotency as a Requirement for Safe Automation

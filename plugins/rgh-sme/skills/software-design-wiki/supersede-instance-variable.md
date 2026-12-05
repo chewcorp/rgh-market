@@ -23,7 +23,9 @@ derived-class override when called *from within the base class's own
 constructor* in C++ — a `TestingSubclass` overriding a virtual method to a
 no-op still ends up executing the real base-class implementation during
 construction, because C++ resolves the call statically at that point in the
-object's lifecycle. This is a deliberate language guarantee, not an
+object's lifecycle. In a running example where the base constructor triggers
+a real side effect (a "flirty page" sent for real despite the override), the
+failure mode is amusing and alarming at once. This is a deliberate language guarantee, not an
 oversight: if a base constructor's call to an overridden method *did*
 dispatch to the derived override, and that override touched a
 derived-class-only member, it would operate on a member that hasn't been
@@ -36,7 +38,12 @@ don't recommend doing it in production code."
 dedicated `supersedeXXX(...)` method that destroys the current instance and
 installs a new one, callable *after* construction completes. Tests
 construct the real object normally, then call the supersede method to
-inject a sensing object before exercising it. This is judged "on the
+inject a sensing object before exercising it. When a constructor creates a
+collaborator via a factory and that collaborator is used elsewhere in the
+constructor, a targeted `supersedeParameter(...)`-style method can replace
+the heavier [Introduce Static Setter](breaking-singleton-dependencies.md)
+on the whole factory — delete the old value, install the replacement, then
+exercise the object. This is judged "on the
 surface... a poor way of getting a sensing object in place," but it's the
 best choice specifically in C++ when
 [Parameterize Constructor](parameterize-constructor.md) would be too

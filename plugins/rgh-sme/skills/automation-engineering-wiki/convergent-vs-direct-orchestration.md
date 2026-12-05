@@ -9,6 +9,8 @@ description: >
 sources:
   - title: The Practice of Cloud System Administration
     resource: "The Practice of Cloud System Administration (Limoncelli, Chalup, Hogan), ch. 10"
+  - title: "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation"
+    resource: "Continuous Delivery (Humble, Farley), ch. 11"
 ---
 
 # Convergent vs. Direct Orchestration
@@ -21,8 +23,11 @@ needlessly convoluted or unsafe:
   tool continuously drive the system toward it, self-correcting any drift
   (a manual change, an external event like a machine failure) by
   re-converging. Moving to a *new* desired state is just changing the
-  declaration; the tool works out the delta and applies only what's needed.
-  This is the same shape as [intent-based
+   declaration; the tool works out the delta and applies only what's needed.
+   Configuration-management tools work this way in practice: agents run
+   periodically on each server, detect manual drift away from the declared
+   state, and correct it back to the canonical version-controlled
+   definition. This is the same shape as [intent-based
   automation](intent-based-automation.md) and the reconciliation loop behind
   [self-healing](self-healing-overload-response.md): it only cares about the
   gap between current and desired state, not the path taken to close it.

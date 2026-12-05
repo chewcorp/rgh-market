@@ -7,6 +7,8 @@ description: >
 sources:
   - title: The Fearless Organization
     resource: "The Fearless Organization (Edmondson), ch. 7"
+  - title: "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations"
+    resource: "The DevOps Handbook (Kim, Humble, Debois, Willis, Forsgren), ch. 3"
 ---
 
 **Inviting participation** is the second category in the
@@ -56,3 +58,10 @@ to do what you tell them to do." Circle meetings, a minute of silence, and passi
 an object so whoever holds it speaks deemphasize hierarchy — "a leader in every
 chair." Saying "yes" to staff-initiated sustainability commitments gives "permission
 to care."
+
+Wording the trigger is itself an invitation. Excella's development teams built
+an [Andon-cord analogue](andon-cord-and-swarming.md) but barely pulled it:
+people feared asking for help and disturbing teammates. Reframing the trigger
+from "pull when stuck" to "pull whenever the team's *opinion* is needed"
+sharply raised pull frequency and cut cycle time — the bar for voice sits in
+the words used to ask for it.

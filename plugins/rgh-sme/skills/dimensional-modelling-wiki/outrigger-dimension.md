@@ -4,7 +4,9 @@ title: Outrigger Dimension
 description: A dimension attached to another dimension table, rather than directly to the fact table — a limited, permitted form of snowflaking.
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
-    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2-3"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2-3, 12"
+  - title: "Star Schema: The Complete Reference"
+    resource: "Star Schema: The Complete Reference (Christopher Adamson), ch. 7"
 ---
 
 An outrigger dimension is a [dimension-table](dimension-table.md) referenced from within another, primary dimension table — for example, a bank account dimension carrying a foreign key to a separate "date account opened" dimension, rather than storing that date's calendar attributes as plain flattened columns. It is a permitted, limited form of [snowflaking](snowflake-schema.md), justified specifically when the business needs to filter or group the secondary attribute by non-standard calendar attributes (fiscal period, business-day indicator, holiday period) that only a real dimension table can supply — otherwise a plain date-type column is sufficient. Outrigger dates must stay within the range of the standard [date dimension](date-dimension.md).
@@ -12,6 +14,49 @@ An outrigger dimension is a [dimension-table](dimension-table.md) referenced fro
 Outriggers are permissible but should be the exception rather than the rule: a dimensional model "should not be littered with outriggers." Downsides are the same as snowflaking generally — more joins hurting performance, and reduced legibility and browsing ability for users.
 
 Beyond the non-standard-calendar-attribute case, an outrigger is also justified for a sizable block of attributes that is genuinely at a coarser, materially different grain than the primary dimension and identical across many of its rows — for example, on the order of 150 external demographic or socioeconomic attributes tied to a customer's county of residence, identical for every customer in that county. The justification there is threefold: the data sits at a different analytic grain than the primary dimension, it is loaded on its own separate schedule, and folding it directly into the primary dimension would waste significant space across a very large dimension by repeating the same values on every matching row. A view declaration can present the outrigger joined back to its parent, hiding the extra join from query tools or users that expect a strict star schema.
+
+## Country-specific calendar outrigger
+
+For multinational systems the primary date dimension holds only generic,
+country-independent attributes (one day/month/year set per calendar system in
+play — Gregorian, Hebrew, Islamic, Chinese). A **country-specific date
+outrigger**, keyed by primary date key plus country code, carries
+country-specific attributes such as holiday or season names. It can join as
+an outrigger to the main calendar dimension or directly to the
+[fact-table](fact-table.md); when the interface requires specifying a
+country, its attributes can appear logically appended to the primary date
+table for a single-country view. Local holidays falling on different days in
+different parts of the same country add further complexity that this
+structure absorbs without duplicating the primary calendar.
+
+## Repeating attribute groups: the core outrigger case
+
+The textbook outrigger arises when a set of attributes repeats within one
+dimension table or across several — e.g., a salesrep dimension repeating ten
+location attributes twice (work and reporting location) plus nineteen date
+attributes twice (hire and last-review dates). Two concerns motivate the
+split: ETL consistency (is the location type derived identically for both
+instances? does a location rename apply to both name columns?) and,
+secondarily, row length — wide dimension tables are not inherently a problem
+in a star the way they are in ER modeling, so length alone justifies an
+outrigger only once other techniques (multiple dimensions,
+mini-dimensions — see
+[slowly changing dimension type 4](slowly-changing-dimension-type-4.md)) are
+exhausted.
+
+The repeating attributes move to the outrigger with its own surrogate key,
+and the primary dimension keeps one foreign key per role (work-location key
+and reporting-location key pointing at the same location outrigger).
+Querying such role-played outriggers needs the
+[role-playing dimension](role-playing-dimension.md) aliasing technique — one
+alias per role via SQL, views, or the reporting tool. The cost is join
+count: a 4-join star can become an 8-join one, hideable behind a view for
+usability but not for performance, since even correct star-join processing
+does more work per added join. Outriggers are most acceptable when the
+repeating set appears across more than one dimension table, sometimes stands
+as its own dimension (a DAY outrigger doubling as the order-facts date
+dimension; a LOCATION outrigger doubling as a shipping star's warehouse
+dimension), or relocates a few very wide columns such as free-form text.
 
 ## Explosion risk and demoting to the fact table
 

@@ -5,6 +5,8 @@ description: A resilience strategy shift, enabled by cheap and fast infrastructu
 sources:
   - title: "Infrastructure as Code"
     resource: "Infrastructure as Code, 2nd Edition (Kief Morris), ch. 21"
+  - title: "Site Reliability Engineering"
+    resource: "Site Reliability Engineering (Betsy Beyer, Chris Jones, Jennifer Petoff, Niall Richard Murphy), ch. 1"
 ---
 
 When changing a system is slow and expensive, the rational response is to

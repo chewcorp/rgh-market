@@ -6,7 +6,7 @@
       "description": "The acceptance test written alongside a feature, not the requirement or story that prompted it, is the artifact a future maintainer should trust as the record of intended behavior.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.004674574956647898,
+      "pagerank": 0.004451500977880727,
       "title": "Acceptance Tests as Durable Behavior Record"
     },
     {
@@ -14,7 +14,7 @@
       "description": "Whoever built a system is a poor judge of how confusing it will be to someone inheriting it, because familiarity has already erased the difficulty for them.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.023793849674077137,
+      "pagerank": 0.023254080794528887,
       "title": "The Author's Blind Spot for Complexity"
     },
     {
@@ -22,7 +22,7 @@
       "description": "Encoding which changes are safe, discouraged, or prohibited as automated, conspicuous checks rather than relying on a maintainer having read and remembered a prose warning.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.018796850152219928,
+      "pagerank": 0.018400048904334887,
       "title": "Automated Guardrails for Safe Changes"
     },
     {
@@ -30,7 +30,7 @@
       "description": "Designing documentation for temporary system states (like migrations or parallel run phases) to decay and be removed once the transition is complete.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0024127842620506883,
+      "pagerank": 0.0022976066367139344,
       "title": "Biodegradable Documentation"
     },
     {
@@ -38,7 +38,7 @@
       "description": "A single named file collecting explanations for concerns that span multiple modules with no natural single home, referenced by short pointer comments at every touch point.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.009470858891985295,
+      "pagerank": 0.009021300962944226,
       "title": "Central File for Cross-Module Design Notes"
     },
     {
@@ -46,7 +46,7 @@
       "description": "A system or initiative that survives only because one enthusiastic individual personally defends it decays once that person leaves, even if nothing about the system itself changed.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.003850625257422186,
+      "pagerank": 0.003473926357907122,
       "title": "Champion-Dependent Projects"
     },
     {
@@ -54,7 +54,7 @@
       "description": "Classifying a prospective change by how many elements it touches predicts how risky and how staged a maintainer's rollout needs to be.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.006490712697540238,
+      "pagerank": 0.006186496781721676,
       "title": "Change Scope Classification (Local, Nonlocal, Architectural)"
     },
     {
@@ -62,7 +62,7 @@
       "description": "Writing a test that pins down what a piece of undocumented legacy code currently does, before changing it, so a change can be verified safe without first understanding why the code behaves that way.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.010643721540358343,
+      "pagerank": 0.01013597426987128,
       "title": "Characterization Tests for Undocumented Behavior"
     },
     {
@@ -70,7 +70,7 @@
       "description": "Verifying that the physical or logistical resources a checklist step depends on are reliably available before attributing compliance failures to operator discipline.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.015194375313506436,
+      "pagerank": 0.01495083565393008,
       "title": "Checklist Compliance Precondition Audit"
     },
     {
@@ -78,7 +78,7 @@
       "description": "Running an operational checklist as a spoken, team-led ritual rather than a silent solo paperwork exercise, including who has authority to invoke it.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.02458879625386265,
+      "pagerank": 0.02403698120415635,
       "title": "Checklist Execution as Team Communication"
     },
     {
@@ -86,7 +86,7 @@
       "description": "The two complementary purposes a checklist item can serve \u2014 forcing a predictable step to happen, or forcing team members to exchange information \u2014 and why complex operations need both.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.014600376269572262,
+      "pagerank": 0.01419473896200132,
       "title": "Checklist Forcing Function Types"
     },
     {
@@ -94,7 +94,7 @@
       "description": "Criteria for deciding which steps earn a place on a short operational checklist when many candidate items compete for limited space.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.028945627292274793,
+      "pagerank": 0.028327764417105623,
       "title": "Checklist Item Selection Trade-offs"
     },
     {
@@ -102,7 +102,7 @@
       "description": "A five-step discipline for extracting an expert operator's perceptual and judgment skills \u2014 not just their procedures \u2014 before that expertise leaves with them.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.020398456804490286,
+      "pagerank": 0.01962570722916186,
       "title": "Cognitive Task Analysis for Capturing Tacit Expertise"
     },
     {
@@ -110,7 +110,7 @@
       "description": "A handover or instruction that states only the steps to follow leaves the recipient unable to adapt correctly when reality deviates from the plan; stating the underlying purpose is what lets them improvise instead of guessing.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.008832224985729675,
+      "pagerank": 0.008570886175169136,
       "title": "Communicating Intent for Improvisation"
     },
     {
@@ -118,15 +118,23 @@
       "description": "Satisfying the actual knowledge, traceability, and control needs behind a compliance framework's documentation requirement instead of producing documents that only exist to check the audit box.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.012944985298280011,
+      "pagerank": 0.013202220984431086,
       "title": "Compliance in Spirit vs. Ceremonial Documentation"
+    },
+    {
+      "concept_id": "contextual-inquiry-for-operability-gaps",
+      "description": "Having developers observe how operators actually run a system in production to surface deployability, manageability, and operability gaps that documentation alone would miss.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 5,
+      "pagerank": 0.005455601978763865,
+      "title": "Contextual Inquiry for Operability Gaps"
     },
     {
       "concept_id": "critical-decision-method-interview",
       "description": "A structured retrospective interview technique that surfaces an expert's tacit judgment by walking back through a specific difficult incident and probing each decision point, rather than asking generic questions about what they know.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.008192347860749613,
+      "pagerank": 0.007858224286827748,
       "title": "Critical-Decision-Method Interview for Eliciting Expertise"
     },
     {
@@ -134,7 +142,7 @@
       "description": "A schedule that specifies who must consult whom, and by when, to resolve issues at the boundaries between specialties, as a companion to a process checklist.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.015023521989966142,
+      "pagerank": 0.014529228467480889,
       "title": "Cross-Specialist Communication Schedule"
     },
     {
@@ -142,7 +150,7 @@
       "description": "Pushing operational decision-making to frontline operators under complex or nonroutine conditions, while centralizing communication and logistics support rather than the decisions themselves.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.012370933150249525,
+      "pagerank": 0.011916003966553193,
       "title": "Decentralized Authority for Complex Operations"
     },
     {
@@ -150,7 +158,7 @@
       "description": "Enumerating every combination of diagnostic conditions as an explicit table or tree forces complete coverage that nested prose conditionals silently omit.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.018925675844554374,
+      "pagerank": 0.018466231247388557,
       "title": "Decision Tables for Branching Diagnostics"
     },
     {
@@ -158,7 +166,7 @@
       "description": "Repeatedly stretching a maintenance or inspection interval in small, individually-justified steps can silently erode a system's real safety margin, because each step looks locally reasonable and \"nothing broke\" is mistaken for proof the new interval is safe.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.01943810491785984,
+      "pagerank": 0.018914985151160232,
       "title": "Decremental Drift in Maintenance Intervals"
     },
     {
@@ -166,15 +174,23 @@
       "description": "Assigning a specific team or role ownership of failure investigation and checklist/runbook revision, rather than leaving operational documentation to accumulate ad hoc.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.009344664503710813,
+      "pagerank": 0.008980975991663614,
       "title": "Dedicated Function for Operational Learning"
+    },
+    {
+      "concept_id": "deployment-event-overlay-on-metrics",
+      "description": "Marking every production deployment or change on shared metric graphs so operators and new maintainers can correlate behavior shifts with recent releases without relying on memory or customer reports.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 4,
+      "pagerank": 0.005842673394452063,
+      "title": "Deployment Event Overlay on Metrics"
     },
     {
       "concept_id": "documentation-deprecation-migration",
       "description": "Managing the deprecation of documentation as a structured migration process to guide users safely to supported alternatives.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.019589653121853304,
+      "pagerank": 0.018663902835030586,
       "title": "Documentation Deprecation as User Migration"
     },
     {
@@ -182,7 +198,7 @@
       "description": "Connecting documentation updates to software development and release pipelines to prevent stale or harmful content.",
       "inbound_link_count": 9,
       "outbound_link_count": 4,
-      "pagerank": 0.04165305485075743,
+      "pagerank": 0.0396901012571852,
       "title": "Documentation Maintenance Workflows"
     },
     {
@@ -190,7 +206,7 @@
       "description": "Distinguishing failures caused by not applying known knowledge consistently from failures caused by not having the knowledge at all, to scope what operational documentation can actually fix.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0024127842620506883,
+      "pagerank": 0.0022976066367139344,
       "title": "Documentation Targets Ineptitude, Not Ignorance"
     },
     {
@@ -198,15 +214,15 @@
       "description": "Preserving distinct documentation for different supported versions of a system to avoid user confusion.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.019589653121853304,
+      "pagerank": 0.018663902835030586,
       "title": "Documentation Version Boundaries"
     },
     {
       "concept_id": "emergency-fix-pipeline-rule",
       "description": "The operational rule requiring all emergency patches and hotfixes to pass through the standard automated delivery pipeline to prevent regressions.",
-      "inbound_link_count": 0,
-      "outbound_link_count": 2,
-      "pagerank": 0.0024127842620506883,
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.003587962908029065,
       "title": "Emergency Fix Pipeline Rule"
     },
     {
@@ -214,7 +230,7 @@
       "description": "Using annotations, sidecar files, or metadata registries to document a system without modifying it, for cases where touching the code directly is too risky.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.010686383954482268,
+      "pagerank": 0.010177441036843777,
       "title": "External Annotations for Fragile Legacy Systems"
     },
     {
@@ -222,7 +238,7 @@
       "description": "A visual flowchart of a multi-step operational procedure is often less ambiguous and easier to follow correctly than the equivalent text-based, step-numbered writeup.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.015194375313506436,
+      "pagerank": 0.01495083565393008,
       "title": "Flowcharts for Procedural Documentation"
     },
     {
@@ -230,7 +246,7 @@
       "description": "Two written onboarding formats \u2014 an orientation map and a narrated code route \u2014 that stay useful only if kept linked to and refreshed with the actual source.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.0074932146619448815,
+      "pagerank": 0.006755862396977161,
       "title": "Guided Tours and Sightseeing Maps"
     },
     {
@@ -238,7 +254,7 @@
       "description": "Approaching handover documentation as selecting and arranging existing knowledge for people who weren't present, adding only what's genuinely missing, rather than authoring a new account from scratch.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0024127842620506883,
+      "pagerank": 0.0022976066367139344,
       "title": "Handover Documentation as Curation"
     },
     {
@@ -246,7 +262,7 @@
       "description": "With enough users of an interface, every observable behavior becomes something somebody depends on, whether or not it was ever documented or promised.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004674574956647898,
+      "pagerank": 0.004451500977880727,
       "title": "Hyrum's Law"
     },
     {
@@ -254,7 +270,7 @@
       "description": "Four properties \u2014 reproducibility, idempotency, composability, and evolvability \u2014 that make infrastructure code safe for an unfamiliar operator to change without first understanding everything about it.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.011089884819481293,
+      "pagerank": 0.010705242416565647,
       "title": "Infrastructure-as-Code Properties for Safe Change"
     },
     {
@@ -262,15 +278,15 @@
       "description": "Writing operational documentation only when a real knowledge gap is demonstrated, using disposable notes and a backlog rather than trying to document everything upfront.",
       "inbound_link_count": 2,
       "outbound_link_count": 0,
-      "pagerank": 0.0058558218842361485,
+      "pagerank": 0.005255765056848937,
       "title": "Just-in-Time Documentation Triggers"
     },
     {
       "concept_id": "launch-vs-handoff-readiness-reviews",
       "description": "Comparing self-managed launch readiness reviews with the more stringent handoff readiness reviews used when transferring service management to operations.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 8,
       "outbound_link_count": 3,
-      "pagerank": 0.037172388576223125,
+      "pagerank": 0.038486779195954994,
       "title": "Launch vs. Handoff Readiness Reviews"
     },
     {
@@ -278,7 +294,7 @@
       "description": "Covering a complex, high-volume operation with several complementary, purpose-specific checklists rather than one comprehensive checklist.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.009379607460786477,
+      "pagerank": 0.00910808227098206,
       "title": "Layered Checklist System Design"
     },
     {
@@ -286,15 +302,15 @@
       "description": "Why simple, standardized, easily-transmitted behavioral triggers change operator behavior at scale where comprehensive expert documentation does not.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0024127842620506883,
+      "pagerank": 0.0022976066367139344,
       "title": "Leverage Interventions vs. Comprehensive Guidelines"
     },
     {
       "concept_id": "live-knowledge-transfer-techniques",
       "description": "Structured collaborative sessions that transfer tacit system knowledge during a handover more reliably than written documentation alone.",
-      "inbound_link_count": 2,
-      "outbound_link_count": 4,
-      "pagerank": 0.011376964024744432,
+      "inbound_link_count": 3,
+      "outbound_link_count": 5,
+      "pagerank": 0.011656918013708672,
       "title": "Live Knowledge Transfer Techniques"
     },
     {
@@ -302,15 +318,15 @@
       "description": "Bringing a legacy, poorly-documented system up to a new documentation standard incrementally at the edges of active work, rather than attempting to document the whole system at once.",
       "inbound_link_count": 2,
       "outbound_link_count": 0,
-      "pagerank": 0.013534913360507678,
+      "pagerank": 0.012894456759587027,
       "title": "Marginal Documentation Migration"
     },
     {
       "concept_id": "on-call-onboarding-and-training",
       "description": "Designing a structured, cumulative learning path to build independent operating competence in new on-call engineers.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.03036909344644202,
+      "pagerank": 0.030589193185804008,
       "title": "On-Call Onboarding and Training"
     },
     {
@@ -318,31 +334,31 @@
       "description": "A recurring, structured briefing between outgoing and incoming on-call engineers that transfers in-progress context, not just the pager.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0024127842620506883,
+      "pagerank": 0.0022976066367139344,
       "title": "On-Call Shift Handover Briefing"
     },
     {
       "concept_id": "operability-as-a-design-property",
       "description": "Treating how easy a system is for an operator to run day-to-day as a deliberate design goal alongside correctness and performance, not an afterthought left to documentation.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.007280958091573452,
+      "pagerank": 0.00801290850015306,
       "title": "Operability as a Design Property"
     },
     {
       "concept_id": "operational-release-readiness-plan",
       "description": "Key components that must be documented and agreed upon by development and operations before releasing or handing over a system.",
-      "inbound_link_count": 1,
-      "outbound_link_count": 2,
-      "pagerank": 0.0034382175592557206,
+      "inbound_link_count": 4,
+      "outbound_link_count": 4,
+      "pagerank": 0.007136476624451133,
       "title": "Operational Release Readiness Plan"
     },
     {
       "concept_id": "operational-responsibility-transition",
       "description": "Safely transferring operational ownership of systems between product and operations teams to avoid communication gaps and operational degradation.",
-      "inbound_link_count": 2,
-      "outbound_link_count": 3,
-      "pagerank": 0.005074733238131953,
+      "inbound_link_count": 4,
+      "outbound_link_count": 5,
+      "pagerank": 0.006919528400645805,
       "title": "Operational Responsibility Transition"
     },
     {
@@ -350,15 +366,15 @@
       "description": "A structured, phased approach to recover a system from operational overload by embedding operations experts to clean up friction before handing support back.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0024127842620506883,
+      "pagerank": 0.0022976066367139344,
       "title": "Operational Stabilization Framework"
     },
     {
       "concept_id": "operational-warranty-period",
       "description": "Requiring development teams to support a new service in production for a set period before handoff to ensure operational stability.",
-      "inbound_link_count": 0,
-      "outbound_link_count": 2,
-      "pagerank": 0.0024127842620506883,
+      "inbound_link_count": 1,
+      "outbound_link_count": 4,
+      "pagerank": 0.003473926357907122,
       "title": "Operational Warranty Period"
     },
     {
@@ -366,7 +382,7 @@
       "description": "Making a server disposable and automatically rebuildable from scratch so a new operator never needs to know its manual configuration history.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.006739281175576869,
+      "pagerank": 0.006439420159294129,
       "title": "Phoenix Server Pattern"
     },
     {
@@ -374,7 +390,7 @@
       "description": "Documentation survives and gets updated only if it sits where the person changing the system will actually be looking, which is rarely the commit log and rarely a header file separated from the implementation.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.011264058006836827,
+      "pagerank": 0.01073175173792032,
       "title": "Place Documentation Where Maintainers Will Look"
     },
     {
@@ -382,7 +398,7 @@
       "description": "Balancing the trade-off between flexible, judgment-based playbooks and rigid, step-by-step procedures to manage documentation decay.",
       "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.02520130342426159,
+      "pagerank": 0.024345619980172463,
       "title": "Playbook Maintenance Tension"
     },
     {
@@ -390,15 +406,23 @@
       "description": "An operational playbook must layer business judgment (when, who to notify, what to verify) on top of the technical how-to, and should be authored jointly by developers and operators.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.030209157419378335,
+      "pagerank": 0.029521340160461304,
       "title": "Playbook Required Content Elements"
+    },
+    {
+      "concept_id": "post-deploy-mitigation-options",
+      "description": "The three steady-state response patterns \u2014 feature toggle, fix forward, and roll back \u2014 that handover documentation should spell out so a maintainer can choose the least-risky recovery path when a deployment causes production impact.",
+      "inbound_link_count": 3,
+      "outbound_link_count": 4,
+      "pagerank": 0.006072265247235956,
+      "title": "Post-Deploy Mitigation Options"
     },
     {
       "concept_id": "postmortem-derived-checklist-items",
       "description": "Building and refining checklist items by systematically cataloguing past mistakes across every stage of a process, rather than deriving items from theory alone.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.009344664503710813,
+      "pagerank": 0.008980975991663614,
       "title": "Postmortem-Derived Checklist Items"
     },
     {
@@ -406,7 +430,7 @@
       "description": "Classifying an operational task as simple, complicated, or complex to decide what kind of documentation and coordination approach it needs.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.006669450637504935,
+      "pagerank": 0.006414223204059899,
       "title": "Problem Complexity Taxonomy"
     },
     {
@@ -414,7 +438,7 @@
       "description": "A structured framework to audit and improve service architecture and operational readiness before launching or handing over a service.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.014503496345419711,
+      "pagerank": 0.014026828461683766,
       "title": "Production Readiness Review"
     },
     {
@@ -422,7 +446,7 @@
       "description": "Treating the amount of explanatory prose a system requires as something to minimize by design, not just something to write more of.",
       "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.028636413188385768,
+      "pagerank": 0.028163908947833112,
       "title": "Reducing Documentation Need Through System Design"
     },
     {
@@ -430,7 +454,7 @@
       "description": "A recovery or failover procedure that is only ever invoked during a real emergency loses reliability over time, so it must be exercised on a schedule via deliberately induced failures.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.02345557418707241,
+      "pagerank": 0.022989708310468978,
       "title": "Rehearsing Rare Procedures with Deliberate Drills"
     },
     {
@@ -438,15 +462,15 @@
       "description": "Locating and publishing knowledge that already exists in an authoritative form \u2014 standard vocabulary, public references, or tool histories \u2014 instead of transcribing it into a new, separately-maintained document.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0034382175592557206,
+      "pagerank": 0.0032740894359921937,
       "title": "Reuse Existing Authoritative Sources Before Writing New Documentation"
     },
     {
       "concept_id": "runbook-checklist-design",
       "description": "Designing operational checklists and runbooks that can be executed accurately under stress without causing cognitive overload.",
-      "inbound_link_count": 18,
+      "inbound_link_count": 19,
       "outbound_link_count": 7,
-      "pagerank": 0.10526015274115794,
+      "pagerank": 0.10420306301854293,
       "title": "Runbook and Checklist Design"
     },
     {
@@ -454,7 +478,7 @@
       "description": "Using declarative, inspectable automation (configuration, deployment, dependency definitions) as the source of truth so the system documents its own current state instead of relying on separately-maintained prose.",
       "inbound_link_count": 5,
       "outbound_link_count": 1,
-      "pagerank": 0.015646638307805567,
+      "pagerank": 0.014900217585431981,
       "title": "Self-Documenting Declarative Systems"
     },
     {
@@ -462,7 +486,7 @@
       "description": "Decoupling slow-changing domain orientation from fast-decaying implementation details to ensure documentation remains maintainable.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.01571242768222009,
+      "pagerank": 0.01496279145033572,
       "title": "Separating Stable and Volatile Knowledge"
     },
     {
@@ -470,7 +494,7 @@
       "description": "Retiring a service safely requires an ordered, cumulative checklist covering user removal, resource deallocation, and resource disposal, because skipped or misordered steps leave orphaned resources or break still-dependent systems.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.012944985298280011,
+      "pagerank": 0.013202220984431086,
       "title": "Service Decommissioning Checklist"
     },
     {
@@ -478,7 +502,7 @@
       "description": "Handing operational support responsibility back to the development team when a production service becomes excessively fragile or creates too much operational toil.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.022597688621935372,
+      "pagerank": 0.022292919309748985,
       "title": "Service Handback Mechanism"
     },
     {
@@ -486,7 +510,7 @@
       "description": "A system that has been hand-configured through undocumented, ad-hoc changes to the point that it cannot be reliably recreated from any written record.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.009270094431609244,
+      "pagerank": 0.008785641789041159,
       "title": "Snowflake Servers"
     },
     {
@@ -494,7 +518,7 @@
       "description": "A newcomer needs at least three different diagram types, not one, because each answers a different orientation question a single \"architecture diagram\" can't cover on its own.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.009631723558793152,
+      "pagerank": 0.008824103282564917,
       "title": "Structural Views for Onboarding"
     },
     {
@@ -502,7 +526,7 @@
       "description": "A new operator must know what a system's normal behavior looks like before they can recognize what's abnormal, and must calibrate how rare a cause is likely to be given the system's scale and age.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.03885406476999125,
+      "pagerank": 0.038044003459284895,
       "title": "System Baseline for Troubleshooting"
     },
     {
@@ -510,7 +534,7 @@
       "description": "AI coding and operations agents accelerate the loss of institutional knowledge that used to accumulate as a side effect of engineers personally authoring, debugging, and reviewing their own systems.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0024127842620506883,
+      "pagerank": 0.0022976066367139344,
       "title": "Tacit Knowledge Erosion Under AI-Assisted Work"
     },
     {
@@ -518,7 +542,7 @@
       "description": "Different recipients of a handover need different subsets of the same material, so a single all-purpose document under-serves everyone rather than serving any of them well.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004050177039759421,
+      "pagerank": 0.0037977039768421587,
       "title": "Tailoring Documentation to Recipient Role"
     },
     {
@@ -526,7 +550,7 @@
       "description": "A live exercise where one person must explain a system's architecture starting from the barest essential summary and adding detail only as needed, forcing the team to separate what's essential from what's merely expedient.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.006467781364739849,
+      "pagerank": 0.005779379597698902,
       "title": "Telling the Story of the System"
     },
     {
@@ -534,7 +558,7 @@
       "description": "Why a locally-reasonable substitution or deviation from an approved design must be routed back through the original design authority before being applied.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.02490601533798625,
+      "pagerank": 0.024165015456294025,
       "title": "Unauthorized Substitution Change Control"
     },
     {
@@ -542,7 +566,7 @@
       "description": "A control, gate, or approval step that outlives the reason for its existence because that reason was never written down, turning into pure friction no one can safely remove.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004674574956647898,
+      "pagerank": 0.004451500977880727,
       "title": "Undocumented Rationale and Zombie Process"
     },
     {
@@ -550,7 +574,7 @@
       "description": "A written agreement documenting what an external data or system dependency actually provides, how, and who to contact, so a new maintainer isn't left reverse-engineering someone else's system under pressure.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.008832224985729675,
+      "pagerank": 0.008570886175169136,
       "title": "Upstream Dependency Contract"
     }
   ],
@@ -853,6 +877,51 @@
       "title": null
     },
     {
+      "source_concept_id": "contextual-inquiry-for-operability-gaps",
+      "source_path": "contextual-inquiry-for-operability-gaps.md",
+      "target": "launch-vs-handoff-readiness-reviews.md",
+      "target_concept_id": "launch-vs-handoff-readiness-reviews",
+      "target_path": "launch-vs-handoff-readiness-reviews.md",
+      "text": "Launch vs. Handoff Readiness Reviews",
+      "title": null
+    },
+    {
+      "source_concept_id": "contextual-inquiry-for-operability-gaps",
+      "source_path": "contextual-inquiry-for-operability-gaps.md",
+      "target": "live-knowledge-transfer-techniques.md",
+      "target_concept_id": "live-knowledge-transfer-techniques",
+      "target_path": "live-knowledge-transfer-techniques.md",
+      "text": "Live Knowledge Transfer Techniques",
+      "title": null
+    },
+    {
+      "source_concept_id": "contextual-inquiry-for-operability-gaps",
+      "source_path": "contextual-inquiry-for-operability-gaps.md",
+      "target": "operability-as-a-design-property.md",
+      "target_concept_id": "operability-as-a-design-property",
+      "target_path": "operability-as-a-design-property.md",
+      "text": "Operability as a Design Property",
+      "title": null
+    },
+    {
+      "source_concept_id": "contextual-inquiry-for-operability-gaps",
+      "source_path": "contextual-inquiry-for-operability-gaps.md",
+      "target": "operational-responsibility-transition.md",
+      "target_concept_id": "operational-responsibility-transition",
+      "target_path": "operational-responsibility-transition.md",
+      "text": "operational handover",
+      "title": null
+    },
+    {
+      "source_concept_id": "contextual-inquiry-for-operability-gaps",
+      "source_path": "contextual-inquiry-for-operability-gaps.md",
+      "target": "runbook-checklist-design.md",
+      "target_concept_id": "runbook-checklist-design",
+      "target_path": "runbook-checklist-design.md",
+      "text": "runbook and playbook",
+      "title": null
+    },
+    {
       "source_concept_id": "critical-decision-method-interview",
       "source_path": "critical-decision-method-interview.md",
       "target": "cognitive-task-analysis-for-tacit-expertise.md",
@@ -961,6 +1030,42 @@
       "title": null
     },
     {
+      "source_concept_id": "deployment-event-overlay-on-metrics",
+      "source_path": "deployment-event-overlay-on-metrics.md",
+      "target": "on-call-onboarding-and-training.md",
+      "target_concept_id": "on-call-onboarding-and-training",
+      "target_path": "on-call-onboarding-and-training.md",
+      "text": "on-call onboarding",
+      "title": null
+    },
+    {
+      "source_concept_id": "deployment-event-overlay-on-metrics",
+      "source_path": "deployment-event-overlay-on-metrics.md",
+      "target": "operational-release-readiness-plan.md",
+      "target_concept_id": "operational-release-readiness-plan",
+      "target_path": "operational-release-readiness-plan.md",
+      "text": "Operational Release Readiness Plan",
+      "title": null
+    },
+    {
+      "source_concept_id": "deployment-event-overlay-on-metrics",
+      "source_path": "deployment-event-overlay-on-metrics.md",
+      "target": "operational-responsibility-transition.md",
+      "target_concept_id": "operational-responsibility-transition",
+      "target_path": "operational-responsibility-transition.md",
+      "text": "takes it over later",
+      "title": null
+    },
+    {
+      "source_concept_id": "deployment-event-overlay-on-metrics",
+      "source_path": "deployment-event-overlay-on-metrics.md",
+      "target": "post-deploy-mitigation-options.md",
+      "target_concept_id": "post-deploy-mitigation-options",
+      "target_path": "post-deploy-mitigation-options.md",
+      "text": "Post-Deploy Mitigation Options",
+      "title": null
+    },
+    {
       "source_concept_id": "documentation-deprecation-migration",
       "source_path": "documentation-deprecation-migration.md",
       "target": "documentation-maintenance-workflows.md",
@@ -1066,6 +1171,15 @@
       "target_concept_id": "playbook-maintenance-tension",
       "target_path": "playbook-maintenance-tension.md",
       "text": "Playbook Maintenance Tension",
+      "title": null
+    },
+    {
+      "source_concept_id": "emergency-fix-pipeline-rule",
+      "source_path": "emergency-fix-pipeline-rule.md",
+      "target": "post-deploy-mitigation-options.md",
+      "target_concept_id": "post-deploy-mitigation-options",
+      "target_path": "post-deploy-mitigation-options.md",
+      "text": "Post-Deploy Mitigation Options",
       "title": null
     },
     {
@@ -1269,6 +1383,15 @@
     {
       "source_concept_id": "live-knowledge-transfer-techniques",
       "source_path": "live-knowledge-transfer-techniques.md",
+      "target": "contextual-inquiry-for-operability-gaps.md",
+      "target_concept_id": "contextual-inquiry-for-operability-gaps",
+      "target_path": "contextual-inquiry-for-operability-gaps.md",
+      "text": "Contextual Inquiry for Operability Gaps",
+      "title": null
+    },
+    {
+      "source_concept_id": "live-knowledge-transfer-techniques",
+      "source_path": "live-knowledge-transfer-techniques.md",
       "target": "guided-tours-and-sightseeing-maps.md",
       "target_concept_id": "guided-tours-and-sightseeing-maps",
       "target_path": "guided-tours-and-sightseeing-maps.md",
@@ -1359,10 +1482,28 @@
     {
       "source_concept_id": "operational-release-readiness-plan",
       "source_path": "operational-release-readiness-plan.md",
+      "target": "deployment-event-overlay-on-metrics.md",
+      "target_concept_id": "deployment-event-overlay-on-metrics",
+      "target_path": "deployment-event-overlay-on-metrics.md",
+      "text": "deployment event overlays on shared metric graphs",
+      "title": null
+    },
+    {
+      "source_concept_id": "operational-release-readiness-plan",
+      "source_path": "operational-release-readiness-plan.md",
       "target": "launch-vs-handoff-readiness-reviews.md",
       "target_concept_id": "launch-vs-handoff-readiness-reviews",
       "target_path": "launch-vs-handoff-readiness-reviews.md",
       "text": "Launch vs. Handoff Readiness Reviews",
+      "title": null
+    },
+    {
+      "source_concept_id": "operational-release-readiness-plan",
+      "source_path": "operational-release-readiness-plan.md",
+      "target": "post-deploy-mitigation-options.md",
+      "target_concept_id": "post-deploy-mitigation-options",
+      "target_path": "post-deploy-mitigation-options.md",
+      "text": "post-deploy mitigation options",
       "title": null
     },
     {
@@ -1386,10 +1527,28 @@
     {
       "source_concept_id": "operational-responsibility-transition",
       "source_path": "operational-responsibility-transition.md",
+      "target": "contextual-inquiry-for-operability-gaps.md",
+      "target_concept_id": "contextual-inquiry-for-operability-gaps",
+      "target_path": "contextual-inquiry-for-operability-gaps.md",
+      "text": "Contextual Inquiry for Operability Gaps",
+      "title": null
+    },
+    {
+      "source_concept_id": "operational-responsibility-transition",
+      "source_path": "operational-responsibility-transition.md",
       "target": "on-call-onboarding-and-training.md",
       "target_concept_id": "on-call-onboarding-and-training",
       "target_path": "on-call-onboarding-and-training.md",
       "text": "On-Call Onboarding and Training",
+      "title": null
+    },
+    {
+      "source_concept_id": "operational-responsibility-transition",
+      "source_path": "operational-responsibility-transition.md",
+      "target": "operational-warranty-period.md",
+      "target_concept_id": "operational-warranty-period",
+      "target_path": "operational-warranty-period.md",
+      "text": "Operational Warranty Period",
       "title": null
     },
     {
@@ -1408,6 +1567,24 @@
       "target_concept_id": "service-handback-mechanism",
       "target_path": "service-handback-mechanism.md",
       "text": "Service Handback Mechanism",
+      "title": null
+    },
+    {
+      "source_concept_id": "operational-warranty-period",
+      "source_path": "operational-warranty-period.md",
+      "target": "deployment-event-overlay-on-metrics.md",
+      "target_concept_id": "deployment-event-overlay-on-metrics",
+      "target_path": "deployment-event-overlay-on-metrics.md",
+      "text": "Deployment Event Overlay on Metrics",
+      "title": null
+    },
+    {
+      "source_concept_id": "operational-warranty-period",
+      "source_path": "operational-warranty-period.md",
+      "target": "launch-vs-handoff-readiness-reviews.md",
+      "target_concept_id": "launch-vs-handoff-readiness-reviews",
+      "target_path": "launch-vs-handoff-readiness-reviews.md",
+      "text": "Handoff Readiness Review",
       "title": null
     },
     {
@@ -1543,6 +1720,42 @@
       "target_concept_id": "upstream-dependency-contract",
       "target_path": "upstream-dependency-contract.md",
       "text": "Upstream Dependency Contract",
+      "title": null
+    },
+    {
+      "source_concept_id": "post-deploy-mitigation-options",
+      "source_path": "post-deploy-mitigation-options.md",
+      "target": "deployment-event-overlay-on-metrics.md",
+      "target_concept_id": "deployment-event-overlay-on-metrics",
+      "target_path": "deployment-event-overlay-on-metrics.md",
+      "text": "Deployment Event Overlay on Metrics",
+      "title": null
+    },
+    {
+      "source_concept_id": "post-deploy-mitigation-options",
+      "source_path": "post-deploy-mitigation-options.md",
+      "target": "emergency-fix-pipeline-rule.md",
+      "target_concept_id": "emergency-fix-pipeline-rule",
+      "target_path": "emergency-fix-pipeline-rule.md",
+      "text": "Emergency Fix Pipeline Rule",
+      "title": null
+    },
+    {
+      "source_concept_id": "post-deploy-mitigation-options",
+      "source_path": "post-deploy-mitigation-options.md",
+      "target": "operational-release-readiness-plan.md",
+      "target_concept_id": "operational-release-readiness-plan",
+      "target_path": "operational-release-readiness-plan.md",
+      "text": "Operational Release Readiness Plan",
+      "title": null
+    },
+    {
+      "source_concept_id": "post-deploy-mitigation-options",
+      "source_path": "post-deploy-mitigation-options.md",
+      "target": "operational-release-readiness-plan.md",
+      "target_concept_id": "operational-release-readiness-plan",
+      "target_path": "operational-release-readiness-plan.md",
+      "text": "release readiness",
       "title": null
     },
     {

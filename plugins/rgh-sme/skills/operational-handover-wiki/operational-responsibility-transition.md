@@ -22,10 +22,16 @@ To mitigate these risks, organizations follow structured guidelines when shiftin
 - **Limit Trainee Ratios**: When a team is taking over new systems while onboarding members, cap new hires at under a third of the team. This ensures that training responsibilities do not overwhelm the veterans and degrade the team's operational capability.
 - **Engage Incrementally**: When onboarding a large project with multiple microservices, the receiving team should take over exactly one service first. Expand scope only after that service's operations have stabilized.
 
-### 3. Maintaining Alignment Post-Handoff
+### 3. Developer Pager Rotation as a Handover Countermeasure
+
+Recurring production incidents — especially off-hours pages for defects that already have tickets — often stay deprioritized for weeks when only operations carries the pager. Putting developers, dev managers, and architects on the same rotation closes that gap: upstream authors feel operational pain directly, which typically accelerates fixes and recalibrates what "done" means beyond "feature shipped."
+
+This is not only a pre-handover [Operational Warranty Period](operational-warranty-period.md) practice; many organizations now expect everyone who touches production code to be reachable for downtime, not just a dedicated on-call team.
+
+### 4. Maintaining Alignment Post-Handoff
 - **Retain Development Toeholds**: Even after a successful handoff, developers should retain a small, permanent operational footprint (e.g., placing one developer in the on-call rotation). This keeps the development team grounded in the system's operational realities.
 - **Name and Reset Tensions**: If a shared support model causes a communication breakdown (e.g., SREs managing a legacy system while developers focus exclusively on the rewrite), teams must be willing to reset. This can involve temporarily returning the system to development via the [Service Handback Mechanism](service-handback-mechanism.md) or merging functions into a single team to align priorities.
 
-For the structured training curriculum needed to prepare teams for this transition, see [On-Call Onboarding and Training](on-call-onboarding-and-training.md).
+Before handover, developers should also observe how operators actually run the system — see [Contextual Inquiry for Operability Gaps](contextual-inquiry-for-operability-gaps.md). For the structured training curriculum needed to prepare teams for this transition, see [On-Call Onboarding and Training](on-call-onboarding-and-training.md).
 
 This structured process addresses handing a *live* system between teams; a different, quieter failure mode occurs when there was never a formal transition at all because a system's survival depended on one individual's personal advocacy — see [Champion-Dependent Projects](champion-dependent-projects.md).

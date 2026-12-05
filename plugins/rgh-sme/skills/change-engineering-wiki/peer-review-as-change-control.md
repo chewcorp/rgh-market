@@ -10,6 +10,8 @@ sources:
     resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), ch. 7"
   - title: "Serverless Design Patterns and Best Practices"
     resource: "Serverless Design Patterns and Best Practices (Zambrano), ch. 9"
+  - title: "Infrastructure as Code, Patterns and Practices"
+    resource: "Infrastructure as Code, Patterns and Practices (Wang), ch. 7"
 ---
 
 # Peer Review as Change Control
@@ -26,6 +28,12 @@ Peer review works where external CAB review doesn't because the reviewer
 has the contextual system knowledge the author has, catching real defects
 without introducing a queue, a handoff, or a separate approval authority
 disconnected from the code.
+
+Keep that contextual judgment focused where it matters: offload style,
+formatting, syntax, and merge-conflict checks entirely to automated CI
+linters and static tests, so reviewers spend their attention on system
+architecture, security blast radius, and dependency impact — the
+dimensions automation cannot judge.
 
 Peer review is also the mechanism that satisfies regulatory
 [segregation of duties](segregation-of-duties-via-pipeline-audit-trail.md)

@@ -10,6 +10,8 @@ sources:
     resource: "Designing Data-Intensive Applications (Kleppmann), ch. 9"
   - title: Site Reliability Engineering
     resource: "Site Reliability Engineering (Beyer et al.), ch. 23"
+  - title: Patterns of Distributed Systems
+    resource: "Patterns of Distributed Systems (Joshi), ch. 10, Quorum"
 ---
 
 # Consensus
@@ -72,11 +74,23 @@ in-house.
 Every decision waits on a majority round-trip; a partitioned minority stalls
 (by design — see [CAP](cap-theorem.md)); frequent leader elections under
 flaky networks can leave the system voting instead of working. Throughput
-degrades faster than cluster size grows — empirically closer to O(1/n²) than
-linear, because every additional voter adds a round trip to every write — so
-real quorum-based systems overwhelmingly settle on three or five nodes rather
-than scaling the ensemble up for extra tolerance: going from 3 to 4 nodes
-buys nothing (quorum for both n=3 and n=4 tolerates only 1 failure; reaching
-2 requires jumping straight to 5), so an even node count is close to a pure
-throughput tax. Use consensus where agreement is genuinely required, not as a
-default.
+degrades faster than cluster size grows: Birman (building on Gray's
+relational-database analysis) puts quorum-system throughput decline at
+O(1/n²) in cluster size — doubling the ensemble roughly halves write
+throughput, because write latency scales with the number of servers in the
+quorum — and Gunther's Universal Scalability Law treatment of coordinator
+count points the same way. So real quorum-based systems overwhelmingly
+settle on three or five nodes rather than scaling the ensemble up for extra
+tolerance: going from 3 to 4 nodes buys nothing (quorum for both n=3 and
+n=4 tolerates only 1 failure; reaching 2 requires jumping straight to 5),
+so an even node count is close to a pure throughput tax, and systems like
+ZooKeeper show markedly lower write throughput once the ensemble grows past
+five. A five-node ensemble still sustains on the order of a few thousand
+writes per second (see the Raft thesis and the original Zab paper for
+measured numbers). Use consensus where agreement is genuinely required, not
+as a default.
+
+Majority quorums also appear outside consensus proper: Cassandra can require
+a majority of replicas to apply a write before reporting success — a
+durability quorum rather than an agreement one (see [quorum reads and
+writes](quorum-reads-and-writes.md)).

@@ -27,6 +27,10 @@ Without effective/expiration dates, plain type 2 versioning alone can only answe
 
 **ETL payoff**: without effective/expiration columns, determining which surrogate key an incoming transaction should reference requires comparing the transaction's full set of type 2 attribute values against dimension history. With them, ETL only needs the entity's natural key and the transaction's date, compared against `effective_date`/`expiration_date` to find the matching row — this is especially valuable when a new fact table is added later against an already-established dimension, since the new source only needs to supply natural key plus date, not a full attribute snapshot, to identify the historically correct row. Time-stamping like this is most worth the extra ETL maintenance for core, widely conformed dimensions; simple reference/lookup dimensions usually don't need it.
 
+## Type 1 attributes within type 2 dimensions
+
+A single dimension table often combines different [slowly changing dimension](slowly-changing-dimension.md) techniques on different attributes. A [type 1](slowly-changing-dimension-type-1.md) correction — fixing a product introduction date, for example — may need to be applied to **all** existing versions/rows of that entity, not just the current one. Data stewards must define these ETL business rules explicitly: which attributes are corrected in place across every row sharing a [durable key](durable-key.md), versus which attributes trigger a genuine new type 2 row.
+
 ## Hybrid attributes
 
 A dimension attribute that is additive when the dimension table is queried standalone (no fact table join) is called a hybrid attribute — usable as either a dimension or a fact depending on the query. For example, `SELECT state, SUM(covered_parties) FROM policy ... GROUP BY state` sums `covered_parties`, an ordinary dimension column, exactly as if it were a fact. This is a common phenomenon specifically in dimensions carrying effective/expiration dates, since each row already represents a bounded span of time over which the attribute's value held, making it meaningful to aggregate directly.

@@ -8,6 +8,8 @@ description: >
 sources:
   - title: Accelerate
     resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), ch. 1"
+  - title: Accelerate
+    resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), ch. 17"
   - title: "Software Engineering at Google"
     resource: "Software Engineering at Google (Winters, Manshreck, Wright), ch. 26"
 ---
@@ -18,7 +20,10 @@ A widespread assumption in change management is that increasing deployment
 tempo inherently compromises stability and reliability — the more often you
 ship, the more often something breaks. Four years of DORA survey data
 (2014-2017, 23,000+ responses) contradict this: high performers do not trade
-stability for speed, they lead on both axes at once.
+stability for speed, they lead on both axes at once. This findings-backed
+synthesis rejects the core false dichotomy between speed and stability, proving
+that they are mutually reinforcing goals.
+
 
 Quantified 2017 benchmark gap between high and low performers:
 

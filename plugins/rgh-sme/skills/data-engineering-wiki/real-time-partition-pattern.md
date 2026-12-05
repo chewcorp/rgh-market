@@ -43,3 +43,20 @@ proven necessary for accumulating-snapshot fact tables, since their
 [destructive-update load mechanics](accumulating-snapshot-load-mechanics.md)
 already handle continuous change to a small number of in-flight rows without
 needing a separate hot partition.
+
+**Sizing intuition (transaction grain):** a retailer with ten million
+transactions per day and ~40 bytes per packed row (several dimension keys plus
+a few facts) accumulates on the order of 400 MB per day in the hot slice —
+roughly 150 GB per year of raw fact data before indexing. The static table
+carries the heavily indexed, aggregate-backed history; the daily hot slice
+should be small enough to pin in memory for responsive ad hoc queries despite
+minimal indexing.
+
+**Periodic snapshot variant:** when the static table is account-by-month (15
+million accounts × 36 months ≈ 540 million rows, heavily indexed), the hot
+partition is the **developing current month** — semi-additive balances and
+additive facts updated as frequently as reporting requires. A supertype fact
+with four dimensions and four facts might land near 480 MB for that rolling
+month; again, memory-resident and lightly indexed. On the last day of the
+month, merge the partition into the static table as the newest closed period
+and restart with an empty hot partition.

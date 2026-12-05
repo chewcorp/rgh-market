@@ -8,6 +8,8 @@ description: >
 sources:
   - title: Working Effectively with Legacy Code
     resource: "Working Effectively with Legacy Code (Feathers), ch. 10"
+  - title: "Unit Testing Principles, Practices, and Patterns"
+    resource: "Khorikov, ch. 5"
 ---
 
 Principle attributed to Bertrand Meyer: "A method should be a command or a
@@ -31,3 +33,6 @@ deliberately hides implementation plumbing behind an honest command/query
 shape — which then makes each piece a clean target for
 [Subclass and Override Method](subclass-and-override-method.md) once the
 side-effecting pieces are behind their own names.
+
+The distinction also clarifies test doubles: command substitutes are
+[mocks, while query substitutes are stubs](mock-stub-interaction-direction.md).

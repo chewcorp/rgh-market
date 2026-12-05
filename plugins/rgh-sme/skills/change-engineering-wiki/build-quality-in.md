@@ -37,6 +37,10 @@ that a change is good to progress — not hoping contributors are careful.
 Each integration into a testing scenario is a feedback loop; the cost of a
 bug grows almost exponentially the later it is caught (triage by someone
 unfamiliar with the change, author context reload, impact on others).
+The commit process is a natural checkpoint to run checklists, static
+analysis, and tests — a moment of reflection on whether the code is in a
+good state before it joins the [version control source of
+truth](version-control-source-of-truth.md).
 CI encourages stacking fast loops — local edit-compile-debug,
 [presubmit vs postsubmit test gating](presubmit-vs-postsubmit-test-gating.md),
 staging integration, [canary release](canary-release.md), dogfood, then

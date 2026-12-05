@@ -8,6 +8,8 @@ description: >
 sources:
   - title: The Site Reliability Workbook
     resource: "The Site Reliability Workbook: Practical Ways to Implement SRE (Google SRE series), ch. 13"
+  - title: "Building Secure and Reliable Systems"
+    resource: "Building Secure and Reliable Systems (Adkins, Beyer, Blankinship, Lewandowski, Oprea, Stubblefield), ch. 7"
 ---
 
 # Staged Percentage Rollout
@@ -38,3 +40,17 @@ Progression between stages can be automatic (based on
 [canary metrics](canary-metric-selection.md) crossing a threshold) or
 gated by a human — see [manual approval release gates](manual-approval-release-gates.md)
 for when the latter is warranted.
+
+Stages need not be traffic percentages: for changes whose blast radius
+is organizational rather than statistical (policy enforcement, auth
+migration), phase group by group — team by team — instead. Two
+orderings compete: easiest group first proves value and wins buy-in,
+hardest group first surfaces bugs and edge cases early; choose based on
+whether leadership support or implementation risk is the binding
+constraint. Where the change has an enforcement switch, precede
+enforcement with a dry run in alerting-or-auditing mode so affected
+users experience the impact before it becomes mandatory — the same
+"exercise invisibly, then enforce" shape as a [dark
+launch](dark-launch.md). An [expedited security patch
+rollout](expedited-security-patch-rollout.md) compresses this same
+sequence rather than replacing it.

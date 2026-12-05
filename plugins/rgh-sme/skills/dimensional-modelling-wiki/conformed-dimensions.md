@@ -4,7 +4,7 @@ title: Conformed Dimensions
 description: Dimension tables that share identical column names, definitions, and domain values across fact tables, enabling integration across business processes.
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
-    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2, 4"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2, 4, 8"
   - title: "Star Schema: The Complete Reference"
     resource: "Star Schema: The Complete Reference (Christopher Adamson), ch. 5"
 ---

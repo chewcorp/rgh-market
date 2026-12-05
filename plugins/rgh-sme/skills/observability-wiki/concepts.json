@@ -6,23 +6,23 @@
       "description": "Every page sent to an on-call human should represent something only a human can resolve, reflect real user impact, and point to a specific runbook \u2014 anything less erodes trust in the alerting system.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.005618866469939373,
+      "pagerank": 0.005694708379212908,
       "title": "Actionable Paging Hygiene"
     },
     {
       "concept_id": "actionable-vs-vanity-metrics",
       "description": "A metric belongs on a dashboard or behind an alert only if someone would change behavior based on it moving; metrics that are merely interesting to look at should be stored, not displayed or alerted on.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.001942502307636967,
+      "pagerank": 0.0022615533813217675,
       "title": "Actionable Metrics vs. Vanity Metrics"
     },
     {
       "concept_id": "adaptive-liveness-detection-vs-fixed-timeouts",
       "description": "A fixed heartbeat timeout forces a single trade-off between detection speed and false positives across every environment, while accrual-style detectors (e.g. Phi Accrual, SWIM) score suspicion continuously from the historical heartbeat-interval distribution, giving callers a tunable confidence level instead of a hard-coded cutoff.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.004960442233648855,
+      "pagerank": 0.005984204801615685,
       "title": "Adaptive Liveness Detection vs. Fixed Timeouts"
     },
     {
@@ -30,7 +30,7 @@
       "description": "Alerts that fire without real user impact train responders to dismiss alerts generally, and this normalization of deviance eventually means the one alert that actually matters has to fight through learned distrust before anyone takes it seriously.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.01649970580051644,
+      "pagerank": 0.01681961994268852,
       "title": "Alert Fatigue and Normalized Deviance"
     },
     {
@@ -38,7 +38,7 @@
       "description": "A notification manager sits between alert rule evaluation and human responders, aggregating, silencing, and routing firing alerts to the right destination so responders aren't paged redundantly or during known maintenance.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.006670708332095819,
+      "pagerank": 0.0067227714818126555,
       "title": "Alert Routing and Notification Management"
     },
     {
@@ -46,7 +46,7 @@
       "description": "Capping the total volume of application-added annotations a single span may carry keeps runaway or accidental logging from displacing the structural span/RPC fields a trace needs to reconstruct causality and timing.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.006756628069197737,
+      "pagerank": 0.006609714666557094,
       "title": "Bound Annotation Volume Per Span to Protect Structural Data"
     },
     {
@@ -54,7 +54,7 @@
       "description": "In a layered system where a shared lower-level service (storage, a lock manager) can't distinguish which upstream caller generated a given unit of load, aggregating trace data by caller identity recovers per-tenant attribution the lower layer's own metrics can't provide.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.0049476533397307815,
+      "pagerank": 0.004847016299999797,
       "title": "Attributing Shared-Service Load Back to Individual Callers"
     },
     {
@@ -62,7 +62,7 @@
       "description": "Instrumentation that got turned off \u2014 usually from an unverified fear of performance overhead \u2014 quietly reopens the exact blind spot the instrumentation existed to close, so it's worth periodically auditing for disabled telemetry and checking whether the original concern actually holds up under measurement.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002561844267727197,
+      "pagerank": 0.002450670498886885,
       "title": "Periodically Audit for Unjustifiably Disabled Telemetry"
     },
     {
@@ -70,7 +70,7 @@
       "description": "Automatic instrumentation gives broad, low-effort coverage of technical plumbing (HTTP, DB calls) but can't understand domain logic, while custom instrumentation captures what matters to the business and has to be added deliberately \u2014 a good strategy uses both, and prunes automatic instrumentation's tendency toward overwhelming detail.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.008959934797587298,
+      "pagerank": 0.008773075620699303,
       "title": "Automatic vs. Custom Instrumentation"
     },
     {
@@ -78,7 +78,7 @@
       "description": "A single number on a dashboard (\"QTD sales $736,502\") tells the viewer nothing on its own \u2014 it must be paired with a comparison (to a prior period, a target, a forecast, or a norm) so the viewer can judge good or bad at a glance, but the comparison should stay visually subordinate to the primary figure so quick scanning isn't derailed.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0013799224678870533,
+      "pagerank": 0.0013390455282369952,
       "title": "Bare Metrics Need Comparison Context"
     },
     {
@@ -86,7 +86,7 @@
       "description": "Debuggers often waste time investigating behavior that turns out to be expected; comparing against a baseline of the system's behavior when it wasn't suspected of a problem is the way to tell \"weird but normal\" apart from \"actually the bug.\"",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.008117260470922216,
+      "pagerank": 0.007872364353452553,
       "title": "Establish a Baseline for Normal System Behavior"
     },
     {
@@ -94,7 +94,7 @@
       "description": "A telemetry exporter that batches spans/metrics/logs before sending must flush on whichever comes first \u2014 accumulated size crossing a threshold, or the oldest queued item waiting past a max delay \u2014 because either trigger alone either wastes throughput under light load or adds unbounded latency under heavy load.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.002585648925816377,
+      "pagerank": 0.0024207747286304395,
       "title": "Batch Export Uses Both a Size and a Time Trigger"
     },
     {
@@ -102,7 +102,7 @@
       "description": "Distributed tracing implicitly assumes a subsystem does work for one traced request at a time; when a subsystem instead batches several requests' work together for efficiency (e.g. coalesced disk writes), the trace can misattribute the whole batch's cost to a single request, or hide the other requests in the batch entirely.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Batching Obscures Per-Request Trace Attribution"
     },
     {
@@ -110,7 +110,7 @@
       "description": "The naive point estimate for a success-ratio SLI (successes/total) can be noisy or misleading over a short window; Bayesian estimation with an explicit prior gives a more honest picture, provided the prior itself is not so strong it masks a real outage.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.006933448131743788,
+      "pagerank": 0.006783217425246122,
       "title": "Bayesian Estimation of SLI Values from Small Samples"
     },
     {
@@ -118,7 +118,7 @@
       "description": "Isolate a faulty component by repeatedly bisecting the space of suspects \u2014 system components, a dependency graph, or a revision history \u2014 rather than inspecting candidates one at a time.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0012982005216264556,
+      "pagerank": 0.0012928877465853432,
       "title": "Binary Search Isolation"
     },
     {
@@ -126,7 +126,7 @@
       "description": "A column with few distinct values can be encoded as one run-length-compressed bitmap per distinct value, letting a query engine answer filters with cheap bitwise AND/OR over compressed data instead of scanning and comparing raw values row by row.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.002266949784367141,
+      "pagerank": 0.0022041185755575514,
       "title": "Bitmap Encoding for Low-Cardinality Columns"
     },
     {
@@ -134,15 +134,23 @@
       "description": "Distributed tracing systems associate scattered message records with the request that caused them either by statistically inferring the association from unmodified message traffic (black-box) or by having every hop explicitly tag records with a shared identifier (annotation-based) \u2014 the latter needs instrumentation but is far more precise with far less data.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0012323437500000004,
+      "pagerank": 0.001195,
       "title": "Black-Box vs. Annotation-Based Distributed Tracing"
+    },
+    {
+      "concept_id": "blame-culture-telemetry-anti-patterns",
+      "description": "In organizations where outages trigger blame rather than diagnosis, teams optimize for \"mean time until declared innocent\" instead of MTTR \u2014 avoiding change documentation, hiding telemetry, and rebooting without root-causing \u2014 which directly sabotages the feedback loops telemetry is meant to enable.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0009090909090909092,
+      "title": "Blame-Culture Anti-Patterns That Undermine Telemetry"
     },
     {
       "concept_id": "calibrated-confidence-in-hypothesis-statements",
       "description": "Stating a debugging hypothesis with an explicit confidence level (\"I'm 70% sure this is a DNS issue\") rather than a flat assertion communicates real uncertainty to collaborators and is measurably trainable \u2014 most people are overconfident by default until they practice checking their stated confidence against actual outcomes.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0032476755834513578,
+      "pagerank": 0.0031878761495992736,
       "title": "Calibrated Confidence in Hypothesis Statements"
     },
     {
@@ -150,7 +158,7 @@
       "description": "Experienced operators don't treat an instrument as simply reliable or unreliable \u2014 they learn the specific, named conditions under which a given signal is known to mislead, and build a compensating check for exactly that case, which lets them keep trusting the instrument everywhere else.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0018708261007284147,
+      "pagerank": 0.0018152018281536232,
       "title": "Calibrated Trust in Known Instrument Lies"
     },
     {
@@ -158,7 +166,7 @@
       "description": "Cardinality is the number of unique values a field can take, and high-cardinality fields \u2014 user ID, trace ID, build ID \u2014 are the most useful ones for debugging precisely because they're unique, which is also what breaks traditional metrics systems' cost model.",
       "inbound_link_count": 19,
       "outbound_link_count": 6,
-      "pagerank": 0.03229379931439481,
+      "pagerank": 0.03209324872365897,
       "title": "Cardinality"
     },
     {
@@ -166,7 +174,7 @@
       "description": "Time-series databases amortize cost by reusing the same time-series/tag combination repeatedly, so adding a high-cardinality tag like user ID creates a new time series per unique value instead of reusing one, with storage overhead proportional to event count rather than amortized \u2014 this is the structural reason TSDBs are a poor fit for unified, wide-event observability.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0062553431000807415,
+      "pagerank": 0.006176421978650689,
       "title": "Cardinality Explosion in Time-Series Databases"
     },
     {
@@ -174,23 +182,23 @@
       "description": "Every process crash should generate a crash report (resource stats at time of death, stack traceback) and, where feasible, a coredump, collected automatically to a central store before the evidence disappears \u2014 enabling both simple crash-rate metrics and cross-machine pattern analysis that can surface shared-library, OS, or hardware bugs invisible from any single crash.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0016304347826086962,
+      "pagerank": 0.0015810276679841901,
       "title": "Centralized Crash Report and Coredump Collection"
     },
     {
       "concept_id": "centralized-log-to-metric-conversion",
       "description": "Once logs are centralized in a common event router, counting occurrences of a specific log pattern turns it into a metric time series, enabling statistical anomaly detection on events that were never explicitly instrumented as a counter.",
       "inbound_link_count": 1,
-      "outbound_link_count": 1,
-      "pagerank": 0.0016445860732076057,
+      "outbound_link_count": 2,
+      "pagerank": 0.0015948240521691734,
       "title": "Deriving Metrics from Centralized Logs"
     },
     {
       "concept_id": "change-correlation-in-debugging",
       "description": "Because most outages stem from a recent change, inspecting recent code pushes, configuration changes, flag toggles, and environment changes should be an early, default hypothesis-generation step in any investigation.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 9,
       "outbound_link_count": 2,
-      "pagerank": 0.01964320789701188,
+      "pagerank": 0.020229338829535294,
       "title": "Change Correlation in Debugging"
     },
     {
@@ -198,7 +206,7 @@
       "description": "Deliberately injecting faults into production (killing processes, adding artificial latency, misconfiguring instances) is as much a test of whether monitoring and telemetry actually surface the resulting degradation as it is a test of the system's fault tolerance.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0035081459694372725,
+      "pagerank": 0.003611112949052847,
       "title": "Chaos Engineering as a Stress Test of Observability Coverage"
     },
     {
@@ -206,15 +214,15 @@
       "description": "Span timestamps come from each service's own wall clock, so unsynchronized clocks across hosts can make a trace waterfall show effects like a child span starting before its parent or overlapping incorrectly, even though causality was preserved.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.01249976225529819,
+      "pagerank": 0.012227972386837316,
       "title": "Clock Skew in Distributed Trace Timelines"
     },
     {
       "concept_id": "closing-telemetry-gaps-from-past-incidents",
       "description": "After every incident, ask what indicator \u2014 however weak \u2014 would have predicted it earlier, and add that as new instrumentation; repeating this on ever-weaker leading signals catches problems earlier in their lifecycle over time.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 9,
       "outbound_link_count": 5,
-      "pagerank": 0.007390498909816017,
+      "pagerank": 0.007792329786351349,
       "title": "Closing Telemetry Gaps from Past Incidents"
     },
     {
@@ -222,7 +230,7 @@
       "description": "A second, independent sampling stage inside the collection pipeline \u2014 keyed on trace ID so whole traces are kept or dropped together \u2014 throttles total data volume reaching storage without requiring every already-deployed instrumented binary to change its sampling rate.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0027854311905626634,
+      "pagerank": 0.0026798985545163937,
       "title": "Collection-Side Sampling Controls Write Throughput Independent of Instrumentation"
     },
     {
@@ -230,7 +238,7 @@
       "description": "A common troubleshooting failure mode is testing only for evidence that supports an initial guess while ignoring contradictory metrics, which can lock an investigation onto the wrong hypothesis.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0032476755834513578,
+      "pagerank": 0.0031878761495992736,
       "title": "Confirmation Bias in Debugging"
     },
     {
@@ -238,7 +246,7 @@
       "description": "Context \u2014 a trace ID, span ID, and baggage \u2014 is the glue that lets every telemetry signal correlate back to the same unit of work, and has to be carried both across process/service boundaries (interprocess) and within a single process across async/thread boundaries (intraprocess).",
       "inbound_link_count": 17,
       "outbound_link_count": 3,
-      "pagerank": 0.025903458913767514,
+      "pagerank": 0.02541728470553353,
       "title": "Context Propagation"
     },
     {
@@ -246,7 +254,7 @@
       "description": "Running profiling agents always-on rather than only during an incident is affordable because profile data compresses well (call patterns repeat), and it turns profiling from a reactive incident-response tool into a routine telemetry stream that can be queried retroactively.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.003383278903180683,
+      "pagerank": 0.0032941345269827263,
       "title": "Continuous Profiling"
     },
     {
@@ -254,7 +262,7 @@
       "description": "A repeatable, four-step investigative loop \u2014 start from the trigger, verify the signal is real, search for dimensions disproportionately present in the anomalous region versus baseline, and narrow or stop \u2014 that only works on data with enough dimensionality and cardinality to search, which metrics and raw logs generally lack.",
       "inbound_link_count": 18,
       "outbound_link_count": 8,
-      "pagerank": 0.029408606129634942,
+      "pagerank": 0.029282569170098298,
       "title": "The Core Analysis Loop"
     },
     {
@@ -262,7 +270,7 @@
       "description": "Exporting a simple, stable trace/span ID as metadata lets otherwise-unrelated telemetry systems \u2014 exception trackers, network dashboards, ad hoc query logs \u2014 link back into the full distributed trace context, without needing to be part of one unified pipeline.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Correlate Independent Telemetry Systems via a Shared Trace ID"
     },
     {
@@ -270,7 +278,7 @@
       "description": "Two events starting at the same time or sharing similar symptoms don't necessarily share a root cause; investigating correlations is valuable for narrowing the search, but treating a correlation as proof of causation can send an investigation down the wrong path entirely.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.01003119066827827,
+      "pagerank": 0.010251712516333127,
       "title": "Correlation vs. Causation in Debugging"
     },
     {
@@ -278,7 +286,7 @@
       "description": "A flame graph visualizes a large collection of sampled stack traces as a stacked, width-proportional set of bars, making CPU hot spots instantly visible without reading through raw sample data.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.004471949095941655,
+      "pagerank": 0.004387256272696505,
       "title": "CPU Flame Graphs"
     },
     {
@@ -286,15 +294,23 @@
       "description": "In multi-tier, multi-application stacks, root causes and symptoms often appear in different processes, machines, and application layers \u2014 and may be visible to different teams \u2014 making correlation across tier boundaries the hard part of diagnosis.",
       "inbound_link_count": 4,
       "outbound_link_count": 7,
-      "pagerank": 0.0019132237334469272,
+      "pagerank": 0.001966236480114814,
       "title": "Cross-Tier Observability Gaps"
+    },
+    {
+      "concept_id": "customer-acquisition-funnel-metrics",
+      "description": "Business-layer telemetry is most useful when organized around the sequential steps a customer takes toward a purchase or conversion goal, so each stage can be instrumented, compared across deployments, and checked for regressions independently.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0013338168575799103,
+      "title": "Customer Acquisition Funnel Metrics"
     },
     {
       "concept_id": "dashboard-glanceability-constraint",
       "description": "A dashboard is, by definition, a display of the most important information for one or more objectives, consolidated onto a single screen so it can be monitored at a glance \u2014 scrolling or navigating between screens to see related data defeats the purpose, because the visual comparisons that reveal problems require seeing everything simultaneously, within eye span.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0031311154598981537,
+      "pagerank": 0.003036233173234573,
       "title": "Dashboard Glanceability Constraint"
     },
     {
@@ -302,15 +318,15 @@
       "description": "A dashboard's intended role \u2014 strategic, analytical, or operational \u2014 determines whether it should stay static and unidirectional, support rich comparative context and drill-down, or aggressively grab attention on threshold breach, and conflating these roles in one design serves none of them well.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0022682240704543187,
+      "pagerank": 0.002199490007713279,
       "title": "Dashboard Role Determines Design"
     },
     {
       "concept_id": "debug-endpoints-for-runtime-introspection",
       "description": "Embedding a lightweight debug server or endpoint directly in every binary, exposing counters, thread dumps, and in-flight request state, gives investigators a standard first place to look at any process's live state without bespoke tooling per service.",
-      "inbound_link_count": 0,
-      "outbound_link_count": 2,
-      "pagerank": 0.0009375000000000002,
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0014728047887687871,
       "title": "Embed Debug Endpoints for Runtime Introspection"
     },
     {
@@ -318,7 +334,7 @@
       "description": "Debugging from accumulated tacit knowledge (runbooks, dashboard familiarity) works but doesn't scale or transfer, since modern systems rarely fail the same way twice; debugging from first principles \u2014 treat understanding as provisional, form a hypothesis, test it against telemetry, iterate \u2014 is teachable, repeatable, and doesn't require prior system familiarity.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.008163967335053764,
+      "pagerank": 0.008167159652089471,
       "title": "Debugging from First Principles vs. Tacit Knowledge"
     },
     {
@@ -326,7 +342,7 @@
       "description": "Only create a span for a piece of work if it's both interesting (it meaningfully affects the request's overall latency or failure) and aggregable (grouping by its name/attributes across many requests would produce a useful trend) \u2014 most fine-grained internal calls fail this test.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.014201620835370663,
+      "pagerank": 0.013883919328553365,
       "title": "Deciding Whether to Create a Span"
     },
     {
@@ -334,15 +350,15 @@
       "description": "Using a durable, ordered buffer (e.g. Kafka) between stateless ingestion and stateful indexing means an ingestion-side problem can't block querying of already-durable data, and vice versa \u2014 the two concerns fail independently instead of coupling into a single point of fragility.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.002981069187666386,
+      "pagerank": 0.0028919462559300483,
       "title": "Decouple Ingestion from Query"
     },
     {
       "concept_id": "deployment-markers-and-settling-period",
       "description": "Overlaying deployment, maintenance, and backup events as vertical markers on metric graphs makes their side effects visually obvious, and tracking how quickly performance returns to normal after a change (the settling period) distinguishes expected transient degradation from a real regression.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.012236355034195701,
+      "pagerank": 0.012924473809795025,
       "title": "Deployment Markers and Settling Period"
     },
     {
@@ -350,15 +366,15 @@
       "description": "A single stream of wide structured events can be reshaped at query time into a metric time series, a re-sliced breakdown by any dimension, a log-style narrative, or an assembled trace \u2014 all without re-instrumenting, because the shape is decided when you query, not when you write.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Deriving Multiple Views from One Event Stream"
     },
     {
       "concept_id": "developer-operator-telemetry-mismatch",
       "description": "Pre-defined metrics and logs reflect what developers chose to expose at build time, which often fails to match what operators need to diagnose unpredictable production issues \u2014 and recording everything upfront has real performance and signal-to-noise costs.",
-      "inbound_link_count": 3,
+      "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.0018147802608348583,
+      "pagerank": 0.0024690344687756066,
       "title": "Developer\u2013Operator Telemetry Mismatch"
     },
     {
@@ -366,7 +382,7 @@
       "description": "Dimensionality is the number of unique fields/attributes captured per event, and a dataset's investigative value grows combinatorially, not linearly, with the number of dimensions it carries \u2014 which is why splitting signals into separate silos destroys most of their value, not just some of it.",
       "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.01717722853801285,
+      "pagerank": 0.01705416140893711,
       "title": "Dimensionality"
     },
     {
@@ -374,7 +390,7 @@
       "description": "Distributed tracing systems propagate an ID across service calls so a single request's full path can be reconstructed, making it possible to pinpoint which specific slow or failing RPC in a call chain is responsible for a symptom.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0017343750000000002,
+      "pagerank": 0.001681818181818182,
       "title": "Distributed Tracing for Troubleshooting"
     },
     {
@@ -382,7 +398,7 @@
       "description": "An explorable telemetry UI lets a user go from a bucketed distribution over a chosen cost metric straight to a concrete example instance in that bucket, turning \"why is this pattern slow\" from a manual search for a representative case into one click.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Distribution-to-Example Drill-Down Interface"
     },
     {
@@ -390,7 +406,7 @@
       "description": "eBPF lets you attach safe, sandboxed programs to kernel and user-space events without recompiling or modifying the target, making it a good gap-filler for instrumenting code you can't or won't change directly \u2014 but it complements rather than replaces deliberate application instrumentation.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "eBPF as an Instrumentation Accelerator"
     },
     {
@@ -398,7 +414,7 @@
       "description": "In complex distributed systems, an outage is often an emergent property of many components behaving normally and interacting unexpectedly, not the traceable effect of one broken part \u2014 so debugging that only searches for \"the\" root cause can fail even when every individual finding is correct.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.003507418818643304,
+      "pagerank": 0.0035065959900509526,
       "title": "Emergent Failure vs. Broken-Component Hunting"
     },
     {
@@ -406,7 +422,7 @@
       "description": "Evaluation and production monitoring for an AI/LLM system should be tightly coupled in both directions \u2014 eval metrics should predict what monitoring will see in production, and issues monitoring detects in production should feed back into the eval pipeline \u2014 rather than treated as separate pre- and post-deployment concerns.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0033581442637114333,
+      "pagerank": 0.0032563823163262386,
       "title": "Eval/Monitoring Feedback Loop"
     },
     {
@@ -414,7 +430,7 @@
       "description": "Evaluating telemetry at per-event granularity is meaningfully more precise than evaluating it as pre-aggregated time buckets, because a coarse bucket forces an entire window to be binarized as one outcome even when only a fraction of the events in it were actually bad.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0017087810176875783,
+      "pagerank": 0.0016574090231868484,
       "title": "Event Granularity vs. Time-Bucket Aggregation"
     },
     {
@@ -422,7 +438,7 @@
       "description": "Centrally collecting every program-exiting exception, rather than letting an auto-restart mechanism silently absorb crashes, turns crash volume into an aggregate health signal that can gate a rollout in progress, not just a post-hoc debugging aid.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0016304347826086962,
+      "pagerank": 0.0015810276679841901,
       "title": "Exception Collector as a Rollout Health Signal"
     },
     {
@@ -430,7 +446,7 @@
       "description": "Attaching a stable, unique, greppable identifier to every distinct throw site lets an investigator jump directly from a dashboard spike to the exact line of code that produced it, instead of re-deriving the mapping from a free-text error message.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.004716703319380412,
+      "pagerank": 0.004601265428067367,
       "title": "Exception Slugs for Error Attribution"
     },
     {
@@ -438,7 +454,7 @@
       "description": "Production feedback for an LLM/AI application comes as either explicit signals (thumbs-up/down) \u2014 intuitive but low-volume and biased toward strongly opinionated users \u2014 or implicit behavioral signals, which are higher-volume but need to be chosen for genuine correlation with the outcome that matters, not just for being easy to measure.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0023647113120827514,
+      "pagerank": 0.0022930533935347896,
       "title": "Explicit vs. Implicit Feedback Signals as Telemetry"
     },
     {
@@ -446,7 +462,7 @@
       "description": "Layered automatic safeguards that silently absorb small deviations reduce the frequency of visible failures but make the eventual failure both harder to diagnose and more sudden, because operators never saw the system straining until it broke; instrumenting the compensation itself, not just the eventual failure, keeps degradation visible while it's still cheap to act on.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0013359375000000003,
+      "pagerank": 0.0012954545454545456,
       "title": "Expose Compensating Behavior Instead of Hiding It"
     },
     {
@@ -454,7 +470,7 @@
       "description": "Fixed counters, statistical profiling, and event tracing are the three fundamental ways to collect low-level system data, and they trade off overhead against completeness in three different ways.",
       "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.007733969379060073,
+      "pagerank": 0.007540968898132113,
       "title": "Fixed Counters vs. Profiling vs. Tracing"
     },
     {
@@ -462,7 +478,7 @@
       "description": "Latency, traffic, errors, and saturation are the four signal categories that provide a minimal sufficient picture of service health, analyzed via workload-centric (RED) and resource-centric (USE) methodologies across system and database layers.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.006625890846547329,
+      "pagerank": 0.006682703255617637,
       "title": "The Four Golden Signals and System Instrumentation Methods"
     },
     {
@@ -470,7 +486,7 @@
       "description": "When you can't afford to keep every log at full fidelity forever, degrade gracefully by retaining a full-fidelity copy briefly and a cheaper summarized/compressed copy for longer, rather than deleting everything once storage fills \u2014 and prioritize retention budget on the highest signal-to-noise sources.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0017087810176875783,
+      "pagerank": 0.0016574090231868484,
       "title": "Graceful Log Degradation and Retention Tiers"
     },
     {
@@ -478,7 +494,7 @@
       "description": "A happened-before join correlates telemetry events along a causal execution chain \u2014 \"this measurement happened after that context was established\" \u2014 rather than by a shared timestamp or trace ID alone, and requires propagating captured context from the earlier event to the later one.",
       "inbound_link_count": 11,
       "outbound_link_count": 5,
-      "pagerank": 0.0065562341359428344,
+      "pagerank": 0.006417569112761612,
       "title": "Happened-Before Join in Causal Queries"
     },
     {
@@ -486,7 +502,7 @@
       "description": "A sampling decision can be made before emission using only information known at the start (head sampling, cheap but blind to what happens downstream), or after the fact once the full record is known (tail sampling, more accurate but requires buffering the whole event).",
       "inbound_link_count": 6,
       "outbound_link_count": 2,
-      "pagerank": 0.009920561759894963,
+      "pagerank": 0.009599290213175992,
       "title": "Head Sampling vs. Tail Sampling"
     },
     {
@@ -494,7 +510,7 @@
       "description": "When the spread/variance of a measurement across a population is itself the thing you need to see, a heatmap preserves that distribution shape directly, while collapsing the same data into percentile lines hides exactly the variance that matters.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.00268466418677798,
+      "pagerank": 0.0026141101439172685,
       "title": "Heatmaps vs. Percentiles for Visualizing Variance"
     },
     {
@@ -502,7 +518,7 @@
       "description": "A helpful alert must be both a reliable indicator of degraded user experience and actionable \u2014 a responder can systematically investigate and act on it without having to guess what to do \u2014 and anything failing either test should be deleted, not tuned.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.013246022184829679,
+      "pagerank": 0.013379845405457608,
       "title": "What Makes an Alert Genuinely Helpful"
     },
     {
@@ -510,7 +526,7 @@
       "description": "Instead of manually guessing which field explains an anomaly, rank every candidate field by how differently its value distribution behaves inside the anomalous region versus the overall baseline, and surface the top few automatically.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.007977950920286732,
+      "pagerank": 0.007901949430333151,
       "title": "High-Cardinality Outlier Isolation"
     },
     {
@@ -518,7 +534,7 @@
       "description": "Most failures have common, well-understood causes (\"horses\"), but at large enough scale, the common causes get found and fixed over time, leaving an increasing share of failures caused by rare, previously-unseen conditions (\"zebras\") \u2014 and telling which kind you're facing changes how you should debug.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0031089813186433047,
+      "pagerank": 0.0031202323536873165,
       "title": "Horses vs. Zebras"
     },
     {
@@ -526,7 +542,7 @@
       "description": "It's tempting to speculate about a root cause before actually looking at telemetry, but this introduces blind spots \u2014 the real cause is often in code or a signal the debugger hasn't looked at recently, and it only surfaces once assumptions are set aside and the data is actually examined.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.0053800421236333525,
+      "pagerank": 0.005328681580443139,
       "title": "Test Hypotheses Against Real Data, Not Speculation"
     },
     {
@@ -534,7 +550,7 @@
       "description": "Reassigning a tracking ID to a new entity shortly after the old one is retired lets different observers querying \"the same\" ID at nearly the same time silently pull data about two different things, producing an internally inconsistent picture with no error or warning.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0013359375000000003,
+      "pagerank": 0.0012954545454545456,
       "title": "Identifier Recycling Causes Silent Telemetry Corruption"
     },
     {
@@ -542,7 +558,7 @@
       "description": "When an event fires too frequently to log individually, aggregate it into counts/histograms at the point of collection and only transmit the summary, rather than streaming every raw occurrence downstream.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.0033252497463245783,
+      "pagerank": 0.003233274076451755,
       "title": "Aggregate at the Source Instead of Streaming Raw Events"
     },
     {
@@ -550,7 +566,7 @@
       "description": "Indexing high-cardinality telemetry (like a trace-id-to-attributes lookup) isn't free to store \u2014 a general-purpose index can end up costing within a small percentage of the underlying data's storage footprint, so which indices to build should be chosen from observed query patterns rather than provisioned speculatively.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "A Full Secondary Index Can Cost Nearly as Much as the Raw Data"
     },
     {
@@ -558,7 +574,7 @@
       "description": "In a large system, which services and shared infrastructure a job actually depends on changes dynamically enough that static configuration can't be trusted as ground truth \u2014 but mining accumulated trace annotations for what a job's requests actually touched can derive an accurate, current dependency graph automatically.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Infer Service Dependencies From Trace Annotations, Not Static Config"
     },
     {
@@ -566,7 +582,7 @@
       "description": "Pulling a log or metric emission out into its own dedicated method (e.g. a `logRpcOpenError` helper called from exactly one place) usually adds indirection without adding value \u2014 the call site and the wrapper end up needing to be read together anyway, so the telemetry statement is often clearer written directly at the point where the event is detected.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.002151935178706734,
+      "pagerank": 0.0020879749622291243,
       "title": "Write Instrumentation Inline, Not Behind a Single-Call-Site Wrapper"
     },
     {
@@ -574,7 +590,7 @@
       "description": "A simple check to apply to every code change before shipping it \u2014 \"how will I know if this is working as intended?\" \u2014 turns instrumentation from an afterthought into a routine part of writing the change itself.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.005714988868374831,
+      "pagerank": 0.00554768950100353,
       "title": "Instrumentation Litmus Test for Every Change"
     },
     {
@@ -582,7 +598,7 @@
       "description": "Threshold and runbook-based tooling handles known-unknowns well \u2014 failure modes you can name and check for in advance \u2014 but distributed systems increasingly fail via unknown-unknowns, novel combinations of conditions nobody wrote a check for, which require exploratory investigation rather than a pre-built alert.",
       "inbound_link_count": 11,
       "outbound_link_count": 7,
-      "pagerank": 0.017882785350849865,
+      "pagerank": 0.018209398020854153,
       "title": "Known-Unknowns vs. Unknown-Unknowns"
     },
     {
@@ -590,7 +606,7 @@
       "description": "Latency should be tracked as a histogram/distribution and queried by percentile (p50, p95, p99), not reduced to a mean, because averages hide the tail behavior that most affects real users and can be skewed by fast failures.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.04280696746426354,
+      "pagerank": 0.04203912330579278,
       "title": "Track Latency Percentiles, Not Averages"
     },
     {
@@ -598,15 +614,23 @@
       "description": "Choosing which telemetry type to emit for a given piece of information comes down to a three-question test \u2014 full-request causality needs a trace, cheap long-term alerting needs a metric, rare or audit-critical events need a log \u2014 and a common pattern emits both a trace span and a metric for the same request rather than duplicating everything into every format.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Layered Telemetry Signal Selection"
+    },
+    {
+      "concept_id": "liveness-vs-readiness-probes",
+      "description": "Liveness probes decide whether a process must be restarted, while readiness probes decide whether it should receive traffic, and conflating the two turns a temporarily overloaded process into a crash loop.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 2,
+      "pagerank": 0.0013263855992420655,
+      "title": "Liveness vs. Readiness Probes"
     },
     {
       "concept_id": "llm-inference-goodput",
       "description": "Goodput for an LLM inference service is the rate of requests that satisfy a latency SLO (typically TTFT and TPOT bounds), not raw tokens-per-second \u2014 so optimizing throughput or cost without this filter can report success while UX is failing.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.004065202197186019,
+      "pagerank": 0.003965471437794129,
       "title": "LLM Inference Goodput"
     },
     {
@@ -614,7 +638,7 @@
       "description": "Autoregressive LLM latency must be instrumented as TTFT, TPOT (or TBT/ITL), and their combination \u2014 not a single end-to-end duration \u2014 because prefill and decode have different computational profiles and the same total latency can feel very different depending on the split.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.010678797798489037,
+      "pagerank": 0.010457839376923775,
       "title": "LLM Inference Latency Metrics (TTFT, TPOT, TBT/ITL)"
     },
     {
@@ -622,7 +646,7 @@
       "description": "For an LLM or agent application, log the full request configuration, the assembled prompt, all intermediate and tool-call outputs, and component lifecycle events, because a probabilistic system makes it impossible to predict in advance which of these will explain the next failure.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0036227797292989663,
+      "pagerank": 0.0035355168186480433,
       "title": "LLM Request and Configuration Logging"
     },
     {
@@ -630,7 +654,7 @@
       "description": "Track query count, input/output token volume, and tokens-per-second as first-class telemetry for LLM applications, since these double as both cost and latency proxies and as an early-warning signal for hitting provider rate limits.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.005116965878202852,
+      "pagerank": 0.004991725549636079,
       "title": "LLM Token and Cost Metrics"
     },
     {
@@ -638,7 +662,7 @@
       "description": "On resource-constrained clients where \"log everything\" isn't affordable but you also can't predict what you'll need later, keep a full local circular log buffer on-device and let a server-side control channel dynamically tell the device what to actually transmit and under what conditions.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Local Buffering With Remote Fidelity Control"
     },
     {
@@ -646,7 +670,7 @@
       "description": "Consistent severity-level conventions and a shared checklist of which event categories deserve a log entry keep application logs both complete enough to investigate incidents and quiet enough to be usable.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.001663731934549877,
+      "pagerank": 0.0016134897459722931,
       "title": "Log Event Selection and Severity Conventions"
     },
     {
@@ -654,7 +678,7 @@
       "description": "If adding a new metric requires meaningful effort, engineers will skip it; tools like StatsD reduce instrumenting a code path to a single line, which measurably increases how much of a codebase actually gets instrumented.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0035791431869842596,
+      "pagerank": 0.003474943688438031,
       "title": "Making Instrumentation a One-Line Change"
     },
     {
@@ -662,7 +686,7 @@
       "description": "Tagging one designated span per request or job as the primary unit of work (e.g. main = true) lets queries isolate it from noisy child spans, which is essential for correct error-rate and latency calculations that would otherwise double-count status codes from downstream sub-requests.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.004451078319380412,
+      "pagerank": 0.004343689670491609,
       "title": "The Main-Span Flag Convention"
     },
     {
@@ -670,7 +694,7 @@
       "description": "An incrementally-maintained materialized view acts as a trigger that writes a filtered or aggregated result to a separate table at insert time, shifting cost from query time to insert time \u2014 useful for aggregates queried often enough that recomputing them on every query is wasteful.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0012031250000000002,
+      "pagerank": 0.0011666666666666668,
       "title": "Incremental Materialized Views for Precomputed Aggregates"
     },
     {
@@ -678,7 +702,7 @@
       "description": "A metric is a timestamped numeric measurement with a name, a type describing how to combine it, and attributes/labels, and comes in three basic shapes \u2014 counters, gauges, and histograms \u2014 each combined differently.",
       "inbound_link_count": 13,
       "outbound_link_count": 2,
-      "pagerank": 0.04475433919546361,
+      "pagerank": 0.04406360189960753,
       "title": "Metric Anatomy and Types"
     },
     {
@@ -686,7 +710,7 @@
       "description": "During an active incident, restoring service (rollback, failover) should take priority over fully understanding the root cause, since a mitigated outage buys time for careful investigation while an unmitigated one keeps costing users.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0012982005216264556,
+      "pagerank": 0.0012928877465853432,
       "title": "Mitigate Before Root-Causing"
     },
     {
@@ -694,7 +718,7 @@
       "description": "For LLM inference, nvidia-smi \"GPU utilization\" only reports time the GPU was busy, not how efficiently \u2014 MFU and MBU measure achieved FLOP/s and memory-bandwidth fractions of peak, and are the useful efficiency signals for cost and bottleneck diagnosis.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.002602485206923286,
+      "pagerank": 0.002529144934269131,
       "title": "Model FLOP/s and Bandwidth Utilization (MFU, MBU)"
     },
     {
@@ -702,15 +726,23 @@
       "description": "Trace primitives generalize beyond user-facing HTTP requests to any DAG-shaped process \u2014 a build pipeline's workflow/job/step structure maps directly onto trace/span/child-span \u2014 and once modeled that way, finding the real bottleneck requires tracing the DAG's critical path, not just looking at individual job durations.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Modeling Any Workflow as a Trace"
+    },
+    {
+      "concept_id": "monitoring-infrastructure-reliability-requirement",
+      "description": "The systems that collect, store, and serve telemetry must be designed to be more available and more scalable than the production services they monitor \u2014 otherwise the observability layer itself becomes a blind spot during the failures you most need visibility into.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0009090909090909092,
+      "title": "Monitoring Infrastructure Must Outrank What It Observes"
     },
     {
       "concept_id": "monotonic-clock-for-duration-measurement",
       "description": "A span or timer's duration should be computed from a monotonic clock (elapsed-time-only, never adjusted) rather than by subtracting two wall-clock readings, because NTP corrections or leap seconds can make wall time jump backward mid-measurement and produce a negative or nonsensical duration.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.006756628069197737,
+      "pagerank": 0.006609714666557094,
       "title": "Measure Durations with a Monotonic Clock, Not Wall Time"
     },
     {
@@ -718,7 +750,7 @@
       "description": "Statistical profiling should sample at a prime or otherwise non-round frequency (49 Hz, 99 Hz, 997 Hz) rather than a round one (100 Hz, 1000 Hz), to avoid lockstep phase alignment with periodic timer ticks or batch routines that would systematically bias the samples.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Use Non-Round Sampling Rates"
     },
     {
@@ -726,7 +758,7 @@
       "description": "Observability, borrowed from control theory, is the degree to which a system's internal state can be inferred purely from its external outputs \u2014 in software this is operationalized as the ability to understand or debug any given system state without shipping new code.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0013359375000000003,
+      "pagerank": 0.0014759630790561543,
       "title": "Observability Definition"
     },
     {
@@ -734,7 +766,7 @@
       "description": "Observability tooling falls into distinct categories by when and why you'd reach for it \u2014 static pre-execution inspection, crisis triage, continuous trend monitoring, and dynamic tracing \u2014 and matching the category to the situation matters more than knowing every individual tool.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.004723219295302269,
+      "pagerank": 0.004628947131667835,
       "title": "Observability Tool Selection by Scenario"
     },
     {
@@ -742,7 +774,7 @@
       "description": "Observability narrows the search space at the scale of systems \u2014 which component, dependency, user segment, build, or host originated a problem \u2014 while a debugger or profiler then operates at the scale of functions once you know where to look; observability is the telescope that helps you aim the microscope.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0016654696711345166,
+      "pagerank": 0.0016184158173102546,
       "title": "Observability Operates at System Scale, Debuggers at Function Scale"
     },
     {
@@ -750,7 +782,7 @@
       "description": "Writing telemetry to a local buffer that a separate collection process later pulls from \u2014 rather than attaching it to the very requests being observed \u2014 avoids distorting the measured traffic and doesn't require the request tree to be perfectly nested, at the cost of the collected data lagging behind real time by a variable amount.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0015188299384178117,
+      "pagerank": 0.0014728047887687871,
       "title": "Collect Telemetry Out-of-Band, Not Piggybacked on the Request"
     },
     {
@@ -758,7 +790,7 @@
       "description": "Rather than guessing at user happiness from a technical metric, instrument the paired start/end events of an intended user action and track what fraction of attempts actually complete \u2014 this ties directly to two correlatable events plus rich client-only context, and surfaces bugs invisible to any backend-only signal.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.005340688269928895,
+      "pagerank": 0.005178123985163892,
       "title": "Outcome-Completion Rate as a UX Proxy"
     },
     {
@@ -766,7 +798,7 @@
       "description": "Instead of alerting a human against a fixed, hand-defined threshold, outlier detection computes what \"normal\" looks like across a population of similar nodes/instances right now and flags whichever ones don't fit \u2014 useful when a \"correct\" value can't be specified in advance.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.008447265808492598,
+      "pagerank": 0.008192561105641457,
       "title": "Outlier Detection vs. Threshold Alerting"
     },
     {
@@ -774,7 +806,7 @@
       "description": "A percentile like p50 is only informative about \"what to expect\" when the population behind it is relatively homogeneous; across a wildly heterogeneous population (thousands of device/OS/network combinations), p50 or even p99 can look fine while a real, severe problem affects a small slice invisibly.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.013895250856944775,
+      "pagerank": 0.013568143060615651,
       "title": "Percentile Aggregates Can Mislead With a Heterogeneous Population"
     },
     {
@@ -782,7 +814,7 @@
       "description": "Pivot Tracing is a dynamic causal monitoring system that lets operators define ad hoc queries over a tracepoint vocabulary, compiles them to advice installed at runtime, and uses baggage propagation to correlate measurements across process and tier boundaries.",
       "inbound_link_count": 11,
       "outbound_link_count": 13,
-      "pagerank": 0.004932048861843571,
+      "pagerank": 0.004920010968621399,
       "title": "Pivot Tracing"
     },
     {
@@ -790,7 +822,7 @@
       "description": "Advice is Pivot Tracing's compiled intermediate representation \u2014 a fixed set of tuple-manipulation operations (Observe, Unpack, Filter, Pack, Emit) installed at tracepoints to execute a query's logic at runtime without recompiling the target system.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.0038693550866507054,
+      "pagerank": 0.003781048648710752,
       "title": "Pivot Tracing Advice"
     },
     {
@@ -798,7 +830,7 @@
       "description": "A Pivot Tracing agent thread in each enabled process receives weave instructions via a central pub/sub server, installs advice at tracepoints, and performs partial local aggregation before publishing query results at a configurable interval.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Pivot Tracing Agent"
     },
     {
@@ -806,7 +838,7 @@
       "description": "Baggage is a per-request container for tuples that propagates alongside execution across thread, application, and machine boundaries, enabling happened-before joins to be evaluated in situ during request execution rather than by global post-hoc aggregation.",
       "inbound_link_count": 4,
       "outbound_link_count": 7,
-      "pagerank": 0.0029273483963438976,
+      "pagerank": 0.002858511014196802,
       "title": "Pivot Tracing Baggage"
     },
     {
@@ -814,7 +846,7 @@
       "description": "When request execution branches and rejoins across threads or async boundaries, baggage uses interval tree clock versioning so happened-before joins remain correct \u2014 dividing IDs on branch and merging instances on rejoin.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0012929637339718352,
+      "pagerank": 0.001256195818098306,
       "title": "Pivot Tracing Baggage Branch and Rejoin"
     },
     {
@@ -822,7 +854,7 @@
       "description": "Pivot Tracing decomposes request latency across components by packing timestamps at one tracepoint and unpacking them at a later one along the same causal chain, enabling per-component latency breakdown and anomaly comparison without pre-defined latency metrics.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0012599801180105323,
+      "pagerank": 0.0012307839341018812,
       "title": "Pivot Tracing End-to-End Latency Diagnosis"
     },
     {
@@ -830,7 +862,7 @@
       "description": "Enabling Pivot Tracing on Hadoop-ecosystem systems required only 50\u2013200 lines of manual code per system to propagate baggage across RPC and thread boundaries, after which arbitrary queries needed no further modification.",
       "inbound_link_count": 0,
       "outbound_link_count": 6,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Pivot Tracing Hadoop Instrumentation"
     },
     {
@@ -838,7 +870,7 @@
       "description": "A worked diagnosis of uneven HDFS DataNode load \u2014 where per-DataNode metrics showed skew but couldn't explain why \u2014 resolved only by chaining happened-before joins across client, NameNode, and DataNode tracepoints to expose a static replica-ordering bug.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0010703125,
+      "pagerank": 0.001037878787878788,
       "title": "Pivot Tracing HDFS Replica-Selection Bug Case Study"
     },
     {
@@ -846,7 +878,7 @@
       "description": "Measured Pivot Tracing overhead in realistic Hadoop-ecosystem configurations stays at most ~0.3% relative to baseline, with baggage size and short CPU-bound operations as the main stress cases \u2014 supporting \"always on\" dynamic monitoring.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0016154438519823673,
+      "pagerank": 0.001577888843109278,
       "title": "Pivot Tracing Instrumentation Overhead"
     },
     {
@@ -854,7 +886,7 @@
       "description": "Pivot Tracing exposes a LINQ-like query language over tracepoint-exported variables, supporting relational operations plus happened-before joins that correlate events along causal execution chains rather than by shared keys alone.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.0036036696967191306,
+      "pagerank": 0.0035218556803248147,
       "title": "Pivot Tracing Query Language"
     },
     {
@@ -862,7 +894,7 @@
       "description": "Pivot Tracing reduces monitoring cost by performing intermediate local aggregation before global emission and by rewriting queries to push projection, selection, and aggregation close to source tracepoints, minimizing tuples packed in baggage.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.0010968750000000002,
+      "pagerank": 0.0010636363636363638,
       "title": "Pivot Tracing Query Optimizations"
     },
     {
@@ -870,7 +902,7 @@
       "description": "In Pivot Tracing, tracepoints are externally defined instructions on where and how to inject runtime instrumentation \u2014 resembling aspect-oriented pointcuts rather than fixed probes compiled into the target system.",
       "inbound_link_count": 10,
       "outbound_link_count": 3,
-      "pagerank": 0.0062131862377459044,
+      "pagerank": 0.006083595169214821,
       "title": "Pivot Tracing Tracepoints"
     },
     {
@@ -878,15 +910,15 @@
       "description": "Once telemetry is aggregated at write time, the underlying raw events are gone, and there's no way to retroactively recover an aggregate you didn't think to configure in advance \u2014 this is metrics' central structural limitation as a telemetry type.",
       "inbound_link_count": 9,
       "outbound_link_count": 2,
-      "pagerank": 0.03508665373045716,
+      "pagerank": 0.03465702419796127,
       "title": "Pre-Aggregation Is a One-Way Trip"
     },
     {
       "concept_id": "production-cannot-be-simulated-in-staging",
       "description": "Even a dedicated test/staging environment structurally can't stand in for production observability, because serving architectures vary too widely to replicate faithfully, dev-time access to a model or service is looser than production allows, and test-time data is never distributed exactly like live traffic.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0013338168575799103,
       "title": "Production Behavior Cannot Be Fully Simulated in Staging"
     },
     {
@@ -894,7 +926,7 @@
       "description": "Tracing gives a bird's-eye, request-level view across a distributed system and can validate hypotheses across millions of real requests, but it can't afford to instrument every function call; profiling fills in the function-level \"why\" once tracing has identified which request or endpoint is anomalous.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.00513860942986883,
+      "pagerank": 0.005006999336501267,
       "title": "Profiling and Tracing Are Complementary, Not Interchangeable"
     },
     {
@@ -902,7 +934,7 @@
       "description": "Self-reported application-level success/failure and latency can be inaccurate or entirely absent for a sufficiently broken instance, so putting an ingress proxy or service mesh in front of a service to independently report these values makes measurement survive the exact failures it needs to detect.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.004451078319380412,
+      "pagerank": 0.004343689670491609,
       "title": "Proxy-Mediated Success and Latency Reporting"
     },
     {
@@ -910,7 +942,7 @@
       "description": "A pull-based monitoring architecture has a central collector scrape known metrics endpoints on a schedule, rather than having each instrumented process push data outward, simplifying discovery and backpressure handling.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0013678351492183802,
+      "pagerank": 0.0013263855992420655,
       "title": "Pull-Based Metrics Collection"
     },
     {
@@ -918,7 +950,7 @@
       "description": "Monitoring telemetry serves five distinct purposes \u2014 trend analysis, comparison, alerting, dashboards, and debugging \u2014 and each purpose has different requirements for what data to collect and how long to keep it.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.007951918447518675,
+      "pagerank": 0.008552909418557512,
       "title": "Purposes of Monitoring"
     },
     {
@@ -926,7 +958,7 @@
       "description": "Several common chart choices \u2014 bar graphs with a non-zero baseline, pie charts, and area- or 3-D-encoded values \u2014 visually misrepresent the underlying ratios because humans can't accurately compare angles, 2-D areas, or occluded 3-D volumes the way they can compare aligned lengths, so a technically-correct chart can still communicate a false magnitude at a glance.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Quantitative Encoding Accuracy Pitfalls"
     },
     {
@@ -934,7 +966,7 @@
       "description": "Experienced operators mostly diagnose incidents by recognizing a situation as a familiar pattern and mentally simulating whether the first plausible response will work, not by comparing multiple hypotheses side by side \u2014 a strategy that is fast and usually correct but breaks down on genuinely novel failures.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.002672343233172574,
+      "pagerank": 0.002644612531814899,
       "title": "Recognition-Primed Diagnosis"
     },
     {
@@ -942,7 +974,7 @@
       "description": "Writing down what you observe and what you theorized \u2014 including theories you've already ruled out \u2014 gives an investigation structure, lets someone else pick it up without duplicating work, and often exposes the gap between your mental model of the system and its real behavior.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Record Observations and Rejected Theories During Investigation"
     },
     {
@@ -950,7 +982,7 @@
       "description": "Resulting is the error of equating decision quality with outcome quality \u2014 in a system with incomplete information and real randomness, a well-reasoned in-incident decision can still be followed by a bad outcome, and a postmortem that grades the decision by the outcome alone will draw the wrong lesson.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0036980244046376804,
+      "pagerank": 0.0036187858310780547,
       "title": "Resulting \u2014 Judging a Decision by Its Outcome"
     },
     {
@@ -958,7 +990,7 @@
       "description": "Row-oriented storage is fast for retrieving one whole record but poor at scanning one field across many records without expensive indexes, while column-oriented storage is the reverse \u2014 observability datastores typically combine both by partitioning on time first and storing columns within each partition.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0038994785712940343,
+      "pagerank": 0.0038072474331464537,
       "title": "Row vs. Column Storage Trade-off for Observability Data"
     },
     {
@@ -966,7 +998,7 @@
       "description": "A random sample of just five values from any population has a 93.75% chance that the population's true median falls between the sample's smallest and largest value \u2014 a cheap way to bound plausible values when investigating a low-traffic service or a short time window with very few data points.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.014108113645707552,
+      "pagerank": 0.013821474825987494,
       "title": "The Rule of Five for Small-Sample Confidence"
     },
     {
@@ -974,7 +1006,7 @@
       "description": "Runbooks remain valuable for ownership, escalation, and dependency information and a handful of good entry-point queries, but comprehensive \"every failure mode\" runbooks are largely wasted effort and actively dangerous once stale, because wrong documentation misleads an investigator worse than no documentation at all.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.0055207404530595,
+      "pagerank": 0.005582809561562826,
       "title": "Runbooks: Value and Limits"
     },
     {
@@ -982,7 +1014,7 @@
       "description": "A checklist of the distinct mechanisms available for instrumenting a system to detect that something has gone wrong at runtime \u2014 beyond generic metrics/logs/traces \u2014 each catching a different class of fault.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.003045688072105141,
+      "pagerank": 0.0034523777871071277,
       "title": "Runtime Fault-Detection Instrumentation Taxonomy"
     },
     {
@@ -990,7 +1022,7 @@
       "description": "Executable assertions \u2014 hand-coded pre/post-condition or invariant checks placed at the point data is referenced or modified \u2014 flag a system's entry into a faulty state automatically as it happens, embedding a test oracle directly in running code rather than relying only on external test suites.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.002151935178706734,
+      "pagerank": 0.0020879749622291243,
       "title": "Runtime Invariant Assertions as an Embedded Test Oracle"
     },
     {
@@ -998,7 +1030,7 @@
       "description": "Beyond deciding when to sample (head vs. tail), you must decide how the keep-rate itself varies \u2014 a fixed constant rate, a rate that adapts to recent traffic volume, a rate that varies by field values like error status, or some combination \u2014 and each choice requires a different formula to reconstruct accurate totals later.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.008696146475648061,
+      "pagerank": 0.008333212213544125,
       "title": "Sampling Rate Selection Strategies"
     },
     {
@@ -1006,23 +1038,31 @@
       "description": "As arbitrarily wide events accumulate more and more distinct attribute keys over an application's lifetime, naive column-per-attribute storage stops scaling; flexible-map columns trade query efficiency for schema flexibility, and newer auto-promoting typed-blob columns try to get both.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.001753859038448006,
+      "pagerank": 0.001701924293051619,
       "title": "Schema Evolution for Wide Events"
     },
     {
       "concept_id": "self-service-telemetry-access",
       "description": "Telemetry should be reachable by anyone who needs it via self-service dashboards or APIs, without production access, privileged accounts, or filing a ticket \u2014 gatekept telemetry access silently throttles how fast problems get found.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 4,
       "outbound_link_count": 1,
-      "pagerank": 0.002854251961496814,
+      "pagerank": 0.0036685324992573455,
       "title": "Self-Service Telemetry Access"
+    },
+    {
+      "concept_id": "service-discovery-for-infrastructure-telemetry-mapping",
+      "description": "At scale, manually maintaining which infrastructure metrics belong to which service (via CMDBs or static Nagios configs) breaks down; service-discovery registries let instances self-register so infrastructure telemetry can be organized and queried by service automatically.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 2,
+      "pagerank": 0.0009090909090909092,
+      "title": "Service Discovery for Infrastructure Telemetry Mapping"
     },
     {
       "concept_id": "silent-model-version-drift",
       "description": "A third-party model API provider can swap the model behind a stable endpoint without disclosing it, changing application behavior with no corresponding entry in your own deploy history \u2014 defeating ordinary change correlation and requiring active, dedicated drift monitoring instead.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.003330922249582752,
+      "pagerank": 0.0032299852117166077,
       "title": "Silent Model Version Drift"
     },
     {
@@ -1030,7 +1070,7 @@
       "description": "Distributed tracing is effective at showing which part of a system a request was slow in, but a request can be slow purely because other, unrelated requests were queued or contending for the same resource ahead of it \u2014 an effect invisible from that request's own trace alone.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "A Single Trace Can't See Cross-Request Contention"
     },
     {
@@ -1038,7 +1078,7 @@
       "description": "A skip index (e.g. a bloom filter or a per-granule min/max range) lets a query engine cheaply rule out whole blocks of data that can't contain a match, without needing a full traditional index over every value \u2014 but it only helps when the positive-match rate within a block is low.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.002356755573998669,
+      "pagerank": 0.0022870002731635846,
       "title": "Skip Indexes for High-Cardinality Lookups"
     },
     {
@@ -1046,7 +1086,7 @@
       "description": "Moving averages, Fourier transforms, and the Kolmogorov-Smirnov test are statistical techniques for finding real anomalies in telemetry that has daily/weekly periodicity, without assuming a normal distribution the way mean/standard-deviation alerting does.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0023716071596560652,
+      "pagerank": 0.0024859691841231614,
       "title": "Smoothing and Anomaly-Detection Techniques for Periodic Telemetry"
     },
     {
@@ -1054,7 +1094,7 @@
       "description": "In streaming, fan-out, or long-running async pipelines, forcing every stage into one giant parent/child trace tree produces unreadable, unaggregable traces \u2014 link producer/consumer spans instead of parenting them, and correlate the whole logical transaction via a shared ID.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.008906367603055677,
+      "pagerank": 0.008721131674486822,
       "title": "Span Links for Non-Linear Workflows"
     },
     {
@@ -1062,7 +1102,7 @@
       "description": "A tiny, axis-less line graph placed directly next to a current value gives at-a-glance trend context that a bare number or an up/down arrow cannot \u2014 an arrow says only \"up\" or \"down\" with no indication of over what period or how much, while a sparkline makes the covered history visually explicit.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Sparklines for Inline Trend Context"
     },
     {
@@ -1070,7 +1110,7 @@
       "description": "Instrumentation probe points trade stability for coverage \u2014 statically pre-defined probes (tracepoints, USDT) survive version upgrades but only exist where developers put them, while dynamic probes (kprobes, uprobes) can attach almost anywhere but are fragile against internal changes.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.0028572777682533915,
+      "pagerank": 0.0027873216625452914,
       "title": "Stable vs. Dynamic Instrumentation Points"
     },
     {
@@ -1078,7 +1118,7 @@
       "description": "Capturing a call stack for a profile or flame graph requires walking the stack via frame pointers, a kernel-maintained unwind table, or DWARF debug info, and each method trades off overhead, accuracy, and binary compatibility differently.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0018877891867779798,
+      "pagerank": 0.0018413828711899957,
       "title": "Stack Unwinding Methods for Profiling"
     },
     {
@@ -1086,15 +1126,15 @@
       "description": "Alerting when a metric deviates by N standard deviations from its mean is a cheap way to avoid hand-tuning thousands of static thresholds, but it badly over- or under-alerts on the skewed, non-Gaussian distributions common in operational telemetry.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.005061554247711839,
+      "pagerank": 0.005565451474528782,
       "title": "Statistical Threshold Alerting and Its Limits on Non-Gaussian Data"
     },
     {
       "concept_id": "streetlight-effect-in-instrumentation-priorities",
       "description": "Teams tend to add more telemetry to the paths that are already well-instrumented and easy to measure, while the highest-value gaps are usually in paths nobody has ever instrumented at all \u2014 a pattern worth actively checking for rather than assuming existing coverage tracks actual diagnostic value.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.003366075188987302,
+      "pagerank": 0.0038563758732925424,
       "title": "The Streetlight Effect in Instrumentation Priorities"
     },
     {
@@ -1102,7 +1142,7 @@
       "description": "All three traditional telemetry types can be decomposed into and reconstructed from one common substrate \u2014 an arbitrarily wide structured event (or trace span) per unit of work \u2014 and the shape you choose to capture pre-decides which questions you'll later be able to ask.",
       "inbound_link_count": 10,
       "outbound_link_count": 5,
-      "pagerank": 0.016592067156156826,
+      "pagerank": 0.01643292492781479,
       "title": "Structured Events as the Observability Substrate"
     },
     {
@@ -1110,7 +1150,7 @@
       "description": "A structured log is a discrete, timestamped event parseable into key-value pairs, rather than free text \u2014 turning a set of logs into something table-like and queryable instead of something that requires regex extraction to analyze.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.013710507735561355,
+      "pagerank": 0.013360913864935126,
       "title": "Structured Logging"
     },
     {
@@ -1118,15 +1158,15 @@
       "description": "Alerts should fire on evidence of actual user-facing impact (a symptom), not on a presumed underlying cause, because cause-based conditions generate false positives whenever the system absorbs them gracefully.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.018431257502928337,
+      "pagerank": 0.01887841987958976,
       "title": "Symptom-Based vs. Cause-Based Alerting"
     },
     {
       "concept_id": "systematic-troubleshooting-process",
       "description": "Effective troubleshooting follows a repeatable sequence \u2014 demonstrate, mitigate, characterize, test, and fix \u2014 while actively avoiding common diagnostic anti-methodologies like streetlight searches or random changes.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.002121767721488803,
+      "pagerank": 0.0022576283902788455,
       "title": "Systematic Troubleshooting Process"
     },
     {
@@ -1134,15 +1174,15 @@
       "description": "A metric can be wrong in two distinct ways \u2014 systemic error (a consistent, predictable-direction bias) or random error (unpredictable per-observation noise) \u2014 and only random error is fixed by averaging more samples; a biased metric stays biased no matter how much data you collect.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.00870558764458478,
+      "pagerank": 0.008531897661573098,
       "title": "Systemic vs. Random Error in Telemetry"
     },
     {
       "concept_id": "telemetry-definition-and-scope",
       "description": "Telemetry is the automated collection and transmission of measurements from running systems, spanning business, application, infrastructure, client-software, and deployment-pipeline layers to support debugging, capacity planning, and security auditing.",
-      "inbound_link_count": 1,
-      "outbound_link_count": 4,
-      "pagerank": 0.00219388486489807,
+      "inbound_link_count": 3,
+      "outbound_link_count": 6,
+      "pagerank": 0.00299806544462519,
       "title": "Telemetry Definition and Scope"
     },
     {
@@ -1150,7 +1190,7 @@
       "description": "Span and metric names should be identifier-free, stable templates shared consistently across services, with type/unit information kept in attributes rather than encoded into the name string \u2014 standardized naming (semantic conventions) is what makes telemetry learnable and predictable across a whole organization rather than memorized per service.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.006006611368644968,
+      "pagerank": 0.00586836028876245,
       "title": "Telemetry Naming Conventions"
     },
     {
@@ -1158,15 +1198,15 @@
       "description": "Telemetry pipelines are typically deployed as lightweight agents near the data source doing minimal processing, feeding centralized, horizontally-scaled gateways that do the heavy processing, with a control plane managing the whole fleet's configuration and rollout.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.002745023925816377,
+      "pagerank": 0.0025753201831758945,
       "title": "Telemetry Pipeline Agent/Gateway Architecture"
     },
     {
       "concept_id": "telemetry-pipeline-stages",
       "description": "A telemetry pipeline exists because collecting everything and sending it everywhere no longer scales economically or organizationally, and decomposes into five stages \u2014 collect, normalize/secure, enrich, reduce, route \u2014 underpinned by data resilience and pipeline observability.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.007755994878480899,
+      "pagerank": 0.007113806156003978,
       "title": "Telemetry Pipeline Stages"
     },
     {
@@ -1174,7 +1214,7 @@
       "description": "Before shipping a system (or as a standing exercise on an existing one), imagine a specific plausible failure has already happened and ask whether current telemetry would let you diagnose it quickly \u2014 a thought-experiment way of finding instrumentation gaps without waiting for a real incident or running a live chaos experiment.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.0046385683615351855,
+      "pagerank": 0.004861150044043884,
       "title": "Telemetry Premortem"
     },
     {
@@ -1182,7 +1222,7 @@
       "description": "Degraded telemetry is worse than absent telemetry in a specific way \u2014 lossy, laggy, unpredictable, or wrong signals create false confidence and teach the wrong lessons, whereas telemetry that's simply missing at least makes the blind spot obvious.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0017326010764329432,
+      "pagerank": 0.0016805516682022624,
       "title": "Telemetry Quality Failure Modes"
     },
     {
@@ -1190,7 +1230,7 @@
       "description": "Metrics/logs/traces stored in three separate silos is a cheap, well-understood model best suited to infrastructure and third-party code with a small number of known failure states; a single arbitrarily-wide structured event per unit of work, stored once and aggregated at query time, better suits code you own and want to debug novel failures in.",
       "inbound_link_count": 7,
       "outbound_link_count": 5,
-      "pagerank": 0.030179764739844395,
+      "pagerank": 0.029990036388966045,
       "title": "Three Pillars vs. Wide-Event Telemetry Model"
     },
     {
@@ -1198,7 +1238,7 @@
       "description": "Observability datastores keep recent data on fast local storage and age older data out to cheap object storage, fetching it back on demand when a query needs it \u2014 the same hot/hot-to-cold spectrum retention policy uses to balance storage cost against how far back an investigation might need to reach.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.002722168284514509,
+      "pagerank": 0.002641122742226798,
       "title": "Tiered Hot/Cold Storage"
     },
     {
@@ -1206,7 +1246,7 @@
       "description": "Observability datastores commonly partition data into time-bounded, immutable segments and store each field as its own column within a segment, so a query first prunes to the relevant time range and then scans only the specific columns it needs.",
       "inbound_link_count": 5,
       "outbound_link_count": 5,
-      "pagerank": 0.004802111941452353,
+      "pagerank": 0.00466372573863972,
       "title": "Time-Partitioned Columnar Storage"
     },
     {
@@ -1214,7 +1254,7 @@
       "description": "Time-series alerting rules evaluate mathematical expressions over metric streams at regular intervals; for service reliability, alerting should be based on the consumption rate of the service's error budget (burn rate) using multiwindow multi-burn-rate checks to balance precision, recall, and reset time.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.007860069706361257,
+      "pagerank": 0.007904153320725377,
       "title": "Time-Series Alert Rule Evaluation and SLO Alerting"
     },
     {
@@ -1222,7 +1262,7 @@
       "description": "Wrapping every sub-operation in its own child span is a common first-time tracing mistake, because child-span durations are hard to aggregate across all requests; recording the same duration as an attribute on the main span keeps it directly groupable at the cost of minor duplication.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.015179759352469279,
+      "pagerank": 0.014840714594596412,
       "title": "Record Sub-Operation Timings as Attributes, Not Child Spans"
     },
     {
@@ -1230,7 +1270,7 @@
       "description": "A trace is a tree of spans, each representing one step of a request's journey; a span needs five required fields \u2014 trace ID, span ID, parent ID, timestamp, and duration \u2014 to reconstruct the hierarchy and timing of the whole request.",
       "inbound_link_count": 26,
       "outbound_link_count": 7,
-      "pagerank": 0.04792222857254578,
+      "pagerank": 0.046946311266168744,
       "title": "Trace Anatomy and Spans"
     },
     {
@@ -1238,7 +1278,7 @@
       "description": "Training-serving skew is any difference between a model's measured training-time performance and its actual serving-time behavior, commonly caused by feature-definition drift, gaps in the serving data, or a feedback loop between the model and the task \u2014 and because skew detection is inherently model-specific, the monitoring system must stay general-purpose while the actual skew checks are implemented per model.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Training-Serving Skew"
     },
     {
@@ -1246,7 +1286,7 @@
       "description": "An observability tool that's fast enough for one kind of live incident can still be useless for another, because different failure modes need fundamentally different kinds of analysis \u2014 a single slow example trace is available almost instantly, while diagnosing a sudden spike affecting a shared dependency needs bulk aggregation across many recent traces, which is a much slower operation to complete under time pressure.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Analysis Turnaround Time Must Match the Failure Mode Being Fought"
     },
     {
@@ -1254,7 +1294,7 @@
       "description": "Tracing overhead splits into distinct components \u2014 span create/destroy, annotating an unsampled span, annotating a sampled span, and disk/network I/O \u2014 and keeping the unsampled-path cost near-zero is what lets instrumentation stay compiled into hot paths permanently without engineers fearing it.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.006716272696803074,
+      "pagerank": 0.006526911432673796,
       "title": "Unsampled Instrumentation Overhead Must Be Near-Zero"
     },
     {
@@ -1262,7 +1302,7 @@
       "description": "Users learn to adapt their inputs to get better results from a system over time, causing a gradual, real metric drift that has no corresponding internal cause \u2014 a debugging trap because the instinct is to look for what changed in the system rather than in how people are using it.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0013359375000000003,
+      "pagerank": 0.0012954545454545456,
       "title": "User Behavior Adaptation as a Metric Drift Cause"
     },
     {
@@ -1270,7 +1310,7 @@
       "description": "Prefer scaling an observability datastore vertically (more cores/faster local disk on fewer nodes) before scaling horizontally, since network is typically the slowest layer in any distributed system, and treat replication (for durability) and sharding (for capacity) as two distinct concerns rather than one.",
       "inbound_link_count": 0,
       "outbound_link_count": 1,
-      "pagerank": 0.0009375000000000002,
+      "pagerank": 0.0009090909090909092,
       "title": "Vertical vs. Horizontal Scaling for Observability Datastores"
     },
     {
@@ -1278,7 +1318,7 @@
       "description": "A practical checklist of attribute categories to capture on a wide event \u2014 service/code context, request/execution flow, user/business context, and operational info \u2014 each unlocking specific investigative queries later.",
       "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.016534485427779678,
+      "pagerank": 0.016162817026673864,
       "title": "Wide Event Attribute Checklist"
     }
   ],
@@ -1581,6 +1621,42 @@
       "title": null
     },
     {
+      "source_concept_id": "blame-culture-telemetry-anti-patterns",
+      "source_path": "blame-culture-telemetry-anti-patterns.md",
+      "target": "change-correlation-in-debugging.md",
+      "target_concept_id": "change-correlation-in-debugging",
+      "target_path": "change-correlation-in-debugging.md",
+      "text": "change correlation in debugging",
+      "title": null
+    },
+    {
+      "source_concept_id": "blame-culture-telemetry-anti-patterns",
+      "source_path": "blame-culture-telemetry-anti-patterns.md",
+      "target": "closing-telemetry-gaps-from-past-incidents.md",
+      "target_concept_id": "closing-telemetry-gaps-from-past-incidents",
+      "target_path": "closing-telemetry-gaps-from-past-incidents.md",
+      "text": "closing telemetry gaps from past incidents",
+      "title": null
+    },
+    {
+      "source_concept_id": "blame-culture-telemetry-anti-patterns",
+      "source_path": "blame-culture-telemetry-anti-patterns.md",
+      "target": "self-service-telemetry-access.md",
+      "target_concept_id": "self-service-telemetry-access",
+      "target_path": "self-service-telemetry-access.md",
+      "text": "information radiators",
+      "title": null
+    },
+    {
+      "source_concept_id": "blame-culture-telemetry-anti-patterns",
+      "source_path": "blame-culture-telemetry-anti-patterns.md",
+      "target": "systematic-troubleshooting-process.md",
+      "target_concept_id": "systematic-troubleshooting-process",
+      "target_path": "systematic-troubleshooting-process.md",
+      "text": "systematic troubleshooting process",
+      "title": null
+    },
+    {
       "source_concept_id": "calibrated-confidence-in-hypothesis-statements",
       "source_path": "calibrated-confidence-in-hypothesis-statements.md",
       "target": "hypothesis-testing-with-real-data.md",
@@ -1722,6 +1798,15 @@
       "target_concept_id": "structured-events-as-observability-substrate",
       "target_path": "structured-events-as-observability-substrate.md",
       "text": "structured wide events",
+      "title": null
+    },
+    {
+      "source_concept_id": "centralized-log-to-metric-conversion",
+      "source_path": "centralized-log-to-metric-conversion.md",
+      "target": "developer-operator-telemetry-mismatch.md",
+      "target_concept_id": "developer-operator-telemetry-mismatch",
+      "target_path": "developer-operator-telemetry-mismatch.md",
+      "text": "developer\u2013operator telemetry mismatch",
       "title": null
     },
     {
@@ -2139,6 +2224,33 @@
       "title": null
     },
     {
+      "source_concept_id": "customer-acquisition-funnel-metrics",
+      "source_path": "customer-acquisition-funnel-metrics.md",
+      "target": "actionable-vs-vanity-metrics.md",
+      "target_concept_id": "actionable-vs-vanity-metrics",
+      "target_path": "actionable-vs-vanity-metrics.md",
+      "text": "actionable",
+      "title": null
+    },
+    {
+      "source_concept_id": "customer-acquisition-funnel-metrics",
+      "source_path": "customer-acquisition-funnel-metrics.md",
+      "target": "deployment-markers-and-settling-period.md",
+      "target_concept_id": "deployment-markers-and-settling-period",
+      "target_path": "deployment-markers-and-settling-period.md",
+      "text": "overlaying deployment markers on metric graphs",
+      "title": null
+    },
+    {
+      "source_concept_id": "customer-acquisition-funnel-metrics",
+      "source_path": "customer-acquisition-funnel-metrics.md",
+      "target": "telemetry-definition-and-scope.md",
+      "target_concept_id": "telemetry-definition-and-scope",
+      "target_path": "telemetry-definition-and-scope.md",
+      "text": "telemetry definition and scope",
+      "title": null
+    },
+    {
       "source_concept_id": "dashboard-glanceability-constraint",
       "source_path": "dashboard-glanceability-constraint.md",
       "target": "core-analysis-loop.md",
@@ -2163,6 +2275,15 @@
       "target_concept_id": "dashboard-glanceability-constraint",
       "target_path": "dashboard-glanceability-constraint.md",
       "text": "dashboard glanceability constraint",
+      "title": null
+    },
+    {
+      "source_concept_id": "debug-endpoints-for-runtime-introspection",
+      "source_path": "debug-endpoints-for-runtime-introspection.md",
+      "target": "liveness-vs-readiness-probes.md",
+      "target_concept_id": "liveness-vs-readiness-probes",
+      "target_path": "liveness-vs-readiness-probes.md",
+      "text": "liveness vs. readiness probes",
       "title": null
     },
     {
@@ -3282,6 +3403,24 @@
       "title": null
     },
     {
+      "source_concept_id": "liveness-vs-readiness-probes",
+      "source_path": "liveness-vs-readiness-probes.md",
+      "target": "adaptive-liveness-detection-vs-fixed-timeouts.md",
+      "target_concept_id": "adaptive-liveness-detection-vs-fixed-timeouts",
+      "target_path": "adaptive-liveness-detection-vs-fixed-timeouts.md",
+      "text": "adaptive liveness detection vs. fixed timeouts",
+      "title": null
+    },
+    {
+      "source_concept_id": "liveness-vs-readiness-probes",
+      "source_path": "liveness-vs-readiness-probes.md",
+      "target": "debug-endpoints-for-runtime-introspection.md",
+      "target_concept_id": "debug-endpoints-for-runtime-introspection",
+      "target_path": "debug-endpoints-for-runtime-introspection.md",
+      "text": "debug endpoints for runtime introspection",
+      "title": null
+    },
+    {
       "source_concept_id": "llm-inference-goodput",
       "source_path": "llm-inference-goodput.md",
       "target": "latency-percentiles-not-averages.md",
@@ -3621,6 +3760,24 @@
       "target_concept_id": "trace-anatomy-and-spans",
       "target_path": "trace-anatomy-and-spans.md",
       "text": "Trace",
+      "title": null
+    },
+    {
+      "source_concept_id": "monitoring-infrastructure-reliability-requirement",
+      "source_path": "monitoring-infrastructure-reliability-requirement.md",
+      "target": "self-service-telemetry-access.md",
+      "target_concept_id": "self-service-telemetry-access",
+      "target_path": "self-service-telemetry-access.md",
+      "text": "self-service telemetry access",
+      "title": null
+    },
+    {
+      "source_concept_id": "monitoring-infrastructure-reliability-requirement",
+      "source_path": "monitoring-infrastructure-reliability-requirement.md",
+      "target": "telemetry-pipeline-stages.md",
+      "target_concept_id": "telemetry-pipeline-stages",
+      "target_path": "telemetry-pipeline-stages.md",
+      "text": "telemetry pipeline stages",
       "title": null
     },
     {
@@ -4830,6 +4987,24 @@
       "title": null
     },
     {
+      "source_concept_id": "service-discovery-for-infrastructure-telemetry-mapping",
+      "source_path": "service-discovery-for-infrastructure-telemetry-mapping.md",
+      "target": "streetlight-effect-in-instrumentation-priorities.md",
+      "target_concept_id": "streetlight-effect-in-instrumentation-priorities",
+      "target_path": "streetlight-effect-in-instrumentation-priorities.md",
+      "text": "streetlight effect in instrumentation priorities",
+      "title": null
+    },
+    {
+      "source_concept_id": "service-discovery-for-infrastructure-telemetry-mapping",
+      "source_path": "service-discovery-for-infrastructure-telemetry-mapping.md",
+      "target": "telemetry-definition-and-scope.md",
+      "target_concept_id": "telemetry-definition-and-scope",
+      "target_path": "telemetry-definition-and-scope.md",
+      "text": "telemetry definition and scope",
+      "title": null
+    },
+    {
       "source_concept_id": "silent-model-version-drift",
       "source_path": "silent-model-version-drift.md",
       "target": "change-correlation-in-debugging.md",
@@ -5192,6 +5367,15 @@
     {
       "source_concept_id": "telemetry-definition-and-scope",
       "source_path": "telemetry-definition-and-scope.md",
+      "target": "customer-acquisition-funnel-metrics.md",
+      "target_concept_id": "customer-acquisition-funnel-metrics",
+      "target_path": "customer-acquisition-funnel-metrics.md",
+      "text": "customer acquisition funnel",
+      "title": null
+    },
+    {
+      "source_concept_id": "telemetry-definition-and-scope",
+      "source_path": "telemetry-definition-and-scope.md",
       "target": "four-golden-signals.md",
       "target_concept_id": "four-golden-signals",
       "target_path": "four-golden-signals.md",
@@ -5205,6 +5389,15 @@
       "target_concept_id": "outcome-completion-rate-as-ux-proxy",
       "target_path": "outcome-completion-rate-as-ux-proxy.md",
       "text": "outcome-completion-rate as a UX proxy",
+      "title": null
+    },
+    {
+      "source_concept_id": "telemetry-definition-and-scope",
+      "source_path": "telemetry-definition-and-scope.md",
+      "target": "production-cannot-be-simulated-in-staging.md",
+      "target_concept_id": "production-cannot-be-simulated-in-staging",
+      "target_path": "production-cannot-be-simulated-in-staging.md",
+      "text": "production cannot be simulated in staging",
       "title": null
     },
     {

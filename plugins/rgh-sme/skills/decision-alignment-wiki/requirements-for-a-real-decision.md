@@ -9,6 +9,10 @@ description: >
 sources:
   - title: "How to Measure Anything: Finding the Value of Intangibles in Business"
     resource: "How to Measure Anything (Douglas W. Hubbard), ch. 4"
+  - title: "How to Measure Anything: Finding the Value of Intangibles in Business"
+    resource: "How to Measure Anything (Douglas W. Hubbard), ch. 1"
+  - title: "How to Measure Anything: Finding the Value of Intangibles in Business"
+    resource: "How to Measure Anything (Douglas W. Hubbard), ch. 14"
 ---
 
 Before commissioning any analysis, options comparison, or
@@ -28,7 +32,11 @@ a decision in the first place:
    of X in the abstract" isn't the real question, and pushing on
    this usually surfaces the actual comparison being made (this
    version of X versus a specific proposed change to it, or
-   in-house versus a specific outsourcing alternative).
+   in-house versus a specific outsourcing alternative). Hubbard's EPA case is the
+   same narrowing move in practice: the stated question was never "keep or kill
+   the system" but which of three specific upgrades to fund, in what sequence —
+   and pinning that narrower comparison is what made the rest of the analysis
+   possible.
 2. **Genuine uncertainty about which alternative is best.** If
    everyone already agrees on the answer, there is nothing left to
    decide — what may actually be needed is documentation or

@@ -7,7 +7,7 @@ description: >
   explicitly whether the layering is strict or relaxed.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), ch. 2"
 ---
 
 A layered view groups cohesive modules into layers and permits dependency

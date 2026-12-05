@@ -76,31 +76,14 @@ def test_cursor_marketplace_includes_agents_when_present(tmp_path):
     assert cursor["plugins"][0]["agents"] == "agents"
 
 
-def test_install_catalog_includes_archive_and_skill_inventory(tmp_path):
-    plugin_dir = write_plugin(tmp_path, "rgh-sme", ["wiki-router"])
-    (plugin_dir / cursor_catalog.STAMP_FILENAME).write_text(
-        json.dumps(
-            {
-                "owner": "chewcorp-kl2f",
-                "repo": "xchewtoyx",
-                "name": "rgh-sme",
-                "version": "0.1.1",
-                "sha256": "abc",
-                "source_url": "https://example.test/rgh-sme.zip",
-            }
-        ),
-        encoding="utf-8",
-    )
+def test_install_catalog_includes_skill_inventory_and_git_source(tmp_path):
+    write_plugin(tmp_path, "rgh-sme", ["wiki-router"])
 
     catalog = cursor_catalog.build_install_catalog(claude_marketplace(), tmp_path / "plugins")
     entry = catalog["plugins"][0]
     assert entry["source"] == "plugins/rgh-sme"
     assert entry["skills"] == ["wiki-router"]
-    assert entry["archive"] == {
-        "url": "https://example.test/rgh-sme.zip",
-        "sha256": "abc",
-        "version": "0.1.1",
-    }
+    assert "archive" not in entry
     assert entry["git"]["path"] == "plugins/rgh-sme"
 
 

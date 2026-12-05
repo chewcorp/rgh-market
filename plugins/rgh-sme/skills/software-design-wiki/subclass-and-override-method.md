@@ -46,11 +46,20 @@ methods that already exist rather than extracting new ones on the fly,
 since extracting methods without a safety net already in place carries its
 own risk.
 
+**Worked example**: a `private` method that builds a real heavyweight object
+using infrastructure unavailable under test — loosen it to `protected`, then
+override it in a test-only subclass to return a fake instead. Production
+code keeps instantiating the original class; tests instantiate the subclass.
+Full separation achieved via **minimal modification of production code** —
+often just a visibility change.
+
 Steps: find the smallest possible set of methods to override that achieves
 separation or sensing; make each overridable per the language's rules
-(`virtual` in C++, not `final` in Java); loosen visibility only as far as
-the language requires for subclass overriding; create the subclass and
-confirm it builds in the test harness.
+(`virtual` in C++, not `final` in Java, explicit `overridable` markers in
+some .NET languages); loosen visibility only as far as the language
+requires for subclass overriding (Java/C#: at least `protected`; C++: even
+`private` methods remain overridable by derived classes); create the
+subclass and confirm it builds in the test harness.
 
 It's the lightest-weight fix in the dependency-breaking catalog for
 this shape of problem: see

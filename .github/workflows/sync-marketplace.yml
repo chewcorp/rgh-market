@@ -1,9 +1,8 @@
-# Keep plugins/<name>/ vendored from the newest Cloudsmith package for each
-# plugin, .claude-plugin/marketplace.json's version field current with it,
-# and the generated Cursor catalogs (.cursor-plugin/* plus per-plugin
-# sidecars) in lockstep. Cloudsmith's packages API and raw downloads are
-# both anonymously readable for this public repo, so no credentials are
-# needed here.
+# Keep plugins/<name>/ vendored from the newest GitHub Release zip of each
+# plugin's source repo, .claude-plugin/marketplace.json's version field
+# current with it, and the generated Cursor catalogs (.cursor-plugin/* plus
+# per-plugin sidecars) in lockstep. The source repos are private, so the
+# sync reads releases with PLUGIN_RELEASES_TOKEN (read-only Contents).
 name: Sync marketplace
 
 on:
@@ -32,7 +31,9 @@ jobs:
       - name: Run tests
         run: pytest tests/ plugins/bundle-curator/tests/ -v
 
-      - name: Sync vendored plugins from Cloudsmith
+      - name: Sync vendored plugins from GitHub Releases
+        env:
+          PLUGIN_RELEASES_TOKEN: ${{ secrets.PLUGIN_RELEASES_TOKEN }}
         run: python3 scripts/sync_marketplace.py
 
       - name: Commit and push if changed
@@ -45,5 +46,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add plugins .claude-plugin/marketplace.json .cursor-plugin
-          git commit -m "Sync vendored plugins with latest Cloudsmith packages"
+          git commit -m "Sync vendored plugins with latest GitHub Releases"
           git push origin HEAD:${{ github.ref_name }}

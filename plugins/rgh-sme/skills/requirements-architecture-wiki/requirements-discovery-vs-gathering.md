@@ -8,7 +8,7 @@ description: >
   candidate solution.
 sources:
   - title: Mastering the Requirements Process
-    resource: "Mastering the Requirements Process: Getting Requirements Right (Suzanne Robertson, James Robertson), ch. 1"
+    resource: "Mastering the Requirements Process: Getting Requirements Right (Suzanne Robertson, James Robertson), Preface, ch. 1"
 ---
 
 Requirements are not sitting out there waiting to be collected from

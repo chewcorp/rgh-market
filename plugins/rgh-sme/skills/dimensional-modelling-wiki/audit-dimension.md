@@ -4,7 +4,7 @@ title: Audit Dimension
 description: A dimension attached to a fact row at ETL time to capture data-quality and processing metadata for compliance and troubleshooting.
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
-    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2, 6"
   - title: "Agile Data Warehouse Design"
     resource: "Agile Data Warehouse Design (Lawrence Corr with Jim Stagnitto), ch. 9"
 ---

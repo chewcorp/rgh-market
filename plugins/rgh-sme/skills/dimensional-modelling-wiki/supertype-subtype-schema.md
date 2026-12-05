@@ -5,10 +5,14 @@ description: Modeling heterogeneous product lines with a core fact/dimension pai
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
     resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2"
+  - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 10"
   - title: "Star Schema: The Complete Reference"
     resource: "Star Schema: The Complete Reference (Christopher Adamson), ch. 13"
   - title: "Agile Data Warehouse Design"
     resource: "Agile Data Warehouse Design (Lawrence Corr with Jim Stagnitto), ch. 3"
+  - title: "Data Modeling with Snowflake"
+    resource: "Data Modeling with Snowflake (Serge Gershkovich), ch. 11"
 ---
 
 Financial services and similar businesses offer disparate product lines that are still all instances of one broader concept — a bank's checking accounts, mortgages, and business loans are all "accounts," but each has largely incompatible facts and attributes. A single consolidated [fact-table](fact-table.md) with the union of every possible fact and attribute across all product types fails, because hundreds of incompatible facts and attributes end up mostly null on any given row. Beyond the sheer column-count problem, a single blended table is also semantically risky: nothing stops a query from combining a fact meaningful to one subtype with a dimension attribute meaningful only to another (a subscription's cover-price fact joined against a book-specific author attribute, say), producing a report that runs without error but means nothing. A single unified table is still the right choice when subtype variation is modest — the supertype/subtype split below is worth its extra complexity specifically when variation is extreme or this incompatible-combination risk is real.
@@ -26,6 +30,17 @@ A subtype dimension is a row-subset [shrunken dimension](shrunken-dimension.md) 
 ## The implicit-filter trap when a subtype fact table is skipped
 
 Even when every product type shares the same facts (so a per-type *fact* table seems unnecessary, only per-type dimension tables), still build the subtype fact table — or a view standing in for one. Joining a shared fact table to a subtype dimension table implicitly restricts the query to that subtype (joining to `subscription_product` silently adds the equivalent of "where product type = subscription," with no explicit filter clause needed) — which works fine until the query is later refined, for example by removing a grouping attribute that happened to be the only reason the subtype dimension was in the join at all. Removing that attribute can silently remove the implicit type filter along with it, and a total like `order_dollars` jumps because the query now spans every product type instead of just the one intended, with nothing about the query's own SQL flagging the change. Building the subtype-scoped fact table (or view) explicitly, and joining to *that* instead of relying on an incidental dimension join to carry the filtering, keeps the query's scope tied to which fact table it reads from rather than to which attributes happen to still be present in the `SELECT` or `GROUP BY`.
+
+## Physicalizing logical subtypes
+
+Logical subtypes have no automatic physical counterpart — each one needs an explicit physicalization decision, driven by business requirements and query patterns rather than by the logical model alone. Four options:
+
+- **Maintain logical** — keep all subtype tables as-is, matching the logical model exactly.
+- **Inherit from supertype** — keep all subtype tables but duplicate supertype attributes down into each subtype: denormalized, easier to query, harder to maintain.
+- **Rollup** — keep only the supertype table, folding all subtype attributes up into it.
+- **Rolldown** — keep only the subtype tables, folding the supertype's attributes down into each of them and eliminating the supertype table.
+
+If a group like marketing maintains loyalty-exclusive attributes frequently, a standalone `LOYALTY_CUSTOMER` table (maintain-logical) is preferable for maintainability; if the business only cares about the *percentage* of loyalty customers relative to the total, folding loyalty attributes into a single `CUSTOMER` table (rollup) is simpler.
 
 ## Terminology: swappable dimensions
 

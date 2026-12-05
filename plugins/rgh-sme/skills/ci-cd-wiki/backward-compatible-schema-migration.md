@@ -10,6 +10,8 @@ sources:
     resource: "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation (Humble, Farley), ch. 12"
   - title: "Release It!"
     resource: "Release It!: Design and Deploy Production-Ready Software, 2nd ed. (Nygard), ch. 13"
+  - title: The DevOps Handbook (2nd ed.)
+    resource: "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations (Kim, Humble, Debois, Willis, Forsgren), ch. 12"
 ---
 
 # Backward-Compatible Schema Migration (Expand-Contract)
@@ -61,3 +63,15 @@ this data needs to tolerate multiple concurrent shapes rather than assuming
 the latest one, the same discipline the
 [tolerant reader pattern](tolerant-reader-pattern.md) describes for API
 consumers, applied here to a database read path instead of an API call.
+
+## Why blue-green and canary depend on it
+
+Any release pattern that runs old and new application versions concurrently
+against one database — [rolling deployment](rolling-deployment.md),
+[canary release](canary-release.md), [blue-green
+deployment](blue-green-deployment.md) with a shared database — requires
+expand-contract discipline for schema changes. Without it, rolling back
+mid-release or running mixed versions breaks on incompatible schema state.
+IMVU cited this pattern as enabling on the order of 50 deployments per day,
+some including database changes, by never mutating existing schema objects
+in place — only expanding, then contracting after all versions have moved.

@@ -11,6 +11,24 @@ sources:
 
 Some business events record only a set of dimensional entities coming together at a moment in time, with no numeric result to capture — for example, a student attending a class, with foreign keys for day, student, teacher, location, and class, but no fact column. This is a factless fact table; a dummy constant-value fact (e.g., a count of 1) is sometimes added as a cosmetic convenience so BI tools can count rows without arbitrarily picking a foreign key to aggregate on. SQL can already count rows without such a column — `COUNT(some_key)` counts keys "flying by" the query, not distinct values — but an explicit always-1 count column makes the SQL more readable, is easier for some BI tools to generate automatically, and is generally required to build a summarized [aggregate fact table](aggregate-fact-table.md) on top of the factless table (a real column is needed to `SUM` into a meaningful rollup count) or to deploy the table as an [olap-cube](olap-cube.md), where dimension join keys aren't explicitly exposed inside the cube the way they are in a relational join. Once this column is added the table is technically no longer factless, but it remains a factless table in spirit — the added column is administrative, not a measurement.
 
+## Term-grain dimensions conform to the calendar
+
+Education factless tables often sit at term rather than day grain (one row
+per student course registration per term). A term dimension at that grain
+must still [conform](conformed-dimensions.md) to the calendar date
+dimension: every daily-calendar row identifies its term, term-plus-academic-
+year, and academic year with identical column labels and values to the
+term dimension's own attributes. Student profiles spanning application
+through enrollment illustrate the standard change-tracking choice — a
+[type 4 mini-dimension](slowly-changing-dimension-type-4.md) for attributes
+several factions track (declared major, class level, graduation), or dual
+[type 7](slowly-changing-dimension-type-7.md) student keys when both
+registration-time and current characteristics must filter and group the same
+events. Registration snapshots at key academic dates (preregistration, term
+start, drop/add deadline, term end) follow the ordinary
+[periodic snapshot fact table](periodic-snapshot-fact-table.md) pattern at
+one row per registration per snapshot date.
+
 **Performance caveat**: adding the constant-1 fact so queries can use `SUM()` instead of `COUNT()` can backfire. A database optimizer evaluating `COUNT()` over an indexed column can sometimes satisfy the query from the index alone, without reading the underlying fact rows from disk at all; `SUM()` over a physical fact column forces the RDBMS to actually read every qualifying row to fetch its value first — extra disk I/O, worse when matching rows aren't clustered together, and more likely to bite under a star-join optimizer that applies dimensional constraints before touching the fact table. Not every optimizer behaves this way, and behavior may be tunable — worth checking with a DBA before assuming the constant-fact column is free. Adding the column doesn't preclude also writing plain `COUNT()` queries against the table; both remain valid.
 
 ## Coverage tables: analyzing what didn't happen

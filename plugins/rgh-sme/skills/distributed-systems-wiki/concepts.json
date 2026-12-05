@@ -6,7 +6,7 @@
       "description": "What atomicity, consistency, isolation, and durability actually guarantee \u2014 a transaction is an abstraction that collapses partial failure into commit-or-abort.",
       "inbound_link_count": 5,
       "outbound_link_count": 8,
-      "pagerank": 0.005203924847347252,
+      "pagerank": 0.005135306152464864,
       "title": "ACID Transactions"
     },
     {
@@ -14,15 +14,15 @@
       "description": "A hierarchical alternative to flat scatter/gather \u2014 parent nodes merge and rank leaf results at each level, bounding fan-in and spreading aggregation work instead of concentrating it at one coordinator.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.002378520472960331,
+      "pagerank": 0.0023835316224015404,
       "title": "Aggregation Trees"
     },
     {
       "concept_id": "batch-vs-serving-jobs",
       "description": "Run-to-completion compute optimized for aggregate throughput versus long-lived request handlers optimized for per-request latency \u2014 different failure and scaling shapes on the same fleet.",
-      "inbound_link_count": 0,
-      "outbound_link_count": 4,
-      "pagerank": 0.001153846153846154,
+      "inbound_link_count": 1,
+      "outbound_link_count": 5,
+      "pagerank": 0.0015482481682426092,
       "title": "Batch versus Serving Jobs"
     },
     {
@@ -30,7 +30,7 @@
       "description": "A process that blocks its own initialization on a synchronous remote call turns an unresponsive dependency into a deployment-wide restart loop, not just one slow request.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.003823492414010821,
+      "pagerank": 0.0037459623682381408,
       "title": "Blocking Startup Dependencies"
     },
     {
@@ -38,7 +38,7 @@
       "description": "The fault model where nodes may lie or act maliciously \u2014 expensive to tolerate, and usually the wrong model for private datacenters.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.010377461408662863,
+      "pagerank": 0.01015251669711653,
       "title": "Byzantine Faults"
     },
     {
@@ -46,7 +46,7 @@
       "description": "Memory-speed read tiers in front of a datastore: the population-strategy choices, the staleness/divergence risks each carries, and the thundering herd failure mode.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.0027558195471717537,
+      "pagerank": 0.0027957998048732816,
       "title": "Caching Tiers"
     },
     {
@@ -54,7 +54,7 @@
       "description": "When a network partition occurs, a replicated system must choose between linearizable consistency and availability \u2014 better read as \"consistent or available when partitioned\".",
       "inbound_link_count": 6,
       "outbound_link_count": 7,
-      "pagerank": 0.007011654234505494,
+      "pagerank": 0.006891282460578914,
       "title": "CAP Theorem"
     },
     {
@@ -62,7 +62,7 @@
       "description": "How one node's failure spreads: load shifted onto survivors kills them in sequence, and blocked synchronous callers propagate a downstream failure upstream \u2014 with slow responses worse than outright death.",
       "inbound_link_count": 10,
       "outbound_link_count": 7,
-      "pagerank": 0.008615016687842977,
+      "pagerank": 0.008285913205361685,
       "title": "Cascading Failures"
     },
     {
@@ -70,23 +70,31 @@
       "description": "The consistency model in which all observers see causes before effects \u2014 a partial order over operations, and the strongest model that stays available and fast under network partitions.",
       "inbound_link_count": 10,
       "outbound_link_count": 12,
-      "pagerank": 0.014311920622407007,
+      "pagerank": 0.014168289913842072,
       "title": "Causal Ordering"
     },
     {
       "concept_id": "cell-based-isolation",
       "description": "Partitioning a system into multiple independent, equivalent copies (cells) so a single event's blast radius is bounded to one copy instead of the whole fleet.",
-      "inbound_link_count": 1,
+      "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.002199955997954557,
+      "pagerank": 0.0025543955217870035,
       "title": "Cell-Based Isolation (Failure Domains)"
+    },
+    {
+      "concept_id": "central-compute-scheduler",
+      "description": "A fleet-wide control plane that knows every machine, places work automatically, and reallocates it when nodes fail \u2014 replacing manual sign-up files and SSH deployment as the organization scales past a handful of hosts.",
+      "inbound_link_count": 6,
+      "outbound_link_count": 9,
+      "pagerank": 0.004245438220910675,
+      "title": "Central Compute Scheduler"
     },
     {
       "concept_id": "change-data-capture",
       "description": "Extracting a database's write stream from its replication log and feeding it to derived systems, making search indexes, caches, and warehouses followers of the system of record.",
       "inbound_link_count": 11,
       "outbound_link_count": 9,
-      "pagerank": 0.009992014128058403,
+      "pagerank": 0.009916777066713726,
       "title": "Change Data Capture (CDC)"
     },
     {
@@ -94,7 +102,7 @@
       "description": "Waiting out the assumed maximum clock skew across a cluster before exposing a write (or, cheaper, restarting a read that lands in the uncertainty window) so timestamp order matches real-time order everywhere.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.004241864229891222,
+      "pagerank": 0.004193572937021535,
       "title": "Clock-Bound Wait"
     },
     {
@@ -102,15 +110,15 @@
       "description": "A region groups nearby datacenters for latency and data-residency reasons; its availability zones are engineered so a failure in one has negligible chance of also taking down another.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.002116245659202522,
+      "pagerank": 0.0021431401110892133,
       "title": "Cloud Regions and Availability Zones"
     },
     {
       "concept_id": "consensus",
       "description": "Getting nodes to irrevocably agree on a value despite crashes and network faults \u2014 the primitive behind leader election, atomic commit, and replicated logs.",
       "inbound_link_count": 24,
-      "outbound_link_count": 15,
-      "pagerank": 0.02886955826777238,
+      "outbound_link_count": 16,
+      "pagerank": 0.028431551224252463,
       "title": "Consensus"
     },
     {
@@ -118,7 +126,7 @@
       "description": "The guarantee that readers observe writes in an order that respects causality \u2014 never an answer before its question.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.006274788407953821,
+      "pagerank": 0.006216529946654543,
       "title": "Consistent Prefix Reads"
     },
     {
@@ -126,7 +134,7 @@
       "description": "How a log-based broker divides a topic's partitions among a consumer group's members without a lock service \u2014 deterministic assignment computed independently by each consumer, re-run whenever membership changes.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.00394030599861362,
+      "pagerank": 0.003905883073248139,
       "title": "Consumer Group Rebalancing"
     },
     {
@@ -134,15 +142,15 @@
       "description": "A globally distributed edge-caching layer that serves content from wherever demand is, populated on first request rather than pre-replicated everywhere, colocated inside ISPs to cut transit cost.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0019139379393391075,
+      "pagerank": 0.0018967751842314568,
       "title": "Content Delivery Networks"
     },
     {
       "concept_id": "control-plane-vs-data-plane",
       "description": "The layer that provisions, configures, and reroutes a fleet is a separate failure domain from the layer that serves requests \u2014 and because it acts on the whole fleet at once, its automation has a far larger blast radius.",
-      "inbound_link_count": 6,
-      "outbound_link_count": 4,
-      "pagerank": 0.00581202853140194,
+      "inbound_link_count": 8,
+      "outbound_link_count": 6,
+      "pagerank": 0.006322853851068087,
       "title": "Control Plane versus Data Plane"
     },
     {
@@ -150,15 +158,15 @@
       "description": "Many business \"constraints\" are actually loose \u2014 violations can be apologized for and compensated \u2014 which lets systems skip synchronous consensus for throughput, latency, and cross-region availability.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0019449234302808761,
+      "pagerank": 0.0019219367389626942,
       "title": "Coordination Avoidance"
     },
     {
       "concept_id": "coordination-services",
       "description": "ZooKeeper/etcd-style replicated in-memory key-value stores exposing consensus as linearizable primitives: locks, leases, leader election, membership, and watches.",
-      "inbound_link_count": 19,
+      "inbound_link_count": 20,
       "outbound_link_count": 15,
-      "pagerank": 0.01501410644900525,
+      "pagerank": 0.014934471334470772,
       "title": "Coordination Services"
     },
     {
@@ -166,7 +174,7 @@
       "description": "L4 vs. L7 proxy tiers between applications and datastores \u2014 read/write splitting, lag-aware routing, and failover redirection, at the cost of a new critical component.",
       "inbound_link_count": 1,
       "outbound_link_count": 5,
-      "pagerank": 0.001485966328159983,
+      "pagerank": 0.0014692505995205498,
       "title": "Database Proxies"
     },
     {
@@ -174,7 +182,7 @@
       "description": "Inside the datacenter, RPC clients balance directly across backend tasks \u2014 deterministic subsetting tames the connection mesh, and load-aware picking beats round robin.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.00245433804465554,
+      "pagerank": 0.0024153877118050643,
       "title": "Datacenter Load Balancing"
     },
     {
@@ -182,7 +190,7 @@
       "description": "A secondary queue that receives messages a primary queue's workers cannot process after a bounded number of attempts \u2014 stopping infinite retry loops while preserving failed messages for inspection.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0016708133680380089,
+      "pagerank": 0.001654081470804737,
       "title": "Dead-Letter Queues"
     },
     {
@@ -190,7 +198,7 @@
       "description": "Making periodic job scheduling fault-tolerant: consensus-elected leader, replicated schedule state, decoupled execution, and idempotent jobs to absorb duplicates and catch-ups.",
       "inbound_link_count": 0,
       "outbound_link_count": 6,
-      "pagerank": 0.001153846153846154,
+      "pagerank": 0.0011363636363636365,
       "title": "Distributed Cron"
     },
     {
@@ -198,7 +206,7 @@
       "description": "Mutual exclusion across nodes via time-limited leases from a linearizable service \u2014 only safe when paired with receiver-side fencing.",
       "inbound_link_count": 10,
       "outbound_link_count": 11,
-      "pagerank": 0.014097397438599921,
+      "pagerank": 0.013883959103089216,
       "title": "Distributed Locks and Leases"
     },
     {
@@ -206,15 +214,15 @@
       "description": "Application code writing the same change to two systems (database plus cache/index) inevitably drifts via race conditions and partial failure \u2014 the motivation for log-based integration.",
       "inbound_link_count": 6,
       "outbound_link_count": 7,
-      "pagerank": 0.0064329354096685385,
+      "pagerank": 0.006381516908783391,
       "title": "The Dual Writes Problem"
     },
     {
       "concept_id": "dynamic-work-assignment",
       "description": "Workers pull work from a shared pool of small chunks instead of owning fixed partitions \u2014 bounding how much progress a single worker death loses.",
-      "inbound_link_count": 4,
-      "outbound_link_count": 3,
-      "pagerank": 0.002340375958077427,
+      "inbound_link_count": 5,
+      "outbound_link_count": 4,
+      "pagerank": 0.0027378796884655657,
       "title": "Dynamic Work Assignment"
     },
     {
@@ -222,7 +230,7 @@
       "description": "\"Exactly-once\" semantics in stream processing: faults cause reprocessing, but atomic offset+state+output commits or idempotent writes make the net effect appear once.",
       "inbound_link_count": 6,
       "outbound_link_count": 9,
-      "pagerank": 0.0064011632086128445,
+      "pagerank": 0.0063184034590427615,
       "title": "Effectively-Once Delivery"
     },
     {
@@ -230,7 +238,7 @@
       "description": "Picking the oldest live cluster member as coordinator with no formal election or quorum, trading a real risk of split brain for never being unavailable.",
       "inbound_link_count": 2,
       "outbound_link_count": 8,
-      "pagerank": 0.003436419374450523,
+      "pagerank": 0.00336249051265432,
       "title": "Emergent Leader"
     },
     {
@@ -238,15 +246,15 @@
       "description": "Low-level reliability mechanisms (TCP, transactions, exactly-once processing) cannot guarantee application correctness; deduplication and integrity need an identifier carried end to end.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0024619537635436157,
+      "pagerank": 0.0024223467683360637,
       "title": "The End-to-End Argument"
     },
     {
       "concept_id": "ephemeral-compute-instances",
       "description": "Managed-compute workers treated as interchangeable cattle \u2014 any instance may be killed and replaced by the scheduler without human intervention, which requires stamp-out automation and off-machine state.",
-      "inbound_link_count": 5,
-      "outbound_link_count": 6,
-      "pagerank": 0.003002627334444065,
+      "inbound_link_count": 6,
+      "outbound_link_count": 7,
+      "pagerank": 0.0033615119881368486,
       "title": "Ephemeral Compute Instances"
     },
     {
@@ -254,7 +262,7 @@
       "description": "Storing application state as an append-only log of immutable domain events and deriving current state by replay \u2014 the state/stream duality made explicit.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.00528020906142524,
+      "pagerank": 0.005223897446146221,
       "title": "Event Sourcing and Immutable Logs"
     },
     {
@@ -262,7 +270,7 @@
       "description": "The weak guarantee that replicas converge to the same value once writes stop \u2014 with no promise about when, or what reads return in the meantime.",
       "inbound_link_count": 4,
       "outbound_link_count": 9,
-      "pagerank": 0.005840202254189385,
+      "pagerank": 0.005804240355733606,
       "title": "Eventual Consistency"
     },
     {
@@ -270,7 +278,7 @@
       "description": "Splitting a shared-schema change into add-then-dual-write-then-remove phases so a rolling deploy never requires old and new application code to agree on a single instantaneous cutover.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0017733366532348598,
+      "pagerank": 0.0017559879717051073,
       "title": "Expand-Contract Schema Migration"
     },
     {
@@ -278,7 +286,7 @@
       "description": "One incoming write triggering many derived writes (or one read triggering many backend calls) \u2014 the Twitter-timeline trade between write-time materialization and read-time assembly.",
       "inbound_link_count": 4,
       "outbound_link_count": 10,
-      "pagerank": 0.0029411180784781003,
+      "pagerank": 0.003004223136218851,
       "title": "Fan-Out"
     },
     {
@@ -286,7 +294,7 @@
       "description": "Monotonically increasing tokens issued with each lease or lock grant, letting the protected resource itself reject writes from deposed zombie leaders.",
       "inbound_link_count": 11,
       "outbound_link_count": 4,
-      "pagerank": 0.02247663029931772,
+      "pagerank": 0.02192925179551606,
       "title": "Fencing Tokens"
     },
     {
@@ -294,7 +302,7 @@
       "description": "Decoupling a key's logical partition from its physical node by fixing the partition count independently of cluster size, so adding nodes rebalances ownership without reshuffling every key's assignment.",
       "inbound_link_count": 6,
       "outbound_link_count": 12,
-      "pagerank": 0.008011920274512268,
+      "pagerank": 0.007858056095289548,
       "title": "Fixed Partitions"
     },
     {
@@ -302,7 +310,7 @@
       "description": "Routing read-only traffic to the nearest or least-loaded follower to offload the leader, and the mechanisms that bound how stale an answer a client is willing to accept.",
       "inbound_link_count": 4,
       "outbound_link_count": 8,
-      "pagerank": 0.004495778282422072,
+      "pagerank": 0.004548747197906272,
       "title": "Follower Reads"
     },
     {
@@ -310,7 +318,7 @@
       "description": "A monotonically increasing number bumped on every leadership change and tagged onto every log entry and request, so nodes can tell which of two conflicting entries or leaders is authoritative.",
       "inbound_link_count": 12,
       "outbound_link_count": 8,
-      "pagerank": 0.013801306373999957,
+      "pagerank": 0.01343758387962949,
       "title": "Generation Clock"
     },
     {
@@ -318,7 +326,7 @@
       "description": "The frontend traffic stack at global scale: geo-DNS steers coarsely, anycast plus consistent-hashing L4 balancers spread packets, and L7 proxies route requests with capacity-aware overflow between datacenters.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.002174611465431653,
+      "pagerank": 0.0021431753833407365,
       "title": "Global Load Balancing Tiers"
     },
     {
@@ -326,7 +334,7 @@
       "description": "Spreading metadata across a large cluster by having each node periodically exchange everything it knows with one random peer, converging in time proportional to log(n) without an all-to-all message pattern.",
       "inbound_link_count": 5,
       "outbound_link_count": 8,
-      "pagerank": 0.00462425223790529,
+      "pagerank": 0.004618135058521924,
       "title": "Gossip Dissemination"
     },
     {
@@ -334,7 +342,7 @@
       "description": "Two operations are concurrent when neither knew about the other; causality (happened-before), not wall-clock time, is what defines conflicts and ordering in distributed systems.",
       "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.011090857961729329,
+      "pagerank": 0.011051535466926813,
       "title": "Happens-Before and Concurrency"
     },
     {
@@ -342,7 +350,7 @@
       "description": "Assigning keys to partitions by hash to spread load uniformly \u2014 at the cost of destroying key-order locality and range queries.",
       "inbound_link_count": 6,
       "outbound_link_count": 7,
-      "pagerank": 0.008739686923460268,
+      "pagerank": 0.00868157666409291,
       "title": "Hash Partitioning"
     },
     {
@@ -350,7 +358,7 @@
       "description": "Periodically sending a liveness message to peers so absence of the message, not just a slow response, is what a timeout is measured against.",
       "inbound_link_count": 11,
       "outbound_link_count": 8,
-      "pagerank": 0.010307240327562427,
+      "pagerank": 0.010149752767746923,
       "title": "Heartbeat"
     },
     {
@@ -358,7 +366,7 @@
       "description": "The log index confirmed replicated to a quorum of followers, below which entries are safe to apply and serve \u2014 nothing beyond it may ever be exposed to a client.",
       "inbound_link_count": 6,
       "outbound_link_count": 8,
-      "pagerank": 0.0069513185147904895,
+      "pagerank": 0.006829884305384193,
       "title": "High Water Mark"
     },
     {
@@ -366,7 +374,7 @@
       "description": "Disproportionate load on one partition or node \u2014 from key ordering, unfair splits, or single hot keys \u2014 which collapses a cluster's throughput to that of one node.",
       "inbound_link_count": 9,
       "outbound_link_count": 5,
-      "pagerank": 0.009566363436376998,
+      "pagerank": 0.009499997882618188,
       "title": "Hot Spots and Skew"
     },
     {
@@ -374,7 +382,7 @@
       "description": "A (wall-clock time, tick counter) timestamp that is monotonic and causality-preserving like a Lamport timestamp, but stays anchored to real date-time so versions can be queried \"as of\" an actual moment.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.005312382302026638,
+      "pagerank": 0.005247600922577317,
       "title": "Hybrid Clock"
     },
     {
@@ -382,7 +390,7 @@
       "description": "Making an operation safe to apply multiple times with the effect of once \u2014 the property that makes retries safe on a network where success is unknowable.",
       "inbound_link_count": 23,
       "outbound_link_count": 12,
-      "pagerank": 0.02249027998266333,
+      "pagerank": 0.022155119129868932,
       "title": "Idempotency"
     },
     {
@@ -390,7 +398,7 @@
       "description": "A replicated master dynamically assigns contiguous key ranges to worker machines and moves, splits, or merges them under load \u2014 partition rebalancing applied to a stateful stream-processing computation instead of a storage cluster.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0031489669994609016,
+      "pagerank": 0.0031021215366523287,
       "title": "Key Interval Load Balancing"
     },
     {
@@ -398,7 +406,7 @@
       "description": "Assigning continuous ranges of sorted keys to partitions \u2014 efficient range scans, but monotonically increasing keys create write hot spots.",
       "inbound_link_count": 7,
       "outbound_link_count": 8,
-      "pagerank": 0.011180906915521349,
+      "pagerank": 0.011013844550937454,
       "title": "Key-Range Partitioning"
     },
     {
@@ -406,7 +414,7 @@
       "description": "Transport-level balancers push packets cheaply but blindly; application- level balancers see requests and can route on content \u2014 the throughput versus intelligence trade at every tier.",
       "inbound_link_count": 4,
       "outbound_link_count": 6,
-      "pagerank": 0.0023443776218860517,
+      "pagerank": 0.002349790174338587,
       "title": "L4 vs. L7 Load Balancing"
     },
     {
@@ -414,7 +422,7 @@
       "description": "A (counter, node ID) pair maintained by max-and-increment on every message, giving a total order of events consistent with causality \u2014 but only after the fact.",
       "inbound_link_count": 9,
       "outbound_link_count": 8,
-      "pagerank": 0.011123595621698555,
+      "pagerank": 0.01092679907710329,
       "title": "Lamport Timestamps"
     },
     {
@@ -422,7 +430,7 @@
       "description": "Conflict resolution that keeps only the write with the highest timestamp \u2014 convergent, but silently discards concurrent writes and is corrupted by clock skew.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.010243910649565036,
+      "pagerank": 0.010319778722326763,
       "title": "Last Write Wins (LWW)"
     },
     {
@@ -430,7 +438,7 @@
       "description": "How a cluster actually picks a leader \u2014 in-process voting for small consensus clusters versus delegating to an external linearizable store for large ones \u2014 and why quorum reads/writes alone can't substitute for it.",
       "inbound_link_count": 14,
       "outbound_link_count": 9,
-      "pagerank": 0.01529945472672204,
+      "pagerank": 0.015089969423266077,
       "title": "Leader Election Mechanics"
     },
     {
@@ -438,7 +446,7 @@
       "description": "Promoting a follower to leader after the leader fails \u2014 a process riddled with pitfalls: lost writes, reused primary keys, and split-brain.",
       "inbound_link_count": 15,
       "outbound_link_count": 10,
-      "pagerank": 0.0181237354037963,
+      "pagerank": 0.017797485670065578,
       "title": "Leader Failover"
     },
     {
@@ -446,7 +454,7 @@
       "description": "Dynamo-style replication with no leader: clients send reads and writes to several replicas in parallel and rely on quorum overlap, read repair, and anti-entropy for consistency.",
       "inbound_link_count": 10,
       "outbound_link_count": 13,
-      "pagerank": 0.016845575576863434,
+      "pagerank": 0.016925936595296495,
       "title": "Leaderless Replication"
     },
     {
@@ -454,7 +462,7 @@
       "description": "The recency guarantee that a replicated system behaves as if there were a single copy of the data, with every operation atomic at one point in a single global timeline.",
       "inbound_link_count": 16,
       "outbound_link_count": 11,
-      "pagerank": 0.018207135905902772,
+      "pagerank": 0.018207314056367704,
       "title": "Linearizability"
     },
     {
@@ -462,7 +470,7 @@
       "description": "Brokers (Kafka, Kinesis) that store each topic partition as a durable append-only log with per-message offsets \u2014 ordered, replayable consumption instead of destructive reads.",
       "inbound_link_count": 17,
       "outbound_link_count": 10,
-      "pagerank": 0.012871208319228306,
+      "pagerank": 0.012819534212289136,
       "title": "Log-Based Message Brokers"
     },
     {
@@ -470,7 +478,7 @@
       "description": "The read-modify-write race where a later write overwrites a concurrent update without incorporating it \u2014 and the spectrum of fixes from atomic operations to compare-and-set.",
       "inbound_link_count": 5,
       "outbound_link_count": 7,
-      "pagerank": 0.006473718728972907,
+      "pagerank": 0.006402796747985148,
       "title": "Lost Updates"
     },
     {
@@ -478,7 +486,7 @@
       "description": "The log index below which a write-ahead log's entries are safe to discard, computed either from a durable state snapshot or from an age-based retention window.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0071723145056306415,
+      "pagerank": 0.007088624714618719,
       "title": "Low Water Mark"
     },
     {
@@ -486,7 +494,7 @@
       "description": "Agreeing on which nodes are currently alive members of a cluster \u2014 a consensus decision, because failure detection alone cannot produce an agreed answer.",
       "inbound_link_count": 3,
       "outbound_link_count": 10,
-      "pagerank": 0.0029541887246238513,
+      "pagerank": 0.0029818416770644,
       "title": "Membership Services"
     },
     {
@@ -494,7 +502,7 @@
       "description": "How messages travel between services \u2014 direct messaging, transient AMQP-style brokers, and log-based brokers \u2014 and the ordering and loss semantics each implies.",
       "inbound_link_count": 7,
       "outbound_link_count": 9,
-      "pagerank": 0.005473767380291211,
+      "pagerank": 0.0054817145868702654,
       "title": "Message Brokers and Delivery Semantics"
     },
     {
@@ -502,7 +510,7 @@
       "description": "Measuring lag and detecting silent replica divergence \u2014 replication can break without erroring, so freshness and consistency must be actively verified.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.004122013970339884,
+      "pagerank": 0.004072674985024108,
       "title": "Monitoring Replication Health"
     },
     {
@@ -510,7 +518,7 @@
       "description": "The guarantee that a user's successive reads never move backward in time \u2014 once a value is seen, an older state is never returned.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.004513316838230527,
+      "pagerank": 0.004623117385183403,
       "title": "Monotonic Reads"
     },
     {
@@ -518,15 +526,15 @@
       "description": "Replication design where several nodes accept writes independently and replicate asynchronously to each other, trading write conflicts for local write latency and partition tolerance.",
       "inbound_link_count": 8,
       "outbound_link_count": 4,
-      "pagerank": 0.01216195715274773,
+      "pagerank": 0.012072218083590621,
       "title": "Multi-Leader Replication"
     },
     {
       "concept_id": "partial-failure",
       "description": "The defining hazard of distributed systems: some components fail nondeterministically while the rest keep working, so the system is never simply \"up\" or \"down\".",
-      "inbound_link_count": 4,
-      "outbound_link_count": 4,
-      "pagerank": 0.002880776457809715,
+      "inbound_link_count": 5,
+      "outbound_link_count": 5,
+      "pagerank": 0.003225098045226163,
       "title": "Partial Failure"
     },
     {
@@ -534,7 +542,7 @@
       "description": "Secondary indexes don't align with primary-key partitions; the choice is local indexes (cheap writes, scatter/gather reads) versus global term-partitioned indexes (cheap reads, distributed writes).",
       "inbound_link_count": 7,
       "outbound_link_count": 7,
-      "pagerank": 0.008026768463861805,
+      "pagerank": 0.008167836495489172,
       "title": "Partitioned Secondary Indexes"
     },
     {
@@ -542,7 +550,7 @@
       "description": "Splitting a dataset so each record belongs to exactly one partition, spreading storage and load across a shared-nothing cluster.",
       "inbound_link_count": 23,
       "outbound_link_count": 9,
-      "pagerank": 0.022531307399067734,
+      "pagerank": 0.022286927000070535,
       "title": "Partitioning (Sharding)"
     },
     {
@@ -550,7 +558,7 @@
       "description": "The two-phase (prepare, accept) protocol for reaching agreement on a single value without a stable leader, and why real systems build a replicated log on top of it rather than run it directly.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.006246098551178339,
+      "pagerank": 0.006023004750459126,
       "title": "Paxos"
     },
     {
@@ -558,7 +566,7 @@
       "description": "A single server's request capacity is bounded by four physical resources \u2014 CPU, memory, network, disk \u2014 and distribution exists to give a workload physically separate copies of each.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0012524931798656572,
+      "pagerank": 0.0012335160104737534,
       "title": "Physical Resource Limits as the Root Cause of Distribution"
     },
     {
@@ -566,7 +574,7 @@
       "description": "A thread can be preempted for seconds or minutes at any point without knowing it, invalidating any local belief about time, leases, or leadership.",
       "inbound_link_count": 9,
       "outbound_link_count": 3,
-      "pagerank": 0.023471859145952723,
+      "pagerank": 0.022959772815353864,
       "title": "Process Pauses"
     },
     {
@@ -574,7 +582,7 @@
       "description": "Whether a sender forwards data to a consumer as soon as it's available or a consumer requests it at its own pace \u2014 pull gives the consumer natural flow control and a free replay position, at the cost of poll latency.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.004150702620560476,
+      "pagerank": 0.00411832202676794,
       "title": "Push vs. Pull Consumption"
     },
     {
@@ -582,15 +590,15 @@
       "description": "Placing a message queue between a fast producer and a rate- or capacity-limited consumer decouples their speeds and lets you tune worker parallelism to protect downstream systems.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.00192080844608497,
+      "pagerank": 0.001909440488987193,
       "title": "Queue as Load Buffer"
     },
     {
       "concept_id": "quorum-reads-and-writes",
       "description": "The w + r > n condition ensuring read and write replica sets overlap in at least one up-to-date node \u2014 and the edge cases where the overlap still returns stale data.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 9,
       "outbound_link_count": 9,
-      "pagerank": 0.014614368017405982,
+      "pagerank": 0.016041710658200273,
       "title": "Quorum Reads and Writes"
     },
     {
@@ -598,7 +606,7 @@
       "description": "The baseline isolation level: no dirty reads (only committed data is seen) and no dirty writes (only committed data is overwritten).",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.003214923576775462,
+      "pagerank": 0.0031763858553847104,
       "title": "Read Committed Isolation"
     },
     {
@@ -606,7 +614,7 @@
       "description": "Indexes, caches, and materialized views shift work between eager write-time computation and lazy read-time computation \u2014 a boundary that can extend all the way to end-user devices.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.0017009924608207012,
+      "pagerank": 0.0016853905886354387,
       "title": "Read Path and Write Path"
     },
     {
@@ -614,7 +622,7 @@
       "description": "The two mechanisms leaderless systems use to bring stale replicas up to date: fixing staleness observed during reads, and background comparison of replica contents.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.006951166074263872,
+      "pagerank": 0.006891317357971602,
       "title": "Read Repair and Anti-Entropy"
     },
     {
@@ -622,7 +630,7 @@
       "description": "After metadata lookup returns candidate replicas, how the client picks which copy to read \u2014 local preference, rack locality, and randomization among ties determine load spread.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.0034503695093156808,
+      "pagerank": 0.0034334075422504697,
       "title": "Read Replica Selection"
     },
     {
@@ -630,7 +638,7 @@
       "description": "The guarantee that a user who submits a write will see that write on subsequent reads, despite reading from lagging replicas.",
       "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.008384965609389963,
+      "pagerank": 0.0085265844020114,
       "title": "Read-Your-Writes Consistency"
     },
     {
@@ -638,7 +646,7 @@
       "description": "Moving partitions between nodes as the cluster grows, shrinks, or fails \u2014 minimizing data movement while keeping load fair, and the case for a human in the loop.",
       "inbound_link_count": 10,
       "outbound_link_count": 4,
-      "pagerank": 0.013069061934056566,
+      "pagerank": 0.012593206989113336,
       "title": "Rebalancing Partitions"
     },
     {
@@ -646,7 +654,7 @@
       "description": "A general availability spectrum \u2014 how synchronized a standby is with the active node trades recovery speed against the runtime cost of keeping it current, from millisecond hot failover to power-on-reset cold failover.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.003527796211384682,
+      "pagerank": 0.003490698015251305,
       "title": "Redundant Spare Tiers: Hot, Warm, and Cold"
     },
     {
@@ -654,7 +662,7 @@
       "description": "Keeping every node's state identical by agreeing on a write-ahead log entry-by-entry and applying entries in that same order everywhere \u2014 the concrete mechanics Raft and Multi-Paxos use in steady state.",
       "inbound_link_count": 16,
       "outbound_link_count": 13,
-      "pagerank": 0.01536608858927205,
+      "pagerank": 0.015035425236785685,
       "title": "Replicated Log"
     },
     {
@@ -662,7 +670,7 @@
       "description": "The delay between a write on the leader and its appearance on asynchronous followers, which turns \"scale reads with replicas\" into a source of consistency anomalies.",
       "inbound_link_count": 15,
       "outbound_link_count": 8,
-      "pagerank": 0.013436707048372002,
+      "pagerank": 0.013397880639120782,
       "title": "Replication Lag"
     },
     {
@@ -670,7 +678,7 @@
       "description": "The four ways a leader can represent changes for followers \u2014 statement-based, WAL shipping, logical (row-based), and trigger-based \u2014 and what each breaks.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.006588377702919886,
+      "pagerank": 0.006508194761529688,
       "title": "Replication Log Implementations"
     },
     {
@@ -678,7 +686,7 @@
       "description": "Coalescing several requests into one network call amortizes fixed per-request overhead, but retrying a partially-applied batch is only safe if the receiver deduplicates.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.001153846153846154,
+      "pagerank": 0.0011363636363636365,
       "title": "Request Batching and Idempotency"
     },
     {
@@ -686,7 +694,7 @@
       "description": "Sending the next request before the previous response arrives, to stop a single-socket channel from sitting idle between round trips \u2014 and the reordering hazard that pipelining introduces under retry.",
       "inbound_link_count": 4,
       "outbound_link_count": 8,
-      "pagerank": 0.005039907154225086,
+      "pagerank": 0.004964618810066623,
       "title": "Request Pipeline"
     },
     {
@@ -694,7 +702,7 @@
       "description": "How a client's request finds the node currently owning a key's partition \u2014 forwarding between nodes, a routing tier, or partition-aware clients, with placement metadata agreed via a coordination service.",
       "inbound_link_count": 9,
       "outbound_link_count": 9,
-      "pagerank": 0.007096672915763678,
+      "pagerank": 0.007221642582194847,
       "title": "Request Routing to Partitions"
     },
     {
@@ -702,7 +710,7 @@
       "description": "Correlating asynchronously arriving peer responses back to the client request that triggered them, and firing a callback once a completion criterion such as quorum is met.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.002694772370279873,
+      "pagerank": 0.0026693395929371314,
       "title": "Request Waiting List"
     },
     {
@@ -710,7 +718,7 @@
       "description": "Retries convert transient distributed faults into success \u2014 or multiply an outage: bound them, back off exponentially with jitter, and retry only what is safe and worth retrying.",
       "inbound_link_count": 6,
       "outbound_link_count": 7,
-      "pagerank": 0.006726845600425259,
+      "pagerank": 0.006621348790952703,
       "title": "Retry Design"
     },
     {
@@ -718,7 +726,7 @@
       "description": "A rolling deploy puts old and new code on the wire and on disk at the same time, so every encoding a distributed system uses must stay both backward and forward compatible across that window.",
       "inbound_link_count": 5,
       "outbound_link_count": 6,
-      "pagerank": 0.004372873456805094,
+      "pagerank": 0.004373818042381847,
       "title": "Rolling Upgrade Compatibility"
     },
     {
@@ -726,7 +734,7 @@
       "description": "Bigger machine versus shared-nothing cluster \u2014 and why the real dividing line is state: stateless tiers distribute trivially, stateful data systems buy every distribution problem at once.",
       "inbound_link_count": 1,
       "outbound_link_count": 13,
-      "pagerank": 0.0015087192214747569,
+      "pagerank": 0.0014858598393312,
       "title": "Scale-Up vs. Scale-Out"
     },
     {
@@ -734,15 +742,15 @@
       "description": "A named framework distinguishing three orthogonal ways to add capacity \u2014 replicate everything, split by function, or split by data \u2014 and when each one is the right move to reach for.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0014464918532945867,
+      "pagerank": 0.0015012574963480499,
       "title": "Three Axes of Scaling (the AKF Cube)"
     },
     {
       "concept_id": "scaling-effects",
       "description": "Mechanisms that work at small node counts and break at large ones: point-to-point meshes grow O(N\u00b2), and shared central resources become the bottleneck every added node deepens.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 10,
-      "pagerank": 0.003442889165815366,
+      "pagerank": 0.004292866879382982,
       "title": "Scaling Effects"
     },
     {
@@ -750,7 +758,7 @@
       "description": "Splitting a write-ahead log into multiple size-bounded files instead of one unbounded file, so old data can be identified and deleted in whole units.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0038358799919086415,
+      "pagerank": 0.0037887744850764868,
       "title": "Segmented Log"
     },
     {
@@ -758,15 +766,15 @@
       "description": "The strongest isolation level \u2014 outcomes equal to some serial execution \u2014 and its three implementations: actual serial execution, two-phase locking, and serializable snapshot isolation.",
       "inbound_link_count": 8,
       "outbound_link_count": 10,
-      "pagerank": 0.010499360056171211,
+      "pagerank": 0.01040383414561596,
       "title": "Serializability"
     },
     {
       "concept_id": "service-discovery",
       "description": "How callers find current, healthy instances of a service \u2014 from static config and DNS (with its caching traps) to dynamic registries and floating VIPs.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 5,
       "outbound_link_count": 8,
-      "pagerank": 0.0026287204441696873,
+      "pagerank": 0.0029849121990331035,
       "title": "Service Discovery"
     },
     {
@@ -774,15 +782,23 @@
       "description": "A sidecar proxy co-deployed with every service instance to handle interservice communication, splitting a fleet-wide control plane for routing/security policy from a per-instance data plane that enforces it.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0023889026211103177,
+      "pagerank": 0.0020321015650004133,
       "title": "Service Mesh"
+    },
+    {
+      "concept_id": "shared-host-multitenancy",
+      "description": "Bin-packing many program replicas onto one machine pool saves fleet cost but creates noisy-neighbor failure modes when declared resource limits are wrong or isolation boundaries leak.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 4,
+      "pagerank": 0.0019382799082044593,
+      "title": "Shared-Host Multitenancy"
     },
     {
       "concept_id": "single-leader-replication",
       "description": "Replication design where one node (the leader) accepts all writes and streams ordered change logs to followers, which serve read-only queries.",
       "inbound_link_count": 14,
       "outbound_link_count": 6,
-      "pagerank": 0.01558904256959368,
+      "pagerank": 0.015426225938250663,
       "title": "Single-Leader Replication"
     },
     {
@@ -790,7 +806,7 @@
       "description": "Routing all communication between a pair of nodes through one long-lived TCP connection, relying on TCP's own ordering instead of building message ordering at the application layer.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.0041615784449265236,
+      "pagerank": 0.004103328629439726,
       "title": "Single Socket Channel"
     },
     {
@@ -798,7 +814,7 @@
       "description": "Funnel concurrent callers through one queue drained by exactly one worker thread, so state mutation stays single-threaded and correct without blocking callers on slow work like disk writes.",
       "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.006254407557500584,
+      "pagerank": 0.006174535253278587,
       "title": "Singular Update Queue"
     },
     {
@@ -806,7 +822,7 @@
       "description": "Accepting writes on reachable non-home replicas during a partition, then forwarding them home later \u2014 better write availability at the cost of the quorum overlap guarantee.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.004486946369626278,
+      "pagerank": 0.004594906039789894,
       "title": "Sloppy Quorum and Hinted Handoff"
     },
     {
@@ -814,7 +830,7 @@
       "description": "Each transaction reads from a consistent snapshot of the database at its start time, implemented by keeping multiple versions of every object (MVCC); readers and writers never block each other.",
       "inbound_link_count": 12,
       "outbound_link_count": 7,
-      "pagerank": 0.012420163708503322,
+      "pagerank": 0.012306812139062774,
       "title": "Snapshot Isolation and MVCC"
     },
     {
@@ -822,7 +838,7 @@
       "description": "The failure mode where two nodes simultaneously believe they are the leader and both accept writes, causing conflicting or lost data.",
       "inbound_link_count": 7,
       "outbound_link_count": 7,
-      "pagerank": 0.014124032906388636,
+      "pagerank": 0.013748933910333147,
       "title": "Split-Brain"
     },
     {
@@ -830,7 +846,7 @@
       "description": "Serving reads directly from a leader's local state to skip replication overhead is unsafe when the leader has been silently partitioned away and doesn't yet know it was deposed.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.002636228804656536,
+      "pagerank": 0.002602753993549272,
       "title": "Stale-Leader Read Hazard"
     },
     {
@@ -838,7 +854,7 @@
       "description": "Keeping replicas identical by feeding the same deterministic operations, in the same order, to every replica \u2014 the log is the system's ground truth.",
       "inbound_link_count": 10,
       "outbound_link_count": 10,
-      "pagerank": 0.011319531775931355,
+      "pagerank": 0.011033939721893642,
       "title": "State Machine Replication"
     },
     {
@@ -846,7 +862,7 @@
       "description": "Pushing change notifications to subscribed clients over an existing connection instead of making them poll, and the harder problem of not losing events across a disconnect.",
       "inbound_link_count": 7,
       "outbound_link_count": 8,
-      "pagerank": 0.00792099690914052,
+      "pagerank": 0.007845366513122851,
       "title": "State Watch"
     },
     {
@@ -854,7 +870,7 @@
       "description": "Keeping per-request history out of service instances makes any instance interchangeable; when statefulness can't be avoided, pinning a client to one instance trades that interchangeability for simplicity.",
       "inbound_link_count": 2,
       "outbound_link_count": 6,
-      "pagerank": 0.0019113385498069264,
+      "pagerank": 0.0018774342460295122,
       "title": "Stateless Services and Session Affinity"
     },
     {
@@ -862,7 +878,7 @@
       "description": "Per-key hooks that fire on wall-clock time or on watermark progress, journaled for durability and guaranteed to fire in increasing timestamp order with the same exactly-once guarantee as ordinary records.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.0025655501149759036,
+      "pagerank": 0.00252863890025845,
       "title": "Stream Processing Timers"
     },
     {
@@ -870,7 +886,7 @@
       "description": "A per-computation bound on the timestamps of records still to arrive, defined recursively over the dataflow graph and computed by aggregating every worker's in-flight and persisted state through a sharded, journaled central authority.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.00284876029484344,
+      "pagerank": 0.0028077744824802193,
       "title": "Stream Processing Watermarks"
     },
     {
@@ -878,7 +894,7 @@
       "description": "The trade-off between waiting for follower confirmation on every write (durability, but blocked by any slow follower) and confirming immediately (responsive, but recent writes are lost if the leader dies).",
       "inbound_link_count": 7,
       "outbound_link_count": 4,
-      "pagerank": 0.009760699748984648,
+      "pagerank": 0.009650460948935426,
       "title": "Synchronous vs. Asynchronous Replication"
     },
     {
@@ -886,15 +902,15 @@
       "description": "The formal assumptions about timing and node failure under which a distributed algorithm's correctness is defined and proved.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.00875649570204146,
+      "pagerank": 0.008492880284406158,
       "title": "System Models"
     },
     {
       "concept_id": "tail-latency-amplification",
       "description": "Fanning a request out to many backends means overall latency is gated by the slowest one, so a small per-node tail probability becomes a much larger probability of a slow response overall.",
-      "inbound_link_count": 5,
+      "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.00525894291356664,
+      "pagerank": 0.005751117018458334,
       "title": "Tail Latency Amplification"
     },
     {
@@ -902,7 +918,7 @@
       "description": "Separating \"users see fresh state\" from \"state is never corrupt\" \u2014 lag is temporary and tolerable, integrity violations are permanent, and dataflow systems can guarantee integrity without coordination.",
       "inbound_link_count": 4,
       "outbound_link_count": 12,
-      "pagerank": 0.006935650437460995,
+      "pagerank": 0.006804154415265201,
       "title": "Timeliness vs. Integrity"
     },
     {
@@ -910,7 +926,7 @@
       "description": "Timeouts are the only way to detect remote failure on an asynchronous network, and choosing them is a trade-off between slow detection and declaring live nodes dead.",
       "inbound_link_count": 16,
       "outbound_link_count": 8,
-      "pagerank": 0.02512606407653117,
+      "pagerank": 0.024560908566578145,
       "title": "Timeouts and Failure Detection"
     },
     {
@@ -918,7 +934,7 @@
       "description": "A protocol delivering every message to every node exactly once and in the same order \u2014 equivalent to consensus, and the foundation of state machine replication.",
       "inbound_link_count": 8,
       "outbound_link_count": 6,
-      "pagerank": 0.010000669906177838,
+      "pagerank": 0.00971355514640163,
       "title": "Total Order Broadcast"
     },
     {
@@ -926,7 +942,7 @@
       "description": "Aborts exist so transactions can be safely retried \u2014 but retrying correctly must handle duplicate effects, overload, and permanent errors.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.005795195203035817,
+      "pagerank": 0.005717139284160243,
       "title": "Transaction Aborts and Retries"
     },
     {
@@ -934,7 +950,7 @@
       "description": "Writing a state change and its outgoing event in the same local database transaction, then relaying the event via change data capture, so a service never has to keep two systems consistent through separate writes.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0019349890065922702,
+      "pagerank": 0.0019112629284256805,
       "title": "Transactional Outbox Pattern"
     },
     {
@@ -942,7 +958,7 @@
       "description": "No node can trust its own perception of the system; authoritative decisions (node death, leadership) must come from a quorum majority.",
       "inbound_link_count": 11,
       "outbound_link_count": 5,
-      "pagerank": 0.018129063314558592,
+      "pagerank": 0.01767180001487786,
       "title": "Truth Defined by the Majority"
     },
     {
@@ -950,7 +966,7 @@
       "description": "The atomic commit protocol making multiple nodes commit or abort a transaction together \u2014 safe, but blocking: a crashed coordinator leaves participants in doubt, holding locks.",
       "inbound_link_count": 11,
       "outbound_link_count": 9,
-      "pagerank": 0.010431671443870905,
+      "pagerank": 0.010221704083966374,
       "title": "Two-Phase Commit (2PC)"
     },
     {
@@ -958,7 +974,7 @@
       "description": "Composing specialized storage systems into one coherent whole by connecting them with asynchronous event logs \u2014 database internals turned inside-out, with application code as derivation functions.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.002097537069633621,
+      "pagerank": 0.0020729489410949617,
       "title": "Unbundling the Database"
     },
     {
@@ -966,7 +982,7 @@
       "description": "Each node's quartz clock drifts and jumps; wall-clock timestamps cannot order events across nodes, and a clock reading is really an uncertainty interval.",
       "inbound_link_count": 10,
       "outbound_link_count": 10,
-      "pagerank": 0.013778306469548984,
+      "pagerank": 0.013665112484507996,
       "title": "Unreliable Clocks"
     },
     {
@@ -974,7 +990,7 @@
       "description": "Asynchronous packet networks give no delivery or latency guarantees; a sender that gets no response cannot tell what failed, or whether the request was actually processed.",
       "inbound_link_count": 15,
       "outbound_link_count": 3,
-      "pagerank": 0.01736135927618233,
+      "pagerank": 0.016923565135232792,
       "title": "Unreliable Networks"
     },
     {
@@ -982,7 +998,7 @@
       "description": "Per-replica version counters attached to values, letting a system decide whether two versions are ordered (overwrite) or concurrent (keep siblings).",
       "inbound_link_count": 11,
       "outbound_link_count": 9,
-      "pagerank": 0.0169300212411646,
+      "pagerank": 0.01685814677861239,
       "title": "Version Vectors"
     },
     {
@@ -990,7 +1006,7 @@
       "description": "Storing every update to a key under a new monotonic version instead of overwriting in place, so clients can address a specific point in a key's history and readers never block writers.",
       "inbound_link_count": 8,
       "outbound_link_count": 10,
-      "pagerank": 0.009415401489852966,
+      "pagerank": 0.00936641354249638,
       "title": "Versioned Value"
     },
     {
@@ -998,7 +1014,7 @@
       "description": "Ordering transactions by age instead of building a waiting-for graph, so lock conflicts resolve by aborting one side deterministically rather than deadlocking.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.002139059932578652,
+      "pagerank": 0.0021017472061194697,
       "title": "Wound-Wait and Wait-Die Deadlock Avoidance"
     },
     {
@@ -1006,7 +1022,7 @@
       "description": "Persisting every state change as an append-only log entry before applying it in memory, so a crashed process can replay the log to recover exactly the state it had promised.",
       "inbound_link_count": 14,
       "outbound_link_count": 10,
-      "pagerank": 0.01720868783631896,
+      "pagerank": 0.01702755836556488,
       "title": "Write-Ahead Log"
     },
     {
@@ -1014,7 +1030,7 @@
       "description": "Acknowledging writes from an in-memory buffer instead of the storage engine trades a bounded durability risk for a large cut in tail latency, and composes with replica quorums to bound that risk without slowing the write down.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.005435080866296739,
+      "pagerank": 0.0056174559247778935,
       "title": "Write Buffering for Latency"
     },
     {
@@ -1022,7 +1038,7 @@
       "description": "Strategies for handling concurrent writes to the same data in multi-leader and leaderless systems: avoidance, convergent rules, sibling merging, and automatic merge algorithms.",
       "inbound_link_count": 10,
       "outbound_link_count": 5,
-      "pagerank": 0.013342317981454518,
+      "pagerank": 0.013284994513478943,
       "title": "Write Conflict Resolution"
     },
     {
@@ -1030,7 +1046,7 @@
       "description": "Concurrent transactions each read a shared precondition, then write to different objects, jointly violating an invariant no single write breaks \u2014 the anomaly snapshot isolation cannot catch.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.005251438423938179,
+      "pagerank": 0.005192540279998552,
       "title": "Write Skew and Phantoms"
     },
     {
@@ -1038,7 +1054,7 @@
       "description": "A finer availability frame than up/down: yield is the chance of getting an answer at all; harvest is how complete that answer is when parts of the system are down.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.00402439636933604,
+      "pagerank": 0.004077051608444901,
       "title": "Yield and Harvest"
     }
   ],
@@ -1149,6 +1165,15 @@
       "target_concept_id": "yield-and-harvest",
       "target_path": "yield-and-harvest.md",
       "text": "trade harvest for yield",
+      "title": null
+    },
+    {
+      "source_concept_id": "batch-vs-serving-jobs",
+      "source_path": "batch-vs-serving-jobs.md",
+      "target": "central-compute-scheduler.md",
+      "target_concept_id": "central-compute-scheduler",
+      "target_path": "central-compute-scheduler.md",
+      "text": "central computescheduling",
       "title": null
     },
     {
@@ -1593,6 +1618,87 @@
       "title": null
     },
     {
+      "source_concept_id": "central-compute-scheduler",
+      "source_path": "central-compute-scheduler.md",
+      "target": "control-plane-vs-data-plane.md",
+      "target_concept_id": "control-plane-vs-data-plane",
+      "target_path": "control-plane-vs-data-plane.md",
+      "text": "control plane",
+      "title": null
+    },
+    {
+      "source_concept_id": "central-compute-scheduler",
+      "source_path": "central-compute-scheduler.md",
+      "target": "control-plane-vs-data-plane.md",
+      "target_concept_id": "control-plane-vs-data-plane",
+      "target_path": "control-plane-vs-data-plane.md",
+      "text": "control plane",
+      "title": null
+    },
+    {
+      "source_concept_id": "central-compute-scheduler",
+      "source_path": "central-compute-scheduler.md",
+      "target": "coordination-services.md",
+      "target_concept_id": "coordination-services",
+      "target_path": "coordination-services.md",
+      "text": "coordination service",
+      "title": null
+    },
+    {
+      "source_concept_id": "central-compute-scheduler",
+      "source_path": "central-compute-scheduler.md",
+      "target": "dynamic-work-assignment.md",
+      "target_concept_id": "dynamic-work-assignment",
+      "target_path": "dynamic-work-assignment.md",
+      "text": "dynamic workassignment",
+      "title": null
+    },
+    {
+      "source_concept_id": "central-compute-scheduler",
+      "source_path": "central-compute-scheduler.md",
+      "target": "ephemeral-compute-instances.md",
+      "target_concept_id": "ephemeral-compute-instances",
+      "target_path": "ephemeral-compute-instances.md",
+      "text": "ephemeral computeinstances",
+      "title": null
+    },
+    {
+      "source_concept_id": "central-compute-scheduler",
+      "source_path": "central-compute-scheduler.md",
+      "target": "partial-failure.md",
+      "target_concept_id": "partial-failure",
+      "target_path": "partial-failure.md",
+      "text": "partialfailure",
+      "title": null
+    },
+    {
+      "source_concept_id": "central-compute-scheduler",
+      "source_path": "central-compute-scheduler.md",
+      "target": "service-discovery.md",
+      "target_concept_id": "service-discovery",
+      "target_path": "service-discovery.md",
+      "text": "servicediscovery",
+      "title": null
+    },
+    {
+      "source_concept_id": "central-compute-scheduler",
+      "source_path": "central-compute-scheduler.md",
+      "target": "shared-host-multitenancy.md",
+      "target_concept_id": "shared-host-multitenancy",
+      "target_path": "shared-host-multitenancy.md",
+      "text": "bin-pack",
+      "title": null
+    },
+    {
+      "source_concept_id": "central-compute-scheduler",
+      "source_path": "central-compute-scheduler.md",
+      "target": "shared-host-multitenancy.md",
+      "target_concept_id": "shared-host-multitenancy",
+      "target_path": "shared-host-multitenancy.md",
+      "text": "shared-hostisolation",
+      "title": null
+    },
+    {
       "source_concept_id": "change-data-capture",
       "source_path": "change-data-capture.md",
       "target": "dual-writes-problem.md",
@@ -1820,6 +1926,15 @@
     {
       "source_concept_id": "consensus",
       "source_path": "consensus.md",
+      "target": "quorum-reads-and-writes.md",
+      "target_concept_id": "quorum-reads-and-writes",
+      "target_path": "quorum-reads-and-writes.md",
+      "text": "quorum reads andwrites",
+      "title": null
+    },
+    {
+      "source_concept_id": "consensus",
+      "source_path": "consensus.md",
       "target": "replicated-log.md",
       "target_concept_id": "replicated-log",
       "target_path": "replicated-log.md",
@@ -2009,6 +2124,15 @@
     {
       "source_concept_id": "control-plane-vs-data-plane",
       "source_path": "control-plane-vs-data-plane.md",
+      "target": "central-compute-scheduler.md",
+      "target_concept_id": "central-compute-scheduler",
+      "target_path": "central-compute-scheduler.md",
+      "text": "central computescheduler",
+      "title": null
+    },
+    {
+      "source_concept_id": "control-plane-vs-data-plane",
+      "source_path": "control-plane-vs-data-plane.md",
       "target": "coordination-services.md",
       "target_concept_id": "coordination-services",
       "target_path": "coordination-services.md",
@@ -2022,6 +2146,15 @@
       "target_concept_id": "rebalancing-partitions",
       "target_path": "rebalancing-partitions.md",
       "text": "rebalancing",
+      "title": null
+    },
+    {
+      "source_concept_id": "control-plane-vs-data-plane",
+      "source_path": "control-plane-vs-data-plane.md",
+      "target": "scaling-effects.md",
+      "target_concept_id": "scaling-effects",
+      "target_path": "scaling-effects.md",
+      "text": "scaling effects",
       "title": null
     },
     {
@@ -2540,6 +2673,15 @@
     {
       "source_concept_id": "dynamic-work-assignment",
       "source_path": "dynamic-work-assignment.md",
+      "target": "central-compute-scheduler.md",
+      "target_concept_id": "central-compute-scheduler",
+      "target_path": "central-compute-scheduler.md",
+      "text": "central computescheduler",
+      "title": null
+    },
+    {
+      "source_concept_id": "dynamic-work-assignment",
+      "source_path": "dynamic-work-assignment.md",
       "target": "ephemeral-compute-instances.md",
       "target_concept_id": "ephemeral-compute-instances",
       "target_path": "ephemeral-compute-instances.md",
@@ -2751,6 +2893,15 @@
       "target_concept_id": "timeliness-vs-integrity",
       "target_path": "timeliness-vs-integrity.md",
       "text": "application-level integrity verification",
+      "title": null
+    },
+    {
+      "source_concept_id": "ephemeral-compute-instances",
+      "source_path": "ephemeral-compute-instances.md",
+      "target": "central-compute-scheduler.md",
+      "target_concept_id": "central-compute-scheduler",
+      "target_path": "central-compute-scheduler.md",
+      "text": "central compute scheduler",
       "title": null
     },
     {
@@ -5015,6 +5166,15 @@
     {
       "source_concept_id": "partial-failure",
       "source_path": "partial-failure.md",
+      "target": "central-compute-scheduler.md",
+      "target_concept_id": "central-compute-scheduler",
+      "target_path": "central-compute-scheduler.md",
+      "text": "central computescheduler",
+      "title": null
+    },
+    {
+      "source_concept_id": "partial-failure",
+      "source_path": "partial-failure.md",
       "target": "consensus.md",
       "target_concept_id": "consensus",
       "target_path": "consensus.md",
@@ -6639,6 +6799,42 @@
       "target_concept_id": "control-plane-vs-data-plane",
       "target_path": "control-plane-vs-data-plane.md",
       "text": "control plane versus dataplane",
+      "title": null
+    },
+    {
+      "source_concept_id": "shared-host-multitenancy",
+      "source_path": "shared-host-multitenancy.md",
+      "target": "batch-vs-serving-jobs.md",
+      "target_concept_id": "batch-vs-serving-jobs",
+      "target_path": "batch-vs-serving-jobs.md",
+      "text": "batch from serving",
+      "title": null
+    },
+    {
+      "source_concept_id": "shared-host-multitenancy",
+      "source_path": "shared-host-multitenancy.md",
+      "target": "cell-based-isolation.md",
+      "target_concept_id": "cell-based-isolation",
+      "target_path": "cell-based-isolation.md",
+      "text": "cell-based isolation",
+      "title": null
+    },
+    {
+      "source_concept_id": "shared-host-multitenancy",
+      "source_path": "shared-host-multitenancy.md",
+      "target": "central-compute-scheduler.md",
+      "target_concept_id": "central-compute-scheduler",
+      "target_path": "central-compute-scheduler.md",
+      "text": "central computescheduler",
+      "title": null
+    },
+    {
+      "source_concept_id": "shared-host-multitenancy",
+      "source_path": "shared-host-multitenancy.md",
+      "target": "tail-latency-amplification.md",
+      "target_concept_id": "tail-latency-amplification",
+      "target_path": "tail-latency-amplification.md",
+      "text": "tail latencyamplification",
       "title": null
     },
     {

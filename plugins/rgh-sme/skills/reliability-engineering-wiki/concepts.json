@@ -6,7 +6,7 @@
       "description": "Alerts should correspond to real, urgent, user-impacting problems that a human can actually act on, with severity tiered by how urgently a human needs to respond, and the whole alert corpus needs ongoing curation.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.003514231505264755,
+      "pagerank": 0.003330306144893714,
       "title": "Actionable Alert Philosophy"
     },
     {
@@ -14,7 +14,7 @@
       "description": "A practical minimum human response time of roughly five minutes bounds how tight an SLO can be before human-in-the-loop paging stops working at all.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.00855350956000139,
+      "pagerank": 0.008170276246078436,
       "title": "Alerting Response-Time Floor"
     },
     {
@@ -22,7 +22,7 @@
       "description": "A deliberately-set target the team can't yet hit, used to force visibility and motivation, ratcheted tighter as reliability genuinely improves rather than enforced with an error budget from day one.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0030241062284606514,
+      "pagerank": 0.0028543018443220143,
       "title": "Aspirational SLO"
     },
     {
@@ -30,15 +30,23 @@
       "description": "A reference mapping availability percentages to allowable downtime durations across different time windows.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.006338437380014844,
+      "pagerank": 0.006095442780115498,
       "title": "Availability Table"
+    },
+    {
+      "concept_id": "availability-vs-malicious-denial-indistinguishability",
+      "description": "From the victim's perspective, a deliberate denial-of-service attack often looks identical to a legitimate traffic spike or a latent design flaw \u2014 so availability SLIs and capacity planning must cover both without assuming malice is the only way load becomes catastrophic.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 8,
+      "pagerank": 0.0013395890017889574,
+      "title": "Availability vs Malicious Denial Indistinguishability"
     },
     {
       "concept_id": "bulkhead-pattern",
       "description": "Partitioning shared resources (thread pools, connection pools, or whole infrastructure clusters) per function or tenant so exhaustion in one partition cannot starve another.",
       "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.010268503246069444,
+      "pagerank": 0.009923646903137308,
       "title": "Bulkhead Pattern"
     },
     {
@@ -46,15 +54,23 @@
       "description": "The speed at which a service is consuming its error budget relative to what's sustainable, expressed as a multiple of the rate that exactly exhausts the budget at the end of the SLO window.",
       "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.031607959731946106,
+      "pagerank": 0.03069303998004833,
       "title": "Burn Rate"
+    },
+    {
+      "concept_id": "business-kpi-model-metric-traceability",
+      "description": "Business KPIs for an ML product must stay traceably connected to exported model and pipeline metrics from development through production \u2014 otherwise a model with good offline scores can still be operationally useless or worse than useless once serving begins.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 5,
+      "pagerank": 0.002990116311239066,
+      "title": "Business KPI and Model Metric Traceability"
     },
     {
       "concept_id": "calibrated-estimation-for-slo-targets",
       "description": "When neither historical data nor an obvious aspiration exists, a trained 90% confidence-interval estimate from the engineers who know the system gives a defensible, explicitly-uncertain starting SLO target instead of an arbitrary guess dressed up as a fact.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.007450563115819254,
+      "pagerank": 0.007128059489346914,
       "title": "Calibrated Estimation for SLO Targets"
     },
     {
@@ -62,7 +78,7 @@
       "description": "Sending a fanned-out query to one or two backends first and only fanning out to the rest if those replies succeed, so a single malformed or malicious query can't crash an entire fleet at once.",
       "inbound_link_count": 1,
       "outbound_link_count": 0,
-      "pagerank": 0.003999921003492647,
+      "pagerank": 0.0039001169444133656,
       "title": "Canary Request Pattern"
     },
     {
@@ -70,7 +86,7 @@
       "description": "A positive feedback loop of failures that propagates through a system, often triggered by resource exhaustion, load shifts, or thundering herds.",
       "inbound_link_count": 13,
       "outbound_link_count": 9,
-      "pagerank": 0.02709593067950935,
+      "pagerank": 0.027111480810989602,
       "title": "Cascading Failure"
     },
     {
@@ -78,15 +94,15 @@
       "description": "For a long-running job with a hard deadline, alert on projected lateness (current elapsed time plus estimated catch-up time versus the deadline) rather than on every fluctuation in progress, to surface a likely miss far enough ahead to act on it.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.011564631972966017,
+      "pagerank": 0.011682508228808336,
       "title": "Catch-Up-Time Deadline Alerting"
     },
     {
       "concept_id": "chaos-engineering",
       "description": "The discipline of experimenting on a system in production by injecting controlled failures to reveal systemic weaknesses.",
-      "inbound_link_count": 3,
-      "outbound_link_count": 10,
-      "pagerank": 0.006204924456735811,
+      "inbound_link_count": 5,
+      "outbound_link_count": 12,
+      "pagerank": 0.0054698120047353745,
       "title": "Chaos Engineering"
     },
     {
@@ -94,7 +110,7 @@
       "description": "Basic descriptive statistics and percentiles over historical performance give a grounded starting point for an SLO target; without any history, an educated guess is fine as long as it's explicitly revisable.",
       "inbound_link_count": 8,
       "outbound_link_count": 5,
-      "pagerank": 0.02567511822351152,
+      "pagerank": 0.024792604365633526,
       "title": "Choosing SLO Targets from Historical Data"
     },
     {
@@ -102,7 +118,7 @@
       "description": "A state machine pattern that prevents cascading failures by immediately failing requests to a degraded downstream dependency.",
       "inbound_link_count": 11,
       "outbound_link_count": 3,
-      "pagerank": 0.012578692552042976,
+      "pagerank": 0.011908919561059493,
       "title": "Circuit Breaker Pattern"
     },
     {
@@ -110,7 +126,7 @@
       "description": "Predicting a new system's reliability by finding the closest existing analogous system, adjusting its real reliability data for known differences, and making that adjustment rationale explicit and revisable.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.005805632633343834,
+      "pagerank": 0.005554331840684662,
       "title": "Comparability Analysis for Reliability Prediction"
     },
     {
@@ -118,7 +134,7 @@
       "description": "Framing an externally-imposed compliance requirement as an SLO, and the reporting that demonstrates it as the underlying SLI, lets compliance work be tracked with the same machinery and rigor as ordinary reliability work instead of as a separate, ad hoc process.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.005827742395340038,
+      "pagerank": 0.00568977257674858,
       "title": "Compliance Requirements as SLOs"
     },
     {
@@ -126,7 +142,7 @@
       "description": "Cost per unit of business value is a commonly neglected SLI type worth tracking alongside latency, availability, and throughput.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0022502996808955694,
+      "pagerank": 0.0021754488273230837,
       "title": "Cost/Efficiency as an SLI"
     },
     {
@@ -134,7 +150,7 @@
       "description": "The cost of each additional nine of reliability rises non-linearly, so moving from 99.9% to 99.99% requires roughly ten times the rigor of the step before it, not merely twice as much.",
       "inbound_link_count": 6,
       "outbound_link_count": 6,
-      "pagerank": 0.014291189700368825,
+      "pagerank": 0.013888050296005084,
       "title": "Cost of Nines"
     },
     {
@@ -142,15 +158,23 @@
       "description": "A multi-step sequence of user interactions (e.g. search \u2192 add to cart \u2192 purchase) that captures what actually matters to users even though it doesn't map 1:1 onto any single existing SLI.",
       "inbound_link_count": 8,
       "outbound_link_count": 3,
-      "pagerank": 0.01656963583839563,
+      "pagerank": 0.017010185374069956,
       "title": "Critical User Journey"
+    },
+    {
+      "concept_id": "declining-incident-tolerance-for-learning",
+      "description": "As an organization gets better at fixing outages, it should deliberately lower the severity threshold that triggers investigation \u2014 treating near-misses and weak failure signals as learning opportunities before they become budget-burning incidents.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 4,
+      "pagerank": 0.0013395890017889574,
+      "title": "Declining Incident Tolerance for Learning"
     },
     {
       "concept_id": "dependency-reliability-composition",
       "description": "A service's reliability ceiling is bounded by its hard dependencies, and naively composing several \"reasonable\" per-component targets multiplies down to a much lower overall guarantee than intuition suggests.",
-      "inbound_link_count": 15,
+      "inbound_link_count": 16,
       "outbound_link_count": 6,
-      "pagerank": 0.038881615019787985,
+      "pagerank": 0.0387102720341999,
       "title": "Dependency Reliability Composition"
     },
     {
@@ -158,7 +182,7 @@
       "description": "Durability measures the probability that a known-healthy copy of data can still be found in the future, a distinct property from availability that needs its own SLI treatment because loss is usually unrecoverable.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.012954850994953877,
+      "pagerank": 0.013166118744141668,
       "title": "Durability as an SLI"
     },
     {
@@ -166,15 +190,15 @@
       "description": "Measuring the full path a user's request actually takes gives the most representative signal, but measuring each component's own reliability well is often an acceptable, cheaper compromise.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.014302279344315149,
+      "pagerank": 0.014755942297992573,
       "title": "End-to-End vs Per-Component SLI Measurement"
     },
     {
       "concept_id": "error-budget",
       "description": "The amount of unreliability a service is allowed over a measurement window, computed as one minus its SLO target, spent down by bad events and refilled as they roll out of the window.",
-      "inbound_link_count": 23,
+      "inbound_link_count": 27,
       "outbound_link_count": 4,
-      "pagerank": 0.05326727527471406,
+      "pagerank": 0.05274864141716552,
       "title": "Error Budget"
     },
     {
@@ -182,7 +206,7 @@
       "description": "Error budget consumption is a quantitative input for prioritizing reliability work \u2014 both for ranking which past incidents deserve remediation effort and for deciding what a team does next.",
       "inbound_link_count": 7,
       "outbound_link_count": 3,
-      "pagerank": 0.029903495199418755,
+      "pagerank": 0.02709130073834699,
       "title": "Error-Budget-Driven Prioritization"
     },
     {
@@ -190,15 +214,15 @@
       "description": "A written, specific document defining who owns error-budget enforcement and exactly what actions trigger at different levels of budget consumption.",
       "inbound_link_count": 15,
       "outbound_link_count": 5,
-      "pagerank": 0.03499919538158511,
+      "pagerank": 0.03266944250944834,
       "title": "Error Budget Policy"
     },
     {
       "concept_id": "error-budget-surplus-for-experimentation",
       "description": "A surplus error budget is a deliberate signal for when it's safe to run controlled experiments, load tests, or even purposely burn reliability to learn something the team couldn't otherwise find out.",
-      "inbound_link_count": 3,
-      "outbound_link_count": 3,
-      "pagerank": 0.012209809535970301,
+      "inbound_link_count": 4,
+      "outbound_link_count": 4,
+      "pagerank": 0.011498834735613965,
       "title": "Using Error Budget Surplus for Experimentation"
     },
     {
@@ -206,7 +230,7 @@
       "description": "Event-based SLOs evaluate individual request events for success, whereas metric-based SLOs aggregate events into time buckets, which can cause disproportionate budget burn and limit backfilling.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.0026963911207422706,
+      "pagerank": 0.0025193645610490697,
       "title": "Event-Based vs. Metric-Based SLOs"
     },
     {
@@ -214,23 +238,31 @@
       "description": "At very high availability targets, alerting alone cannot defend the SLO because a full outage can exhaust the entire budget faster than metrics can even be collected \u2014 the real defense has to be safe rollout mechanics.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.004109297470895757,
+      "pagerank": 0.0038822277899087203,
       "title": "Extreme Availability Alerting Limits"
+    },
+    {
+      "concept_id": "fail-safe-vs-fail-secure-tradeoff",
+      "description": "Reliability-oriented designs often fail open so users can keep operating during outages, while security-oriented designs fail closed \u2014 and choosing the wrong default for your risk profile creates either availability incidents or exploitable vulnerabilities.",
+      "inbound_link_count": 0,
+      "outbound_link_count": 3,
+      "pagerank": 0.0013395890017889574,
+      "title": "Fail-Safe vs Fail-Secure Tradeoff"
     },
     {
       "concept_id": "failure-demand",
       "description": "Failure demand is the operational workload created by failing to deliver a stable service or change correctly the first time, consuming capacity that would otherwise go to value-adding work.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.005621000299317389,
+      "pagerank": 0.004717274401059416,
       "title": "Failure Demand"
     },
     {
       "concept_id": "failure-domain",
       "description": "The bounded scope beyond which a given failure has no impact; deliberately sizing and aligning failure domains is what keeps a local failure local instead of letting it cascade.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 5,
       "outbound_link_count": 4,
-      "pagerank": 0.009508151746508065,
+      "pagerank": 0.011476361650457642,
       "title": "Failure Domain"
     },
     {
@@ -238,7 +270,7 @@
       "description": "A structured workshop for brainstorming specific failure modes and mapping each one across causes, blast-radius behavior, detection, and correction, before spending effort building mitigations.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.001968279110180964,
+      "pagerank": 0.001727033959871915,
       "title": "Failure Scenario Mapping"
     },
     {
@@ -246,7 +278,7 @@
       "description": "Near-total outages and steady trickles of intermittent errors both consume error budget but need fundamentally different alerting approaches to catch.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.013523742346116363,
+      "pagerank": 0.01304259469308555,
       "title": "Fast Burn vs Slow Burn"
     },
     {
@@ -254,7 +286,7 @@
       "description": "The three-stage model \u2014 a latent fault triggers an error, which if uncontained becomes a failure \u2014 that explains why localized defects must be stopped at explicit boundaries before they reach users.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.006603225842308198,
+      "pagerank": 0.006404686042355697,
       "title": "Fault-Error-Failure Chain"
     },
     {
@@ -262,23 +294,23 @@
       "description": "A recommended starting error budget policy for teams new to SLOs \u2014 a simple no-new-features freeze once budget is exhausted, softened by a \"thaw tax\" for genuinely urgent exceptions.",
       "inbound_link_count": 2,
       "outbound_link_count": 1,
-      "pagerank": 0.007735725438115237,
+      "pagerank": 0.00721420411985214,
       "title": "Feature Freeze as a First Error Budget Policy"
     },
     {
       "concept_id": "game-day-exercises",
       "description": "Scheduled, large-scale rehearsals of catastrophic failure (e.g. simulated data-center loss) that surface latent single points of failure in both systems and human response process.",
-      "inbound_link_count": 4,
-      "outbound_link_count": 1,
-      "pagerank": 0.004731256864294891,
+      "inbound_link_count": 6,
+      "outbound_link_count": 3,
+      "pagerank": 0.0055426142942166055,
       "title": "Game Day Exercises"
     },
     {
       "concept_id": "graceful-degradation",
       "description": "Shedding non-essential functionality under stress or dependency failure so a service keeps serving its core user journeys instead of failing outright.",
-      "inbound_link_count": 7,
+      "inbound_link_count": 8,
       "outbound_link_count": 6,
-      "pagerank": 0.008046943393749308,
+      "pagerank": 0.007589479895818715,
       "title": "Graceful Degradation"
     },
     {
@@ -286,7 +318,7 @@
       "description": "A hard dependency is one a service cannot be reliable without; converting a hard dependency into a soft one is one of the most effective reliability improvements available.",
       "inbound_link_count": 11,
       "outbound_link_count": 8,
-      "pagerank": 0.02724716827877531,
+      "pagerank": 0.025530476746229797,
       "title": "Hard vs Soft Dependency"
     },
     {
@@ -294,7 +326,7 @@
       "description": "A 100% SLO is always the wrong choice \u2014 it's unreachable, provides no perceptible benefit past what users can even notice, and forbids the change that services actually need to improve.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.018803391410188414,
+      "pagerank": 0.01849063228584248,
       "title": "100% Reliability Is the Wrong Target"
     },
     {
@@ -302,7 +334,7 @@
       "description": "Specialist teams (such as SRE or Security) scale their impact by acting as hybrid engineering teams that build self-service tooling, automated testing infrastructure, and secure-by-default base libraries, rather than acting as isolated gatekeepers.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.00144086041850831,
+      "pagerank": 0.0013395890017889574,
       "title": "Hybrid Engineering Enablement Model"
     },
     {
@@ -310,7 +342,7 @@
       "description": "Diagnostic signs that an SLO is measuring the wrong thing \u2014 the budget never lines up with real user happiness, or a known incident doesn't move the data at all.",
       "inbound_link_count": 6,
       "outbound_link_count": 5,
-      "pagerank": 0.012541256691075848,
+      "pagerank": 0.012081346302371915,
       "title": "Identifying a Miscalibrated SLO"
     },
     {
@@ -318,7 +350,7 @@
       "description": "Users come to expect continuity of whatever reliability level they've already experienced, whether or not it was ever formally promised, and will depend on any observable behavior of a system regardless of what its contract says.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.007164401556380099,
+      "pagerank": 0.007035778262611687,
       "title": "Implicit SLOs from Past Performance"
     },
     {
@@ -326,7 +358,7 @@
       "description": "Adding one genuinely independent failover path lets each underlying component be orders of magnitude less reliable than the composite target, because independent failure probabilities multiply down.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.014094547814094267,
+      "pagerank": 0.014312020026464136,
       "title": "Independent Failover Reliability Composition"
     },
     {
@@ -334,15 +366,15 @@
       "description": "To effectively enforce error budget policies and arbitrate tradeoffs between velocity and stability, reliability engineering organizations must maintain reporting chains independent of product development management.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.00144086041850831,
+      "pagerank": 0.0013395890017889574,
       "title": "Independent Reliability Reporting Chains"
     },
     {
       "concept_id": "initial-vs-sustained-velocity",
       "description": "Prioritizing immediate feature output over reliability and architectural structure degrades systems over time, creating technical debt that slows long-term development.",
-      "inbound_link_count": 4,
-      "outbound_link_count": 5,
-      "pagerank": 0.01912950833730103,
+      "inbound_link_count": 5,
+      "outbound_link_count": 6,
+      "pagerank": 0.017735401047616423,
       "title": "Initial vs. Sustained Velocity"
     },
     {
@@ -350,7 +382,7 @@
       "description": "Giving each fan-out call a deadline derived from the overall latency target and rendering with whatever has replied by then, so one slow dependency degrades the response instead of delaying it past the target.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.002580844144507458,
+      "pagerank": 0.00241476534864682,
       "title": "Latency Budget with Partial Response"
     },
     {
@@ -358,23 +390,23 @@
       "description": "Defining a latency SLO across multiple percentiles, rather than a single cutoff, watches the long tail instead of writing it off, and needs both a floor and a ceiling to avoid wasting effort on unneeded speed.",
       "inbound_link_count": 3,
       "outbound_link_count": 1,
-      "pagerank": 0.00948806477500106,
+      "pagerank": 0.00917857229579339,
       "title": "Layered Percentile SLO Thresholds"
     },
     {
       "concept_id": "least-privilege-for-reliability",
       "description": "Enforcing the principle of least privilege for operators and automated systems minimizes the blast radius of human errors, typos, and software bugs during production interventions.",
-      "inbound_link_count": 0,
+      "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.00144086041850831,
+      "pagerank": 0.0017191392142280695,
       "title": "Least Privilege for Operational Reliability"
     },
     {
       "concept_id": "load-shedding",
       "description": "Rejecting lower-priority requests during periods of overload to preserve system capacity for critical traffic.",
-      "inbound_link_count": 8,
+      "inbound_link_count": 10,
       "outbound_link_count": 3,
-      "pagerank": 0.008706024606234554,
+      "pagerank": 0.01112146884733925,
       "title": "Load Shedding"
     },
     {
@@ -382,7 +414,7 @@
       "description": "Decoupling services structurally so they can be designed, tested, and deployed independently reduces change failure risk, limits blast radius, and prevents developmental bottlenecks from compromising production stability.",
       "inbound_link_count": 4,
       "outbound_link_count": 2,
-      "pagerank": 0.005617705097782721,
+      "pagerank": 0.005164301873810063,
       "title": "Loose Architectural Coupling"
     },
     {
@@ -390,7 +422,7 @@
       "description": "A resilience pattern where a simplified, alternative serving path is built with minimal dependencies to ensure critical functions survive when the main infrastructure stack fails.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.01094254740651603,
+      "pagerank": 0.010878617328949904,
       "title": "Low-Dependency Design"
     },
     {
@@ -398,7 +430,7 @@
       "description": "Low event volume makes single failures look like enormous burn rates, requiring specific mitigations rather than tuning the alert threshold alone.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0025058442111957468,
+      "pagerank": 0.0023297199662114846,
       "title": "Low-Traffic SLO Alerting"
     },
     {
@@ -406,7 +438,7 @@
       "description": "The reliability signals worth building are usually not the ones already heavily instrumented, because a variable's economic value of measurement runs inversely to how much measurement attention it already receives.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.009913501616570073,
+      "pagerank": 0.00901544496308056,
       "title": "Measurement Inversion for Reliability Investment"
     },
     {
@@ -414,7 +446,7 @@
       "description": "Accurate service-level objectives depend on a high-trust, generative culture; without psychological safety, teams distort metrics and game targets to avoid blame, making reliability tracking ineffective.",
       "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.0027139997127948274,
+      "pagerank": 0.0025255799861265667,
       "title": "Measurement Trust and Generative Culture"
     },
     {
@@ -422,7 +454,7 @@
       "description": "A well-chosen, small set of SLIs can implicitly validate many underlying concerns at once, because one check tends to subsume several others.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.008648781800011343,
+      "pagerank": 0.008620132311430209,
       "title": "Measuring Many Things by Measuring Only a Few"
     },
     {
@@ -430,31 +462,55 @@
       "description": "A metric's resolution, event quantity, and quality all bound how tight an SLO target can realistically be before the measurement itself becomes the noise source.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0025058442111957468,
+      "pagerank": 0.0023297199662114846,
       "title": "Metric Attributes That Constrain SLO Targets"
+    },
+    {
+      "concept_id": "ml-model-pre-rollout-validation",
+      "description": "Before exposing a new model to full production traffic, validate business impact and serving-path behavior through historical tests, canaries, and shadow traffic \u2014 each exposing different classes of rollout risk.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 2,
+      "pagerank": 0.002883252272714336,
+      "title": "ML Model Pre-Rollout Validation"
+    },
+    {
+      "concept_id": "ml-model-rollback-and-fallback",
+      "description": "Model rollouts need a rehearsed fallback \u2014 usually reverting to a versioned binary or a simpler heuristic \u2014 because schema drift and cross-service version skew can make rollback harder than forward fix.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.003201533361598852,
+      "title": "ML Model Rollback and Fallback"
     },
     {
       "concept_id": "ml-prediction-confidence-as-sli",
       "description": "A model-backed service's \"availability\" isn't binary up/down the way a plain request/response system's is, because predictions carry graded confidence and can be individually correct but still below a usable quality threshold.",
-      "inbound_link_count": 4,
+      "inbound_link_count": 6,
       "outbound_link_count": 4,
-      "pagerank": 0.005394382916085508,
+      "pagerank": 0.006533550845307386,
       "title": "ML Prediction Confidence as SLI"
+    },
+    {
+      "concept_id": "ml-retraining-as-roll-forward",
+      "description": "Retraining builds a new model to replace a bad one \u2014 functionally a roll-forward rather than a rollback \u2014 and is a poor tactical outage fix unless validation automation and data changes make the new artifact trustworthy quickly.",
+      "inbound_link_count": 1,
+      "outbound_link_count": 3,
+      "pagerank": 0.0022466900949453033,
+      "title": "ML Retraining as Roll-Forward"
     },
     {
       "concept_id": "ml-slo-scoped-to-business-outcome",
       "description": "SLOs for a model-backed system should be scoped around the business objective the system delivers, not around raw model-performance statistics, because model quality alone can't establish whether the system is fulfilling its purpose.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.006780327248121335,
+      "pagerank": 0.006932146273380166,
       "title": "ML SLOs Scoped to Business Outcome"
     },
     {
       "concept_id": "ml-slo-separation-of-concerns",
       "description": "Defining SLOs for an ML-enhanced system is easier to reason about split along three independent axes \u2014 which layer, which signal family, and whether the target actually reaches business outcome \u2014 rather than as one undifferentiated set of targets.",
-      "inbound_link_count": 1,
-      "outbound_link_count": 6,
-      "pagerank": 0.0028816824470193495,
+      "inbound_link_count": 3,
+      "outbound_link_count": 8,
+      "pagerank": 0.004001360706388709,
       "title": "ML SLO Separation of Concerns"
     },
     {
@@ -462,15 +518,23 @@
       "description": "An ML system is typically entangled with adjacent systems across the business, so beyond the smallest deployments it's generally impractical to set an SLO for the ML system without also setting SLOs for the systems around it.",
       "inbound_link_count": 2,
       "outbound_link_count": 2,
-      "pagerank": 0.00539486947554837,
+      "pagerank": 0.0052736580067713175,
       "title": "ML System SLO Entanglement"
+    },
+    {
+      "concept_id": "ml-training-pipeline-monitoring-slis",
+      "description": "A model training or retraining pipeline needs its own SLI vocabulary \u2014 covering input data health, processing throughput, and holistic run outcomes \u2014 distinct from serving-layer golden signals.",
+      "inbound_link_count": 2,
+      "outbound_link_count": 3,
+      "pagerank": 0.0024012963069672366,
+      "title": "ML Training Pipeline Monitoring SLIs"
     },
     {
       "concept_id": "multiwindow-multi-burn-rate-alerting",
       "description": "The recommended SLO alerting design \u2014 layering several burn-rate/window pairs, each paired with a short confirmation window, to catch both fast and slow budget burns with good precision, recall, and reset time.",
       "inbound_link_count": 6,
       "outbound_link_count": 3,
-      "pagerank": 0.018939554127095665,
+      "pagerank": 0.018284993182923003,
       "title": "Multiwindow, Multi-Burn-Rate Alerting"
     },
     {
@@ -478,7 +542,7 @@
       "description": "Provisioning N units of baseline capacity plus M spare units so the loss of any M units still leaves enough capacity to meet demand, turning \"is it up\" into a continuous capacity-headroom question.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.008031233225251719,
+      "pagerank": 0.008248073258352376,
       "title": "N+M Redundancy"
     },
     {
@@ -486,7 +550,7 @@
       "description": "Fixating on \"the number of nines\" as the only vocabulary for a target is limiting; deriving a percentage from an acceptable time budget is often a more useful starting point than picking a percentage first.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.010139984305977106,
+      "pagerank": 0.009841351211129529,
       "title": "Nines vs Time-Budget Framing"
     },
     {
@@ -494,7 +558,7 @@
       "description": "In systems with high interactive complexity and tight coupling, failure is not an anomaly to be engineered away but a statistically inevitable property of the system itself.",
       "inbound_link_count": 2,
       "outbound_link_count": 8,
-      "pagerank": 0.004795003424930693,
+      "pagerank": 0.0046769505741772735,
       "title": "Normal Accident Theory"
     },
     {
@@ -502,7 +566,7 @@
       "description": "Normalization of deviance is the organizational phenomenon where engineers become accustomed to persistent anomalies or minor failures, treating them as normal behavior rather than signals of system degradation.",
       "inbound_link_count": 0,
       "outbound_link_count": 3,
-      "pagerank": 0.00144086041850831,
+      "pagerank": 0.0013395890017889574,
       "title": "Normalization of Deviance"
     },
     {
@@ -510,7 +574,7 @@
       "description": "Given a choice, investing in faster recovery (Mean Time To Recovery) beats investing in less-frequent failure (Mean Time Between Failures), because change velocity itself is what makes fast recovery cheap.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.00280617134646208,
+      "pagerank": 0.002741763202906976,
       "title": "Optimize for MTTR Over MTBF"
     },
     {
@@ -518,15 +582,15 @@
       "description": "In environments with many models or high model churn, letting ML engineers define and enforce their own per-model or per-model-class SLOs through self-service infrastructure scales better than a central team hand-rolling each one.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.00144086041850831,
+      "pagerank": 0.0013395890017889574,
       "title": "Per-Model Self-Service SLOs"
     },
     {
       "concept_id": "pipeline-sli-types",
       "description": "Data-processing pipelines need a distinct SLI vocabulary \u2014 freshness, correctness, completeness, and isolation \u2014 rather than the request-driven availability/latency pair.",
-      "inbound_link_count": 6,
+      "inbound_link_count": 9,
       "outbound_link_count": 4,
-      "pagerank": 0.014112231068247801,
+      "pagerank": 0.015978855248822723,
       "title": "Pipeline SLI Types"
     },
     {
@@ -534,7 +598,7 @@
       "description": "In quorum-based replicated systems, tolerating one more simultaneous failure requires jumping cluster size by two, not one, and each jump costs write throughput \u2014 which is why practical systems converge on three or five replicas rather than scaling redundancy smoothly.",
       "inbound_link_count": 1,
       "outbound_link_count": 4,
-      "pagerank": 0.003465444500744876,
+      "pagerank": 0.003307062150540896,
       "title": "Quorum Replica-Count Reliability Tradeoff"
     },
     {
@@ -542,7 +606,7 @@
       "description": "RTO caps how long an outage may last and RPO caps how much data loss is acceptable, giving disaster-recovery design two independent, business-set targets instead of one vague \"be resilient\" mandate.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.005111409343912727,
+      "pagerank": 0.0050700023739751006,
       "title": "Recovery Time Objective and Recovery Point Objective"
     },
     {
@@ -550,7 +614,7 @@
       "description": "A time-series view of remaining error budget, more flexible than a raw budget-status snapshot, that lets humans spot emerging trends visually ahead of automated detection.",
       "inbound_link_count": 4,
       "outbound_link_count": 3,
-      "pagerank": 0.005476984569837645,
+      "pagerank": 0.005134022642687419,
       "title": "Reliability Burndown Reporting"
     },
     {
@@ -558,7 +622,7 @@
       "description": "The layered relationship SLI \u2192 SLO \u2192 error budget, in which each layer is built directly on the one below it and none of them are meaningful in isolation.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.004613876055570518,
+      "pagerank": 0.004756981245271485,
       "title": "The Reliability Stack"
     },
     {
@@ -566,15 +630,15 @@
       "description": "Database replication protects against hardware failure and localized downtime but does not protect against data corruption or user-error deletions, which propagate instantly to all replicas.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.005111409343912727,
+      "pagerank": 0.0050700023739751006,
       "title": "Replication Is Not a Backup"
     },
     {
       "concept_id": "resilience-vs-stability",
       "description": "Resilience \u2014 the capacity to recover from a large perturbation \u2014 is a distinct system property from stability, is invisible during normal operation, and is easily traded away for short-term efficiency without anyone noticing until it's gone.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 7,
-      "pagerank": 0.0026701738951201426,
+      "pagerank": 0.0027814816657659356,
       "title": "Resilience vs Stability"
     },
     {
@@ -582,15 +646,15 @@
       "description": "As systems grow, rare failure modes with extremely low individual probability become certainties due to the law of large numbers, shifting the focus from prevention to tolerance.",
       "inbound_link_count": 0,
       "outbound_link_count": 5,
-      "pagerank": 0.00144086041850831,
+      "pagerank": 0.0013395890017889574,
       "title": "Scale-Induced Rare Failures"
     },
     {
       "concept_id": "service-level-indicator",
       "description": "A carefully defined, quantitative measure of a service's behavior, expressed as the ratio of good events to total events, that stands in for user-perceived reliability.",
-      "inbound_link_count": 12,
+      "inbound_link_count": 15,
       "outbound_link_count": 5,
-      "pagerank": 0.018664779518397817,
+      "pagerank": 0.020102291251772236,
       "title": "Service Level Indicator (SLI)"
     },
     {
@@ -598,7 +662,7 @@
       "description": "A target value or range for a service level indicator that a team commits to as an internal, revisable engineering objective rather than a contract.",
       "inbound_link_count": 20,
       "outbound_link_count": 11,
-      "pagerank": 0.03248220354003669,
+      "pagerank": 0.03249477238478094,
       "title": "Service Level Objective (SLO)"
     },
     {
@@ -606,7 +670,7 @@
       "description": "Sharing your own SLO with a cloud provider or vendor, rather than relying solely on their published SLA, gives both sides better data during an incident.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0033177520989449392,
+      "pagerank": 0.0031788119385182793,
       "title": "Sharing Your SLO with a Vendor"
     },
     {
@@ -614,7 +678,7 @@
       "description": "External SLAs attach explicit penalties, compensation credits, and reporting procedures to missed SLOs so violation handling is measurable and negotiated upfront rather than litigated after the fact.",
       "inbound_link_count": 4,
       "outbound_link_count": 5,
-      "pagerank": 0.008064700301656475,
+      "pagerank": 0.00786203197846263,
       "title": "SLA Violation Consequences"
     },
     {
@@ -622,7 +686,7 @@
       "description": "A Service Level Agreement is an external, contractual promise with consequences attached, distinct from a Service Level Objective, which is an internal engineering target teams set stricter to create a safety margin.",
       "inbound_link_count": 11,
       "outbound_link_count": 10,
-      "pagerank": 0.022081058099212826,
+      "pagerank": 0.021637907610546698,
       "title": "SLA vs SLO"
     },
     {
@@ -630,7 +694,7 @@
       "description": "Where an SLI is measured \u2014 server-side, client-side, or via an external black-box prober \u2014 trades off representativeness of real user experience against cost and implementation complexity.",
       "inbound_link_count": 3,
       "outbound_link_count": 5,
-      "pagerank": 0.0119578384274104,
+      "pagerank": 0.011661664901042762,
       "title": "SLI Measurement Point Selection"
     },
     {
@@ -638,7 +702,7 @@
       "description": "What you want to measure (the SLI specification) and how you actually measure it (the SLI implementation) are separate decisions that trade off quality, coverage, and cost independently.",
       "inbound_link_count": 5,
       "outbound_link_count": 2,
-      "pagerank": 0.016503417429831045,
+      "pagerank": 0.01630987591743046,
       "title": "SLI Specification vs Implementation"
     },
     {
@@ -646,7 +710,7 @@
       "description": "The recommended starting set of SLI types differs by what kind of service is being measured \u2014 request-driven, storage, or pipeline.",
       "inbound_link_count": 3,
       "outbound_link_count": 7,
-      "pagerank": 0.006665955981123114,
+      "pagerank": 0.006883528876736089,
       "title": "SLI Types by Service Category"
     },
     {
@@ -654,7 +718,7 @@
       "description": "Four recurring mistakes when rolling out SLOs across an organization \u2014 going too broad too fast, over-scoping the initial set, reviewing too rarely, and hiding results.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.00202946561731733,
+      "pagerank": 0.0018871546132690404,
       "title": "SLO Adoption Anti-Patterns"
     },
     {
@@ -662,7 +726,7 @@
       "description": "Counting incidents, bucketing severity levels, and averaging Mean Time to X metrics all systematically misrank reliability compared to what SLO and error-budget data show directly.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0023972865691247944,
+      "pagerank": 0.0022326402251451496,
       "title": "SLO-Based Reporting vs Incident Counting"
     },
     {
@@ -670,7 +734,7 @@
       "description": "A small number of representative SLOs per service, roughly three to five, is easier to make decisions from and statistically less prone to false alarms than a large sprawling set.",
       "inbound_link_count": 5,
       "outbound_link_count": 3,
-      "pagerank": 0.008870054020500088,
+      "pagerank": 0.008685803268339056,
       "title": "SLO Count and Scope"
     },
     {
@@ -678,7 +742,7 @@
       "description": "A standard written artifact capturing an SLO's ownership, approvers, definitions, rationale, and revisit schedule, so the target is understandable and defensible beyond the team that created it.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0025857965796625536,
+      "pagerank": 0.002428614511517155,
       "title": "SLO Definition Document"
     },
     {
@@ -686,7 +750,7 @@
       "description": "An SLO that's technically correct but hard to find only delivers value to the team that wrote it \u2014 discoverability requires a central repository and dashboards, not just a well-written document.",
       "inbound_link_count": 3,
       "outbound_link_count": 3,
-      "pagerank": 0.004040948906822493,
+      "pagerank": 0.0038436172201692003,
       "title": "SLO Discoverability"
     },
     {
@@ -694,7 +758,7 @@
       "description": "Prioritizing reliability risk work by likelihood times impact against stated SLO commitments, rather than by intuition or anecdote, gives a bounded, defensible starting list rather than an exhaustive one.",
       "inbound_link_count": 1,
       "outbound_link_count": 2,
-      "pagerank": 0.0035474748113028605,
+      "pagerank": 0.003255367288712418,
       "title": "SLO-Driven Risk Prioritization"
     },
     {
@@ -702,7 +766,7 @@
       "description": "SLOs work best when deliberately let change as usage, dependencies, functionality, and user expectations shift \u2014 a checklist of situations that should prompt revisiting a target.",
       "inbound_link_count": 10,
       "outbound_link_count": 5,
-      "pagerank": 0.020668754993154195,
+      "pagerank": 0.019815686754007876,
       "title": "SLO Evolution Triggers"
     },
     {
@@ -710,7 +774,7 @@
       "description": "Six properties any SLO measurement implementation should be judged against \u2014 flexibility, testability, freshness, cost, reliability, and organizational constraints.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.01339257795215136,
+      "pagerank": 0.013021397464828305,
       "title": "SLO Measurement Infrastructure Design Goals"
     },
     {
@@ -718,7 +782,7 @@
       "description": "Building organizational agreement to live by SLOs works best in a specific order \u2014 engineering and operations first, then product, then leadership, then legal, with QA informed rather than asked to approve.",
       "inbound_link_count": 0,
       "outbound_link_count": 6,
-      "pagerank": 0.00144086041850831,
+      "pagerank": 0.0013395890017889574,
       "title": "SLO Stakeholder Buy-In Sequence"
     },
     {
@@ -726,7 +790,7 @@
       "description": "Quietly lowering an SLO target after repeated misses, rather than deliberately deciding to change it, sets up a reinforcing spiral toward ever-lower reliability instead of a stabilizing correction.",
       "inbound_link_count": 1,
       "outbound_link_count": 6,
-      "pagerank": 0.0049545501493156,
+      "pagerank": 0.00470825553357106,
       "title": "SLO Target Erosion"
     },
     {
@@ -734,7 +798,7 @@
       "description": "Applying different SLO targets by service criticality, customer tier, or responsiveness class rather than one blanket target keeps targets meaningful across services that aren't equally important.",
       "inbound_link_count": 0,
       "outbound_link_count": 4,
-      "pagerank": 0.00144086041850831,
+      "pagerank": 0.0013395890017889574,
       "title": "SLO Tiering by Criticality"
     },
     {
@@ -742,7 +806,7 @@
       "description": "Rolling windows track user experience more faithfully than calendar-bound windows, but calendar windows are easier to communicate and align with planning cycles \u2014 the choice is a real trade-off, not a default.",
       "inbound_link_count": 3,
       "outbound_link_count": 2,
-      "pagerank": 0.007745342052331847,
+      "pagerank": 0.007502004305358842,
       "title": "SLO Window Selection"
     },
     {
@@ -750,7 +814,7 @@
       "description": "Empirical research demonstrates that software delivery speed and service stability are not opposing trade-offs, but are mutually reinforcing capabilities driven by continuous delivery practices.",
       "inbound_link_count": 3,
       "outbound_link_count": 4,
-      "pagerank": 0.007875476657434936,
+      "pagerank": 0.006823760696166583,
       "title": "Speed-Stability Correlation"
     },
     {
@@ -758,7 +822,7 @@
       "description": "Designing a service to run indefinitely without periodic manual reboots or cleanup, by actively bounding resource and state growth rather than masking leaks with restarts.",
       "inbound_link_count": 1,
       "outbound_link_count": 3,
-      "pagerank": 0.0018621080343158578,
+      "pagerank": 0.0017353841979044554,
       "title": "Steady-State Design"
     },
     {
@@ -766,15 +830,15 @@
       "description": "Operational burnout in engineering teams is driven by systemic factors like deployment pain, work overload, and lack of control; mitigating it requires blameless cultures, automated deployments, and structured slack time.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.0024465237357861025,
+      "pagerank": 0.0022852914565363314,
       "title": "Sustainable On-Call and Burnout Prevention"
     },
     {
       "concept_id": "symptom-based-alerting",
       "description": "Paging on user-visible defects rather than their underlying system roots to minimize false alarms and focus on actual reliability.",
-      "inbound_link_count": 2,
+      "inbound_link_count": 3,
       "outbound_link_count": 6,
-      "pagerank": 0.002788485336687501,
+      "pagerank": 0.002779808630694592,
       "title": "Symptom-Based Alerting"
     },
     {
@@ -782,7 +846,7 @@
       "description": "Stability is a system's ability to keep functioning under stress, degrade gracefully rather than collapsing, and recover automatically from localized component failures \u2014 not the absence of errors.",
       "inbound_link_count": 2,
       "outbound_link_count": 5,
-      "pagerank": 0.002477926954486259,
+      "pagerank": 0.0023282071414563203,
       "title": "System Stability"
     },
     {
@@ -790,7 +854,7 @@
       "description": "Managing system complexity through understandable designs ensures that engineers can accurately reason about operational behaviors and invariants, facilitating safer changes and faster incident response.",
       "inbound_link_count": 3,
       "outbound_link_count": 0,
-      "pagerank": 0.0026035197245680985,
+      "pagerank": 0.0024437953065272423,
       "title": "System Understandability"
     },
     {
@@ -798,7 +862,7 @@
       "description": "Availability can be computed as a fraction of uptime over total time, or as a fraction of successful requests over total valid requests, and the two formulas capture different failure modes.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.005908381422501745,
+      "pagerank": 0.005551886146041544,
       "title": "Time-Based vs Request-Based Availability"
     },
     {
@@ -806,7 +870,7 @@
       "description": "Consistently exceeding an SLO trains users to expect the higher bar as the new baseline, quietly erasing the slack the SLO was meant to protect.",
       "inbound_link_count": 4,
       "outbound_link_count": 4,
-      "pagerank": 0.0075031170923827535,
+      "pagerank": 0.007208113820745205,
       "title": "Being Too Reliable Is a Real Cost"
     },
     {
@@ -814,7 +878,7 @@
       "description": "Whether a training pipeline needs a strict cross-replica consistency guarantee for its input data is driven by data sparsity, not by a blanket reliability rule, and can be resolved either by tolerating inconsistency or by paying for a consistency-guaranteeing storage layer.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.0022502996808955694,
+      "pagerank": 0.0021754488273230837,
       "title": "Training Data Consistency Requirement"
     },
     {
@@ -822,7 +886,7 @@
       "description": "A supervised model's training label is a recorded proxy for ground truth, not ground truth itself, so the pipeline that produces labels needs its own correctness/completeness SLI rather than being trusted implicitly.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.007334721469507679,
+      "pagerank": 0.007447711387739751,
       "title": "Training Label Correctness as SLI"
     },
     {
@@ -830,7 +894,7 @@
       "description": "Three commonly conflated terms with precise, distinct meanings that matter when choosing what an SLI actually measures.",
       "inbound_link_count": 0,
       "outbound_link_count": 2,
-      "pagerank": 0.00144086041850831,
+      "pagerank": 0.0013395890017889574,
       "title": "Uptime vs Availability vs Reliability"
     },
     {
@@ -838,7 +902,7 @@
       "description": "Reliability is defined by how a service appears to the user experiencing it, not by internal metrics, so SLIs must be chosen from the user's vantage point rather than from whatever is easiest to instrument.",
       "inbound_link_count": 9,
       "outbound_link_count": 7,
-      "pagerank": 0.012287836351412678,
+      "pagerank": 0.01266355908971802,
       "title": "User-Centric SLI Selection"
     },
     {
@@ -846,7 +910,7 @@
       "description": "A metric that quantifies the severity of an outage by multiplying its duration by the fraction of the user base affected.",
       "inbound_link_count": 2,
       "outbound_link_count": 3,
-      "pagerank": 0.003375622258066917,
+      "pagerank": 0.0031519459096030294,
       "title": "User-Impact Minutes"
     },
     {
@@ -854,7 +918,7 @@
       "description": "Running several independent implementations of the same function in parallel and comparing their outputs so a single faulty result gets outvoted rather than propagating.",
       "inbound_link_count": 1,
       "outbound_link_count": 1,
-      "pagerank": 0.00280617134646208,
+      "pagerank": 0.002741763202906976,
       "title": "Voting and Triple Modular Redundancy"
     },
     {
@@ -862,7 +926,7 @@
       "description": "Alerting on a fixed metric threshold is cheap to build but degrades predictably over time and structurally can't see slow, distributed, or emergent failure modes.",
       "inbound_link_count": 2,
       "outbound_link_count": 4,
-      "pagerank": 0.003530375870005556,
+      "pagerank": 0.0034434609369479816,
       "title": "Why Simple Threshold Alerting Fails"
     }
   ],
@@ -994,6 +1058,78 @@
       "title": null
     },
     {
+      "source_concept_id": "availability-vs-malicious-denial-indistinguishability",
+      "source_path": "availability-vs-malicious-denial-indistinguishability.md",
+      "target": "dependency-reliability-composition.md",
+      "target_concept_id": "dependency-reliability-composition",
+      "target_path": "dependency-reliability-composition.md",
+      "text": "dependency reliability",
+      "title": null
+    },
+    {
+      "source_concept_id": "availability-vs-malicious-denial-indistinguishability",
+      "source_path": "availability-vs-malicious-denial-indistinguishability.md",
+      "target": "error-budget.md",
+      "target_concept_id": "error-budget",
+      "target_path": "error-budget.md",
+      "text": "error budget",
+      "title": null
+    },
+    {
+      "source_concept_id": "availability-vs-malicious-denial-indistinguishability",
+      "source_path": "availability-vs-malicious-denial-indistinguishability.md",
+      "target": "error-budget.md",
+      "target_concept_id": "error-budget",
+      "target_path": "error-budget.md",
+      "text": "error budgets",
+      "title": null
+    },
+    {
+      "source_concept_id": "availability-vs-malicious-denial-indistinguishability",
+      "source_path": "availability-vs-malicious-denial-indistinguishability.md",
+      "target": "failure-domain.md",
+      "target_concept_id": "failure-domain",
+      "target_path": "failure-domain.md",
+      "text": "distinct failure domains",
+      "title": null
+    },
+    {
+      "source_concept_id": "availability-vs-malicious-denial-indistinguishability",
+      "source_path": "availability-vs-malicious-denial-indistinguishability.md",
+      "target": "graceful-degradation.md",
+      "target_concept_id": "graceful-degradation",
+      "target_path": "graceful-degradation.md",
+      "text": "graceful degradation",
+      "title": null
+    },
+    {
+      "source_concept_id": "availability-vs-malicious-denial-indistinguishability",
+      "source_path": "availability-vs-malicious-denial-indistinguishability.md",
+      "target": "load-shedding.md",
+      "target_concept_id": "load-shedding",
+      "target_path": "load-shedding.md",
+      "text": "Loadshedding",
+      "title": null
+    },
+    {
+      "source_concept_id": "availability-vs-malicious-denial-indistinguishability",
+      "source_path": "availability-vs-malicious-denial-indistinguishability.md",
+      "target": "service-level-indicator.md",
+      "target_concept_id": "service-level-indicator",
+      "target_path": "service-level-indicator.md",
+      "text": "SLI",
+      "title": null
+    },
+    {
+      "source_concept_id": "availability-vs-malicious-denial-indistinguishability",
+      "source_path": "availability-vs-malicious-denial-indistinguishability.md",
+      "target": "symptom-based-alerting.md",
+      "target_concept_id": "symptom-based-alerting",
+      "target_path": "symptom-based-alerting.md",
+      "text": "symptom-based alerting",
+      "title": null
+    },
+    {
       "source_concept_id": "bulkhead-pattern",
       "source_path": "bulkhead-pattern.md",
       "target": "cascading-failure.md",
@@ -1063,6 +1199,51 @@
       "target_concept_id": "multiwindow-multi-burn-rate-alerting",
       "target_path": "multiwindow-multi-burn-rate-alerting.md",
       "text": "multiwindow multi-burn-rate alerting",
+      "title": null
+    },
+    {
+      "source_concept_id": "business-kpi-model-metric-traceability",
+      "source_path": "business-kpi-model-metric-traceability.md",
+      "target": "ml-prediction-confidence-as-sli.md",
+      "target_concept_id": "ml-prediction-confidence-as-sli",
+      "target_path": "ml-prediction-confidence-as-sli.md",
+      "text": "prediction confidence",
+      "title": null
+    },
+    {
+      "source_concept_id": "business-kpi-model-metric-traceability",
+      "source_path": "business-kpi-model-metric-traceability.md",
+      "target": "ml-slo-separation-of-concerns.md",
+      "target_concept_id": "ml-slo-separation-of-concerns",
+      "target_path": "ml-slo-separation-of-concerns.md",
+      "text": "ML SLO separation ofconcerns",
+      "title": null
+    },
+    {
+      "source_concept_id": "business-kpi-model-metric-traceability",
+      "source_path": "business-kpi-model-metric-traceability.md",
+      "target": "pipeline-sli-types.md",
+      "target_concept_id": "pipeline-sli-types",
+      "target_path": "pipeline-sli-types.md",
+      "text": "data integrity inpipelines",
+      "title": null
+    },
+    {
+      "source_concept_id": "business-kpi-model-metric-traceability",
+      "source_path": "business-kpi-model-metric-traceability.md",
+      "target": "pipeline-sli-types.md",
+      "target_concept_id": "pipeline-sli-types",
+      "target_path": "pipeline-sli-types.md",
+      "text": "pipeline SLIs",
+      "title": null
+    },
+    {
+      "source_concept_id": "business-kpi-model-metric-traceability",
+      "source_path": "business-kpi-model-metric-traceability.md",
+      "target": "service-level-indicator.md",
+      "target_concept_id": "service-level-indicator",
+      "target_path": "service-level-indicator.md",
+      "text": "SLIs",
       "title": null
     },
     {
@@ -1248,6 +1429,15 @@
     {
       "source_concept_id": "chaos-engineering",
       "source_path": "chaos-engineering.md",
+      "target": "game-day-exercises.md",
+      "target_concept_id": "game-day-exercises",
+      "target_path": "game-day-exercises.md",
+      "text": "game days",
+      "title": null
+    },
+    {
+      "source_concept_id": "chaos-engineering",
+      "source_path": "chaos-engineering.md",
       "target": "graceful-degradation.md",
       "target_concept_id": "graceful-degradation",
       "target_path": "graceful-degradation.md",
@@ -1279,6 +1469,15 @@
       "target_concept_id": "resilience-vs-stability",
       "target_path": "resilience-vs-stability.md",
       "text": "resilience is invisible during normal operation",
+      "title": null
+    },
+    {
+      "source_concept_id": "chaos-engineering",
+      "source_path": "chaos-engineering.md",
+      "target": "resilience-vs-stability.md",
+      "target_concept_id": "resilience-vs-stability",
+      "target_path": "resilience-vs-stability.md",
+      "text": "tested rather than assumed",
       "title": null
     },
     {
@@ -1504,6 +1703,42 @@
       "target_concept_id": "service-level-indicator",
       "target_path": "service-level-indicator.md",
       "text": "SLI",
+      "title": null
+    },
+    {
+      "source_concept_id": "declining-incident-tolerance-for-learning",
+      "source_path": "declining-incident-tolerance-for-learning.md",
+      "target": "chaos-engineering.md",
+      "target_concept_id": "chaos-engineering",
+      "target_path": "chaos-engineering.md",
+      "text": "chaos engineering",
+      "title": null
+    },
+    {
+      "source_concept_id": "declining-incident-tolerance-for-learning",
+      "source_path": "declining-incident-tolerance-for-learning.md",
+      "target": "error-budget-surplus-for-experimentation.md",
+      "target_concept_id": "error-budget-surplus-for-experimentation",
+      "target_path": "error-budget-surplus-for-experimentation.md",
+      "text": "using error budgetsurplus for experimentation",
+      "title": null
+    },
+    {
+      "source_concept_id": "declining-incident-tolerance-for-learning",
+      "source_path": "declining-incident-tolerance-for-learning.md",
+      "target": "error-budget.md",
+      "target_concept_id": "error-budget",
+      "target_path": "error-budget.md",
+      "text": "error budget",
+      "title": null
+    },
+    {
+      "source_concept_id": "declining-incident-tolerance-for-learning",
+      "source_path": "declining-incident-tolerance-for-learning.md",
+      "target": "game-day-exercises.md",
+      "target_concept_id": "game-day-exercises",
+      "target_path": "game-day-exercises.md",
+      "text": "game day",
       "title": null
     },
     {
@@ -1737,6 +1972,15 @@
       "target": "error-budget.md",
       "target_concept_id": "error-budget",
       "target_path": "error-budget.md",
+      "text": "Errorbudget",
+      "title": null
+    },
+    {
+      "source_concept_id": "error-budget-surplus-for-experimentation",
+      "source_path": "error-budget-surplus-for-experimentation.md",
+      "target": "error-budget.md",
+      "target_concept_id": "error-budget",
+      "target_path": "error-budget.md",
       "text": "error budget",
       "title": null
     },
@@ -1801,6 +2045,33 @@
       "target_concept_id": "error-budget",
       "target_path": "error-budget.md",
       "text": "error budget",
+      "title": null
+    },
+    {
+      "source_concept_id": "fail-safe-vs-fail-secure-tradeoff",
+      "source_path": "fail-safe-vs-fail-secure-tradeoff.md",
+      "target": "failure-domain.md",
+      "target_concept_id": "failure-domain",
+      "target_path": "failure-domain.md",
+      "text": "redundancy that raisesreliability",
+      "title": null
+    },
+    {
+      "source_concept_id": "fail-safe-vs-fail-secure-tradeoff",
+      "source_path": "fail-safe-vs-fail-secure-tradeoff.md",
+      "target": "initial-vs-sustained-velocity.md",
+      "target_concept_id": "initial-vs-sustained-velocity",
+      "target_path": "initial-vs-sustained-velocity.md",
+      "text": "reliability engineering assumes willhappen",
+      "title": null
+    },
+    {
+      "source_concept_id": "fail-safe-vs-fail-secure-tradeoff",
+      "source_path": "fail-safe-vs-fail-secure-tradeoff.md",
+      "target": "least-privilege-for-reliability.md",
+      "target_concept_id": "least-privilege-for-reliability",
+      "target_path": "least-privilege-for-reliability.md",
+      "text": "least privilege for operationalreliability",
       "title": null
     },
     {
@@ -1962,7 +2233,25 @@
       "target": "chaos-engineering.md",
       "target_concept_id": "chaos-engineering",
       "target_path": "chaos-engineering.md",
+      "text": "chaos engineering",
+      "title": null
+    },
+    {
+      "source_concept_id": "game-day-exercises",
+      "source_path": "game-day-exercises.md",
+      "target": "chaos-engineering.md",
+      "target_concept_id": "chaos-engineering",
+      "target_path": "chaos-engineering.md",
       "text": "chaosengineering",
+      "title": null
+    },
+    {
+      "source_concept_id": "game-day-exercises",
+      "source_path": "game-day-exercises.md",
+      "target": "failure-domain.md",
+      "target_concept_id": "failure-domain",
+      "target_path": "failure-domain.md",
+      "text": "failure domain",
       "title": null
     },
     {
@@ -2319,6 +2608,15 @@
     {
       "source_concept_id": "initial-vs-sustained-velocity",
       "source_path": "initial-vs-sustained-velocity.md",
+      "target": "load-shedding.md",
+      "target_concept_id": "load-shedding",
+      "target_path": "load-shedding.md",
+      "text": "load shedding",
+      "title": null
+    },
+    {
+      "source_concept_id": "initial-vs-sustained-velocity",
+      "source_path": "initial-vs-sustained-velocity.md",
       "target": "speed-stability-correlation.md",
       "target_concept_id": "speed-stability-correlation",
       "target_path": "speed-stability-correlation.md",
@@ -2596,6 +2894,51 @@
       "title": null
     },
     {
+      "source_concept_id": "ml-model-pre-rollout-validation",
+      "source_path": "ml-model-pre-rollout-validation.md",
+      "target": "business-kpi-model-metric-traceability.md",
+      "target_concept_id": "business-kpi-model-metric-traceability",
+      "target_path": "business-kpi-model-metric-traceability.md",
+      "text": "business KPI and model metrictraceability",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-model-pre-rollout-validation",
+      "source_path": "ml-model-pre-rollout-validation.md",
+      "target": "ml-model-rollback-and-fallback.md",
+      "target_concept_id": "ml-model-rollback-and-fallback",
+      "target_path": "ml-model-rollback-and-fallback.md",
+      "text": "ML model rollback andfallback",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-model-rollback-and-fallback",
+      "source_path": "ml-model-rollback-and-fallback.md",
+      "target": "ml-model-pre-rollout-validation.md",
+      "target_concept_id": "ml-model-pre-rollout-validation",
+      "target_path": "ml-model-pre-rollout-validation.md",
+      "text": "pre-rollout validation",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-model-rollback-and-fallback",
+      "source_path": "ml-model-rollback-and-fallback.md",
+      "target": "ml-retraining-as-roll-forward.md",
+      "target_concept_id": "ml-retraining-as-roll-forward",
+      "target_path": "ml-retraining-as-roll-forward.md",
+      "text": "roll-forward viaretraining",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-model-rollback-and-fallback",
+      "source_path": "ml-model-rollback-and-fallback.md",
+      "target": "service-level-indicator.md",
+      "target_concept_id": "service-level-indicator",
+      "target_path": "service-level-indicator.md",
+      "text": "SLI measurement",
+      "title": null
+    },
+    {
       "source_concept_id": "ml-prediction-confidence-as-sli",
       "source_path": "ml-prediction-confidence-as-sli.md",
       "target": "ml-slo-scoped-to-business-outcome.md",
@@ -2629,6 +2972,33 @@
       "target_concept_id": "user-centric-sli-selection",
       "target_path": "user-centric-sli-selection.md",
       "text": "user-centric SLI selection",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-retraining-as-roll-forward",
+      "source_path": "ml-retraining-as-roll-forward.md",
+      "target": "ml-model-pre-rollout-validation.md",
+      "target_concept_id": "ml-model-pre-rollout-validation",
+      "target_path": "ml-model-pre-rollout-validation.md",
+      "text": "ML model pre-rolloutvalidation",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-retraining-as-roll-forward",
+      "source_path": "ml-retraining-as-roll-forward.md",
+      "target": "ml-model-rollback-and-fallback.md",
+      "target_concept_id": "ml-model-rollback-and-fallback",
+      "target_path": "ml-model-rollback-and-fallback.md",
+      "text": "ML model rollback andfallback",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-retraining-as-roll-forward",
+      "source_path": "ml-retraining-as-roll-forward.md",
+      "target": "ml-training-pipeline-monitoring-slis.md",
+      "target_concept_id": "ml-training-pipeline-monitoring-slis",
+      "target_path": "ml-training-pipeline-monitoring-slis.md",
+      "text": "training pipelinemonitoring SLIs",
       "title": null
     },
     {
@@ -2670,6 +3040,15 @@
     {
       "source_concept_id": "ml-slo-separation-of-concerns",
       "source_path": "ml-slo-separation-of-concerns.md",
+      "target": "business-kpi-model-metric-traceability.md",
+      "target_concept_id": "business-kpi-model-metric-traceability",
+      "target_path": "business-kpi-model-metric-traceability.md",
+      "text": "business KPI and model metrictraceability",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-slo-separation-of-concerns",
+      "source_path": "ml-slo-separation-of-concerns.md",
       "target": "catch-up-time-deadline-alerting.md",
       "target_concept_id": "catch-up-time-deadline-alerting",
       "target_path": "catch-up-time-deadline-alerting.md",
@@ -2697,10 +3076,10 @@
     {
       "source_concept_id": "ml-slo-separation-of-concerns",
       "source_path": "ml-slo-separation-of-concerns.md",
-      "target": "pipeline-sli-types.md",
-      "target_concept_id": "pipeline-sli-types",
-      "target_path": "pipeline-sli-types.md",
-      "text": "freshness",
+      "target": "ml-training-pipeline-monitoring-slis.md",
+      "target_concept_id": "ml-training-pipeline-monitoring-slis",
+      "target_path": "ml-training-pipeline-monitoring-slis.md",
+      "text": "ML training pipeline monitoringSLIs",
       "title": null
     },
     {
@@ -2709,7 +3088,16 @@
       "target": "pipeline-sli-types.md",
       "target_concept_id": "pipeline-sli-types",
       "target_path": "pipeline-sli-types.md",
-      "text": "pipeline",
+      "text": "   pipeline",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-slo-separation-of-concerns",
+      "source_path": "ml-slo-separation-of-concerns.md",
+      "target": "pipeline-sli-types.md",
+      "target_concept_id": "pipeline-sli-types",
+      "target_path": "pipeline-sli-types.md",
+      "text": "freshness",
       "title": null
     },
     {
@@ -2737,6 +3125,33 @@
       "target_concept_id": "slo-count-and-scope",
       "target_path": "slo-count-and-scope.md",
       "text": "SLO count and scope",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-training-pipeline-monitoring-slis",
+      "source_path": "ml-training-pipeline-monitoring-slis.md",
+      "target": "ml-prediction-confidence-as-sli.md",
+      "target_concept_id": "ml-prediction-confidence-as-sli",
+      "target_path": "ml-prediction-confidence-as-sli.md",
+      "text": "MLprediction confidence SLIs",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-training-pipeline-monitoring-slis",
+      "source_path": "ml-training-pipeline-monitoring-slis.md",
+      "target": "ml-slo-separation-of-concerns.md",
+      "target_concept_id": "ml-slo-separation-of-concerns",
+      "target_path": "ml-slo-separation-of-concerns.md",
+      "text": "ML SLO separation of concerns",
+      "title": null
+    },
+    {
+      "source_concept_id": "ml-training-pipeline-monitoring-slis",
+      "source_path": "ml-training-pipeline-monitoring-slis.md",
+      "target": "pipeline-sli-types.md",
+      "target_concept_id": "pipeline-sli-types",
+      "target_path": "pipeline-sli-types.md",
+      "text": "pipeline SLI",
       "title": null
     },
     {

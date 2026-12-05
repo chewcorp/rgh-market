@@ -12,6 +12,8 @@ sources:
     resource: "Sources of Power: How People Make Decisions (Gary Klein), ch. 5"
   - title: "Thinking, Fast and Slow"
     resource: "Thinking, Fast and Slow (Daniel Kahneman), ch. 25"
+  - title: "The Fearless Organization"
+    resource: "The Fearless Organization (Amy C. Edmondson), ch. 5"
 ---
 
 A **pre-mortem** (Gary Klein) is a post-mortem run in advance:
@@ -90,6 +92,12 @@ space complement (imagining the goal already achieved and working
 backward), and why running only one of the two inherits a
 predictable optimism or pessimism bias the other half exists to
 correct.
+
+Google X's Rapid Evaluation team opens project vetting with a
+pre-mortem-style pass — generating as many reasons an idea
+could fail as possible before any prototype investment — as
+the first gate in
+[staged-decision-gates-for-exploration](staged-decision-gates-for-exploration.md).
 
 A pre-mortem is run once, before commitment. See
 [predefined-abandonment-triggers](predefined-abandonment-triggers.md)

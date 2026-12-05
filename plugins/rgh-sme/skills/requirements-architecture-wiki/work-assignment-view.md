@@ -7,7 +7,7 @@ description: >
   be planned for rather than discovered by accident.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), ch. 5"
 ---
 
 A work-assignment view is an [allocation view](allocation-view.md) that

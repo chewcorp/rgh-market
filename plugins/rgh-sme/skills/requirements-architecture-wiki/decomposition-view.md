@@ -7,7 +7,7 @@ description: >
   guides for where to draw the boundaries.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), ch. 2"
 ---
 
 Decomposition is the module style that assigns responsibilities to modules

@@ -4,7 +4,7 @@ title: Drilling Across
 description: Combining results from two or more fact tables by running separate queries and aligning their answer sets on shared conformed dimension attributes.
 sources:
   - title: "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition"
-    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2, 4"
+    resource: "The Data Warehouse Toolkit (Kimball, Ross), 3rd ed., ch. 2, 4, 8"
   - title: "Star Schema: The Complete Reference"
     resource: "Star Schema: The Complete Reference (Christopher Adamson), ch. 4"
 ---

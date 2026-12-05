@@ -8,7 +8,7 @@ description: >
   cause.
 sources:
   - title: "Resilience Engineering: Concepts and Precepts"
-    resource: "Resilience Engineering: Concepts and Precepts (Hollnagel, Woods, Leveson), epilogue"
+    resource: "Resilience Engineering: Concepts and Precepts (Hollnagel, Woods, Leveson), ch. 21"
   - title: "Resilience Engineering: Concepts and Precepts"
     resource: "Resilience Engineering: Concepts and Precepts (Hollnagel, Woods, Leveson), ch. 7"
 ---

@@ -8,6 +8,8 @@ description: >
 sources:
   - title: Accelerate
     resource: "Accelerate: The Science of Lean Software and DevOps (Forsgren, Humble, Kim), ch. 7"
+  - title: "The DevOps Handbook"
+    resource: "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations (Kim, Humble, Debois, Willis, Forsgren), ch. 12"
 ---
 
 # Segregation of Duties via Pipeline Audit Trail

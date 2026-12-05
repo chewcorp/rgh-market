@@ -7,7 +7,7 @@ description: >
   goal — not because of how much implementation detail it involves.
 sources:
   - title: Documenting Software Architectures
-    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan)"
+    resource: "Documenting Software Architectures: Views and Beyond (Clements, Bachmann, Bass, Garlan), Prologue"
 ---
 
 Architecture is a subset of design, and the line between them is not the

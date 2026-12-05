@@ -61,7 +61,12 @@ with a specific mechanism for the walkthrough itself: move in
 order through the reasoning chain and pause for input at each
 link, rather than presenting the finished
 observation-interpretation-implication chain as a single
-block. It also gives
+block. An
+[opportunity-solution-tree-as-decision-artifact](opportunity-solution-tree-as-decision-artifact.md)
+gives that chain a concrete visual scaffold — outcome through
+opportunities, solutions, and tests — so stakeholders see the
+mapped option space, not only the surviving recommendation.
+It also gives
 [compare-and-contrast-framing](compare-and-contrast-framing.md)
 its natural presentation shape — stakeholders see the
 alternatives that were compared, not just the survivor.
