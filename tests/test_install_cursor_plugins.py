@@ -137,3 +137,12 @@ def test_list_and_unknown_plugin(tmp_path, capsys):
     assert (
         install_cursor_plugins.main(["--catalog", str(catalog_path), "does-not-exist"]) == 1
     )
+
+
+def test_extract_rejects_path_escape(tmp_path):
+    import pytest
+
+    tarball = make_tarball_bytes("repo-sha", {"../evil.txt": "x", "ok.txt": "y"})
+    with pytest.raises(SystemExit, match="escapes"):
+        install_cursor_plugins.extract_git_subdir(tarball, ".", tmp_path / "dest")
+    assert not (tmp_path / "evil.txt").exists()

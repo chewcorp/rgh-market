@@ -62,12 +62,11 @@ Downloader = Callable[[str], bytes]
 
 
 def download_bytes(url: str) -> bytes:
-    headers = {"User-Agent": "rgh-market-cursor-install"}
+    request = urllib.request.Request(url, headers={"User-Agent": "rgh-market-cursor-install"})
     # Pinned upstream plugins can live in private repos; use a GitHub token when one is set.
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if token and url.startswith("https://codeload.github.com/"):
-        headers["Authorization"] = f"Bearer {token}"
-    request = urllib.request.Request(url, headers=headers)
+        request.add_unredirected_header("Authorization", f"Bearer {token}")  # not sent on redirect
     with urllib.request.urlopen(request, timeout=120) as resp:
         return resp.read()
 
@@ -132,6 +131,8 @@ def extract_git_subdir(data: bytes, subdir: str, dest: Path) -> None:
                 if not suffix:
                     continue
                 target = dest / suffix
+                if not target.resolve().is_relative_to(dest.resolve()):
+                    raise SystemExit(f"error: tarball entry escapes install dir: {member.name}")
                 target.parent.mkdir(parents=True, exist_ok=True)
                 extracted = tf.extractfile(member)
                 if extracted is None:
@@ -206,9 +207,12 @@ def materialize_plugin(
 
     git = entry.get("git") or {}
     subdir = git.get("path") or f"plugins/{name}"
-    if git.get("sha") and git.get("url", "").startswith("https://github.com/"):
+    if git.get("sha"):
         # External plugin pinned to a commit: fetch that repo's tarball, not the market's.
-        repo = git["url"].removeprefix("https://github.com/").removesuffix(".git")
+        url = git.get("url") or ""
+        if not url.startswith("https://github.com/"):
+            raise SystemExit(f"error: {name}: pinned git url must be on github.com, got {url!r}")
+        repo = url.removeprefix("https://github.com/").removesuffix(".git")
         tarball_url = f"https://codeload.github.com/{repo}/tar.gz/{git['sha']}"
     data = download(tarball_url)
     if dest.exists():
