@@ -116,8 +116,15 @@ def plugin_source_name(entry: dict) -> str:
     return Path(str(source)).name
 
 
+def github_source(entry: dict) -> dict | None:
+    source = entry.get("source")
+    return source if isinstance(source, dict) and source.get("source") == "github" else None
+
+
 def cursor_plugin_entry(entry: dict, plugin_dir: Path | None) -> dict[str, Any]:
     out: dict[str, Any] = {"name": entry["name"], "source": plugin_source_name(entry)}
+    if source := github_source(entry):
+        out["source"] = source
     for key in CURSOR_ENTRY_FIELDS:
         if key in ("name", "author"):
             continue
@@ -126,7 +133,7 @@ def cursor_plugin_entry(entry: dict, plugin_dir: Path | None) -> dict[str, Any]:
     author = cursor_author(entry.get("author"))
     if author:
         out["author"] = author
-    if plugin_dir is not None:
+    if plugin_dir is not None and not github_source(entry):
         components = discover_components(plugin_dir)
         if components["skills"]:
             out["skills"] = "skills"
@@ -179,6 +186,20 @@ def install_catalog_entry(entry: dict, plugin_dir: Path, market_repo: str) -> di
         "agents": components["agents"],
         "git": {"url": market_repo, "path": f"plugins/{plugin_source_name(entry)}"},
     }
+    if source := github_source(entry):
+        url = f"https://github.com/{source['repo']}"
+        out.update(
+            source=url,
+            git={"url": url, "ref": source["ref"], "sha": source["sha"], "path": "."},
+            skills=[],
+            agents=[],
+        )
+        # Inventory of the upstream tree, keyed by immutable revision.
+        if source["sha"] == "54d187fe6c6c639b28569446df8a8c86b13ba1ac":
+            out["skills"] = [
+                "catch-up", "charter-review", "curate", "onboard", "progress",
+                "reconcile-landscape", "score-catchup",
+            ]
     return {k: v for k, v in out.items() if v not in (None,)}
 
 
@@ -232,7 +253,7 @@ def write_plugin_sidecars(claude: dict, plugins_dir: Path) -> list[str]:
     for entry in claude.get("plugins", []):
         name = plugin_source_name(entry)
         plugin_dir = plugins_dir / name
-        if not plugin_dir.is_dir():
+        if github_source(entry) or not plugin_dir.is_dir():
             continue
         sidecar = plugin_dir / CURSOR_SIDECAR_DIR / PLUGIN_MANIFEST
         if write_json(sidecar, cursor_sidecar_manifest(entry, plugin_dir)):
@@ -280,7 +301,7 @@ def artifacts_are_current(root: Path, market_repo: str = DEFAULT_MARKET_REPO) ->
     for entry in claude.get("plugins", []):
         name = plugin_source_name(entry)
         plugin_dir = plugins_dir / name
-        if not plugin_dir.is_dir():
+        if github_source(entry) or not plugin_dir.is_dir():
             continue
         sidecar = plugin_dir / CURSOR_SIDECAR_DIR / PLUGIN_MANIFEST
         if not sidecar.is_file():

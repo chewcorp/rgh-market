@@ -55,11 +55,11 @@
     },
     {
       "name": "bundle-curator",
-      "description": "Harness-agnostic curation tooling for Zettelkasten-style OKF wiki bundles: skills, shared agents, and scripts to onboard sources, dispatch domain curators, review charters, and drain scoring/landscape backlogs. Domain-agnostic \u2014 reads domain slugs from the consuming repo's okf-core.toml. Mastered directly in this repo (not vendored from Cloudsmith).",
-      "version": "0.2.0",
-      "source": "plugins/bundle-curator",
-      "homepage": "https://github.com/chewcorp/rgh-market",
-      "repository": "https://github.com/chewcorp/rgh-market",
+      "description": "Shared skills, workers, and helpers for wiki-bundle curation.",
+      "version": "0.1.0",
+      "source": "https://github.com/chewcorp/bundle-curation-skills",
+      "homepage": "https://github.com/chewcorp/bundle-curation-skills",
+      "repository": "https://github.com/chewcorp/bundle-curation-skills",
       "license": "MIT",
       "keywords": [
         "zettelkasten",
@@ -77,16 +77,15 @@
         "curate",
         "onboard",
         "progress",
+        "reconcile-landscape",
         "score-catchup"
       ],
-      "agents": [
-        "chapter-writer",
-        "charter-researcher",
-        "fleeting-researcher"
-      ],
+      "agents": [],
       "git": {
-        "url": "https://github.com/chewcorp/rgh-market",
-        "path": "plugins/bundle-curator"
+        "url": "https://github.com/chewcorp/bundle-curation-skills",
+        "ref": "v0.3.0",
+        "sha": "54d187fe6c6c639b28569446df8a8c86b13ba1ac",
+        "path": "."
       }
     }
   ]
