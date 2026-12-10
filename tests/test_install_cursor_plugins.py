@@ -101,6 +101,32 @@ def test_install_from_github_tarball_subdir(tmp_path):
     assert (skills_dir / "bundle-curator" / "curate" / "SKILL.md").is_file()
 
 
+def test_install_pinned_external_repo_fetches_its_tarball(tmp_path):
+    sha = "54d187fe6c6c639b28569446df8a8c86b13ba1ac"
+    tarball = make_tarball_bytes(
+        f"bundle-curation-skills-{sha}",
+        {"skills/curate/SKILL.md": "---\nname: curate\ndescription: x\n---\n"},
+    )
+    url = "https://github.com/chewcorp/bundle-curation-skills"
+    catalog = catalog_for(
+        "bundle-curator",
+        source=url,
+        git={"url": url, "ref": "v0.3.0", "sha": sha, "path": "."},
+    )
+    catalog_path = tmp_path / "catalog.json"
+    catalog_path.write_text(json.dumps(catalog), encoding="utf-8")
+    skills_dir = tmp_path / "skills"
+    fetched = []
+
+    rc = install_cursor_plugins.main(
+        ["--catalog", str(catalog_path), "--skills-dir", str(skills_dir), "--skills-only", "bundle-curator"],
+        download=lambda u: fetched.append(u) or tarball,
+    )
+    assert rc == 0
+    assert fetched == [f"https://codeload.github.com/chewcorp/bundle-curation-skills/tar.gz/{sha}"]
+    assert (skills_dir / "bundle-curator" / "curate" / "SKILL.md").is_file()
+
+
 def test_list_and_unknown_plugin(tmp_path, capsys):
     catalog_path = tmp_path / "catalog.json"
     catalog_path.write_text(json.dumps(catalog_for("rgh-sme")), encoding="utf-8")
@@ -111,3 +137,12 @@ def test_list_and_unknown_plugin(tmp_path, capsys):
     assert (
         install_cursor_plugins.main(["--catalog", str(catalog_path), "does-not-exist"]) == 1
     )
+
+
+def test_extract_rejects_path_escape(tmp_path):
+    import pytest
+
+    tarball = make_tarball_bytes("repo-sha", {"../evil.txt": "x", "ok.txt": "y"})
+    with pytest.raises(SystemExit, match="escapes"):
+        install_cursor_plugins.extract_git_subdir(tarball, ".", tmp_path / "dest")
+    assert not (tmp_path / "evil.txt").exists()

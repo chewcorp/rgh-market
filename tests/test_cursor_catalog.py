@@ -116,3 +116,26 @@ def test_committed_repo_catalogs_are_current():
     root = Path(__file__).resolve().parent.parent
     assert (root / ".claude-plugin" / "marketplace.json").is_file()
     assert cursor_catalog.artifacts_are_current(root)
+
+
+def test_external_curator_ignores_same_named_local_fallback(tmp_path):
+    root = Path(__file__).resolve().parents[1]
+    market = json.loads((root / ".claude-plugin/marketplace.json").read_text())
+    curator = next(entry for entry in market["plugins"] if entry["name"] == "bundle-curator")
+    market["plugins"] = [curator]
+    fallback = write_plugin(tmp_path, "bundle-curator", ["fallback-only"], ["old-worker"])
+    plugins = fallback.parent
+    entry, = cursor_catalog.claude_to_cursor_marketplace(market, plugins)["plugins"]
+    assert entry["source"] == curator["source"]
+    assert "agents" not in entry
+    install, = cursor_catalog.build_install_catalog(market, plugins)["plugins"]
+    assert install["git"] == {
+        "url": "https://github.com/chewcorp/bundle-curation-skills", "path": ".",
+        "ref": "v0.3.0", "sha": curator["source"]["sha"],
+    }
+    assert install["skills"] == [
+        "catch-up", "charter-review", "curate", "onboard", "progress",
+        "reconcile-landscape", "score-catchup",
+    ]
+    assert install["agents"] == []
+    assert cursor_catalog.write_plugin_sidecars(market, plugins) == []

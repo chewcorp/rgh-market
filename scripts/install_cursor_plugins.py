@@ -29,6 +29,7 @@ from __future__ import annotations
 import argparse
 import io
 import json
+import os
 import shutil
 import sys
 import tarfile
@@ -62,6 +63,10 @@ Downloader = Callable[[str], bytes]
 
 def download_bytes(url: str) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": "rgh-market-cursor-install"})
+    # Pinned upstream plugins can live in private repos; use a GitHub token when one is set.
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token and url.startswith("https://codeload.github.com/"):
+        request.add_unredirected_header("Authorization", f"Bearer {token}")  # not sent on redirect
     with urllib.request.urlopen(request, timeout=120) as resp:
         return resp.read()
 
@@ -108,7 +113,8 @@ def plugin_index(catalog: dict[str, Any]) -> dict[str, dict[str, Any]]:
 
 def extract_git_subdir(data: bytes, subdir: str, dest: Path) -> None:
     """Extract `<anything>/<subdir>/...` from a GitHub-style tarball into dest."""
-    wanted = subdir.strip("/") + "/"
+    subdir = "" if subdir.strip("/") == "." else subdir.strip("/")  # "." is the whole tree
+    wanted = subdir + "/" if subdir else ""
     dest.mkdir(parents=True, exist_ok=True)
     found = False
     with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tf:
@@ -117,7 +123,7 @@ def extract_git_subdir(data: bytes, subdir: str, dest: Path) -> None:
             if len(parts) < 2:
                 continue
             rel = "/".join(parts[1:])  # drop the repo-name-ref prefix
-            if rel == subdir.rstrip("/") or rel.startswith(wanted):
+            if rel == subdir or rel.startswith(wanted):
                 found = True
                 if member.isdir():
                     continue
@@ -125,6 +131,8 @@ def extract_git_subdir(data: bytes, subdir: str, dest: Path) -> None:
                 if not suffix:
                     continue
                 target = dest / suffix
+                if not target.resolve().is_relative_to(dest.resolve()):
+                    raise SystemExit(f"error: tarball entry escapes install dir: {member.name}")
                 target.parent.mkdir(parents=True, exist_ok=True)
                 extracted = tf.extractfile(member)
                 if extracted is None:
@@ -199,6 +207,13 @@ def materialize_plugin(
 
     git = entry.get("git") or {}
     subdir = git.get("path") or f"plugins/{name}"
+    if git.get("sha"):
+        # External plugin pinned to a commit: fetch that repo's tarball, not the market's.
+        url = git.get("url") or ""
+        if not url.startswith("https://github.com/"):
+            raise SystemExit(f"error: {name}: pinned git url must be on github.com, got {url!r}")
+        repo = url.removeprefix("https://github.com/").removesuffix(".git")
+        tarball_url = f"https://codeload.github.com/{repo}/tar.gz/{git['sha']}"
     data = download(tarball_url)
     if dest.exists():
         shutil.rmtree(dest)

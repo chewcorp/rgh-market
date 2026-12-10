@@ -79,6 +79,9 @@ after `-`. The script fetches [`.cursor-plugin/catalog.json`](.cursor-plugin/cat
 (plugin names, source path, skill inventory) and extracts each plugin's
 vendored tree from this repo's public GitHub tarball. The source repos'
 release assets are private, so consumers never download them directly.
+The exception is `bundle-curator`, pinned to a commit of the private
+`chewcorp/bundle-curation-skills` repo: the installer fetches that commit's
+tarball and needs `GITHUB_TOKEN` (or `GH_TOKEN`) with read access to it.
 
 To pin plugins into **one consuming repo** (so every Cloud Agent on that repo
 gets them without an environment install):
