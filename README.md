@@ -2,13 +2,15 @@
 
 Claude Code plugin marketplace for [`rgh-sme`](https://github.com/chewcorp/rgh-sme)
 — Zettelkasten-style Agent Plugins wiki bundles — plus
-[`bundle-curator`](plugins/bundle-curator), the harness-agnostic curation
-tooling OKF wiki repos share. The catalog is
+[`bundle-curator`](https://github.com/chewcorp/bundle-curation-skills), the
+harness-agnostic curation tooling OKF wiki repos share. The catalog is
 [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json). The
 `rgh-sme` repo publishes a `rgh-sme-<version>.zip` GitHub Release asset on
 every version bump; this repo vendors the newest one into `plugins/<name>/` so
-Claude Code can install straight from git. `bundle-curator` is different — see
-[Mastering `bundle-curator`](#mastering-bundle-curator) below.
+Claude Code can install straight from git. `bundle-curator` is not copied
+into this repo. Its marketplace entry points at a pinned
+`chewcorp/bundle-curation-skills` release. See
+[`bundle-curator`](#bundle-curator) below.
 
 ## Install
 
@@ -102,18 +104,19 @@ from different plugins do not overwrite each other).
   Claude Code's `archive` plugin source (an HTTPS zip + `sha256`) would let
   an entry point at a release zip directly, but the stable CLI (verified
   against 2.1.223) doesn't support it yet — only `github`, `url` (git), and
-  `git-subdir` sources install today. So each `marketplace.json` entry
-  instead points at a `./plugins/<name>` [relative path](https://code.claude.com/docs/en/plugin-marketplaces#relative-paths)
+  `git-subdir` sources install today. A vendored entry points at a
+  `./plugins/<name>` [relative path](https://code.claude.com/docs/en/plugin-marketplaces#relative-paths)
   *inside this repo*, and `plugins/<name>/` is a vendored, verified copy of
   the newest release zip — install works on every Claude Code version, not
-  just ones with archive support.
+  just ones with archive support. `bundle-curator` is the exception: its
+  source is a `github` pin of `bundle-curation-skills`, not a directory here.
 - The source repos are private, so the sync reads their releases with the
   `PLUGIN_RELEASES_TOKEN` Actions secret (fine-grained, Contents read-only on
   the source repos). `scripts/sync_marketplace.py` exits non-zero if it is
   unset or empty.
 - `rgh-sme` packs its `plugin.json` (Agent Plugins 1.0.0 schema, not Claude
   Code's own `.claude-plugin/plugin.json`) at the zip root alongside
-  `skills/`. Every entry here sets `"strict": false` so Claude Code ignores
+  `skills/`. The vendored `rgh-sme` entry sets `"strict": false` so Claude Code ignores
   that foreign manifest and falls back to its default `skills/*/SKILL.md`
   scan, which the vendored layout already satisfies — no changes needed to
   the plugin repo's build/pack/publish pipeline.
@@ -164,23 +167,23 @@ git history — grows with every release. That's the price of installing on
 Claude Code versions without `archive` support and of keeping the source
 repos private.
 
-## Mastering `bundle-curator`
+## bundle-curator
 
-`plugins/bundle-curator/` is not vendored — it has no `.release-source.json`
-stamp, so `scripts/sync_marketplace.py` leaves it alone (a stderr warning, no
-write) on every run. It was extracted directly from `rgh-pre`'s and
-`rgh-sme`'s `.claude/skills/`, `.claude/agents/`, and `scripts/` — the
-maintainer-side tooling that curates fleeting notes into wiki bundles, as
-opposed to the consumer-facing wiki content the `rgh-sme` entry ships. Edit
-it in place here and bump `plugin.json`'s `version` by hand; see
-[`plugins/bundle-curator/README.md`](plugins/bundle-curator/README.md) for
-what it expects a consuming repo to supply (`okf-core.toml`, per-domain
-curator charters, curation state) and its provenance.
+The `bundle-curator` marketplace entry does not point at a directory in this
+repo. `.claude-plugin/marketplace.json`, and the Cursor catalogs generated
+from it, pin the plugin to `chewcorp/bundle-curation-skills` at ref `v0.3.0`
+(`54d187fe6c6c639b28569446df8a8c86b13ba1ac`). Claude Code installs that
+github source. The Cursor installer fetches that commit's tarball and needs
+`GITHUB_TOKEN` (or `GH_TOKEN`) with read access to the private repo.
+
+Shared curation skills live in `bundle-curation-skills`. Source watch lives
+in `bundle-curation-ingest`. Do not add a local curator tree back under
+`plugins/`.
 
 ## Tests
 
 ```shell
-pip install -r requirements-dev.txt -r plugins/bundle-curator/requirements.txt
+pip install -r requirements-dev.txt
 python3 scripts/cursor_catalog.py --check
-pytest tests/ plugins/bundle-curator/tests/ -v
+pytest tests/ -v
 ```
