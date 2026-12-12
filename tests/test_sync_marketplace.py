@@ -122,7 +122,7 @@ def test_update_marketplace_version(tmp_path):
         "name": "rgh-plugins",
         "plugins": [
             {"name": "rgh-sme", "version": "0.1.0", "source": "./plugins/rgh-sme"},
-            {"name": "bundle-curator", "version": "0.1.0", "source": "./plugins/bundle-curator"},
+            {"name": "other-plugin", "version": "0.1.0", "source": "./plugins/other-plugin"},
         ],
     }
     path.write_text(json.dumps(data), encoding="utf-8")
@@ -213,3 +213,4 @@ def test_committed_curator_source_is_release_pin():
         "ref": "v0.3.0",
         "sha": "54d187fe6c6c639b28569446df8a8c86b13ba1ac",
     }
+    assert not (root / "plugins" / "bundle-curator").exists()

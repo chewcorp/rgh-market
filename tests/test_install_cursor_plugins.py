@@ -70,16 +70,11 @@ def test_install_from_github_tarball_subdir(tmp_path):
     tarball = make_tarball_bytes(
         "rgh-market-main",
         {
-            "plugins/bundle-curator/plugin.json": '{"name":"bundle-curator"}',
-            "plugins/bundle-curator/skills/curate/SKILL.md": "---\nname: curate\ndescription: x\n---\n",
+            "plugins/rgh-sme/plugin.json": '{"name":"rgh-sme"}',
+            "plugins/rgh-sme/skills/wiki-router/SKILL.md": "---\nname: wiki-router\ndescription: x\n---\n",
         },
     )
-    catalog = catalog_for(
-        "bundle-curator",
-        skills=["curate"],
-        source="plugins/bundle-curator",
-        git={"url": "https://github.com/chewcorp/rgh-market", "path": "plugins/bundle-curator"},
-    )
+    catalog = catalog_for("rgh-sme")
     catalog_path = tmp_path / "catalog.json"
     catalog_path.write_text(json.dumps(catalog), encoding="utf-8")
     skills_dir = tmp_path / "skills"
@@ -93,12 +88,12 @@ def test_install_from_github_tarball_subdir(tmp_path):
             "--skills-only",
             "--tarball-url",
             "https://example.test/main.tar.gz",
-            "bundle-curator",
+            "rgh-sme",
         ],
         download=lambda url: tarball,
     )
     assert rc == 0
-    assert (skills_dir / "bundle-curator" / "curate" / "SKILL.md").is_file()
+    assert (skills_dir / "rgh-sme" / "wiki-router" / "SKILL.md").is_file()
 
 
 def test_install_pinned_external_repo_fetches_its_tarball(tmp_path):
