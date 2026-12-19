@@ -21,7 +21,7 @@ Typical Cloud Agent environment.json:
 From a clone of this repo:
 
     python3 scripts/install_cursor_plugins.py --all
-    python3 scripts/install_cursor_plugins.py rgh-sme bundle-curator
+    python3 scripts/install_cursor_plugins.py rgh-sme bundle-curation-skills
     python3 scripts/install_cursor_plugins.py --project --skills-only rgh-sme
 """
 from __future__ import annotations

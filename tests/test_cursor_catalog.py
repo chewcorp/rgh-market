@@ -121,9 +121,9 @@ def test_committed_repo_catalogs_are_current():
 def test_external_curator_ignores_same_named_local_fallback(tmp_path):
     root = Path(__file__).resolve().parents[1]
     market = json.loads((root / ".claude-plugin/marketplace.json").read_text())
-    curator = next(entry for entry in market["plugins"] if entry["name"] == "bundle-curator")
+    curator = next(entry for entry in market["plugins"] if entry["name"] == "bundle-curation-skills")
     market["plugins"] = [curator]
-    fallback = write_plugin(tmp_path, "bundle-curator", ["fallback-only"], ["old-worker"])
+    fallback = write_plugin(tmp_path, "bundle-curation-skills", ["fallback-only"], ["old-worker"])
     plugins = fallback.parent
     entry, = cursor_catalog.claude_to_cursor_marketplace(market, plugins)["plugins"]
     assert entry["source"] == curator["source"]
