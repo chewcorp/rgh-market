@@ -205,12 +205,14 @@ def test_main_fails_without_token(monkeypatch, tmp_path, value):
 def test_committed_curator_source_is_release_pin():
     root = Path(__file__).resolve().parents[1]
     market = json.loads((root / ".claude-plugin/marketplace.json").read_text())
-    curator = next(entry for entry in market["plugins"] if entry["name"] == "bundle-curator")
+    curator = next(entry for entry in market["plugins"] if entry["name"] == "bundle-curation-skills")
     assert curator["version"] == "0.1.0"  # Plugin manifest version at the v0.3.0 tag.
     assert curator["source"] == {
-        "source": "github",
-        "repo": "chewcorp/bundle-curation-skills",
+        "source": "url",
+        "url": "https://github.com/chewcorp/bundle-curation-skills.git",
         "ref": "v0.3.0",
         "sha": "54d187fe6c6c639b28569446df8a8c86b13ba1ac",
     }
+    assert not any(entry["name"] == "bundle-curator" for entry in market["plugins"])
     assert not (root / "plugins" / "bundle-curator").exists()
+    assert not (root / "plugins" / "bundle-curation-skills").exists()
