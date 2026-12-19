@@ -176,6 +176,9 @@ from it, pin the plugin to `chewcorp/bundle-curation-skills` at ref `v0.3.0`
 install that `url` source. The Cursor installer fetches that commit's tarball and needs
 `GITHUB_TOKEN` (or `GH_TOKEN`) with read access to the private repo.
 The previous entry name `bundle-curator@rgh-plugins` no longer resolves.
+A previous Cursor helper install can leave `~/.cursor/plugins/local/bundle-curator`
+and `~/.cursor/skills/bundle-curator`. Remove those two directories once; the
+installer writes the new name and does not delete the old one.
 
 Shared curation skills live in `bundle-curation-skills`. Source watch lives
 in `bundle-curation-ingest`. Do not add a local curator tree back under
