@@ -116,14 +116,37 @@ def plugin_source_name(entry: dict) -> str:
     return Path(str(source)).name
 
 
-def github_source(entry: dict) -> dict | None:
+def remote_plugin_source(entry: dict) -> dict | None:
+    """Claude `github` or `url` pin, or None for a path inside this repo."""
     source = entry.get("source")
-    return source if isinstance(source, dict) and source.get("source") == "github" else None
+    if not isinstance(source, dict):
+        return None
+    kind = source.get("source")
+    if kind == "github" and source.get("repo") and source.get("sha"):
+        return source
+    if kind == "url" and source.get("url") and source.get("sha"):
+        return source
+    return None
+
+
+def remote_plugin_git(source: dict) -> dict[str, str]:
+    """Catalog git pin: repo URL without a trailing .git, plus ref and sha."""
+    kind = source.get("source")
+    if kind == "github":
+        url = f"https://github.com/{source['repo']}"
+    elif kind == "url":
+        url = str(source["url"]).removesuffix(".git")
+    else:
+        raise ValueError(f"unsupported remote plugin source: {kind!r}")
+    pin = {"url": url, "sha": source["sha"], "path": "."}
+    if source.get("ref"):
+        pin["ref"] = source["ref"]
+    return pin
 
 
 def cursor_plugin_entry(entry: dict, plugin_dir: Path | None) -> dict[str, Any]:
     out: dict[str, Any] = {"name": entry["name"], "source": plugin_source_name(entry)}
-    if source := github_source(entry):
+    if source := remote_plugin_source(entry):
         out["source"] = source
     for key in CURSOR_ENTRY_FIELDS:
         if key in ("name", "author"):
@@ -133,7 +156,7 @@ def cursor_plugin_entry(entry: dict, plugin_dir: Path | None) -> dict[str, Any]:
     author = cursor_author(entry.get("author"))
     if author:
         out["author"] = author
-    if plugin_dir is not None and not github_source(entry):
+    if plugin_dir is not None and not remote_plugin_source(entry):
         components = discover_components(plugin_dir)
         if components["skills"]:
             out["skills"] = "skills"
@@ -186,11 +209,11 @@ def install_catalog_entry(entry: dict, plugin_dir: Path, market_repo: str) -> di
         "agents": components["agents"],
         "git": {"url": market_repo, "path": f"plugins/{plugin_source_name(entry)}"},
     }
-    if source := github_source(entry):
-        url = f"https://github.com/{source['repo']}"
+    if source := remote_plugin_source(entry):
+        git = remote_plugin_git(source)
         out.update(
-            source=url,
-            git={"url": url, "ref": source["ref"], "sha": source["sha"], "path": "."},
+            source=git["url"],
+            git=git,
             skills=[],
             agents=[],
         )
@@ -253,7 +276,7 @@ def write_plugin_sidecars(claude: dict, plugins_dir: Path) -> list[str]:
     for entry in claude.get("plugins", []):
         name = plugin_source_name(entry)
         plugin_dir = plugins_dir / name
-        if github_source(entry) or not plugin_dir.is_dir():
+        if remote_plugin_source(entry) or not plugin_dir.is_dir():
             continue
         sidecar = plugin_dir / CURSOR_SIDECAR_DIR / PLUGIN_MANIFEST
         if write_json(sidecar, cursor_sidecar_manifest(entry, plugin_dir)):
@@ -301,7 +324,7 @@ def artifacts_are_current(root: Path, market_repo: str = DEFAULT_MARKET_REPO) ->
     for entry in claude.get("plugins", []):
         name = plugin_source_name(entry)
         plugin_dir = plugins_dir / name
-        if github_source(entry) or not plugin_dir.is_dir():
+        if remote_plugin_source(entry) or not plugin_dir.is_dir():
             continue
         sidecar = plugin_dir / CURSOR_SIDECAR_DIR / PLUGIN_MANIFEST
         if not sidecar.is_file():

@@ -104,7 +104,7 @@ def test_install_pinned_external_repo_fetches_its_tarball(tmp_path):
     )
     url = "https://github.com/chewcorp/bundle-curation-skills"
     catalog = catalog_for(
-        "bundle-curator",
+        "bundle-curation-skills",
         source=url,
         git={"url": url, "ref": "v0.3.0", "sha": sha, "path": "."},
     )
@@ -114,12 +114,12 @@ def test_install_pinned_external_repo_fetches_its_tarball(tmp_path):
     fetched = []
 
     rc = install_cursor_plugins.main(
-        ["--catalog", str(catalog_path), "--skills-dir", str(skills_dir), "--skills-only", "bundle-curator"],
+        ["--catalog", str(catalog_path), "--skills-dir", str(skills_dir), "--skills-only", "bundle-curation-skills"],
         download=lambda u: fetched.append(u) or tarball,
     )
     assert rc == 0
     assert fetched == [f"https://codeload.github.com/chewcorp/bundle-curation-skills/tar.gz/{sha}"]
-    assert (skills_dir / "bundle-curator" / "curate" / "SKILL.md").is_file()
+    assert (skills_dir / "bundle-curation-skills" / "curate" / "SKILL.md").is_file()
 
 
 def test_list_and_unknown_plugin(tmp_path, capsys):

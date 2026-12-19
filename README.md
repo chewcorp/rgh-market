@@ -2,15 +2,15 @@
 
 Claude Code plugin marketplace for [`rgh-sme`](https://github.com/chewcorp/rgh-sme)
 — Zettelkasten-style Agent Plugins wiki bundles — plus
-[`bundle-curator`](https://github.com/chewcorp/bundle-curation-skills), the
+[`bundle-curation-skills`](https://github.com/chewcorp/bundle-curation-skills), the
 harness-agnostic curation tooling OKF wiki repos share. The catalog is
 [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json). The
 `rgh-sme` repo publishes a `rgh-sme-<version>.zip` GitHub Release asset on
 every version bump; this repo vendors the newest one into `plugins/<name>/` so
-Claude Code can install straight from git. `bundle-curator` is not copied
+Claude Code can install straight from git. `bundle-curation-skills` is not copied
 into this repo. Its marketplace entry points at a pinned
 `chewcorp/bundle-curation-skills` release. See
-[`bundle-curator`](#bundle-curator) below.
+[`bundle-curation-skills`](#bundle-curation-skills) below.
 
 ## Install
 
@@ -19,7 +19,7 @@ into this repo. Its marketplace entry points at a pinned
 ```shell
 /plugin marketplace add chewcorp/rgh-market
 /plugin install rgh-sme@rgh-plugins
-/plugin install bundle-curator@rgh-plugins
+/plugin install bundle-curation-skills@rgh-plugins
 ```
 
 ### Cursor (desktop, CLI, team marketplace)
@@ -73,7 +73,7 @@ curl -fsSL https://raw.githubusercontent.com/chewcorp/rgh-market/main/scripts/in
 Subset:
 
 ```shell
-curl -fsSL https://raw.githubusercontent.com/chewcorp/rgh-market/main/scripts/install_cursor_plugins.py | python3 - rgh-sme bundle-curator
+curl -fsSL https://raw.githubusercontent.com/chewcorp/rgh-market/main/scripts/install_cursor_plugins.py | python3 - rgh-sme bundle-curation-skills
 ```
 
 `python3 - --all` is required when piping: stdin is the script, so flags go
@@ -81,7 +81,7 @@ after `-`. The script fetches [`.cursor-plugin/catalog.json`](.cursor-plugin/cat
 (plugin names, source path, skill inventory) and extracts each plugin's
 vendored tree from this repo's public GitHub tarball. The source repos'
 release assets are private, so consumers never download them directly.
-The exception is `bundle-curator`, pinned to a commit of the private
+The exception is `bundle-curation-skills`, pinned to a commit of the private
 `chewcorp/bundle-curation-skills` repo: the installer fetches that commit's
 tarball and needs `GITHUB_TOKEN` (or `GH_TOKEN`) with read access to it.
 
@@ -108,8 +108,8 @@ from different plugins do not overwrite each other).
   `./plugins/<name>` [relative path](https://code.claude.com/docs/en/plugin-marketplaces#relative-paths)
   *inside this repo*, and `plugins/<name>/` is a vendored, verified copy of
   the newest release zip — install works on every Claude Code version, not
-  just ones with archive support. `bundle-curator` is the exception: its
-  source is a `github` pin of `bundle-curation-skills`, not a directory here.
+  just ones with archive support. `bundle-curation-skills` is the exception: its
+  source is a `url` pin of `bundle-curation-skills`, not a directory here.
 - The source repos are private, so the sync reads their releases with the
   `PLUGIN_RELEASES_TOKEN` Actions secret (fine-grained, Contents read-only on
   the source repos). `scripts/sync_marketplace.py` exits non-zero if it is
@@ -167,14 +167,15 @@ git history — grows with every release. That's the price of installing on
 Claude Code versions without `archive` support and of keeping the source
 repos private.
 
-## bundle-curator
+## bundle-curation-skills
 
-The `bundle-curator` marketplace entry does not point at a directory in this
+The `bundle-curation-skills` marketplace entry does not point at a directory in this
 repo. `.claude-plugin/marketplace.json`, and the Cursor catalogs generated
 from it, pin the plugin to `chewcorp/bundle-curation-skills` at ref `v0.3.0`
-(`54d187fe6c6c639b28569446df8a8c86b13ba1ac`). Claude Code installs that
-github source. The Cursor installer fetches that commit's tarball and needs
+(`54d187fe6c6c639b28569446df8a8c86b13ba1ac`). Claude Code, Codex, and Grok Build
+install that `url` source. The Cursor installer fetches that commit's tarball and needs
 `GITHUB_TOKEN` (or `GH_TOKEN`) with read access to the private repo.
+The previous entry name `bundle-curator@rgh-plugins` no longer resolves.
 
 Shared curation skills live in `bundle-curation-skills`. Source watch lives
 in `bundle-curation-ingest`. Do not add a local curator tree back under
