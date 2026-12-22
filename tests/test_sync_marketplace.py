@@ -202,11 +202,19 @@ def test_main_fails_without_token(monkeypatch, tmp_path, value):
     assert "PLUGIN_RELEASES_TOKEN" in str(exc.value.code)
 
 
+def test_url_sourced_marketplace_versions_match_pinned_refs():
+    root = Path(__file__).resolve().parents[1]
+    market = json.loads((root / ".claude-plugin/marketplace.json").read_text())
+    for entry in market["plugins"]:
+        source = entry["source"]
+        if isinstance(source, dict) and source.get("source") == "url":
+            assert entry["version"] == source["ref"].removeprefix("v"), entry["name"]
+
+
 def test_committed_curator_source_is_release_pin():
     root = Path(__file__).resolve().parents[1]
     market = json.loads((root / ".claude-plugin/marketplace.json").read_text())
     curator = next(entry for entry in market["plugins"] if entry["name"] == "bundle-curation-skills")
-    assert curator["version"] == "0.1.0"  # Plugin manifest version at the v0.3.0 tag.
     assert curator["source"] == {
         "source": "url",
         "url": "https://github.com/chewcorp/bundle-curation-skills.git",
