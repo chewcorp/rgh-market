@@ -56,7 +56,7 @@
     {
       "name": "bundle-curation-skills",
       "description": "Shared skills, workers, and helpers for wiki-bundle curation.",
-      "version": "0.1.0",
+      "version": "0.3.0",
       "source": "https://github.com/chewcorp/bundle-curation-skills",
       "homepage": "https://github.com/chewcorp/bundle-curation-skills",
       "repository": "https://github.com/chewcorp/bundle-curation-skills",
