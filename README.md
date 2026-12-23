@@ -1,6 +1,7 @@
 # rgh-market
 
 Claude Code plugin marketplace for [`rgh-sme`](https://github.com/chewcorp/rgh-sme)
+and [`agentic-engineering-wiki`](https://github.com/chewcorp/agentic-engineering-wiki)
 — Zettelkasten-style Agent Plugins wiki bundles — plus
 [`bundle-curation-skills`](https://github.com/chewcorp/bundle-curation-skills), the
 harness-agnostic curation tooling OKF wiki repos share. The catalog is
@@ -19,6 +20,7 @@ into this repo. Its marketplace entry points at a pinned
 ```shell
 /plugin marketplace add chewcorp/rgh-market
 /plugin install rgh-sme@rgh-plugins
+/plugin install agentic-engineering-wiki@rgh-plugins
 /plugin install bundle-curation-skills@rgh-plugins
 ```
 

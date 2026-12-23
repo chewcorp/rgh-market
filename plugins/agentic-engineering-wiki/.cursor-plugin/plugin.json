@@ -1,0 +1,19 @@
+{
+  "name": "agentic-engineering-wiki",
+  "description": "Curated, sourced wiki of agentic engineering knowledge \u2014 prompting, context, memory, reasoning, harness design, orchestration, evaluation, optimization, security and agentic development \u2014 packaged as an OKF bundle with a consumption skill.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Russell Heilling"
+  },
+  "homepage": "https://github.com/chewcorp/agentic-engineering-wiki",
+  "repository": "https://github.com/chewcorp/agentic-engineering-wiki",
+  "license": "CC0-1.0",
+  "keywords": [
+    "okf",
+    "wiki",
+    "llm",
+    "agents",
+    "prompt-engineering",
+    "context-engineering"
+  ]
+}
