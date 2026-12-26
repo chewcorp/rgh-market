@@ -218,8 +218,8 @@ def test_committed_curator_source_is_release_pin():
     assert curator["source"] == {
         "source": "url",
         "url": "https://github.com/chewcorp/bundle-curation-skills.git",
-        "ref": "v0.3.0",
-        "sha": "54d187fe6c6c639b28569446df8a8c86b13ba1ac",
+        "ref": "v0.4.0",
+        "sha": "50de4937ff63a6f30c1f8a74a8c1dd1357e070ba",
     }
     assert not any(entry["name"] == "bundle-curator" for entry in market["plugins"])
     assert not (root / "plugins" / "bundle-curator").exists()
