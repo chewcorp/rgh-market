@@ -171,8 +171,8 @@ repos private.
 
 The `bundle-curation-skills` marketplace entry does not point at a directory in this
 repo. `.claude-plugin/marketplace.json`, and the Cursor catalogs generated
-from it, pin the plugin to `chewcorp/bundle-curation-skills` at ref `v0.3.0`
-(`54d187fe6c6c639b28569446df8a8c86b13ba1ac`). Claude Code, Codex, and Grok Build
+from it, pin the plugin to `chewcorp/bundle-curation-skills` at ref `v0.4.0`
+(`50de4937ff63a6f30c1f8a74a8c1dd1357e070ba`). Claude Code, Codex, and Grok Build
 install that `url` source. The Cursor installer fetches that commit's tarball and needs
 `GITHUB_TOKEN` (or `GH_TOKEN`) with read access to the private repo.
 The previous entry name `bundle-curator@rgh-plugins` no longer resolves.

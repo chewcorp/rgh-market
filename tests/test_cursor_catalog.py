@@ -131,7 +131,7 @@ def test_external_curator_ignores_same_named_local_fallback(tmp_path):
     install, = cursor_catalog.build_install_catalog(market, plugins)["plugins"]
     assert install["git"] == {
         "url": "https://github.com/chewcorp/bundle-curation-skills", "path": ".",
-        "ref": "v0.3.0", "sha": curator["source"]["sha"],
+        "ref": "v0.4.0", "sha": curator["source"]["sha"],
     }
     assert install["skills"] == [
         "catch-up", "charter-review", "curate", "onboard", "progress",

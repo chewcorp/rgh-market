@@ -218,7 +218,7 @@ def install_catalog_entry(entry: dict, plugin_dir: Path, market_repo: str) -> di
             agents=[],
         )
         # Inventory of the upstream tree, keyed by immutable revision.
-        if source["sha"] == "54d187fe6c6c639b28569446df8a8c86b13ba1ac":
+        if source["sha"] == "50de4937ff63a6f30c1f8a74a8c1dd1357e070ba":
             out["skills"] = [
                 "catch-up", "charter-review", "curate", "onboard", "progress",
                 "reconcile-landscape", "score-catchup",
